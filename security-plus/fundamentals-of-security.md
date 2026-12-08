@@ -134,3 +134,4 @@ Created by hashing a message and encrypting the hash with senders private key
 1. Audit Trials 
 2. Regulatory Compliance 
 3. Forensic Analysis 
+4. Resource optimization 
