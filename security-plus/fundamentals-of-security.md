@@ -75,3 +75,9 @@
 1. Ensure business continuity 
 2. Customer trust 
 3. Protect org's reputation 
+
+### 2.9 HOW DO WE MAINTAIN AVAILABILITY
+1. Server Redudancy - Use Load balancers so servers can take over
+2. Data Redudancy - Storing copies of data 
+3. Network Redudancy - Multiple paths for data to travel 
+4. Power Redudancu - Backup power to run servers etc. 
