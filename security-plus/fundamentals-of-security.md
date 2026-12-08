@@ -22,3 +22,7 @@
 
 ### 1.3 WHAT IS A RISK
 - Calculated likelihood of a threat being successful in exploiting a vulnerability and the impact of it 
+
+> ## NOTES
+1. Having a threat but no matching vulnerability is a low risk 
+2. Having a vulnerabibility and no threat targetting it is also a low risk  
