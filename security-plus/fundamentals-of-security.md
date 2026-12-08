@@ -85,3 +85,6 @@
 6. Resilience - System to recover quickly 
 
 > Exam Tip: Keyword is Reduduancy to see in exam 
+
+### 2.10 Non-Repudiation
+- Having undeniable, verifiable proof that a specific person or system has performed a specific action 
