@@ -154,3 +154,6 @@ Key principles:
 | **Threat Scope Reduction** | Microsegmentation — limit how far an attacker can move |
 | **Policy-Driven Access** | Access decisions based on policies (country, device health, role) |
 | **Secure Zones** | Most sensitive data is isolated and needs extra verification |
+
+## 8. Security Control
+> Any safeguard or countermeasure put in place to reduce risk to an organizations information, systems, or assets 
