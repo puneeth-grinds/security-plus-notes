@@ -171,4 +171,5 @@ ike Authenticator app
 ### 2.20 WHY IT MATTERS
 1. Limit Blast Radius 
 2. Insider threat management 
-3. 
+3. Shrinking attacking surface
+4. Regulatory compliance 
