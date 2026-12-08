@@ -81,3 +81,5 @@
 2. Data Redudancy - Storing copies of data 
 3. Network Redudancy - Multiple paths for data to travel 
 4. Power Redudancu - Backup power to run servers etc. 
+5. Fault Tolerance - Systems ability to operate if one or more systems fail 
+6. Resilience - System to recover quickly 
