@@ -181,3 +181,4 @@ ike Authenticator app
 4. Regular access review 
 
 ### 2.22 ZERO TRUST 
+- A security model that assumes no users, no accounts must be trusted by default 
