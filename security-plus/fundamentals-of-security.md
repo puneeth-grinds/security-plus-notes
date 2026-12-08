@@ -11,5 +11,7 @@
 - **We exist to prevent threats exploiting vulnerabilities in our systems**
 
 ### 1.1 WHAT IS A THREAT?
-- Anything or anyone that has the potential to cause harm to the system
+- Anything or anyone that has the **potential to cause harm** to the system
 - A possibility, not guarantee
+- Threat can be **intentional or unintentional**
+
