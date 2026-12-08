@@ -88,3 +88,7 @@
 
 ### 2.10 Non-Repudiation
 - Having undeniable, verifiable proof that a specific person or system has performed a specific action 
+- We use digital signature 
+
+### 2.11 DIGITAL SIGNATURE
+Created by hashing a message and encrypting the hash with senders private key 
