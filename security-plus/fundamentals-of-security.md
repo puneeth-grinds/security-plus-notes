@@ -153,3 +153,14 @@ ike Authenticator app
 
 4. **APPLICATION LAYER**
 - Code reviews, patching applications etc. 
+
+5. **DATA LAYER**
+- DLP - Data Loss Prevention 
+- Encryption at rest can be done 
+
+6. **IAM - Identity and Access management**
+- Related to MFA, SSo etc 
+
+7. **HUMAN LAYER**
+- Security awareness
+- Phising simulations etc 
