@@ -106,9 +106,9 @@ Created by hashing a message and encrypting the hash with senders private key
 - Process of verifying if a system or a user of who he claims to be 
 
 ### 2.12 FIVE AUTHENTICATION FACTORS
-1. something you know 
-2. Something you have 
-3. something you are
-4. something you do 
-5. somewhere you are
- 
+1. something you know - Knowledge factor 
+2. Something you have - Possession factor like Authenticator app 
+3. something you are - biometric factor
+4. something you do -  
+5. somewhere you are - Location factor
+- **ABOVE ARE SFA - SINGLE FACTOR AUTHENTICATION**
