@@ -129,3 +129,8 @@ Created by hashing a message and encrypting the hash with senders private key
 
 ### 2.15 ACCOUNTING
 - The process of monitoring, logging and tracking user and system activity so that a verifiable record exists of what happened, who did it and when 
+
+### 2.16 HOW DO WE DO IT
+1. Audit Trials 
+2. Regulatory Compliance 
+3. Forensic Analysis 
