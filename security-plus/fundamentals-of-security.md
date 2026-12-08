@@ -32,3 +32,6 @@
 2. Transfer it: Buying cyber insurance
 3. Avoid it: Stop being in a risk place
 4. Accept it: Accept the risk if the impact is more than the fix needed to be done 
+
+## 2. CIA TRIAD
+- CIA stands for Confidentiality, Intergrity and Availability 
