@@ -142,4 +142,8 @@ Created by hashing a message and encrypting the hash with senders private key
 ### 2.18 LAYERS OF SECURITY 
 1. **PERIMETER LAYER**
 - Includes firewalls, web application firewalls, DDoS protection from Cloudflare or AWS 
+- **FILTER OUT BAD TRAFFIC**
+
+2. NETWORK LAYER
+- Do microsegmentation; Basically segment the networks into smaller zones using VLANs
 
