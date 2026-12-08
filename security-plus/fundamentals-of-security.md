@@ -43,3 +43,7 @@
 1. Personal Privacy
 2. Business advantage
 3. Regulatory Compliance 
+
+### 2.3 HOW DO WE MAINTAIN CONFIDENTIALITY
+1. **Encryption** - Scrambles readable plaintext into unreadable ciphertext using mathematical algorithms and key 
+2. 
