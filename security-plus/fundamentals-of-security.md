@@ -115,3 +115,7 @@ Created by hashing a message and encrypting the hash with senders private key
 
 ### 2.13 AUTHORIZATION
 - Process of what an authenticated user can do 
+
+### 2.11 WHY IT MATTERS
+1. Protect sensitive data 
+2. Intergrity 
