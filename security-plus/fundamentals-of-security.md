@@ -135,3 +135,7 @@ Created by hashing a message and encrypting the hash with senders private key
 2. Regulatory Compliance 
 3. Forensic Analysis 
 4. Resource optimization 
+
+### 2.17 DEFENSE IN DEPTH 
+- **A security stratgery that uses multiple layers of overlapping controls so other remnain if one fails**
+- 
