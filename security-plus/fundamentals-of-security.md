@@ -178,4 +178,6 @@ ike Authenticator app
 1. RBAC
 2. JIT acess - Just In Time access - Provide elevated access for a certain amount of time 
 3. Seperation of duties
+4. Regular access review 
 
+### 2.22 ZERO TRUST 
