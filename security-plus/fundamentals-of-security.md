@@ -119,3 +119,9 @@ Created by hashing a message and encrypting the hash with senders private key
 ### 2.11 WHY IT MATTERS
 1. Protect sensitive data 
 2. Intergrity 
+
+### 2.14 TYPES OF AUTHORIZATION 
+1. RBAC - ROLE BASED ACCESS CONTROL - ROLE
+2. RULE BASED ACCESS CONTROLS - Certain IP etc
+3. ATTRIBUTE BASED ACCESS CONTROL
+4. DISCRETIONARY ACCESS CONTROL - Where owner of a resource can choose who else can access it 
