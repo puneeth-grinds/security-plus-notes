@@ -92,3 +92,8 @@
 
 ### 2.11 DIGITAL SIGNATURE
 Created by hashing a message and encrypting the hash with senders private key 
+
+### 2.11 WHY IT MATTERS
+1. Authenticity 
+2. Intergrity
+3. Accountability
