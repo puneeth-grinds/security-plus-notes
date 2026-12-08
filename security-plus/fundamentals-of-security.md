@@ -182,3 +182,9 @@ We have 7 types:
 
 5. **Compensative controls**
 - Provide an alternative when the ideal primary control cannot be implemented 
+
+6. **Mitigating control**
+- Reduce the severity or impact of an attack despite other defences
+
+7. **Directive Controls**
+- Use policies, procedures and standards to direct human behaviour toward a more secure outcome
