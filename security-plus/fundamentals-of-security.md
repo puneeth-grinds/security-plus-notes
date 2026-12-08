@@ -51,6 +51,10 @@
 4. **Physical security** - Locks on server rooms doors etc. Providing physical security to data/information 
 5. **Training and awareness** - Phising simulation and training for employees
 
-## 2.4 INTEGRITY 
+### 2.4 INTEGRITY 
 - The data has not been altered with, tampered or destroyed with anyone who do not have the access of doing it
- 
+
+### WHY IT MATTERS
+1. **Data Accuracy** - Wheter the data is unchanged fromm its original form 
+2. **Trust** - Making the system credible 
+3. **System Operability** - Tampered data can lead to catastrophic actions from automated systems 
