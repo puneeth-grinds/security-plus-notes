@@ -155,12 +155,12 @@ Key principles:
 | **Policy-Driven Access** | Access decisions based on policies (country, device health, role) |
 | **Secure Zones** | Most sensitive data is isolated and needs extra verification |
 
-## 8. Security Control
-> Any safeguard or countermeasure put in place to reduce risk to an organizations information, systems, or assets 
-- **Protects CIA of our systems**
-
-**FOUR TYPES OF CONTROLS**
-1. Technical controls - Implemented throguh hardware, software and firmware 
-2. Physical controls - Physical security such as cameras gates etc.
-3. Managerial controls - Security control frameworks implemented by the leaderships to safeguard organizations data 
-4. Operational controls - Implemented and executed by people on day to day process to keep security up and running. Example: Patching 
+## 8. Security Controls
+> **Any safeguard or countermeasure put in place to reduce risk to an organization's information, systems, or assets — protects CIA**
+ 
+| Type | What it is | Example |
+|------|-----------|---------|
+| **Technical** | Implemented through hardware, software, or firmware | Firewalls, encryption, antivirus, IDS |
+| **Physical** | Tangible, real-world security measures | Cameras, gates, locks, fences, guards |
+| **Managerial** | Policies and frameworks set by leadership | Risk assessments, security policies, frameworks |
+| **Operational** | Day-to-day processes executed by people | Patching, backups, incident response, change management |
