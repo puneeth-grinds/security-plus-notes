@@ -15,7 +15,10 @@
 - A possibility, not guarantee
 - Threat can be **intentional or unintentional**
 
-### 1.2 Vulnerabilities
+### 1.2 WHAT IS A VULNERABILITY
 - **A weakness in a system, a process, or a person that a threat can exploit**
 - Example: User having password 1234 
 - Vulnerabilities are in our control and can be fixed before the bad actos can find it 
+
+### 1.3 WHAT IS A RISK
+- Calculated likelihood of a threat being successful in exploiting a vulnerability and the impact of it 
