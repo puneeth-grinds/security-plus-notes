@@ -138,4 +138,8 @@ Created by hashing a message and encrypting the hash with senders private key
 
 ### 2.17 DEFENSE IN DEPTH 
 - **A security stratgery that uses multiple layers of overlapping controls so other remnain if one fails**
-- 
+
+### 2.18 LAYERS OF SECURITY 
+1. **PERIMETER LAYER**
+- Includes firewalls, web application firewalls, DDoS protection from Cloudflare or AWS 
+
