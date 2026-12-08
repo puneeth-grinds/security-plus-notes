@@ -46,4 +46,7 @@
 
 ### 2.3 HOW DO WE MAINTAIN CONFIDENTIALITY
 1. **Encryption** - Scrambles readable plaintext into unreadable ciphertext using mathematical algorithms and key 
-2. 
+2. **Access Controls** - Usernames and passwords and says who can see what
+3. **Data Masking** - Replacing sensitive data with characters that have the same format but reveal nothing
+4. **Physical security** - Locks on server rooms doors etc. Providing physical security to data/information 
+5. **Training and awareness** - Phising simulation and training for employees
