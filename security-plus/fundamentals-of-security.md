@@ -166,25 +166,14 @@ Key principles:
 | **Operational** | Day-to-day processes executed by people | Patching, backups, incident response, change management |
 
 ## 9. Security Control Types
-We have 7 types:
-1. **Preventative controls**
-- Proactive measure that blocks incidents before it can occur
-- Example: firewall/MFA
-
-2. **Deterrent controls**
-- Discourage attackers from even attempting an attack by making it look risky or unrewarding 
-
-3. **Corrective controls**
-- Implemented after an attack is occured to limit the damage and bring back the systems back to functional state 
-
-4. **Detective controls**
-- Discover something is happening before the incident occured or after the attack has happened
-
-5. **Compensative controls**
-- Provide an alternative when the ideal primary control cannot be implemented 
-
-6. **Mitigating control**
-- Reduce the severity or impact of an attack despite other defences
-
-7. **Directive Controls**
-- Use policies, procedures and standards to direct human behaviour toward a more secure outcome
+> **Controls are also classified by what they do — their purpose/function**
+ 
+| Type | What it does | Example |
+|------|-------------|---------|
+| **Preventative** | Blocks incidents **before** they occur | Firewall, MFA, encryption, locked doors |
+| **Deterrent** | Discourages attackers from even attempting | Warning signs, security cameras, login banners |
+| **Detective** | Discovers something is happening or has happened | IDS, log monitoring, SIEM alerts, motion sensors |
+| **Corrective** | Limits damage and restores systems **after** an attack | Restoring backups, patching the exploited vuln, reimaging |
+| **Compensating** | Alternative when the primary control can't be implemented | Using MFA when password policy can't be enforced |
+| **Mitigating** | Reduces the **severity/impact** despite other defenses | Network segmentation limiting blast radius |
+| **Directive** | Policies and procedures that guide human behavior | Acceptable use policy, security training requirements |
