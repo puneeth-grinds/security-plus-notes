@@ -17,3 +17,5 @@
 
 ### 1.2 Vulnerabilities
 - **A weakness in a system, a process, or a person that a threat can exploit**
+- Example: User having password 1234 
+- Vulnerabilities are in our control and can be fixed before the bad actos can find it 
