@@ -161,6 +161,6 @@ Key principles:
 
 **FOUR TYPES OF CONTROLS**
 1. Technical controls - Implemented throguh hardware, software and firmware 
-2. Physical controls 
-3. Managerial controls 
-4. Operational controls 
+2. Physical controls - Physical security such as cameras gates etc.
+3. Managerial controls - Security control frameworks implemented by the leaderships to safeguard organizations data 
+4. Operational controls - Implemented and executed by people on day to day process to keep security up and running. Example: Patching 
