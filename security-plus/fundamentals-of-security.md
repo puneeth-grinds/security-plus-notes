@@ -1,190 +1,156 @@
-# Domain 1 - Fundamentals Of Security
+# Domain 1 — General Security Concepts (12%)
 
-## Information Security
-- The practice of protecting data and information itself from unauthorized access, modificatio, disclosure or destruction
+---
 
-## Information system security
-- The practice of protecting the **systems that stores, process and transmits data** 
-- Example: Servers, disks, laptops etc.
+## Information Security vs Information System Security
 
-## 1.  Threats and Vulnerabilities 
-- **We exist to prevent threats exploiting vulnerabilities in our systems**
+| Term | Definition |
+|------|-----------|
+| **Information Security** | Protecting **data itself** from unauthorized access, modification, disclosure or destruction |
+| **Information System Security** | Protecting the **systems** that store, process and transmit data (servers, disks, laptops) |
 
-### 1.1 WHAT IS A THREAT?
-- Anything or anyone that has the **potential to cause harm** to the system
-- A possibility, not guarantee
-- Threat can be **intentional or unintentional**
+---
 
-### 1.2 WHAT IS A VULNERABILITY
-- **A weakness in a system, a process, or a person that a threat can exploit**
-- Example: User having password 1234 
-- Vulnerabilities are in our control and can be fixed before the bad actos can find it 
+## 1. Threats, Vulnerabilities & Risk
 
-### 1.3 WHAT IS A RISK
-- Calculated likelihood of a **threat being successful in exploiting a vulnerability and the impact of it** 
+> **We exist to prevent threats exploiting vulnerabilities in our systems**
 
-> ## NOTES
-1. Having a threat but no matching vulnerability is a low risk 
-2. Having a vulnerabibility and no threat targetting it is also a low risk  
+| Term | Definition | Example |
+|------|-----------|---------|
+| **Threat** | Anything with the **potential to cause harm** — intentional or unintentional | Hacker, ransomware, natural disaster |
+| **Vulnerability** | A **weakness** in a system, process, or person that a threat can exploit | Password "1234", unpatched server |
+| **Risk** | Likelihood of a **threat successfully exploiting a vulnerability** + the impact | Threat × Vulnerability = Risk |
 
-### 1.4 FOUR OPTIONS TO DEAL WITH RISK 
-1. Mitigate it: Adding control to reduce the chances
-2. Transfer it: Buying cyber insurance
-3. Avoid it: Stop being in a risk place
-4. Accept it: Accept the risk if the impact is more than the fix needed to be done 
+> 🔑 Threat + no vulnerability = low risk. Vulnerability + no threat = low risk.
 
-## 2. CIA TRIAD
-- CIA stands for Confidentiality, Intergrity and Availability 
+### Four ways to deal with risk
 
-### 2.1 CONFIDENTIALITY
-- **Protection of information from unauthorized access or disclousre**
+| Response | What it means | Example |
+|----------|--------------|---------|
+| **Mitigate** | Add controls to reduce the chance | Install a firewall |
+| **Transfer** | Shift risk to someone else | Buy cyber insurance |
+| **Avoid** | Stop doing the risky activity | Shut down the exposed service |
+| **Accept** | Live with the risk (cost of fix > impact) | Low-impact, low-likelihood issue |
 
-### 2.2 WHY IT MATTERS?
-1. Personal Privacy
-2. Business advantage
-3. Regulatory Compliance 
+---
 
-### 2.3 HOW DO WE MAINTAIN CONFIDENTIALITY
-1. **Encryption** - Scrambles readable plaintext into unreadable ciphertext using mathematical algorithms and key 
-2. **Access Controls** - Usernames and passwords and says who can see what
-3. **Data Masking** - Replacing sensitive data with characters that have the same format but reveal nothing
-4. **Physical security** - Locks on server rooms doors etc. Providing physical security to data/information 
-5. **Training and awareness** - Phising simulation and training for employees
+## 2. CIA Triad
 
-### 2.4 INTEGRITY 
-- The data has not been altered with, tampered or destroyed with anyone who do not have the access of doing it
+### Confidentiality
+> **Protecting information from unauthorized access or disclosure**
 
-### 2.5 WHY IT MATTERS
-1. **Data Accuracy** - Wheter the data is unchanged fromm its original form 
-2. **Trust** - Making the system credible 
-3. **System Operability** - Tampered data can lead to catastrophic actions from automated systems 
+How we maintain it:
+- **Encryption** — plaintext → ciphertext using algorithm + key
+- **Access Controls** — who can see what (usernames, passwords, permissions)
+- **Data Masking** — replace sensitive data with same-format dummy characters
+- **Physical Security** — locks on server rooms, badge access
+- **Training** — phishing simulations, security awareness
 
-### 2.6 HOW DO WE MAINTAIN INTEGRITY
-1. **Hashing** - A fixed length value that is calculated using a mathematical function 
-2. **Digital Encryption** - Provides confidentiality and prood of origin 
-3. **Check Sum** - Similar to hash, but uses a simpler algorithm and provides a smaller value
-4. **Access Controls** - Role base access to touch sensitive data 
-5. **Audits** - Review system logs, config changes to determine bad practise
+### Integrity
+> **Data has not been altered, tampered or destroyed by anyone unauthorized**
 
-> **Exam Tip** : Integrity in exam means hashing 
+How we maintain it:
+- **Hashing** — fixed-length value from a mathematical function
+- **Digital Signatures** — confidentiality + proof of origin
+- **Checksums** — simpler algorithm, smaller value than hash
+- **Access Controls** — role-based access to sensitive data
+- **Audits** — review logs and config changes
 
-### 2.7 AVAILABILITY
-- **Data, Devices, networkls and resources are up and running when authorized users need them**
+> 🔑 **Exam keyword: Integrity = Hashing**
 
-### 2.8 WHY IT MATTERS
-1. Ensure business continuity 
-2. Customer trust 
-3. Protect org's reputation 
+### Availability
+> **Systems and data are up and running when authorized users need them**
 
-### 2.9 HOW DO WE MAINTAIN AVAILABILITY
-1. Server Redudancy - Use Load balancers so servers can take over
-2. Data Redudancy - Storing copies of data 
-3. Network Redudancy - Multiple paths for data to travel 
-4. Power Redudancu - Backup power to run servers etc. 
-5. Fault Tolerance - Systems ability to operate if one or more systems fail 
-6. Resilience - System to recover quickly 
+How we maintain it:
+- **Server Redundancy** — load balancers, failover servers
+- **Data Redundancy** — backup copies of data
+- **Network Redundancy** — multiple paths for data to travel
+- **Power Redundancy** — UPS, backup generators
+- **Fault Tolerance** — system keeps running if a component fails
+- **Resilience** — system recovers quickly after failure
 
-> Exam Tip: Keyword is Reduduancy to see in exam 
+> 🔑 **Exam keyword: Availability = Redundancy**
 
-### 2.10 Non-Repudiation
-- **Having undeniable, verifiable proof that a specific person or system has performed a specific action**
-- We use digital signature 
+---
 
-### 2.11 DIGITAL SIGNATURE
-Created by hashing a message and encrypting the hash with senders private key 
+## 3. Non-Repudiation
+> **Undeniable proof that a specific person or system performed a specific action**
 
-### 2.11 WHY IT MATTERS
-1. Authenticity 
-2. Intergrity
-3. Accountability
+How: **Digital Signatures** + **Audit Trails**
 
-### 2.12 HOW DO WE MAINTAIN AVAILABILITY
-1. Digital signature 
-2. Audit Trail
+**Digital Signature** = hash the message → encrypt the hash with sender's **private key**
 
-### 2.11 Authentication 
-- Process of verifying if a system or a user of who he claims to be 
+---
 
-### 2.12 FIVE AUTHENTICATION FACTORS
-1. something you know - Knowledge factor 
-2. Something you have - Possession factor l
-ike Authenticator app 
-3. something you are - biometric factor
-4. something you do -  
-5. somewhere you are - Location factor
-- **ABOVE ARE SFA - SINGLE FACTOR AUTHENTICATION**
+## 4. AAA Framework — Authentication, Authorization, Accounting
 
-### 2.13 AUTHORIZATION
-- Process of what an authenticated user can do 
+### Authentication
+> **Verifying who someone claims to be**
 
-### 2.11 WHY IT MATTERS
-1. Protect sensitive data 
-2. Intergrity 
+Five authentication factors:
 
-### 2.14 TYPES OF AUTHORIZATION 
-1. RBAC - ROLE BASED ACCESS CONTROL - ROLE
-2. RULE BASED ACCESS CONTROLS - Certain IP etc
-3. ATTRIBUTE BASED ACCESS CONTROL
-4. DISCRETIONARY ACCESS CONTROL - Where owner of a resource can choose who else can access it 
-5. MANDATORY ACCESS CONTROL - Users should have matching or more to access a certain data 
+| Factor | Type | Example |
+|--------|------|---------|
+| Something you **know** | Knowledge | Password, PIN |
+| Something you **have** | Possession | Authenticator app, smart card |
+| Something you **are** | Biometric | Fingerprint, face scan |
+| Something you **do** | Behavioral | Typing pattern, gait |
+| Somewhere you **are** | Location | GPS, IP geolocation |
 
-### 2.15 ACCOUNTING
-- The process of monitoring, logging and tracking user and system activity so that a verifiable record exists of what happened, who did it and when 
+> Using one factor = **SFA**. Using two+ different factors = **MFA**.
 
-### 2.16 HOW DO WE DO IT
-1. Audit Trials 
-2. Regulatory Compliance 
-3. Forensic Analysis 
-4. Resource optimization 
+### Authorization
+> **What an authenticated user is allowed to do**
 
-### 2.17 DEFENSE IN DEPTH 
-- **A security stratgery that uses multiple layers of overlapping controls so other remnain if one fails**
+| Type | How it works |
+|------|-------------|
+| **RBAC** (Role-Based) | Access based on job role (admin, analyst, viewer) |
+| **Rule-Based** | Access based on rules (certain IP, time of day) |
+| **ABAC** (Attribute-Based) | Access based on attributes (department + clearance + location) |
+| **DAC** (Discretionary) | Resource **owner** decides who else can access |
+| **MAC** (Mandatory) | Access based on **classification labels** — user clearance must match or exceed data label |
 
-### 2.18 LAYERS OF SECURITY 
-1. **PERIMETER LAYER**
-- Includes firewalls, web application firewalls, DDoS protection from Cloudflare or AWS 
-- **FILTER OUT BAD TRAFFIC**
+### Accounting
+> **Logging and tracking who did what and when**
 
-2. **NETWORK LAYER**
-- Do microsegmentation; Basically segment the networks into smaller zones using VLANs
+How: Audit trails, log monitoring, forensic analysis
 
-3. **ENDPOINT LAYER**
-- This is where things like antivirus, endpoint detection and response, allow whitelisting etc can be done 
+---
 
-4. **APPLICATION LAYER**
-- Code reviews, patching applications etc. 
+## 5. Defense in Depth
+> **Multiple overlapping security layers — if one fails, others still protect**
 
-5. **DATA LAYER**
-- DLP - Data Loss Prevention 
-- Encryption at rest can be done 
+| Layer | What goes here |
+|-------|---------------|
+| **Perimeter** | Firewalls, WAF, DDoS protection |
+| **Network** | Microsegmentation, VLANs — control which system talks to which |
+| **Endpoint** | Antivirus, EDR, application whitelisting |
+| **Application** | Code reviews, patching, input validation |
+| **Data** | DLP (Data Loss Prevention), encryption at rest |
+| **IAM** | MFA, SSO, identity governance |
+| **Human** | Security awareness training, phishing simulations |
 
-6. **IAM - Identity and Access management**
-- Related to MFA, SSo etc 
+---
 
-7. **HUMAN LAYER**
-- Security awareness
-- Phising simulations etc 
+## 6. Least Privilege
+> **Give the minimum access needed to do the job — nothing more**
 
-### 2.19 LEAST PRIVILIGE
-- Security principle that says anyone and everything should be given with the least permissions provided to do the necessary access
+How to achieve it:
+- **RBAC** — assign permissions by role
+- **JIT Access** — temporary elevated access, auto-expires
+- **Separation of Duties** — no single person controls an entire process
+- **Regular Access Reviews** — audit who has access to what
 
-### 2.20 WHY IT MATTERS
-1. Limit Blast Radius 
-2. Insider threat management 
-3. Shrinking attacking surface
-4. Regulatory compliance 
+---
 
-### 2.21 HOW WE CAN ACHIEVE
-1. RBAC
-2. JIT acess - Just In Time access - Provide elevated access for a certain amount of time 
-3. Seperation of duties
-4. Regular access review 
+## 7. Zero Trust
+> **Never trust, always verify — no user or system is trusted by default**
 
-### 2.22 ZERO TRUST 
-- A security model that assumes no users, no accounts must be trusted by default 
+Key principles:
 
-### 2.23 KEY PRINCIPLES
-1. **Adaptive Identity** 
-2. **Threat scope reduction** - Microsegmentation, how far attacker can move once he is in 
-3. **Policy Driven Access Control** - allow the user to access if he is from a certain counrtty etc 
-4. **Secure Zones** - Contains most sensitive data, and needs to be isolated from the rest of the data 
+| Principle | What it means |
+|-----------|--------------|
+| **Adaptive Identity** | Continuously verify identity based on context (device, location, behavior) |
+| **Threat Scope Reduction** | Microsegmentation — limit how far an attacker can move |
+| **Policy-Driven Access** | Access decisions based on policies (country, device health, role) |
+| **Secure Zones** | Most sensitive data is isolated and needs extra verification |
