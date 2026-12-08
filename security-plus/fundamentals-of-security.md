@@ -97,3 +97,7 @@ Created by hashing a message and encrypting the hash with senders private key
 1. Authenticity 
 2. Intergrity
 3. Accountability
+
+### 2.12 HOW DO WE MAINTAIN AVAILABILITY
+1. Digital signature 
+2. Audit Trail
