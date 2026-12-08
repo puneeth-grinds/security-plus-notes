@@ -59,8 +59,11 @@
 2. **Trust** - Making the system credible 
 3. **System Operability** - Tampered data can lead to catastrophic actions from automated systems 
 
-### 2.6 HOW DO WE MAINTAIN CONFIDENTIALITY
+### 2.6 HOW DO WE MAINTAIN INTEGRITY
 1. **Hashing** - A fixed length value that is calculated using a mathematical function 
 2. **Digital Encryption** - Provides confidentiality and prood of origin 
 3. **Check Sum** - Similar to hash, but uses a simpler algorithm and provides a smaller value
-4. ** 
+4. **Access Controls** - Role base access to touch sensitive data 
+5. **Audits** - Review system logs, config changes to determine bad practise
+
+> **Exam Tip** : Integrity in exam means hashing 
