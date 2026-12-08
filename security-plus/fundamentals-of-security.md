@@ -54,7 +54,10 @@
 ### 2.4 INTEGRITY 
 - The data has not been altered with, tampered or destroyed with anyone who do not have the access of doing it
 
-### WHY IT MATTERS
+### 2.5 WHY IT MATTERS
 1. **Data Accuracy** - Wheter the data is unchanged fromm its original form 
 2. **Trust** - Making the system credible 
 3. **System Operability** - Tampered data can lead to catastrophic actions from automated systems 
+
+### 2.6 HOW DO WE MAINTAIN CONFIDENTIALITY
+1. **Hashing** - A fixed length value that is calculated using a mathematical function 
