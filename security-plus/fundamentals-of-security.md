@@ -173,3 +173,9 @@ ike Authenticator app
 2. Insider threat management 
 3. Shrinking attacking surface
 4. Regulatory compliance 
+
+### 2.21 HOW WE CAN ACHIEVE
+1. RBAC
+2. JIT acess - Just In Time access - Provide elevated access for a certain amount of time 
+3. Seperation of duties
+
