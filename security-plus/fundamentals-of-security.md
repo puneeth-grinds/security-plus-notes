@@ -164,3 +164,12 @@ Key principles:
 | **Physical** | Tangible, real-world security measures | Cameras, gates, locks, fences, guards |
 | **Managerial** | Policies and frameworks set by leadership | Risk assessments, security policies, frameworks |
 | **Operational** | Day-to-day processes executed by people | Patching, backups, incident response, change management |
+
+## 9. Security Control Types
+We have 7 types:
+1. **Preventative controls**
+- Proactive measure that blocks incidents before it can occur
+- Example: firewall/MFA
+
+2. **Deterrent controls**
+- Discourage attackers from even attempting an attack by making it look risky or unrewarding 
