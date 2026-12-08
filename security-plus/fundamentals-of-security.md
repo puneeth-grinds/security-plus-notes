@@ -37,4 +37,4 @@
 - CIA stands for Confidentiality, Intergrity and Availability 
 
 ### 2.1 CONFIDENTIALITY
-- Protection of information from unauthorized access or disclousre 
+- **Protection of information from unauthorized access or disclousre**
