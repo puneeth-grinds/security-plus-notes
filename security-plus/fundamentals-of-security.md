@@ -21,7 +21,7 @@
 - Vulnerabilities are in our control and can be fixed before the bad actos can find it 
 
 ### 1.3 WHAT IS A RISK
-- Calculated likelihood of a threat being successful in exploiting a vulnerability and the impact of it 
+- Calculated likelihood of a **threat being successful in exploiting a vulnerability and the impact of it** 
 
 > ## NOTES
 1. Having a threat but no matching vulnerability is a low risk 
