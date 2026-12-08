@@ -125,3 +125,4 @@ Created by hashing a message and encrypting the hash with senders private key
 2. RULE BASED ACCESS CONTROLS - Certain IP etc
 3. ATTRIBUTE BASED ACCESS CONTROL
 4. DISCRETIONARY ACCESS CONTROL - Where owner of a resource can choose who else can access it 
+5. MANDATORY ACCESS CONTROL - Users should have matching or more to access a certain data 
