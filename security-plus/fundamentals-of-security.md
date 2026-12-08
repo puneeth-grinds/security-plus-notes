@@ -160,8 +160,7 @@ Key principles:
 - **Protects CIA of our systems**
 
 **FOUR TYPES OF CONTROLS**
-1. Technical controls
+1. Technical controls - Implemented throguh hardware, software and firmware 
 2. Physical controls 
 3. Managerial controls 
 4. Operational controls 
- 
