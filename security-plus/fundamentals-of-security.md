@@ -5,3 +5,4 @@
 
 ## 1.2 Information system security
 - The practice of protecting the **systems that stores, process and transmits data** 
+- Example: Servers, disks, laptops etc.
