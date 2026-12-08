@@ -87,7 +87,7 @@
 > Exam Tip: Keyword is Reduduancy to see in exam 
 
 ### 2.10 Non-Repudiation
-- Having undeniable, verifiable proof that a specific person or system has performed a specific action 
+- **Having undeniable, verifiable proof that a specific person or system has performed a specific action**
 - We use digital signature 
 
 ### 2.11 DIGITAL SIGNATURE
@@ -101,3 +101,6 @@ Created by hashing a message and encrypting the hash with senders private key
 ### 2.12 HOW DO WE MAINTAIN AVAILABILITY
 1. Digital signature 
 2. Audit Trail
+
+### 2.11 Authentication 
+- Process of verifying if a system or a user of who he claims to be 
