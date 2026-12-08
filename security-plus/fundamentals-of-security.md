@@ -7,4 +7,9 @@
 - The practice of protecting the **systems that stores, process and transmits data** 
 - Example: Servers, disks, laptops etc.
 
-## 1.1 Threats and Vulnerabilities 
+## 1.  Threats and Vulnerabilities 
+- **We exist to prevent threats exploiting vulnerabilities in our systems**
+
+### 1.1 WHAT IS A THREAT?
+- Anything or anyone that has the potential to cause harm to the system
+- A possibility, not guarantee
