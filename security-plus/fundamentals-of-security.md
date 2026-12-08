@@ -157,3 +157,4 @@ Key principles:
 
 ## 8. Security Control
 > Any safeguard or countermeasure put in place to reduce risk to an organizations information, systems, or assets 
+- **Protects CIA of our systems** 
