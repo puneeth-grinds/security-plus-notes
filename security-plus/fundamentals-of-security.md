@@ -61,3 +61,6 @@
 
 ### 2.6 HOW DO WE MAINTAIN CONFIDENTIALITY
 1. **Hashing** - A fixed length value that is calculated using a mathematical function 
+2. **Digital Encryption** - Provides confidentiality and prood of origin 
+3. **Check Sum** - Similar to hash, but uses a simpler algorithm and provides a smaller value
+4. ** 
