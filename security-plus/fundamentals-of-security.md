@@ -182,3 +182,9 @@ ike Authenticator app
 
 ### 2.22 ZERO TRUST 
 - A security model that assumes no users, no accounts must be trusted by default 
+
+### 2.23 KEY PRINCIPLES
+1. **Adaptive Identity** 
+2. **Threat scope reduction** - Microsegmentation, how far attacker can move once he is in 
+3. **Policy Driven Access Control** - allow the user to access if he is from a certain counrtty etc 
+4. **Secure Zones** - Contains most sensitive data, and needs to be isolated from the rest of the data 
