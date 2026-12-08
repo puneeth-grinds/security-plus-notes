@@ -26,3 +26,9 @@
 > ## NOTES
 1. Having a threat but no matching vulnerability is a low risk 
 2. Having a vulnerabibility and no threat targetting it is also a low risk  
+
+### 1.4 FOUR OPTIONS TO DEAL WITH RISK 
+1. Mitigate it: Adding control to reduce the chances
+2. Transfer it: Buying cyber insurance
+3. Avoid it: Stop being in a risk place
+4. Accept it: Accept the risk if the impact is more than the fix needed to be done 
