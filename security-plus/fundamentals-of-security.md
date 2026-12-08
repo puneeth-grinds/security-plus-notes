@@ -67,3 +67,5 @@
 5. **Audits** - Review system logs, config changes to determine bad practise
 
 > **Exam Tip** : Integrity in exam means hashing 
+
+### 2.7 AVAILABILITY
