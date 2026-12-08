@@ -104,3 +104,11 @@ Created by hashing a message and encrypting the hash with senders private key
 
 ### 2.11 Authentication 
 - Process of verifying if a system or a user of who he claims to be 
+
+### 2.12 FIVE AUTHENTICATION FACTORS
+1. something you know 
+2. Something you have 
+3. something you are
+4. something you do 
+5. somewhere you are
+ 
