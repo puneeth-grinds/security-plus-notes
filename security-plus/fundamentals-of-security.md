@@ -173,3 +173,6 @@ We have 7 types:
 
 2. **Deterrent controls**
 - Discourage attackers from even attempting an attack by making it look risky or unrewarding 
+
+3. **Corrective controls**
+- Implemented after an attack is occured to limit the damage and bring back the systems back to functional state 
