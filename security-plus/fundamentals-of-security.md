@@ -176,3 +176,9 @@ We have 7 types:
 
 3. **Corrective controls**
 - Implemented after an attack is occured to limit the damage and bring back the systems back to functional state 
+
+4. **Detective controls**
+- Discover something is happening before the incident occured or after the attack has happened
+
+5. **Compensative controls**
+- Provide an alternative when the ideal primary control cannot be implemented 
