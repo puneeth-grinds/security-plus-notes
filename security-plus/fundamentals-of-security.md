@@ -107,7 +107,8 @@ Created by hashing a message and encrypting the hash with senders private key
 
 ### 2.12 FIVE AUTHENTICATION FACTORS
 1. something you know - Knowledge factor 
-2. Something you have - Possession factor like Authenticator app 
+2. Something you have - Possession factor l
+ike Authenticator app 
 3. something you are - biometric factor
 4. something you do -  
 5. somewhere you are - Location factor
@@ -144,6 +145,11 @@ Created by hashing a message and encrypting the hash with senders private key
 - Includes firewalls, web application firewalls, DDoS protection from Cloudflare or AWS 
 - **FILTER OUT BAD TRAFFIC**
 
-2. NETWORK LAYER
+2. **NETWORK LAYER**
 - Do microsegmentation; Basically segment the networks into smaller zones using VLANs
 
+3. **ENDPOINT LAYER**
+- This is where things like antivirus, endpoint detection and response, allow whitelisting etc can be done 
+
+4. **APPLICATION LAYER**
+- Code reviews, patching applications etc. 
