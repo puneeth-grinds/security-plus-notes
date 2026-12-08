@@ -83,3 +83,5 @@
 4. Power Redudancu - Backup power to run servers etc. 
 5. Fault Tolerance - Systems ability to operate if one or more systems fail 
 6. Resilience - System to recover quickly 
+
+> Exam Tip: Keyword is Reduduancy to see in exam 
