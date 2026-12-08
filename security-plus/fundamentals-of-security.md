@@ -164,3 +164,11 @@ ike Authenticator app
 7. **HUMAN LAYER**
 - Security awareness
 - Phising simulations etc 
+
+### 2.19 LEAST PRIVILIGE
+- Security principle that says anyone and everything should be given with the least permissions provided to do the necessary access
+
+### 2.20 WHY IT MATTERS
+1. Limit Blast Radius 
+2. Insider threat management 
+3. 
