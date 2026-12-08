@@ -15,3 +15,5 @@
 - A possibility, not guarantee
 - Threat can be **intentional or unintentional**
 
+### 1.2 Vulnerabilities
+- **A weakness in a system, a process, or a person that a threat can exploit**
