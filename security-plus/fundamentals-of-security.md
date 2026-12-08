@@ -38,3 +38,8 @@
 
 ### 2.1 CONFIDENTIALITY
 - **Protection of information from unauthorized access or disclousre**
+
+### 2.2 WHY IT MATTERS?
+1. Personal Privacy
+2. Business advantage
+3. Regulatory Compliance 
