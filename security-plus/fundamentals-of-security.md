@@ -112,3 +112,6 @@ Created by hashing a message and encrypting the hash with senders private key
 4. something you do -  
 5. somewhere you are - Location factor
 - **ABOVE ARE SFA - SINGLE FACTOR AUTHENTICATION**
+
+### 2.13 AUTHORIZATION
+- Process of what an authenticated user can do 
