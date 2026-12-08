@@ -126,3 +126,6 @@ Created by hashing a message and encrypting the hash with senders private key
 3. ATTRIBUTE BASED ACCESS CONTROL
 4. DISCRETIONARY ACCESS CONTROL - Where owner of a resource can choose who else can access it 
 5. MANDATORY ACCESS CONTROL - Users should have matching or more to access a certain data 
+
+### 2.15 ACCOUNTING
+- The process of monitoring, logging and tracking user and system activity so that a verifiable record exists of what happened, who did it and when 
