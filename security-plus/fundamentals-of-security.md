@@ -69,3 +69,9 @@
 > **Exam Tip** : Integrity in exam means hashing 
 
 ### 2.7 AVAILABILITY
+- **Data, Devices, networkls and resources are up and running when authorized users need them**
+
+### 2.8 WHY IT MATTERS
+1. Ensure business continuity 
+2. Customer trust 
+3. Protect org's reputation 
