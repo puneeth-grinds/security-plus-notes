@@ -124,4 +124,5 @@ Domain 2 threat actors
 > 🔑 **False flag** is unique to nation-states on the exam. If an attack is designed to frame another country or group → think nation-state using a false flag.
  
 ---
-> Names to know: APT29(Russia), APT41(China), The Lazarus Group 
+> Names to know: APT29(Russia), APT41(China), The Lazarus Group (North Korea)
+
