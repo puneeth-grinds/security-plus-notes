@@ -127,7 +127,6 @@ Domain 2 threat actors
 > Names to know: APT29(Russia), APT41(China), The Lazarus Group (North Korea)
 
 ### 4.5 Insider Threats
-### 5.5 Insider Threats
  
 | Attribute | Value |
 |-----------|-------|
@@ -148,3 +147,7 @@ Domain 2 threat actors
 > 🔑 **Insider threats are the hardest to detect** — they already have legitimate access, so their activity blends in with normal work. The exam pairs "employee with badge" or "contractor with access" + malicious action → **insider threat**.
  
 > 🔑 Don't confuse insider threat with **negligent insider**. Malicious insider = intentional harm. Negligent insider = accidental (clicks phishing link, misconfigures a server). Both are insider threats but with different intent.
+
+### 4.6 Competitors
+
+ 
