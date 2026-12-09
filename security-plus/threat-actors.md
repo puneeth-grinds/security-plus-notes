@@ -48,3 +48,9 @@ We have 3 level of threat actor grouping:
 1. **INTERNAL OR EXTEERNAL**
 - Internal is someone who is already in the organization and have some basic rights alredy to the network etc.
 - External is someone who needs to find their way in and have no prior access already
+
+2. **RESOURCE AND FUNDING**
+- Refers to the money, the people, the time and the infrastructure that a threat actor has at thier disposal
+
+3. **SOPHISTICATION AND CAPABILITY**
+- How technically advanced the threat actor is and what capability they have to exploit a system
