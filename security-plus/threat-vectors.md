@@ -9,3 +9,4 @@ WAYS OF DOING IT
 1. Email
 - Attacker can send a message that looks trustworthy while under the hood it can be malicious 
 
+2, SMS - Short Service Messages
