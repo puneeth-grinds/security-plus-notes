@@ -80,3 +80,6 @@
 4. Cookie
 - Stealing a cooking is as good as stealing a pwd
 
+5. Session token
+- cryptographic token issued to login 
+- User can by-pass MFA and also pwd if gets hands on this 
