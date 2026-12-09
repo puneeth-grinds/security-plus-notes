@@ -69,3 +69,6 @@ Domain 2 threat actors
 > 🔑 Low skill ≠ no damage — a DDoS from a downloaded tool can still take down a site. If the exam says "uses pre-made tools with little understanding" → **unskilled attacker / script kiddie**.
  
 ---
+
+### 4.2 Hacktivists
+An indiviual or group uses tech to political, social or ideological cause rather than for personal gain or profit is called an activist
