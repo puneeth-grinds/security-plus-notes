@@ -52,3 +52,7 @@ Domain 2 threat actors
 > 🔑 Attributes stack together to profile an actor: a **nation-state** = external + high resources + high sophistication. A **script kiddie** = external + low resources + low sophistication. An **insider threat** = internal + low/mid resources + varies.
  
 ---
+
+## 4. Unskilled Attackers
+- Bottom at the sophistication scale and can still cause disruption 
+
