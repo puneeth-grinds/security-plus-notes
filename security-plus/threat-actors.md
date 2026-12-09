@@ -149,5 +149,4 @@ Domain 2 threat actors
 > 🔑 Don't confuse insider threat with **negligent insider**. Malicious insider = intentional harm. Negligent insider = accidental (clicks phishing link, misconfigures a server). Both are insider threats but with different intent.
 
 ### 4.6 Competitors
-
- 
+- Another business in the industry and engage in espionage to have unfair advantage over you called as industrial espionage
