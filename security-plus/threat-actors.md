@@ -180,3 +180,9 @@ IT, devices, software and applications and services that are managed and used in
 
 4. **FALLING FOR PHISING/SOCIAL ENGIONEERING CAMPAIGNS**
 - Enter creds on a fake page etc. 
+
+5. **ACCIDENTAL DATA EXPOSURE**
+- Data exposed because of wronf reciepient or anuything 
+
+6. **ACCIDENTAL CODE OR CREDENTIAL LEAKS**
+- Once API keys hit the public repo's they are scraped by botsh and attackers can use it to exploit the system 
