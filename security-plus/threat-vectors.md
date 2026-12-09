@@ -30,5 +30,5 @@
 - Images are fantastic bypass method as they can by pass a lot of security checks 
 - There are 3 types 
 1. QR codes:
-- Also called as Quick response code 
+- Also called as Quick response code/ quishing 
 - 
