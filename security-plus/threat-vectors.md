@@ -145,4 +145,9 @@
 2. Managed service providers
 - Manages IT, security or cloud services for a customer 
 
-3. 
+3. Logistic Providers
+- Handle shipping, receiving and delivery
+- They have sensitive data on wat is moving where 
+
+4. SaaS Providers
+Run cloud-hosted application that thousands of customers share 
