@@ -71,18 +71,24 @@ Domain 2 threat actors
 ---
 
 ### 4.2 Hacktivists
-> An indiviual or group uses tech to political, social or ideological cause rather than for personal gain or profit is called an activist
-
-
-**Methods activists follow**
-1. Website defacement
-- Attacker breaks to orgs web page and posts political message, a manifesto, or a meme that mocks the target 
-
-2. DDoS
-- Attacker overwhelms a targets system so the actual users are not let in
-
-3. Doxing
-- collection of private information of an organization 
-
-4. Public Leak of stolen information 
-- Involves collecting and publishing private information about an indiviual or organization
+ 
+| Attribute | Value |
+|-----------|-------|
+| **Sophistication** | Low to Medium |
+| **Resources** | Low to Medium — often operate in groups |
+| **Position** | External |
+| **Key trait** | Uses tech to promote a political, social, or ideological cause — NOT for personal gain or profit |
+| **Motivation** | Ideological, Political |
+ 
+**Common hacktivist methods:**
+ 
+| Method | What it does |
+|--------|-------------|
+| **Website Defacement** | Break into a web page, post a political message, manifesto, or mocking content |
+| **DDoS** | Overwhelm a target's systems so legitimate users can't get in |
+| **Doxing** | Collect and expose private information about an individual |
+| **Data Leak** | Steal and publicly publish private organizational data to embarrass or pressure the target |
+ 
+> 🔑 **Doxing vs Data Leak:** Doxing targets **personal info** (home address, phone, real identity). Data leak is broader — dumping **organizational data** (emails, documents, financials). Both are hacktivist favorites.
+ 
+> 🔑 If the exam says "group motivated by a cause, not money" → **hacktivist**.
