@@ -1,4 +1,4 @@
-# Domain 1 — General Security Concepts (12%)
+# Domain 1 — General Security Concepts (12%) - Fundamentals Of Security
 
 ---
 
