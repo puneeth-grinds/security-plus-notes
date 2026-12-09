@@ -166,5 +166,14 @@ Domain 2 threat actors
 > 🔑 If the exam says "rival company steals trade secrets" or "hired attacker targets a competitor" → **competitor + industrial espionage**. Don't confuse with nation-state espionage — competitor is business vs business, nation-state is government vs government/business.
  
 ---
+### 4.7 Accidental/Unintentional 
+- Mistakes by well-meaning users can cause more impact than malicious attackers 
 
+1. **MISCONFIGURATIONS**
+- Accidentaly left cloud storage left public or etc.
+
+2. **LOST OR STOLEN DEVICES**
+- Devices not encrypted will be comprimised 
+
+3. 
 
