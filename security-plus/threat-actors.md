@@ -149,6 +149,22 @@ Domain 2 threat actors
 > 🔑 Don't confuse insider threat with **negligent insider**. Malicious insider = intentional harm. Negligent insider = accidental (clicks phishing link, misconfigures a server). Both are insider threats but with different intent.
 
 ### 4.6 Competitors
-- Another business in the industry and engage in espionage to have unfair advantage over you called as industrial espionage
-- Hack-for-hire - Hired for hacking the competitor 
-- They target key employee and target via emails and then on ce have foothold they move laterally 
+| Attribute | Value |
+|-----------|-------|
+| **Sophistication** | Medium to High |
+| **Resources** | Medium to High — can afford to hire professionals |
+| **Position** | External |
+| **Key trait** | Another business in the same industry engaging in espionage for unfair competitive advantage — **industrial espionage** |
+| **Motivation** | IP Theft, Espionage |
+ 
+| Key Term | Definition |
+|----------|-----------|
+| **Industrial Espionage** | Spying on a competitor to steal trade secrets, blueprints, or strategies |
+| **Hack-for-Hire** | Hiring a third-party attacker to hack the competitor on your behalf |
+| **Lateral Movement** | After gaining initial foothold (e.g. phishing a key employee), attacker moves across the network to reach valuable targets |
+ 
+> 🔑 If the exam says "rival company steals trade secrets" or "hired attacker targets a competitor" → **competitor + industrial espionage**. Don't confuse with nation-state espionage — competitor is business vs business, nation-state is government vs government/business.
+ 
+---
+
+
