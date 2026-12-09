@@ -194,3 +194,12 @@ Domain 2 threat actors
 
 ### 4.8 THREAT LIFECYCLE 
 > The stages of a cyber threat moved through from the moment an attacker starts thinkin g about a target until the moment they achieve their objective 
+
+**FIVE STAGES - THREAT LIFECYCLE**
+1. Reconnaissance 
+- The stage when attacker gains information about the target 
+
+2. Weaponization
+- When attacker takes the information during the stage 1 and uses that to develop a tool or code that can exploit the target 
+
+3. 
