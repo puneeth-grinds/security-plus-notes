@@ -8,3 +8,7 @@
 
 ## 3. Types of Threat Actor Motivation
 1. **FINANCIAL GAIN**
+- Encrypt files and demand money in crypto
+
+2. **INFLUENCE OPERATIONS**
+- Shaping public opinion or pushing a narrative 
