@@ -35,5 +35,7 @@ Domain 2 threat actors
 | **Ethical** | Believe their hacking serves a moral purpose | Whistleblower-style leaks |
 | **War** | Nation-on-nation cyber operations | Critical infrastructure attacks |
  
-
  ---
+
+ ## 3, Threat Actor Attributes
+ 
