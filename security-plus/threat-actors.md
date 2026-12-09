@@ -192,7 +192,7 @@ Domain 2 threat actors
  
 ---
 
-### 4.8 THREAT LIFECYCLE 
+### 4.8 Threat lifecycle 
 > The stages of a cyber threat moved through from the moment an attacker starts thinkin g about a target until the moment they achieve their objective 
 
 **FIVE STAGES - THREAT LIFECYCLE**
@@ -207,3 +207,9 @@ Domain 2 threat actors
 
 4. Exploitation 
 - Delivery payloa actually triggers and gives attacker an execution of code 
+
+5. Action on objective 
+- whatever the attackers wanted to do, intent like money or moral etc. 
+
+### 4.9 Threat feed and intelligence sources
+- Threat feed is a continous updated stream of indicators that defenders use to detect malicious activity
