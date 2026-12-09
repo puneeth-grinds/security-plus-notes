@@ -25,3 +25,10 @@
 > 🔑 **Email is still #1 attack vector on the exam.** Secure Email Gateway (SEG) and sandboxing are the go-to technical controls for email threats.
 
 > 🔑 Collaboration tools are dangerous because messages from inside the platform **look more trustworthy** than external emails — users let their guard down.
+
+## 2. Image-Based Vectors
+- Images are fantastic bypass method as they can by pass a lot of security checks 
+- There are 3 types 
+1. QR codes:
+- Also called as Quick response code 
+- 
