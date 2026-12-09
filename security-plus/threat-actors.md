@@ -213,3 +213,4 @@ Domain 2 threat actors
 
 ### 4.9 Threat feed and intelligence sources
 - Threat feed is a continous updated stream of indicators that defenders use to detect malicious activity
+- Intelligent sources are information pool about what can be coming next where these sources track multiple bodies to get information 
