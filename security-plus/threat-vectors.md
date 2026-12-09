@@ -16,3 +16,7 @@ WAYS OF DOING IT
 3. RCS - Rich Communication Service
 - Modern successor for SMS 
 - Supports images, Read Receipts etc.
+
+4. Instant messaging
+- Discord, instagram etc.
+- Fake recruiter sending a malicious file 
