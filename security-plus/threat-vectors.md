@@ -138,3 +138,11 @@
 
 ## 8. Supply-Chain attack vector
 - When an attacker compromises a trusted third part as a way to get into the real target 
+
+1. Third party providers
+-  Vendor or contracter 
+
+2. Managed service providers
+- Manages IT, security or cloud services for a customer 
+
+3. 
