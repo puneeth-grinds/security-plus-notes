@@ -91,3 +91,7 @@
 
 2. Virtualized devices
 - Virtual machines, Virtual switches, Virtual firewalls, Hypervisors and container hosts
+
+3. Session keys 
+- Cryptographic token issued after login
+- TLS, SSH etc use session key 
