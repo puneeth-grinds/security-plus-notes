@@ -71,4 +71,9 @@ Domain 2 threat actors
 ---
 
 ### 4.2 Hacktivists
-An indiviual or group uses tech to political, social or ideological cause rather than for personal gain or profit is called an activist
+> An indiviual or group uses tech to political, social or ideological cause rather than for personal gain or profit is called an activist
+
+
+**Methods activists follow**
+1. Website defacement
+- Attacker breaks to orgs web page and posts political message, a manifesto, or a meme that mocks the target 
