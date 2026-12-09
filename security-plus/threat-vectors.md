@@ -84,14 +84,17 @@
 > 🔑 **Magecart** is the exam keyword for JS-based credit card skimming on checkout pages. If the exam says "malicious script on e-commerce checkout stealing card numbers" → Magecart.
 
 ## 5. Network-Based Vectors 
-- comprimising a single switch, Router or a firewall can give attackers visibility into or control over enormous amounts of traffic 
 
-1. Infrastructure devices 
-- Covers routers, switches, Firewalls, Load Balancers, Wireless controllers and VPN concentrators 
-
-2. Virtualized devices
-- Virtual machines, Virtual switches, Virtual firewalls, Hypervisors and container hosts
-
-3. Session keys 
-- Cryptographic token issued after login
-- TLS, SSH etc use session key 
+> Compromising a single network device can give attackers visibility into or control over enormous amounts of traffic.
+ 
+| Target | Examples |
+|--------|---------|
+| **Infrastructure Devices** | Routers, Switches, Firewalls, Load Balancers, Wireless Controllers, VPN Concentrators |
+| **Virtualized Devices** | Virtual Machines, Virtual Switches, Virtual Firewalls, Hypervisors, Container Hosts |
+| **Session Keys** | Cryptographic keys used by TLS, SSH, and other protocols to encrypt active sessions |
+ 
+> 🔑 **Hypervisor compromise is the worst-case scenario** — the hypervisor controls ALL virtual machines on the host. Compromise one hypervisor = compromise every VM running on it.
+ 
+> 🔑 **Session keys vs Session tokens:** Session **token** = proves who you are (authentication, browser-based). Session **key** = encrypts the data in transit (TLS/SSH, network-based). Both are valuable to attackers but for different reasons — tokens steal identity, keys steal data.
+ 
+> 🔑 Network devices are high-value targets because they sit **between** everything. One compromised router = visibility into all traffic passing through it.
