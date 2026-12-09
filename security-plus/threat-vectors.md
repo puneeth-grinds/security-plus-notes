@@ -111,3 +111,5 @@
 
 3. VPN - Virtual Private Network 
 - Encrpts traffic between a remoter endpoint and the corporate network, and lets remote users act like they are inside the perimeter
+- Patch VPN within hours 
+ 
