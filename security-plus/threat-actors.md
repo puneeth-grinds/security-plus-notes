@@ -12,3 +12,9 @@
 
 2. **INFLUENCE OPERATIONS**
 - Shaping public opinion or pushing a narrative 
+
+3. **INTELLECTUAL PROPERTY THEFT**
+- Threat actors after belueprints, source codes etc.
+
+4. **NOTORIETY**
+- Bragging rights motive 
