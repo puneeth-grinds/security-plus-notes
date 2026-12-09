@@ -20,3 +20,6 @@ WAYS OF DOING IT
 4. Instant messaging
 - Discord, instagram etc.
 - Fake recruiter sending a malicious file 
+
+5. Collabration tools
+- Teams, Slack, outlook
