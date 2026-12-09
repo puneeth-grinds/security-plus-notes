@@ -135,3 +135,6 @@
 > 🔑 **Living off the Land (LotL)** is a critical exam concept. The attacker installs **nothing** — they use tools already on the system (PowerShell, cmd, WMI). This makes detection extremely hard because the tools are legitimate.
  
 > 🔑 If the exam says "attacker used PowerShell to exfiltrate data without installing any software" → **Living off the Land**.
+
+## 8. Supply-Chain attack vector
+- When an attacker compromises a trusted third part as a way to get into the real target 
