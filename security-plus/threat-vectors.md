@@ -27,15 +27,17 @@
 > 🔑 Collaboration tools are dangerous because messages from inside the platform **look more trustworthy** than external emails — users let their guard down.
 
 ## 2. Image-Based Vectors
-- Images are fantastic bypass method as they can by pass a lot of security checks 
-- There are 3 types 
-1. QR codes:
-- Also called as Quick response code/ quishing 
-
-2. embedded content inside images
-- When an attacker hides malicious code or data inside an image file using a technique called stegnanography
-
-3. Captcha
-- Originally desgined to say its a human but hackers have made it embed malicious links when confirmed by users it executes
-
-Use endpoiont detection tools to catch these commands etc. 
+ 
+> Images bypass many security checks because traditional filters scan for executable files and scripts, not images.
+ 
+| Vector | What it is | How attackers use it |
+|--------|-----------|---------------------|
+| **QR Codes (Quishing)** | Quick Response codes that encode URLs or data | Redirect users to malicious sites — victims scan without thinking |
+| **Steganography** | Hiding malicious code or data **inside** an image file | Payload is invisible to the naked eye — file looks like a normal image |
+| **Malicious CAPTCHAs** | Fake CAPTCHA challenges with embedded malicious links | User clicks "I'm not a robot" and unknowingly executes malicious code |
+ 
+> 🔑 **Quishing = QR + Phishing.** Same pattern as smishing (SMS + phishing). If the exam says "scanned a code that led to a fake site" → quishing.
+ 
+> 🔑 **Steganography** is the big exam word here — hiding data inside another file (usually an image). The image looks completely normal but carries a hidden payload.
+ 
+> **Precaution:** Endpoint Detection and Response (EDR) tools to catch hidden commands and payloads.
