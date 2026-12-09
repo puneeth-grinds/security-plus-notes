@@ -9,4 +9,10 @@ WAYS OF DOING IT
 1. Email
 - Attacker can send a message that looks trustworthy while under the hood it can be malicious 
 
-2, SMS - Short Service Messages
+2. SMS - Short Service Messages
+- Also called SMISHING 
+- It could be something like a fake payment etc.
+
+3. RCS - Rich Communication Service
+- Modern successor for SMS 
+- Supports images, Read Receipts etc.
