@@ -53,7 +53,19 @@ Domain 2 threat actors
  
 ---
 
-## 4. Unskilled Attackers
-- Bottom at the sophistication scale and can still cause disruption 
-- Common attacks are: DDoS
-- Motivation: Recognition, Thrill of disruption etc.
+## 4. Types of Threat Actors
+ 
+### 4.1 Unskilled Attackers (Script Kiddies)
+ 
+| Attribute | Value |
+|-----------|-------|
+| **Sophistication** | Low — bottom of the scale |
+| **Resources** | Low — uses freely available tools |
+| **Position** | External |
+| **Key trait** | No real technical knowledge — relies on pre-built tools and scripts made by others |
+| **Common attacks** | DDoS, running downloaded exploit kits |
+| **Motivation** | Notoriety, thrill of disruption |
+ 
+> 🔑 Low skill ≠ no damage — a DDoS from a downloaded tool can still take down a site. If the exam says "uses pre-made tools with little understanding" → **unskilled attacker / script kiddie**.
+ 
+---
