@@ -136,19 +136,17 @@
  
 > 🔑 If the exam says "attacker used PowerShell to exfiltrate data without installing any software" → **Living off the Land**.
 
-## 8. Supply-Chain attack vector
-- When an attacker compromises a trusted third part as a way to get into the real target 
-
-1. Third party providers
--  Vendor or contracter 
-
-2. Managed service providers
-- Manages IT, security or cloud services for a customer 
-
-3. Logistic Providers
-- Handle shipping, receiving and delivery
-- They have sensitive data on wat is moving where 
-
-4. SaaS Providers
-- Run cloud-hosted application that thousands of customers share 
-- 
+## 8. Supply Chain Vectors
+ 
+> Attacker compromises a **trusted third party** as a way to get into the real target. You didn't get hacked — your vendor did, and it spread to you.
+ 
+| Vector | What they are | Why they're dangerous |
+|--------|--------------|---------------------|
+| **Third-Party Providers** | Vendors or contractors with access to your systems | Trusted access = attacker inherits that trust |
+| **Managed Service Providers (MSPs)** | Companies that manage IT, security, or cloud services for customers | One compromised MSP = access to ALL their customers |
+| **Logistics Providers** | Handle shipping, receiving, and delivery | Have sensitive data on what is moving where |
+| **SaaS Providers** | Run cloud-hosted applications shared by thousands of customers | One compromised SaaS app = all tenants affected |
+ 
+> 🔑 **Supply chain = you're only as secure as your weakest vendor.** The attacker doesn't hack YOU — they hack someone you trust, and ride that trust into your network.
+ 
+> 🔑 **MSP compromise is the exam favorite** — one MSP breach can cascade to hundreds of organizations simultaneously. If the exam says "attacker compromised a third-party IT provider to reach multiple companies" → supply chain attack via MSP.
