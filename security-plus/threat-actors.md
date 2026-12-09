@@ -77,3 +77,11 @@ Domain 2 threat actors
 **Methods activists follow**
 1. Website defacement
 - Attacker breaks to orgs web page and posts political message, a manifesto, or a meme that mocks the target 
+
+2. DDoS
+- Attacker overwhelms a targets system so the actual users are not let in
+
+3. Doxing
+- collection of private information and making them public 
+
+4. 
