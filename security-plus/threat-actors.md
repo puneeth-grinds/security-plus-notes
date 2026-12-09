@@ -150,3 +150,5 @@ Domain 2 threat actors
 
 ### 4.6 Competitors
 - Another business in the industry and engage in espionage to have unfair advantage over you called as industrial espionage
+- Hack-for-hire - Hired for hacking the competitor 
+- They target key employee and target via emails and then on ce have foothold they move laterally 
