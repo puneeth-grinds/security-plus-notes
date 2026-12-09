@@ -82,3 +82,6 @@
 > 🔑 **Session token > Cookie > Password** in terms of attacker value. A stolen session token bypasses **everything** — password, MFA, all of it. The attacker gets a fully authenticated session.
  
 > 🔑 **Magecart** is the exam keyword for JS-based credit card skimming on checkout pages. If the exam says "malicious script on e-commerce checkout stealing card numbers" → Magecart.
+
+## 5. Network-Based Vectors 
+- comprimising a single switch, Router or a firewall can give attackers visibility into or control over enormous amounts of traffic 
