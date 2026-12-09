@@ -31,4 +31,9 @@
 - There are 3 types 
 1. QR codes:
 - Also called as Quick response code/ quishing 
-- 
+
+2. embedded content inside images
+- When an attacker hides malicious code or data inside an image file using a technique called stegnanography
+
+3. Captcha
+- Originally desgined to say its a human but hackers have made it embed malicious links when confirmed by users it executes
