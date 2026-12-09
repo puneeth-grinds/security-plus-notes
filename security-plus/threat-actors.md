@@ -92,3 +92,8 @@ Domain 2 threat actors
 > 🔑 **Doxing vs Data Leak:** Doxing targets **personal info** (home address, phone, real identity). Data leak is broader — dumping **organizational data** (emails, documents, financials). Both are hacktivist favorites.
  
 > 🔑 If the exam says "group motivated by a cause, not money" → **hacktivist**.
+
+### 4.3 Organized Crime 
+- Target big payoff with low risk 
+- sophisticated, well-structured and do it for financial gain
+- There are developers to develop malware's, and roles like an organization
