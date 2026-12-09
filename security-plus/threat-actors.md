@@ -106,11 +106,22 @@ Domain 2 threat actors
 > 🔑 **Organized crime = money, always.** They operate like a company: developers build the malware, operators deploy it, negotiators handle ransom payments. If the exam says "well-funded group with specialized roles targeting financial gain" → **organized crime / crime syndicate**.
 
 ### 4.4 Nation-State Actors
-- Dangerous group of actors 
-- A group or indiviual who are sponsored by government to do the job
-- False Flag Attack: Attacker makes it looks like someone else did it 
-- Top of the sophistication with advanced capability 
-
-**ADVANCED PERSISTENT THREAT** (APT)
-- A prolonged and targeted cyber attack where the intruder gains unauthorized access to a network and remains undetected for a period of time 
-- It motivates long term attack behalf of the government 
+| Attribute | Value |
+|-----------|-------|
+| **Sophistication** | Highest — top of the scale, custom zero-days, advanced tooling |
+| **Resources** | Highest — government-backed funding and infrastructure |
+| **Position** | External |
+| **Key trait** | Sponsored by a government to conduct cyber operations. Most dangerous threat actor category |
+| **Motivation** | Espionage, War, IP Theft |
+ 
+| Key Term | Definition |
+|----------|-----------|
+| **APT (Advanced Persistent Threat)** | A prolonged, targeted attack where the intruder gains unauthorized access and **remains undetected** for an extended period. Long-term objective on behalf of a government |
+| **False Flag Attack** | Attacker deliberately makes it look like **someone else** did it — misdirects attribution |
+ 
+> 🔑 **APT = nation-state's signature move.** The word "persistent" is the giveaway — they get in and **stay** quietly for months/years, stealing data. If the exam says "undetected for months" or "long-term covert access" → **APT → nation-state**.
+ 
+> 🔑 **False flag** is unique to nation-states on the exam. If an attack is designed to frame another country or group → think nation-state using a false flag.
+ 
+---
+> Names to know: APT29(Russia), APT41(China), The Lazarus Group 
