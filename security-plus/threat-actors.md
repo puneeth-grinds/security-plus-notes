@@ -202,4 +202,8 @@ Domain 2 threat actors
 2. Weaponization
 - When attacker takes the information during the stage 1 and uses that to develop a tool or code that can exploit the target 
 
-3. 
+3. Delivery 
+- Getting the weaponized payload to the target
+
+4. Exploitation 
+- Delivery payloa actually triggers and gives attacker an execution of code 
