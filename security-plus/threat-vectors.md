@@ -100,16 +100,15 @@
 > 🔑 Network devices are high-value targets because they sit **between** everything. One compromised router = visibility into all traffic passing through it.
 
 ## 6. Remote Access Vectors
-- An outsider gets a way into an enterprise network 
-
-1. Remote Desktop Protocol
-- Remote user a full graphical session on a windows machine 
-- Never expose RDP to internet directly and restrict access via IP
-
-2. Virutal Network Computing
-- similar to RDP, works o n Mac and linux as well 
-
-3. VPN - Virtual Private Network 
-- Encrpts traffic between a remoter endpoint and the corporate network, and lets remote users act like they are inside the perimeter
-- Patch VPN within hours 
  
+> How an outsider gets a way into an enterprise network remotely.
+ 
+| Vector | What it is | Risk |
+|--------|-----------|------|
+| **RDP (Remote Desktop Protocol)** | Gives a remote user a full graphical session on a Windows machine (port 3389) | Never expose RDP directly to the internet — restrict access via IP allowlists and VPN |
+| **VNC (Virtual Network Computing)** | Similar to RDP but cross-platform — works on Windows, Mac, and Linux | Same risks as RDP — must be restricted and encrypted |
+| **VPN (Virtual Private Network)** | Encrypts traffic between a remote endpoint and the corporate network — remote users act as if they're inside the perimeter | Patch VPN appliances within hours of a vulnerability disclosure — VPNs are top targets |
+ 
+> 🔑 **RDP exposed to the internet = exam red flag.** It's one of the most exploited attack vectors. If the exam says "port 3389 open to the internet" → major vulnerability.
+ 
+> 🔑 **VPN ≠ Zero Trust.** Remember from Domain 1 — VPN puts you "inside the perimeter" which is the old trust model. Zero Trust says never trust VPN traffic by default either
