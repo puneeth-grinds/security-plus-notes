@@ -106,3 +106,10 @@ Domain 2 threat actors
 > 🔑 **Organized crime = money, always.** They operate like a company: developers build the malware, operators deploy it, negotiators handle ransom payments. If the exam says "well-funded group with specialized roles targeting financial gain" → **organized crime / crime syndicate**.
 
 ### 4.4 Nation-State Actors
+- Dangerous group of actors 
+- A group or indiviual who are sponsored by government to do the job
+- False Flag Attack: Attacker makes it looks like someone else did it 
+- Top of the sophistication with advanced capability 
+
+**ADVANCED PERSISTENT THREAT**
+- A prolonged and targeted cyber attack where the intruder gains unauthorized access to a network and remains undetected for a period of time 
