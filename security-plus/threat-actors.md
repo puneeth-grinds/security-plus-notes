@@ -37,3 +37,8 @@
 
 10. **IDEOLOGICAL MOTIVATION**
 - Hacktivisits who believe in what they are right of and not driven by money 
+
+11. **POLITICAL MOTIVATION**
+- Closely related to idealogical motivation but focused on a specific government, party 
+
+12. 
