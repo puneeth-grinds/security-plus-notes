@@ -56,3 +56,4 @@ Domain 2 threat actors
 ## 4. Unskilled Attackers
 - Bottom at the sophistication scale and can still cause disruption 
 - Common attacks are: DDoS
+- Motivation: Recognition, Thrill of disruption etc.
