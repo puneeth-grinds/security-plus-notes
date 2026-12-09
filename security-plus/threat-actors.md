@@ -178,4 +178,5 @@ Domain 2 threat actors
 3. **SHADOWIT**
 IT, devices, software and applications and services that are managed and used inside the orgh with out th knowledge or the approval of security or the IT team 
 
-
+4. **FALLING FOR PHISING/SOCIAL ENGIONEERING CAMPAIGNS**
+- Enter creds on a fake page etc. 
