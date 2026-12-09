@@ -37,3 +37,5 @@
 
 3. Captcha
 - Originally desgined to say its a human but hackers have made it embed malicious links when confirmed by users it executes
+
+Use endpoiont detection tools to catch these commands etc. 
