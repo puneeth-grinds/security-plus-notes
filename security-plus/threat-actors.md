@@ -31,3 +31,9 @@
 
 8. **CURIOSITY**
 - Threat actors who are exploring the technology to get in 
+
+9. **REVENGE**
+- An intentional way of exploiting systems
+
+10. **IDEOLOGICAL MOTIVATION**
+- Hacktivisits who believe in what they are right of and not driven by money 
