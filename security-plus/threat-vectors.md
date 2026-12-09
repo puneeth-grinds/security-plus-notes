@@ -85,3 +85,6 @@
 
 ## 5. Network-Based Vectors 
 - comprimising a single switch, Router or a firewall can give attackers visibility into or control over enormous amounts of traffic 
+
+1. Infrastructure devices 
+- Covers routers, switches, Firewalls, Load Balancers, Wireless controllers and VPN concentrators 
