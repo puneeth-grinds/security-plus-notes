@@ -64,3 +64,8 @@
 > 🔑 **"Enable macros to view this document"** = instant red flag on the exam. Legitimate documents don't require macros to be viewed. If a scenario describes this → malicious macro attack.
  
 > 🔑 All three file types (Office, RTF, PDF) are **delivery** stage vectors in the threat lifecycle.
+
+## 4. Browser-Based vectors
+1. Browser Extensions 
+- Little plugins that adds features
+- A malicious extension can steal creds, inject ads or cryptominers
