@@ -18,3 +18,7 @@
 
 4. **NOTORIETY**
 - Bragging rights motive 
+- Entry level threat actors fall into this category
+
+5. **ESPIONAGE**
+- Quielt gathering information for straterguc advantage, usually on behalf of the government 
