@@ -69,3 +69,7 @@
 1. Browser Extensions 
 - Little plugins that adds features
 - A malicious extension can steal creds, inject ads or cryptominers
+
+2. Javascript 
+- the language that runs in one's browser to make pages interactive 
+- Magecart attacks - Attackers inject a few lines of JS code in to a legitimate ecommerce site's checkout page and silently siphon every credit card numb er that gets types in 
