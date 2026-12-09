@@ -38,4 +38,9 @@ Domain 2 threat actors
  ---
 
  ## 3, Threat Actor Attributes
- 
+ - Attributes helps us differentiate the type of threat actor we are dealing with, also what they are capable of 
+
+We have 3 level of threat actor grouping:
+- Internal or external 
+- Level of resource and funding
+- Sophistication and capability 
