@@ -98,3 +98,9 @@
 > 🔑 **Session keys vs Session tokens:** Session **token** = proves who you are (authentication, browser-based). Session **key** = encrypts the data in transit (TLS/SSH, network-based). Both are valuable to attackers but for different reasons — tokens steal identity, keys steal data.
  
 > 🔑 Network devices are high-value targets because they sit **between** everything. One compromised router = visibility into all traffic passing through it.
+
+## 6. Remote Access Vectors
+- An outsider gets a way into an enterprise network 
+
+1. Remote Desktop Protocol
+- Remote user a full graphical session on a windows machine 
