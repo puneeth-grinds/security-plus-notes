@@ -22,3 +22,9 @@
 
 5. **ESPIONAGE**
 - Quielt gathering information for straterguc advantage, usually on behalf of the government 
+
+6. **FEAR AND CHAOS**
+- Create chaos and fear among society and orgs
+
+7. **EXTORTION**
+- Modern threat actors have moved beyond encrypting and threaten victim about posting the data online 
