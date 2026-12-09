@@ -126,3 +126,6 @@ Domain 2 threat actors
 ---
 > Names to know: APT29(Russia), APT41(China), The Lazarus Group (North Korea)
 
+### 4.5 Insider Threats
+- Threats are not coming externally instead they are inside with badge and access to systems
+- A skilled insider with low access can stil do significant damage if they have the technical knowledge to escalate their priviliges 
