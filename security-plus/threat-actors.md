@@ -191,3 +191,6 @@ Domain 2 threat actors
 > 🔑 **Accidental threats often cause more damage than malicious ones** because they're widespread and hard to prevent with technical controls alone. The fix = **security awareness training** (human layer).
  
 ---
+
+### 4.8 THREAT LIFECYCLE 
+> The stages of a cyber threat moved through from the moment an attacker starts thinkin g about a target until the moment they achieve their objective 
