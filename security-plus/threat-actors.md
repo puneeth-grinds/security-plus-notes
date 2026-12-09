@@ -167,22 +167,27 @@ Domain 2 threat actors
  
 ---
 ### 4.7 Accidental/Unintentional 
-- Mistakes by well-meaning users can cause more impact than malicious attackers 
-
-1. **MISCONFIGURATIONS**
-- Accidentaly left cloud storage left public or etc.
-
-2. **LOST OR STOLEN DEVICES**
-- Devices not encrypted will be comprimised 
-
-3. **SHADOWIT**
-IT, devices, software and applications and services that are managed and used inside the orgh with out th knowledge or the approval of security or the IT team 
-
-4. **FALLING FOR PHISING/SOCIAL ENGIONEERING CAMPAIGNS**
-- Enter creds on a fake page etc. 
-
-5. **ACCIDENTAL DATA EXPOSURE**
-- Data exposed because of wronf reciepient or anuything 
-
-6. **ACCIDENTAL CODE OR CREDENTIAL LEAKS**
-- Once API keys hit the public repo's they are scraped by botsh and attackers can use it to exploit the system 
+| Attribute | Value |
+|-----------|-------|
+| **Sophistication** | N/A — no malicious intent |
+| **Resources** | N/A |
+| **Position** | **Internal** — well-meaning employees |
+| **Key trait** | Mistakes by legitimate users can cause MORE damage than malicious attackers |
+| **Motivation** | None — accidental |
+ 
+**Common accidental threats:**
+ 
+| Threat | What happens |
+|--------|-------------|
+| **Misconfigurations** | Cloud storage accidentally left public, open firewall rules, wrong permissions |
+| **Lost / Stolen Devices** | Unencrypted devices get compromised when lost or stolen |
+| **Shadow IT** | Devices, software, or services used inside the org **without IT/security team knowledge or approval** |
+| **Falling for Phishing** | Employee enters credentials on a fake page or clicks a malicious link |
+| **Accidental Data Exposure** | Sending data to the wrong recipient, misconfigured sharing settings |
+| **Credential / Code Leaks** | API keys pushed to public repos — scraped by bots within seconds |
+ 
+> 🔑 **Shadow IT** is a big exam topic — it's not malware or hacking, it's employees using unapproved tools (personal Dropbox, random SaaS apps) that IT can't monitor or secure.
+ 
+> 🔑 **Accidental threats often cause more damage than malicious ones** because they're widespread and hard to prevent with technical controls alone. The fix = **security awareness training** (human layer).
+ 
+---
