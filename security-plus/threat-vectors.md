@@ -42,18 +42,25 @@
  
 > **Precaution:** Endpoint Detection and Response (EDR) tools to catch hidden commands and payloads.
 
-## 3. Attachement-Based Vectors
-- Attacks when the malicious payload travels inside a file attached to an email, chat message or a download 
-
-1. Documents containing embedded macros 
-- a macro is a small piece of code that lives inside a microsoft offline document.
-- when user clicks the document the macros run 
-
-2. Rich text format - RTF
-- Microsoft document format
-- Can embedd objects and exploit vulnerabilities
-
-3. PDF's. or Portal Document format
-- PDF can contain link for a phising website 
-- It can contain malicious Javascript code 
-
+## 3. Attachment-Based Vectors
+ 
+> Malicious payload travels inside a file attached to an email, chat message, or download.
+ 
+| Vector | What it is | How attackers use it |
+|--------|-----------|---------------------|
+| **Documents with Macros** | Small pieces of code embedded inside Microsoft Office files (Word, Excel) | User opens the document → macro runs automatically → malware executes |
+| **RTF (Rich Text Format)** | Microsoft document format that supports embedded objects | Can embed objects and exploit vulnerabilities in document parsers |
+| **PDFs** | Portable Document Format | Can contain phishing links, malicious JavaScript code, or embedded exploits |
+ 
+**Precautions:**
+ 
+| Control | What it does |
+|---------|-------------|
+| **Secure Email Gateway (SEG)** | Scans and filters malicious attachments before they reach users |
+| **Sandboxing** | Opens suspicious attachments in an isolated environment to check behavior |
+| **Disable macros by default** | Prevents auto-execution of embedded code in Office documents |
+| **Keep PDF readers & OS patched** | Closes known vulnerabilities attackers exploit |
+ 
+> 🔑 **"Enable macros to view this document"** = instant red flag on the exam. Legitimate documents don't require macros to be viewed. If a scenario describes this → malicious macro attack.
+ 
+> 🔑 All three file types (Office, RTF, PDF) are **delivery** stage vectors in the threat lifecycle.
