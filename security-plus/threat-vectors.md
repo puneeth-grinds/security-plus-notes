@@ -44,3 +44,8 @@
 
 ## 3. Attachement-Based Vectors
 - Attacks when the malicious payload travels inside a file attached to an email, chat message or a download 
+
+1. Documents containing embedded macros 
+- a macro is a small piece of code that lives inside a microsoft offline document.
+- when user clicks the document the macros run 
+
