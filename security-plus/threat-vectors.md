@@ -4,3 +4,8 @@
 
 ## 1. Message Based Vectors
 - Common way of starting the exploitation - Email and chats 
+
+WAYS OF DOING IT
+1. Email
+- Attacker can send a message that looks trustworthy while under the hood it can be malicious 
+
