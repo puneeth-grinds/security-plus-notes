@@ -53,4 +53,7 @@
 - Microsoft document format
 - Can embedd objects and exploit vulnerabilities
 
-3. 
+3. PDF's. or Portal Document format
+- PDF can contain link for a phising website 
+- It can contain malicious Javascript code 
+
