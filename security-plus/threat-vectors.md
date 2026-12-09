@@ -41,3 +41,6 @@
 > 🔑 **Steganography** is the big exam word here — hiding data inside another file (usually an image). The image looks completely normal but carries a hidden payload.
  
 > **Precaution:** Endpoint Detection and Response (EDR) tools to catch hidden commands and payloads.
+
+## 3. Attachement-Based Vectors
+- Attacks when the malicious payload travels inside a file attached to an email, chat message or a download 
