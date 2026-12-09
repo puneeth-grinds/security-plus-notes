@@ -126,4 +126,16 @@
 3. Servers
 - Host applications and compromised servers can give customer data etc 
 
-4. 
+4. Tablets
+- Kind of mobile device/work stations 
+- It can be pivot points somtime
+
+5. Trusted Devices
+- Registered to user identity 
+- Having a trusted identity from a attacker can be catastrophic
+
+6. Built-in-tools 
+- Powershell etc.
+
+7. Living of the land tools 
+- Use built-in or legitimate i nstalled binaries to carry out malicioys actions 
