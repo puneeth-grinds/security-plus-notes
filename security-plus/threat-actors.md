@@ -212,5 +212,10 @@ Domain 2 threat actors
 - whatever the attackers wanted to do, intent like money or moral etc. 
 
 ### 4.9 Threat feed and intelligence sources
-- Threat feed is a continous updated stream of indicators that defenders use to detect malicious activity
-- Intelligent sources are information pool about what can be coming next where these sources track multiple bodies to get information 
+| Term | Definition |
+|------|-----------|
+| **Threat Feed** | A continuously updated stream of indicators (IPs, domains, file hashes) that defenders use to detect malicious activity |
+| **Intelligence Sources** | Broader information pools that track threat actors, campaigns, and trends to predict what may be coming next |
+ 
+> 🔑 Threat feed = **real-time data** (block this IP now). Intelligence source = **strategic context** (this group is targeting healthcare this quarter).
+ 
