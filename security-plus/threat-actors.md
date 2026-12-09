@@ -1,6 +1,8 @@
 # Domain 2 — Threat Actors
 
 ## 1. Threat Actor
-- Any indiviual or entity responsible for an action that can result in harm of an organization's security or data is a threat actor 
+> Any indiviual or entity responsible for an action that can result in harm of an organization's security or data is a threat actor 
 
 ## 2. Threat Actor Motivation 
+> Understanding threat actor's motivation helps us understand what is the intention of the actor, what most likely he may exploit and what can be the action he can do after the attack
+
