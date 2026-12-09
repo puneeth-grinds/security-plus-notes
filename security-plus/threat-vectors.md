@@ -88,3 +88,6 @@
 
 1. Infrastructure devices 
 - Covers routers, switches, Firewalls, Load Balancers, Wireless controllers and VPN concentrators 
+
+2. Virtualized devices
+- Virtual machines, Virtual switches, Virtual firewalls, Hypervisors and container hosts
