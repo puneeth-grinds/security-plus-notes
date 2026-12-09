@@ -1,31 +1,27 @@
 # Domain 2 — Threat Vectors (22%)
-- Means or path way the attacker provides the malicious pathway 
-- Example: Email, bluetooth etc.
 
-## 1. Message Based Vectors
-- Common way of starting the exploitation - Email and chats 
+| Term | Definition |
+|------|-----------|
+| **Threat Vector** | The means or pathway an attacker uses to deliver a malicious payload to a target (e.g. email, Bluetooth, USB, network) |
 
-WAYS OF DOING IT
-1. Email
-- Attacker can send a message that looks trustworthy while under the hood it can be malicious 
-- Precaution - Sandbox, secure email gateways 
+> 🔑 The exam tests **which vector** is being used in a scenario. Always ask: "how did the attack reach the target?"
 
-2. SMS - Short Service Messages
-- Also called SMISHING 
-- It could be something like a fake payment etc.
-- Precaution - user training awareness
+---
 
-3. RCS - Rich Communication Service
-- Modern successor for SMS 
-- Supports images, Read Receipts etc.
-- Precaution - user training awareness
+## 1. Message-Based Vectors
 
-4. Instant messaging
-- Discord, instagram etc.
-- Fake recruiter sending a malicious file 
-- Precaution - Who can message from outside, blocking external file sharing etc.
+> The most common way attackers start exploitation — through email and messaging platforms.
 
-5. Collabration tools
-- Teams, Slack, outlook
-- Make themselves look legitimate as they exploit 
+| Vector | What it is | Attack method | Precaution |
+|--------|-----------|---------------|------------|
+| **Email** | Most common attack vector overall | Malicious attachments or links disguised as trustworthy messages | Sandbox, Secure Email Gateways (SEG) |
+| **SMS (Smishing)** | Short Message Service attacks | Fake payment alerts, fake delivery notifications | User awareness training |
+| **RCS** | Rich Communication Services — modern SMS successor (supports images, read receipts) | Same as SMS but richer content makes fakes more convincing | User awareness training |
+| **Instant Messaging** | Discord, Instagram, WhatsApp, etc. | Fake recruiters sending malicious files, malicious links | Restrict external messaging, block external file sharing |
+| **Collaboration Tools** | Teams, Slack, Outlook | Attacker impersonates a legitimate colleague or partner | Restrict external access, verify identities |
 
+> 🔑 **Smishing = SMS + Phishing.** If the exam says "text message with a malicious link" → smishing.
+
+> 🔑 **Email is still #1 attack vector on the exam.** Secure Email Gateway (SEG) and sandboxing are the go-to technical controls for email threats.
+
+> 🔑 Collaboration tools are dangerous because messages from inside the platform **look more trustworthy** than external emails — users let their guard down.
