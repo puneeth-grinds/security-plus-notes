@@ -117,5 +117,13 @@
 - any device that sits at the edge of the network 
 1. Mobile devices
 - Smartphones and apps running on them 
+- SMS and QR based phising can be done easily
 
-2. 
+2. Workstatios
+- Laptop and desktops
+- RDP etc be done via this 
+
+3. Servers
+- Host applications and compromised servers can give customer data etc 
+
+4. 
