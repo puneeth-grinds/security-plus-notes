@@ -82,6 +82,7 @@ Domain 2 threat actors
 - Attacker overwhelms a targets system so the actual users are not let in
 
 3. Doxing
-- collection of private information and making them public 
+- collection of private information of an organization 
 
-4. 
+4. Public Leak of stolen information 
+- Involves collecting and publishing private information about an indiviual or organization
