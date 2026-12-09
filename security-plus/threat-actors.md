@@ -93,7 +93,14 @@ Domain 2 threat actors
  
 > 🔑 If the exam says "group motivated by a cause, not money" → **hacktivist**.
 
-### 4.3 Organized Crime 
-- Target big payoff with low risk 
-- sophisticated, well-structured and do it for financial gain
-- There are developers to develop malware's, and roles like an organization
+### 5.3 Organized Crime (Crime Syndicates)
+ 
+| Attribute | Value |
+|-----------|-------|
+| **Sophistication** | High — well-structured operations |
+| **Resources** | High — significant funding and infrastructure |
+| **Position** | External |
+| **Key trait** | Run like a business — dedicated roles (malware developers, recruiters, money launderers). Target big payoff with low risk |
+| **Motivation** | Financial Gain |
+ 
+> 🔑 **Organized crime = money, always.** They operate like a company: developers build the malware, operators deploy it, negotiators handle ransom payments. If the exam says "well-funded group with specialized roles targeting financial gain" → **organized crime / crime syndicate**.
