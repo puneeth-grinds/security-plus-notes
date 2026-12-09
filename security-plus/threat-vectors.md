@@ -73,3 +73,6 @@
 2. Javascript 
 - the language that runs in one's browser to make pages interactive 
 - Magecart attacks - Attackers inject a few lines of JS code in to a legitimate ecommerce site's checkout page and silently siphon every credit card numb er that gets types in 
+
+3. Password managers
+- If attacker can get into password manager, attacker can get all access to password 
