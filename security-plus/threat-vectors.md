@@ -112,3 +112,10 @@
 > 🔑 **RDP exposed to the internet = exam red flag.** It's one of the most exploited attack vectors. If the exam says "port 3389 open to the internet" → major vulnerability.
  
 > 🔑 **VPN ≠ Zero Trust.** Remember from Domain 1 — VPN puts you "inside the perimeter" which is the old trust model. Zero Trust says never trust VPN traffic by default either
+
+## Endpoint-Based Vectors
+- any device that sits at the edge of the network 
+1. Mobile devices
+- Smartphones and apps running on them 
+
+2. 
