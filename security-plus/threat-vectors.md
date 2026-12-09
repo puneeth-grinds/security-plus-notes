@@ -49,3 +49,8 @@
 - a macro is a small piece of code that lives inside a microsoft offline document.
 - when user clicks the document the macros run 
 
+2. Rich text format - RTF
+- Microsoft document format
+- Can embedd objects and exploit vulnerabilities
+
+3. 
