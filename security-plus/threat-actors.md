@@ -6,3 +6,5 @@
 ## 2. Threat Actor Motivation 
 > Understanding threat actor's motivation helps us understand what is the intention of the actor, what most likely he may exploit and what can be the action he can do after the attack
 
+## 3. Types of Threat Actor Motivation
+1. **FINANCIAL GAIN**
