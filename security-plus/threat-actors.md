@@ -111,5 +111,6 @@ Domain 2 threat actors
 - False Flag Attack: Attacker makes it looks like someone else did it 
 - Top of the sophistication with advanced capability 
 
-**ADVANCED PERSISTENT THREAT**
+**ADVANCED PERSISTENT THREAT** (APT)
 - A prolonged and targeted cyber attack where the intruder gains unauthorized access to a network and remains undetected for a period of time 
+- It motivates long term attack behalf of the government 
