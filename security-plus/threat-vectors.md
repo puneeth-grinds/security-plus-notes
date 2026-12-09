@@ -65,21 +65,20 @@
  
 > 🔑 All three file types (Office, RTF, PDF) are **delivery** stage vectors in the threat lifecycle.
 
-## 4. Browser-Based vectors
-1. Browser Extensions 
-- Little plugins that adds features
-- A malicious extension can steal creds, inject ads or cryptominers
-
-2. Javascript 
-- the language that runs in one's browser to make pages interactive 
-- Magecart attacks - Attackers inject a few lines of JS code in to a legitimate ecommerce site's checkout page and silently siphon every credit card numb er that gets types in 
-
-3. Password managers
-- If attacker can get into password manager, attacker can get all access to password 
-
-4. Cookie
-- Stealing a cooking is as good as stealing a pwd
-
-5. Session token
-- cryptographic token issued to login 
-- User can by-pass MFA and also pwd if gets hands on this 
+## 4. Browser-Based Vectors
+ 
+| Vector | What it is | How attackers exploit it |
+|--------|-----------|------------------------|
+| **Browser Extensions** | Plugins that add features to the browser | Malicious extensions can steal credentials, inject ads, or run cryptominers |
+| **JavaScript Attacks** | JS runs in the browser to make pages interactive | Attackers inject malicious JS into legitimate sites to steal data |
+| **Password Managers** | Store all credentials in one vault | If attacker compromises the vault → access to everything |
+| **Cookie Theft** | Cookies store session/authentication data | Stealing a cookie = stealing a login session, no password needed |
+| **Session Token Hijacking** | Cryptographic token issued after login | Stealing a session token **bypasses both password AND MFA** — attacker is already "logged in" |
+ 
+| Key Term | Definition |
+|----------|-----------|
+| **Magecart Attack** | Injecting a few lines of JS into a legitimate e-commerce checkout page to silently steal every credit card number typed in |
+ 
+> 🔑 **Session token > Cookie > Password** in terms of attacker value. A stolen session token bypasses **everything** — password, MFA, all of it. The attacker gets a fully authenticated session.
+ 
+> 🔑 **Magecart** is the exam keyword for JS-based credit card skimming on checkout pages. If the exam says "malicious script on e-commerce checkout stealing card numbers" → Magecart.
