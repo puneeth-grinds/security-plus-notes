@@ -175,5 +175,7 @@ Domain 2 threat actors
 2. **LOST OR STOLEN DEVICES**
 - Devices not encrypted will be comprimised 
 
-3. 
+3. **SHADOWIT**
+IT, devices, software and applications and services that are managed and used inside the orgh with out th knowledge or the approval of security or the IT team 
+
 
