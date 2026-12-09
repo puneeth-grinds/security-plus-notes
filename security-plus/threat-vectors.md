@@ -106,5 +106,8 @@
 - Remote user a full graphical session on a windows machine 
 - Never expose RDP to internet directly and restrict access via IP
 
-2. Virutal Network Comoutingh 
+2. Virutal Network Computing
 - similar to RDP, works o n Mac and linux as well 
+
+3. VPN - Virtual Private Network 
+- Encrpts traffic between a remoter endpoint and the corporate network, and lets remote users act like they are inside the perimeter
