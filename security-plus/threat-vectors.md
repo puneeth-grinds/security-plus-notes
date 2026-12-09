@@ -104,3 +104,7 @@
 
 1. Remote Desktop Protocol
 - Remote user a full graphical session on a windows machine 
+- Never expose RDP to internet directly and restrict access via IP
+
+2. Virutal Network Comoutingh 
+- similar to RDP, works o n Mac and linux as well 
