@@ -113,29 +113,25 @@
  
 > 🔑 **VPN ≠ Zero Trust.** Remember from Domain 1 — VPN puts you "inside the perimeter" which is the old trust model. Zero Trust says never trust VPN traffic by default either
 
-## Endpoint-Based Vectors
-- any device that sits at the edge of the network 
-1. Mobile devices
-- Smartphones and apps running on them 
-- SMS and QR based phising can be done easily
-
-2. Workstatios
-- Laptop and desktops
-- RDP etc be done via this 
-
-3. Servers
-- Host applications and compromised servers can give customer data etc 
-
-4. Tablets
-- Kind of mobile device/work stations 
-- It can be pivot points somtime
-
-5. Trusted Devices
-- Registered to user identity 
-- Having a trusted identity from a attacker can be catastrophic
-
-6. Built-in-tools 
-- Powershell etc.
-
-7. Living of the land tools 
-- Use built-in or legitimate i nstalled binaries to carry out malicioys actions 
+## 7. Endpoint-Based Vectors
+ 
+> Any device that sits at the edge of the network — where users interact with data.
+ 
+| Endpoint | What it is | Risk |
+|----------|-----------|------|
+| **Mobile Devices** | Smartphones and their apps | SMS/QR phishing (smishing, quishing), malicious apps |
+| **Workstations** | Laptops and desktops | RDP exploitation, malware, unauthorized access |
+| **Servers** | Host applications and data | Compromised server = customer data, application control |
+| **Tablets** | Mobile device / workstation hybrid | Can become pivot points into the network |
+| **Trusted Devices** | Devices registered to a user's identity | Attacker with a trusted device bypasses device-based security checks entirely |
+ 
+**Attack techniques using endpoints:**
+ 
+| Technique | What it means |
+|-----------|-------------|
+| **Built-in Tools** | Using tools already on the system (PowerShell, cmd, WMI) for malicious purposes |
+| **Living off the Land (LotL)** | Using built-in or legitimately installed binaries to carry out malicious actions — no malware to detect |
+ 
+> 🔑 **Living off the Land (LotL)** is a critical exam concept. The attacker installs **nothing** — they use tools already on the system (PowerShell, cmd, WMI). This makes detection extremely hard because the tools are legitimate.
+ 
+> 🔑 If the exam says "attacker used PowerShell to exfiltrate data without installing any software" → **Living off the Land**.
