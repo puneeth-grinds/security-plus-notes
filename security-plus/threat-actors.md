@@ -193,23 +193,19 @@ Domain 2 threat actors
 ---
 
 ### 4.8 Threat lifecycle 
-> The stages of a cyber threat moved through from the moment an attacker starts thinkin g about a target until the moment they achieve their objective 
-
-**FIVE STAGES - THREAT LIFECYCLE**
-1. Reconnaissance 
-- The stage when attacker gains information about the target 
-
-2. Weaponization
-- When attacker takes the information during the stage 1 and uses that to develop a tool or code that can exploit the target 
-
-3. Delivery 
-- Getting the weaponized payload to the target
-
-4. Exploitation 
-- Delivery payloa actually triggers and gives attacker an execution of code 
-
-5. Action on objective 
-- whatever the attackers wanted to do, intent like money or moral etc. 
+> The stages a cyber threat moves through — from the moment an attacker picks a target until they achieve their objective.
+ 
+| Stage | What happens | Example |
+|-------|-------------|---------|
+| **1. Reconnaissance** | Attacker gathers information about the target | Scanning ports, OSINT, social media research |
+| **2. Weaponization** | Uses recon info to develop a tool or code to exploit the target | Building a malicious PDF, crafting a phishing email |
+| **3. Delivery** | Getting the weaponized payload to the target | Email attachment, compromised website, USB drop |
+| **4. Exploitation** | Payload triggers — attacker gets code execution | Malware runs, vulnerability exploited |
+| **5. Action on Objective** | Attacker achieves their goal | Data theft, ransomware deployment, espionage |
+ 
+> 🔑 **Know the order:** Recon → Weaponize → Deliver → Exploit → Act. The exam may describe a scenario and ask "which stage is the attacker in?"
+ 
+> 🔑 **Defenders want to break the chain as early as possible.** Catching recon (stage 1) is better than catching exploitation (stage 4). Each stage depends on the previous one succeeding.
 
 ### 4.9 Threat feed and intelligence sources
 | Term | Definition |
