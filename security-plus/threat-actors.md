@@ -127,6 +127,24 @@ Domain 2 threat actors
 > Names to know: APT29(Russia), APT41(China), The Lazarus Group (North Korea)
 
 ### 4.5 Insider Threats
-- Threats are not coming externally instead they are inside with badge and access to systems
-- A skilled insider with low access can stil do significant damage if they have the technical knowledge to escalate their priviliges 
-- They can share backdoors or share passwords or share creds on the black web 
+### 5.5 Insider Threats
+ 
+| Attribute | Value |
+|-----------|-------|
+| **Sophistication** | Varies — but even low-skill insiders with technical knowledge can escalate privileges |
+| **Resources** | Low to Medium — but they already have access, which is the biggest resource |
+| **Position** | **Internal** — badge, credentials, and existing system access |
+| **Key trait** | Bypass perimeter security entirely. Even with low access, a skilled insider can escalate privileges and cause significant damage |
+| **Motivation** | Revenge, Financial Gain, Curiosity |
+ 
+**What insiders can do:**
+ 
+| Action | Impact |
+|--------|--------|
+| **Privilege escalation** | Use technical knowledge to gain higher access than authorized |
+| **Install backdoors** | Create hidden entry points for future access or for external attackers |
+| **Sell credentials** | Share passwords or creds on the dark web |
+ 
+> 🔑 **Insider threats are the hardest to detect** — they already have legitimate access, so their activity blends in with normal work. The exam pairs "employee with badge" or "contractor with access" + malicious action → **insider threat**.
+ 
+> 🔑 Don't confuse insider threat with **negligent insider**. Malicious insider = intentional harm. Negligent insider = accidental (clicks phishing link, misconfigures a server). Both are insider threats but with different intent.
