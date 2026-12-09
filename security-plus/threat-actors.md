@@ -41,4 +41,8 @@
 11. **POLITICAL MOTIVATION**
 - Closely related to idealogical motivation but focused on a specific government, party 
 
-12. 
+12. **ETHICAL MOTIVATION**
+- Threat actors who believe their moto is ethical
+
+13. **WARS**
+- Cybers going nation-on-nation 
