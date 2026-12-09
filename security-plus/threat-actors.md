@@ -28,3 +28,6 @@
 
 7. **EXTORTION**
 - Modern threat actors have moved beyond encrypting and threaten victim about posting the data online 
+
+8. **CURIOSITY**
+- Threat actors who are exploring the technology to get in 
