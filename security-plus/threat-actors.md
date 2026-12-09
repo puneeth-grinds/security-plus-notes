@@ -37,20 +37,18 @@ Domain 2 threat actors
  
  ---
 
- ## 3, Threat Actor Attributes
- - Attributes helps us differentiate the type of threat actor we are dealing with, also what they are capable of 
-
-We have 3 level of threat actor grouping:
-- Internal or external 
-- Level of resource and funding
-- Sophistication and capability 
-
-1. **INTERNAL OR EXTEERNAL**
-- Internal is someone who is already in the organization and have some basic rights alredy to the network etc.
-- External is someone who needs to find their way in and have no prior access already
-
-2. **RESOURCE AND FUNDING**
-- Refers to the money, the people, the time and the infrastructure that a threat actor has at thier disposal
-
-3. **SOPHISTICATION AND CAPABILITY**
-- How technically advanced the threat actor is and what capability they have to exploit a system
+## 3. Threat Actor Attributes
+ 
+> Attributes help differentiate **what type** of threat actor you're dealing with and **what they're capable of**.
+ 
+| Attribute | What it measures | Key distinction |
+|-----------|-----------------|-----------------|
+| **Internal vs External** | Whether the actor is inside or outside the organization | Internal = already has network access and some rights. External = must find a way in first |
+| **Resources & Funding** | Money, people, time, and infrastructure at their disposal | Nation-state = massive resources. Script kiddie = minimal |
+| **Sophistication & Capability** | How technically advanced they are | Custom zero-days = high sophistication. Using downloaded tools = low |
+ 
+> 🔑 **Internal threat actors are dangerous because they bypass perimeter security entirely** — they already have credentials and insider knowledge. The exam loves pairing "disgruntled employee" with internal + revenge.
+ 
+> 🔑 Attributes stack together to profile an actor: a **nation-state** = external + high resources + high sophistication. A **script kiddie** = external + low resources + low sophistication. An **insider threat** = internal + low/mid resources + varies.
+ 
+---
