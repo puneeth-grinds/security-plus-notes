@@ -93,7 +93,7 @@ Domain 2 threat actors
  
 > 🔑 If the exam says "group motivated by a cause, not money" → **hacktivist**.
 
-### 5.3 Organized Crime (Crime Syndicates)
+### 4.3 Organized Crime (Crime Syndicates)
  
 | Attribute | Value |
 |-----------|-------|
@@ -104,3 +104,5 @@ Domain 2 threat actors
 | **Motivation** | Financial Gain |
  
 > 🔑 **Organized crime = money, always.** They operate like a company: developers build the malware, operators deploy it, negotiators handle ransom payments. If the exam says "well-funded group with specialized roles targeting financial gain" → **organized crime / crime syndicate**.
+
+### 4.4 Nation-State Actors
