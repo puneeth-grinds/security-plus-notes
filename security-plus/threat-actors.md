@@ -2,3 +2,5 @@
 
 ## 1. Threat Actor
 - Any indiviual or entity responsible for an action that can result in harm of an organization's security or data is a threat actor 
+
+## 2. Threat Actor Motivation 
