@@ -44,3 +44,7 @@ We have 3 level of threat actor grouping:
 - Internal or external 
 - Level of resource and funding
 - Sophistication and capability 
+
+1. **INTERNAL OR EXTEERNAL**
+- Internal is someone who is already in the organization and have some basic rights alredy to the network etc.
+- External is someone who needs to find their way in and have no prior access already
