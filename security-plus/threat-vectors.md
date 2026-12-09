@@ -76,3 +76,7 @@
 
 3. Password managers
 - If attacker can get into password manager, attacker can get all access to password 
+
+4. Cookie
+- Stealing a cooking is as good as stealing a pwd
+
