@@ -201,3 +201,13 @@
 > 🔑 IoT devices are dangerous because they're **often forgotten** — no one patches the office printer or updates the security camera firmware. They become easy entry points into the network.
  
 > 🔑 **Default credentials** on IoT devices is the #1 exam concern. Many IoT devices ship with admin/admin or similar — if not changed, attackers walk right in.
+
+## 12 OT Vectors
+- Operation technology vectors 
+- When system like this goes down it can be severe like take down power, water treatment facility etc.
+
+1. Industrial Control Systems 
+- The broad term for the hardware and software that monitor and control industrial process 
+
+2. PLCs
+- Programmable logic controllers are mall computers and physically open valves etc.
