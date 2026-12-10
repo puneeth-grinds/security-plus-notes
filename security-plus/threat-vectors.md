@@ -233,16 +233,20 @@
 > 🔑 **Badge cloning** is a real threat — attackers use devices to copy the signal from proximity cards. Mitigation: use **encrypted smart cards** instead of basic proximity cards.
 
 ## 14. Signal-Based Vectors
-- Wireless paths an attacker uses to reach a device or a network without ever plugging in a cable 
+ 
+> Wireless paths an attacker uses to reach a device or network **without ever plugging in a cable**.
+ 
+| Vector | What it is | Attack methods |
+|--------|-----------|---------------|
+| **Bluetooth** | Short-range wireless (headsets, fitness devices, keyboards) | Injection attacks, eavesdropping, unauthorized pairing |
+| **Radio Frequency (RF)** | Broad category — Wi-Fi, satellite, radio communications | Eavesdropping, jamming (drowning out signals), replay attacks |
+| **NFC (Near-Field Communication)** | Extremely short range (~1-2 inches) — contactless payments, tap-to-enter | Data interception, relay attacks (extending the signal range remotely) |
+ 
+> 🔑 **Jamming** = flooding a frequency with noise so legitimate signals can't get through. This is an **availability** attack — the system still works, but nobody can reach it.
+ 
+> 🔑 **Replay attack** = capturing a legitimate wireless transmission and re-sending it later to trick the system. If the exam says "attacker recorded a signal and played it back" → replay attack.
+ 
+> 🔑 **NFC's short range doesn't mean it's safe** — attackers use relay devices to extend the range and intercept contactless payments from a distance.
+ 
 
-1. Bluetooth
-- Used for headsets, fitness deivces etc.
-- Attacker manipulating the communicaton process here can inject or attack 
 
-2. Radio Frequency
-- Broader category like wifi, satelitte etc
-- Eavesdropping, jamming, replay cann be used in this 
-
-3. Near-Field Communication NFC
-- Extremely short range approxmately 1-2 inches
-- Contactless payments etc.
