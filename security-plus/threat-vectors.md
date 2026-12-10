@@ -164,3 +164,6 @@
 
 3. USB Drop Attack 
 - Where the attacker leaves a USB drive often labeled with something curiosity 
+
+4. Malicious USB chargers and Juice tracking 
+- Juice Jacking is a process where the attacker modifies a public USB charginh port to deliver malware or exfiltrate dara from any device that is plugged
