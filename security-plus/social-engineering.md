@@ -14,4 +14,7 @@
 - Closely related to urgency, and it is a physoclogical where they think it is limited  like one time offer or only 5 spots left 
 
 4. Social proof
-- 
+- Fake reviews, fake engagement makes the scam look legitimate 
+
+5. Fear
+- Ransomeware notes, Fake-virus scanners and sextortion emails 
