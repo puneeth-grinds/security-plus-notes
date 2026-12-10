@@ -29,3 +29,4 @@
 
 ## 2. Impersonation
 - Attackers pretends to be another person, role or trusted entity 
+- Pretexting:  ?Backstory attaclers makes to make the story more believeable 
