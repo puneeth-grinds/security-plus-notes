@@ -105,3 +105,6 @@
 
 ## 5. Deepfake
 - AI generated synthetic audio, video of a trusted entity 
+Audio deepfake - Targets voice generated fakely
+Video deepfake - Targets video generated fakely
+Image deepfake - Targets Image generated fakely
