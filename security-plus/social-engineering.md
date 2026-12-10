@@ -158,16 +158,30 @@
 
 > 🔑 The #1 physical control for tailgating is the **access control vestibule (mantrap)** — it physically prevents two people from passing through at once.
 
-## 7. Shoulder Surfing 
-- Observing a targets screen, kryboard, or device to capture credentials PIN or sensitive data 
+---
 
-1. In person shoulder surfing 
-- Somewhere outside like coffee shop, airport and can see as we type password etc.
+## 7. Shoulder Surfing
 
-2. Workplace shoulder surfing 
-- Doing the same but in workplace and also see straterguc plans, payroll data etc.
+Observing a target's screen, keyboard, or device to capture **credentials, PINs, or sensitive data** — no technical exploit needed, just line of sight.
 
-3. Long-distance shoulder surfind
-- Can use advanced cameras and techs to read password etc from far away 
+**Types of shoulder surfing:**
 
-Use provacy filters, situational awareness, shielded keypads, MFA and autolock screens 
+| Type | Description |
+|------|-------------|
+| **In-person** | Watching someone type a password at a coffee shop, airport, or public space |
+| **Workplace** | Observing screens in the office to see strategic plans, payroll data, credentials, or confidential documents |
+| **Long-distance** | Using **advanced cameras, binoculars, or telescopic lenses** to read screens or keystrokes from far away |
+
+**Precautions:**
+
+| Control | What it does |
+|---------|-------------|
+| **Privacy filters (screen filters)** | Physical film on the screen that **narrows the viewing angle** — only the person directly in front can see the display |
+| **Situational awareness** | Be conscious of surroundings before entering sensitive information in public |
+| **Shielded keypads** | Cover the keypad when entering PINs at ATMs or door locks |
+| **MFA (Multi-Factor Authentication)** | Even if the password is observed, the attacker still needs the second factor |
+| **Auto-lock screens** | Automatically lock the screen after a short idle period so unattended devices aren't exposed |
+
+> 🔑 **Privacy filter = physical control** against shoulder surfing. If the exam asks "which control prevents visual observation of a screen" → **privacy screen/filter**.
+
+> 🔑 Shoulder surfing is a **human-based / physical attack** — no malware, no network access. The fix is **awareness + physical controls**, not firewalls or antivirus.
