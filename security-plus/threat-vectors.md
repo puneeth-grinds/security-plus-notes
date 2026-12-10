@@ -219,3 +219,7 @@
 > 🔑 **IoT vs OT:** IoT = smart office/consumer devices (cameras, printers). OT = industrial systems that control physical processes (power plants, factories). OT impact is **life-safety level**.
 
 ## 13. Physical Vectors
+- Physical protextion that looks after digital security systems 
+
+1. Lock and key 
+- Mechanical locks to protecte sensitive data and can be by-passed easily 
