@@ -102,3 +102,6 @@
 > 🔑 **Complete phishing family recap:** Phishing (email) → Smishing (SMS) → Vishing (voice) → Quishing (QR). The attack is the same — only the **delivery channel** changes.
 
 > 🔑 **Caller ID spoofing** = attacker makes the call appear to come from a legitimate number. If the exam says "caller ID showed the bank's real number but it was an attacker" → vishing with caller ID spoofing.
+
+## 5. Deepfake
+- AI generated synthetic audio, video of a trusted entity 
