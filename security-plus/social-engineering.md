@@ -170,4 +170,4 @@
 3. Long-distance shoulder surfind
 - Can use advanced cameras and techs to read password etc from far away 
 
-Use provacy filters, situational awareness, shielded keypads
+Use provacy filters, situational awareness, shielded keypads, MFA and autolock screens 
