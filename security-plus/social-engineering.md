@@ -128,3 +128,6 @@
 > 🔑 **Deepfake precautions are procedural, not technical** — you can't firewall a fake voice. The fix is **out-of-band verification**: confirm through a completely different channel than the one the request came from.
 
 > 🔑 If the exam says "CEO called requesting an urgent wire transfer and the voice sounded exactly right" → suspect **audio deepfake** + **vishing**. Verify via a separate channel before acting.
+
+## 6. Tailgating and piggybacking 
+- Tailgating is getting unauthorized process by mkainf use of a authorixed person wothout then knowing whule piggybacking is the same except for the authorized person supports the unauthrorized person to do it 
