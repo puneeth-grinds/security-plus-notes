@@ -157,3 +157,6 @@
 > 🔑 **Tailgating = without knowledge, Piggybacking = with consent.** The exam tests this distinction. If the scenario says "an employee held the door open for someone" → **piggybacking**. If it says "someone slipped in behind an employee" → **tailgating**.
 
 > 🔑 The #1 physical control for tailgating is the **access control vestibule (mantrap)** — it physically prevents two people from passing through at once.
+
+## 7. Shoulder Surfing 
+- Observing a targets screen, kryboard, or device to capture credentials PIN or sensitive data 
