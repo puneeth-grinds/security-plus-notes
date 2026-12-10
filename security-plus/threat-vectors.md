@@ -150,3 +150,4 @@
 > 🔑 **Supply chain = you're only as secure as your weakest vendor.** The attacker doesn't hack YOU — they hack someone you trust, and ride that trust into your network.
  
 > 🔑 **MSP compromise is the exam favorite** — one MSP breach can cascade to hundreds of organizations simultaneously. If the exam says "attacker compromised a third-party IT provider to reach multiple companies" → supply chain attack via MSP.
+
