@@ -170,19 +170,23 @@
 > 🔑 **USB drop attack** = social engineering + external media. It exploits **curiosity**, not technical vulnerabilities.
 
 ## 10. Human-Based vectors 
-- Threat vectors that exploit people and not security 
-1. Impersonation 
-- When an attacker pretends to be somebody who is trusted 
 
-2. Contractor-Based Vectors
-- Compromising contractors devices to exploit systems 
+> Threat vectors that exploit **people**, not technology.
+ 
+| Vector | What it is | How it works |
+|--------|-----------|-------------|
+| **Impersonation** | Attacker pretends to be a trusted person (IT support, executive, vendor) | Exploits trust to gain access or information |
+| **Contractor-Based** | Compromising a contractor's device or credentials | Contractors have legitimate access but weaker security controls than full employees |
+| **Visitor-Based** | Exploiting physical access once inside a facility | Tailgating (following someone through a secure door), shoulder surfing, planting devices |
+| **Biometric-Based** | Spoofing or stealing biometric data (fingerprints, facial recognition) | Unlike passwords, **biometrics can't be reset** — once compromised, compromised forever |
+| **Watering Hole Attack** | Attacker compromises a website the target group is known to visit | Attacker **waits for the target to come to them** instead of going to the target directly |
+ 
+> 🔑 **Biometrics can't be reset** — this is the critical exam point. You can change a password, revoke a token, but you can't change your fingerprint. If biometric data is stolen, it's permanently compromised.
+ 
+> 🔑 **Watering hole** = the attacker doesn't go to the victim, the **victim comes to the attacker**. Think of a predator waiting at a watering hole in the wild. If the exam says "attacker compromised a popular industry forum that employees frequently visit" → watering hole attack.
+ 
+> 🔑 **Tailgating** = following an authorized person through a secure door without scanning your own badge. It's a **visitor/physical** vector, not a technical one.
 
-3. Visitor-Based Vectors
-- Tailgating, or exploiting facitility once they are inside the facility 
 
-4. Biometric-Based vector
-- Fingerprint readers etc, and can be used by attackers to exploit 
-- Biometric cant be reset
+## 11. IoT-Based Vectors 
 
-5. Waterhole attack 
-- When an atttacker compromises a website that the target group is know to viit and waits for them to come to the attacker rather than them goong to the target group directly 
