@@ -152,21 +152,19 @@
 > 🔑 **MSP compromise is the exam favorite** — one MSP breach can cascade to hundreds of organizations simultaneously. If the exam says "attacker compromised a third-party IT provider to reach multiple companies" → supply chain attack via MSP.
 
 ## 9. External Media Vectors
-- Oldest threat in the cyber security 
-- Malicious USB or external media devices 
 
-1. Classic malware-on-USB
-- When USB contains mallicious files
-
-2. BadUSB and HID-spoofing system
-- A badUSB device present itself as a keyboard, also known as a HID(Human Interface Device)
-- Once plugged in, commands are executed in 
-
-3. USB Drop Attack 
-- Where the attacker leaves a USB drive often labeled with something curiosity 
-
-4. Malicious USB chargers and Juice tracking 
-- Juice Jacking is a process where the attacker modifies a public USB charginh port to deliver malware or exfiltrate dara from any device that is plugged
-
-5. Data Exfilteration Via Removable media
-- Insider threats and unintentional data leaks happen every day when employees cppy sensitive data 
+> The oldest threat vector in cybersecurity — malicious USB drives and external media devices.
+ 
+| Vector | What it is | How it works |
+|--------|-----------|-------------|
+| **Classic Malware-on-USB** | USB drive containing malicious files | User plugs it in, files execute or autorun triggers malware |
+| **BadUSB / HID Spoofing** | USB device that presents itself as a keyboard (Human Interface Device) | Once plugged in, it types and executes commands automatically — the system thinks it's a keyboard |
+| **USB Drop Attack** | Attacker leaves a USB drive in a public area, labeled with something that triggers curiosity (e.g. "Payroll Q4") | Exploits human curiosity — victim plugs it in to see what's on it |
+| **Juice Jacking** | Attacker modifies a public USB charging port to deliver malware or steal data | Any device plugged in to charge can be compromised or have data exfiltrated |
+| **Data Exfiltration via Removable Media** | Insider copies sensitive data to a USB drive | Intentional (insider threat) or accidental (unintentional data leak) |
+ 
+> 🔑 **BadUSB / HID spoofing** is the tricky exam concept — it's NOT a storage device, it **pretends to be a keyboard** and types malicious commands faster than any human could. The system has no reason to block it because keyboards are trusted input devices.
+ 
+> 🔑 **Juice Jacking** = public USB charging port. If the exam says "employee charged their phone at an airport kiosk and malware was installed" → juice jacking. Use a **charge-only cable** or a **USB data blocker** to prevent it.
+ 
+> 🔑 **USB drop attack** = social engineering + external media. It exploits **curiosity**, not technical vulnerabilities.
