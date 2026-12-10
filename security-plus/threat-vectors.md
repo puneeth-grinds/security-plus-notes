@@ -215,5 +215,6 @@
 3. SCADA
 - Supervisory control and datd acquisation 
 - Supervise underying ICS devices 
+- Exploiting SCADA can be severe
 
 4. 
