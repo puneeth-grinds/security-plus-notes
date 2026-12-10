@@ -85,3 +85,4 @@
 
 - Smishing - SMS based phishing, attacker sends text mesage that feels like it is coming from a trusted source
 - Vishing - Voice phishing and its conducted over phone calls or voicemails 
+- Quishing  - Image based using QR codes, Captcha etc.
