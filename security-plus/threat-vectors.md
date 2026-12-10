@@ -167,3 +167,6 @@
 
 4. Malicious USB chargers and Juice tracking 
 - Juice Jacking is a process where the attacker modifies a public USB charginh port to deliver malware or exfiltrate dara from any device that is plugged
+
+5. Data Exfilteration Via Removable media
+- Insider threats and unintentional data leaks happen every day when employees cppy sensitive data 
