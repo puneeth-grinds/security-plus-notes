@@ -168,3 +168,8 @@
 > 🔑 **Juice Jacking** = public USB charging port. If the exam says "employee charged their phone at an airport kiosk and malware was installed" → juice jacking. Use a **charge-only cable** or a **USB data blocker** to prevent it.
  
 > 🔑 **USB drop attack** = social engineering + external media. It exploits **curiosity**, not technical vulnerabilities.
+
+## 10. Human-Based vectors 
+- Threat vectors that exploit people and not security 
+1. Impersonation 
+- When an attacker pretends to be somebody who is trusted 
