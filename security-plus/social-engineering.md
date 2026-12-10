@@ -51,3 +51,4 @@
 
 ## 3. phishing
 - A fruaud digital communication desgined to decieve target 
+- Bulk phising -  Digital fraud communication made in bulk hoping the smal amount will take it 
