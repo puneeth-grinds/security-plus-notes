@@ -227,3 +227,7 @@
 2. Access Vestibules
 - Also called as mantrap
 - A person enters one door, the door closes and locks behind them and then the second door opens 
+
+3. Access Passes
+- Employee badges, smart cards and proximity token 
+- But attackers clone these tools 
