@@ -81,8 +81,24 @@
 
 > 🔑 **DMARC + DKIM + SPF** = the email security trio. If the exam asks "how to prevent email spoofing?" → these three. They verify that an email actually came from the domain it claims to be from.
 
-## 4. Phising with SmartPhones
+---
 
-- Smishing - SMS based phishing, attacker sends text mesage that feels like it is coming from a trusted source
-- Vishing - Voice phishing and its conducted over phone calls or voicemails 
-- Quishing  - Image based using QR codes, Captcha etc.
+## 4. Phishing with Smartphones
+
+| Type | Channel | How it works |
+|------|---------|-------------|
+| **Smishing** | SMS text message | Attacker sends a text that looks like it's from a trusted source (bank, delivery service) |
+| **Vishing** | Phone call / voicemail | Attacker calls and impersonates someone trusted (IT, bank, government) |
+| **Quishing** | QR codes | Malicious QR code redirects to a fake site or triggers a download |
+
+**Precautions:**
+
+| Control | What it does |
+|---------|-------------|
+| **User training** | Teach employees to recognize mobile-based phishing |
+| **Never trust caller ID alone** | Caller ID can be spoofed — always verify by calling back on a known number |
+| **Check destination URLs** | Before tapping a link, verify the URL matches what's expected |
+
+> 🔑 **Complete phishing family recap:** Phishing (email) → Smishing (SMS) → Vishing (voice) → Quishing (QR). The attack is the same — only the **delivery channel** changes.
+
+> 🔑 **Caller ID spoofing** = attacker makes the call appear to come from a legitimate number. If the exam says "caller ID showed the bank's real number but it was an attacker" → vishing with caller ID spoofing.
