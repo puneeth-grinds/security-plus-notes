@@ -1,23 +1,28 @@
-# Social Engineering 
-- Manipulative stratergy that exploits human pyschology, not technical vulnerabilitites to gain unauthorized access 
+# Domain 2 — Social Engineering
+
+| Term | Definition |
+|------|-----------|
+| **Social Engineering** | Manipulative strategy that exploits **human psychology**, not technical vulnerabilities, to gain unauthorized access |
+
+> 🔑 Social engineering targets the **human layer** — the weakest link in any security system. No firewall or encryption can stop someone from willingly handing over their credentials.
+
+---
 
 ## 1. Motivational Triggers
-- Get a human to do something they should not do 
 
-1. Authority 
-- Attacker pretends to be someone higher in the hierarchy
+> Psychological techniques used to get a human to do something they shouldn't do.
 
-2. Urgency 
-- time pressure causes people to act before thinking actually 
+| Trigger | How it works | Example |
+|---------|-------------|---------|
+| **Authority** | Attacker pretends to be someone higher in the hierarchy | "This is the CEO — I need you to wire this payment immediately" |
+| **Urgency** | Time pressure causes people to act before thinking | "Your account will be locked in 10 minutes — click here now" |
+| **Scarcity** | Creates fear of missing out — something is limited | "Only 5 spots left!", "One-time offer expires today" |
+| **Social Proof** | Fake reviews, fake engagement makes the scam look legitimate | "10,000 people already signed up", fake 5-star reviews |
+| **Fear** | Threatens consequences to paralyze rational thinking | Ransomware notes, fake virus scanners, sextortion emails |
+| **Familiarity** | People trust and help those they like — social engineers are often the most charming people | Building rapport before making the request, using the target's name and personal details |
 
-3. Scarcity
-- Closely related to urgency, and it is a physoclogical where they think it is limited  like one time offer or only 5 spots left 
+> 🔑 **Authority + Urgency** is the most common exam combo. "The CEO needs this done RIGHT NOW" = authority (CEO) + urgency (right now). Victims skip verification because of the pressure.
 
-4. Social proof
-- Fake reviews, fake engagement makes the scam look legitimate 
+> 🔑 **Scarcity vs Urgency:** Urgency = **time is running out**. Scarcity = **supply is running out**. Both create pressure but from different angles. The exam may test the distinction.
 
-5. Fear
-- Ransomeware notes, Fake-virus scanners and sextortion emails 
-
-6. Familiarity 
-- People trust and help those they like, social engineerig are often the most charming people 
+> 🔑 If the exam describes a scenario and asks "which motivational trigger?" — look for the **psychological lever** being pulled, not the technical attack.
