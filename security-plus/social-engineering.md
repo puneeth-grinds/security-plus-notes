@@ -26,3 +26,6 @@
 > 🔑 **Scarcity vs Urgency:** Urgency = **time is running out**. Scarcity = **supply is running out**. Both create pressure but from different angles. The exam may test the distinction.
 
 > 🔑 If the exam describes a scenario and asks "which motivational trigger?" — look for the **psychological lever** being pulled, not the technical attack.
+
+## 2. Impersonation
+- Attackers pretends to be another person, role or trusted entity 
