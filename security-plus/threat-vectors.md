@@ -191,3 +191,11 @@
 ## 11. IoT-Based Vectors 
 
 - Connected devices that are not traditional computers but still talk to the network 
+
+1. Cameras
+- IP cameras and digital video recorders can be fav target for attackers
+
+2. Sensors
+- MEasure something physical like motion, pressure etc.
+- These communicate using weakly secured protocols over the internet 
+
