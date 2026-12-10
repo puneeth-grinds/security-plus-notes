@@ -48,3 +48,6 @@
 | **Culture of verification** | Always verify identity before sharing info — call back on a known number |
 | **Information disclosure policies** | Rules on what can/can't be shared over phone or email |
 | **Security awareness training** | Teach employees to recognize social engineering attempts |
+
+## 3. phishing
+- A fruaud digital communication desgined to decieve target 
