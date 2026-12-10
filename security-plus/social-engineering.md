@@ -49,13 +49,34 @@
 | **Information disclosure policies** | Rules on what can/can't be shared over phone or email |
 | **Security awareness training** | Teach employees to recognize social engineering attempts |
 
-## 3. phishing
-- A fruaud digital communication desgined to decieve target 
-- Bulk phising -  Digital fraud communication made in bulk hoping the smal amount will take it 
+---
 
-- Spear Phising - Attacker personalizes the emssage to a speicifc indiviual or org, typcally targetting just 10-100 people 
+## 3. Phishing
 
-- Whaling - Kind of spear phishing but targets high-profiles indivuals such as executives, board members, and senior leaderships.
-- Payoff can be big, but being successful is also hard 
+| Term | Definition |
+|------|-----------|
+| **Phishing** | Fraudulent digital communication designed to deceive the target |
 
-- 
+**Types of phishing (by targeting):**
+
+| Type | Who it targets | Scale |
+|------|---------------|-------|
+| **Bulk Phishing** | Anyone — cast a wide net, hope a small percentage falls for it | Thousands+ |
+| **Spear Phishing** | Specific individual or organization — personalized message | 10–100 people |
+| **Whaling** | High-profile individuals — executives, board members, senior leadership | 1–5 people |
+| **Business Email Compromise (BEC)** | Targets using email spoofing or account takeover to impersonate executives or vendors | Specific targets |
+
+> 🔑 **Phishing → Spear Phishing → Whaling** = increasing specificity. Bulk = spray and pray. Spear = targeted. Whaling = targeting the big fish (C-suite). If the exam says "email personalized to the CFO" → **whaling**.
+
+> 🔑 **BEC** is not just phishing — it involves **spoofing or taking over** a real email account. The attacker IS the CEO's email, not just pretending to be.
+
+**Precautions:**
+
+| Control | What it does |
+|---------|-------------|
+| **MFA** | Even if credentials are stolen, attacker can't log in without the second factor |
+| **Link scanning** | Scan all email links before delivery |
+| **DMARC, DKIM, SPF** | Email authentication protocols that prevent email spoofing |
+| **Phishing simulation campaigns** | Run fake phishing attacks against your own employees to test and train them |
+
+> 🔑 **DMARC + DKIM + SPF** = the email security trio. If the exam asks "how to prevent email spoofing?" → these three. They verify that an email actually came from the domain it claims to be from.
