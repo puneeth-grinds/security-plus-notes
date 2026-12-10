@@ -52,3 +52,5 @@
 ## 3. phishing
 - A fruaud digital communication desgined to decieve target 
 - Bulk phising -  Digital fraud communication made in bulk hoping the smal amount will take it 
+
+- Spear Phising - Attacker personalizes the emssage to a speicifc indiviual or org, typcally targetting just 10-100 people 
