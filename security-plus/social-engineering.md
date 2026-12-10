@@ -131,3 +131,4 @@
 
 ## 6. Tailgating and piggybacking 
 - Tailgating is getting unauthorized process by mkainf use of a authorixed person wothout then knowing whule piggybacking is the same except for the authorized person supports the unauthrorized person to do it 
+- Attacker can plug rogue device, usb drops, etc. 
