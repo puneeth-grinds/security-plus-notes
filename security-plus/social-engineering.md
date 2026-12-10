@@ -6,3 +6,8 @@
 
 1. Authority 
 - Attacker pretends to be someone higher in the hierarchy
+
+2. Urgency 
+- time pressure causes people to act before thinking actually 
+
+3. 
