@@ -217,3 +217,5 @@
 > 🔑 **OT attacks = nation-state / war** on the exam. If a scenario describes attacking a power grid, water treatment plant, or factory → think OT vector + nation-state actor.
  
 > 🔑 **IoT vs OT:** IoT = smart office/consumer devices (cameras, printers). OT = industrial systems that control physical processes (power plants, factories). OT impact is **life-safety level**.
+
+## 13. Physical Vectors
