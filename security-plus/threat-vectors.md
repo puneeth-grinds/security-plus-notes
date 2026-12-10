@@ -242,3 +242,7 @@
 2. Radio Frequency
 - Broader category like wifi, satelitte etc
 - Eavesdropping, jamming, replay cann be used in this 
+
+3. Near-Field Communication NFC
+- Extremely short range approxmately 1-2 inches
+- Contactless payments etc.
