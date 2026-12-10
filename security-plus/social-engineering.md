@@ -160,3 +160,11 @@
 
 ## 7. Shoulder Surfing 
 - Observing a targets screen, kryboard, or device to capture credentials PIN or sensitive data 
+
+1. In person shoulder surfing 
+- Somewhere outside like coffee shop, airport and can see as we type password etc.
+
+2. Workplace shoulder surfing 
+- Doing the same but in workplace and also see straterguc plans, payroll data etc.
+
+3. 
