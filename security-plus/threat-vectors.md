@@ -182,3 +182,7 @@
 
 4. Biometric-Based vector
 - Fingerprint readers etc, and can be used by attackers to exploit 
+- Biometric cant be reset
+
+5. Waterhole attack 
+- When an atttacker compromises a website that the target group is know to viit and waits for them to come to the attacker rather than them goong to the target group directly 
