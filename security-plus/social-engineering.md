@@ -10,4 +10,8 @@
 2. Urgency 
 - time pressure causes people to act before thinking actually 
 
-3. 
+3. Scarcity
+- Closely related to urgency, and it is a physoclogical where they think it is limited  like one time offer or only 5 spots left 
+
+4. Social proof
+- 
