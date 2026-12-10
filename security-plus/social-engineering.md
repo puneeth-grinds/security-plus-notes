@@ -103,8 +103,28 @@
 
 > 🔑 **Caller ID spoofing** = attacker makes the call appear to come from a legitimate number. If the exam says "caller ID showed the bank's real number but it was an attacker" → vishing with caller ID spoofing.
 
-## 5. Deepfake
-- AI generated synthetic audio, video of a trusted entity 
-Audio deepfake - Targets voice generated fakely
-Video deepfake - Targets video generated fakely
-Image deepfake - Targets Image generated fakely
+---
+
+## 5. Deepfakes
+
+| Term | Definition |
+|------|-----------|
+| **Deepfake** | AI-generated synthetic audio, video, or image of a trusted entity |
+
+| Type | What it fakes |
+|------|-------------|
+| **Audio deepfake** | Clones someone's voice — used in vishing to sound like the CEO |
+| **Video deepfake** | Generates realistic video of a person saying or doing things they never did |
+| **Image deepfake** | Creates fake photos of real people |
+
+**Precautions — procedural, not technical:**
+
+| Control | What it does |
+|---------|-------------|
+| **Out-of-band verification** | Verify through a **different channel** — got a video call from "the CEO"? Call them on their known phone number |
+| **Challenge-response procedures** | Use pre-agreed **code words or secret phrases** to verify identity |
+| **Employee training** | Teach staff that audio and video can now be faked convincingly |
+
+> 🔑 **Deepfake precautions are procedural, not technical** — you can't firewall a fake voice. The fix is **out-of-band verification**: confirm through a completely different channel than the one the request came from.
+
+> 🔑 If the exam says "CEO called requesting an urgent wire transfer and the voice sounded exactly right" → suspect **audio deepfake** + **vishing**. Verify via a separate channel before acting.
