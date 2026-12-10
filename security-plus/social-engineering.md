@@ -167,4 +167,5 @@
 2. Workplace shoulder surfing 
 - Doing the same but in workplace and also see straterguc plans, payroll data etc.
 
-3. 
+3. Long-distance shoulder surfind
+- Can use advanced cameras and techs to read password etc from far away 
