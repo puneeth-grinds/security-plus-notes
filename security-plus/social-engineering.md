@@ -80,3 +80,7 @@
 | **Phishing simulation campaigns** | Run fake phishing attacks against your own employees to test and train them |
 
 > 🔑 **DMARC + DKIM + SPF** = the email security trio. If the exam asks "how to prevent email spoofing?" → these three. They verify that an email actually came from the domain it claims to be from.
+
+## 4. Phising with SmartPhones
+
+- Smishing - SMS based phishing, attacker sends text mesage that feels like it is coming from a trusted source
