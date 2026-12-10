@@ -190,3 +190,4 @@
 
 ## 11. IoT-Based Vectors 
 
+- Connected devices that are not traditional computers but still talk to the network 
