@@ -151,3 +151,9 @@
  
 > 🔑 **MSP compromise is the exam favorite** — one MSP breach can cascade to hundreds of organizations simultaneously. If the exam says "attacker compromised a third-party IT provider to reach multiple companies" → supply chain attack via MSP.
 
+## 9. External Media Vectors
+- Oldest threat in the cyber security 
+- Malicious USB or external media devices 
+
+1. Classic malware-on-USB
+- When USB contains mallicious files
