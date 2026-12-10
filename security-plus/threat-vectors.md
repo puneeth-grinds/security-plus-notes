@@ -190,12 +190,14 @@
 
 ## 11. IoT-Based Vectors 
 
-- Connected devices that are not traditional computers but still talk to the network 
-
-1. Cameras
-- IP cameras and digital video recorders can be fav target for attackers
-
-2. Sensors
-- MEasure something physical like motion, pressure etc.
-- These communicate using weakly secured protocols over the internet 
-
+> Connected devices that are not traditional computers but still talk to the network — often with weak or no security.
+ 
+| Vector | What it is | Why attackers target it |
+|--------|-----------|----------------------|
+| **Cameras** | IP cameras, digital video recorders (DVRs) | Often have default credentials, unpatched firmware, and are always online |
+| **Sensors** | Measure physical data (motion, pressure, temperature) | Communicate using weakly secured protocols over the internet |
+| **Printers** | Network-connected printers and multifunction devices | May contain cached credentials, stored documents, and provide network access |
+ 
+> 🔑 IoT devices are dangerous because they're **often forgotten** — no one patches the office printer or updates the security camera firmware. They become easy entry points into the network.
+ 
+> 🔑 **Default credentials** on IoT devices is the #1 exam concern. Many IoT devices ship with admin/admin or similar — if not changed, attackers walk right in.
