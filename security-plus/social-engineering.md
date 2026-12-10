@@ -55,4 +55,7 @@
 
 - Spear Phising - Attacker personalizes the emssage to a speicifc indiviual or org, typcally targetting just 10-100 people 
 
-- Whaling - Kind of spear phishing but targets high-profiles indivuals such as executives, board members, and senior leaderships 
+- Whaling - Kind of spear phishing but targets high-profiles indivuals such as executives, board members, and senior leaderships.
+- Payoff can be big, but being successful is also hard 
+
+- 
