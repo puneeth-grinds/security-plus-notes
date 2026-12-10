@@ -211,3 +211,9 @@
 
 2. PLCs
 - Programmable logic controllers are mall computers and physically open valves etc.
+
+3. SCADA
+- Supervisory control and datd acquisation 
+- Supervise underying ICS devices 
+
+4. 
