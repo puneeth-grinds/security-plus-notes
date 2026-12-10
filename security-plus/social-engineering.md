@@ -18,3 +18,6 @@
 
 5. Fear
 - Ransomeware notes, Fake-virus scanners and sextortion emails 
+
+6. Familiarity 
+- People trust and help those they like, social engineerig are often the most charming people 
