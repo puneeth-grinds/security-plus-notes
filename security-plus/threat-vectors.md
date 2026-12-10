@@ -231,3 +231,7 @@
 > 🔑 **Mantrap / Access vestibule** = the exam's answer to **preventing tailgating**. If the exam asks "which physical control prevents unauthorized people from following employees through a secure door?" → access vestibule / mantrap.
  
 > 🔑 **Badge cloning** is a real threat — attackers use devices to copy the signal from proximity cards. Mitigation: use **encrypted smart cards** instead of basic proximity cards.
+
+## 14. Signal-Based Vectors
+- Wireless paths an attacker uses to reach a device or a network without ever plugging in a cable 
+- 
