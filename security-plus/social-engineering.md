@@ -54,3 +54,5 @@
 - Bulk phising -  Digital fraud communication made in bulk hoping the smal amount will take it 
 
 - Spear Phising - Attacker personalizes the emssage to a speicifc indiviual or org, typcally targetting just 10-100 people 
+
+- Whaling - Kind of spear phishing but targets high-profiles indivuals such as executives, board members, and senior leaderships 
