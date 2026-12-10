@@ -173,3 +173,12 @@
 - Threat vectors that exploit people and not security 
 1. Impersonation 
 - When an attacker pretends to be somebody who is trusted 
+
+2. Contractor-Based Vectors
+- Compromising contractors devices to exploit systems 
+
+3. Visitor-Based Vectors
+- Tailgating, or exploiting facitility once they are inside the facility 
+
+4. Biometric-Based vector
+- Fingerprint readers etc, and can be used by attackers to exploit 
