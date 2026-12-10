@@ -27,7 +27,24 @@
 
 > 🔑 If the exam describes a scenario and asks "which motivational trigger?" — look for the **psychological lever** being pulled, not the technical attack.
 
+---
+
 ## 2. Impersonation
-- Attackers pretends to be another person, role or trusted entity 
-- Pretexting:  ?Backstory attaclers makes to make the story more believeable 
-- Vishing alert - Uses phone calls or voice to perform social engineering 
+
+| Term | Definition |
+|------|-----------|
+| **Impersonation** | Attacker pretends to be another person, role, or trusted entity |
+| **Pretexting** | The **backstory** an attacker creates to make their impersonation more believable |
+| **Vishing** | Using **phone calls or voice** to perform social engineering (Voice + Phishing) |
+
+> 🔑 **Pretexting ≠ Impersonation.** Impersonation is **who** they pretend to be. Pretexting is the **story** that makes it convincing. Example: impersonation = "I'm from IT support." Pretexting = "We detected unusual login activity on your account this morning and I need to verify your credentials."
+
+> 🔑 **The phishing family:** Phishing (email), Smishing (SMS), Vishing (voice/phone), Quishing (QR code). All are social engineering — just different delivery channels.
+
+**Precautions:**
+
+| Control | What it does |
+|---------|-------------|
+| **Culture of verification** | Always verify identity before sharing info — call back on a known number |
+| **Information disclosure policies** | Rules on what can/can't be shared over phone or email |
+| **Security awareness training** | Teach employees to recognize social engineering attempts |
