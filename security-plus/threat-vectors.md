@@ -202,19 +202,18 @@
  
 > 🔑 **Default credentials** on IoT devices is the #1 exam concern. Many IoT devices ship with admin/admin or similar — if not changed, attackers walk right in.
 
-## 12 OT Vectors
-- Operation technology vectors 
-- When system like this goes down it can be severe like take down power, water treatment facility etc.
-
-1. Industrial Control Systems 
-- The broad term for the hardware and software that monitor and control industrial process 
-
-2. PLCs
-- Programmable logic controllers are mall computers and physically open valves etc.
-
-3. SCADA
-- Supervisory control and datd acquisation 
-- Supervise underying ICS devices 
-- Exploiting SCADA can be severe
-
-4. 
+## 12. OT (Operational Technology) Vectors
+ 
+> Systems that control physical processes — when these go down, the impact is **real-world** (power outages, water contamination, factory shutdowns).
+ 
+| System | What it is | Role |
+|--------|-----------|------|
+| **ICS (Industrial Control Systems)** | Broad term for hardware and software that monitor and control industrial processes | The umbrella term — ICS covers everything below |
+| **PLCs (Programmable Logic Controllers)** | Small dedicated computers that physically control things — open valves, start motors, regulate temperature | The hands — they do the actual physical work |
+| **SCADA (Supervisory Control and Data Acquisition)** | Supervisory system that monitors and controls underlying ICS/PLC devices from a central location | The brain — it supervises all the PLCs and sensors |
+ 
+> 🔑 **Hierarchy: SCADA → ICS → PLCs.** SCADA supervises, ICS is the broad category, PLCs are the individual controllers doing physical work. Compromising SCADA = control over the entire operation.
+ 
+> 🔑 **OT attacks = nation-state / war** on the exam. If a scenario describes attacking a power grid, water treatment plant, or factory → think OT vector + nation-state actor.
+ 
+> 🔑 **IoT vs OT:** IoT = smart office/consumer devices (cameras, printers). OT = industrial systems that control physical processes (power plants, factories). OT impact is **life-safety level**.
