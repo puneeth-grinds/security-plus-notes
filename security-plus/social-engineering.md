@@ -129,6 +129,31 @@
 
 > 🔑 If the exam says "CEO called requesting an urgent wire transfer and the voice sounded exactly right" → suspect **audio deepfake** + **vishing**. Verify via a separate channel before acting.
 
-## 6. Tailgating and piggybacking 
-- Tailgating is getting unauthorized process by mkainf use of a authorixed person wothout then knowing whule piggybacking is the same except for the authorized person supports the unauthrorized person to do it 
-- Attacker can plug rogue device, usb drops, etc. 
+---
+
+## 6. Tailgating & Piggybacking
+
+**Key distinction:**
+
+| Attack | How it works |
+|--------|-------------|
+| **Tailgating** | Attacker follows an authorized person through a secured door **without their knowledge** — e.g., catching the door before it closes |
+| **Piggybacking** | Same concept, but the authorized person **knowingly allows** the unauthorized person through — e.g., holding the door open out of politeness |
+
+**What the attacker can do once inside:**
+- Plug in a **rogue device** (rogue access point, network tap)
+- Perform **USB drops** — leave infected USB drives for employees to pick up
+- Access restricted areas, servers, or sensitive documents physically
+
+**Precautions:**
+
+| Control | What it does |
+|---------|-------------|
+| **Access control vestibule (mantrap)** | Small room with **two interlocking doors** — only one opens at a time, so only one person passes through |
+| **Layered physical controls** | Badge readers + security cameras + security guards working together |
+| **Security awareness training** | Train employees to **never hold doors** and to challenge unknown individuals |
+| **Visitor policies** | Require sign-in, escorts, and visible badges for all non-employees |
+
+> 🔑 **Tailgating = without knowledge, Piggybacking = with consent.** The exam tests this distinction. If the scenario says "an employee held the door open for someone" → **piggybacking**. If it says "someone slipped in behind an employee" → **tailgating**.
+
+> 🔑 The #1 physical control for tailgating is the **access control vestibule (mantrap)** — it physically prevents two people from passing through at once.
