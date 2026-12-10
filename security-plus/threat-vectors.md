@@ -238,4 +238,7 @@
 1. Bluetooth
 - Used for headsets, fitness deivces etc.
 - Attacker manipulating the communicaton process here can inject or attack 
-- 
+
+2. Radio Frequency
+- Broader category like wifi, satelitte etc
+- Eavesdropping, jamming, replay cann be used in this 
