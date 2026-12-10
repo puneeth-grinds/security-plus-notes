@@ -160,3 +160,7 @@
 
 2. BadUSB and HID-spoofing system
 - A badUSB device present itself as a keyboard, also known as a HID(Human Interface Device)
+- Once plugged in, commands are executed in 
+
+3. USB Drop Attack 
+- Where the attacker leaves a USB drive often labeled with something curiosity 
