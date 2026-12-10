@@ -234,4 +234,8 @@
 
 ## 14. Signal-Based Vectors
 - Wireless paths an attacker uses to reach a device or a network without ever plugging in a cable 
+
+1. Bluetooth
+- Used for headsets, fitness deivces etc.
+- Attacker manipulating the communicaton process here can inject or attack 
 - 
