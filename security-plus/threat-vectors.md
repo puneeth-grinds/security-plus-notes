@@ -157,3 +157,6 @@
 
 1. Classic malware-on-USB
 - When USB contains mallicious files
+
+2. BadUSB and HID-spoofing system
+- A badUSB device present itself as a keyboard, also known as a HID(Human Interface Device)
