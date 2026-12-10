@@ -219,15 +219,15 @@
 > 🔑 **IoT vs OT:** IoT = smart office/consumer devices (cameras, printers). OT = industrial systems that control physical processes (power plants, factories). OT impact is **life-safety level**.
 
 ## 13. Physical Vectors
-- Physical protextion that looks after digital security systems 
-
-1. Lock and key 
-- Mechanical locks to protecte sensitive data and can be by-passed easily 
-
-2. Access Vestibules
-- Also called as mantrap
-- A person enters one door, the door closes and locks behind them and then the second door opens 
-
-3. Access Passes
-- Employee badges, smart cards and proximity token 
-- But attackers clone these tools 
+ 
+> Physical protections that safeguard digital security systems — if someone can physically touch it, they can compromise it.
+ 
+| Vector | What it is | Risk |
+|--------|-----------|------|
+| **Lock and Key** | Mechanical locks protecting server rooms, cabinets, etc. | Can be picked, bumped, or bypassed relatively easily |
+| **Access Vestibules (Mantraps)** | A two-door system — person enters door 1, it locks behind them, then door 2 opens | Prevents tailgating — only one person can pass through at a time |
+| **Access Passes** | Employee badges, smart cards, proximity tokens | Attackers can **clone** badges and tokens to gain unauthorized physical access |
+ 
+> 🔑 **Mantrap / Access vestibule** = the exam's answer to **preventing tailgating**. If the exam asks "which physical control prevents unauthorized people from following employees through a secure door?" → access vestibule / mantrap.
+ 
+> 🔑 **Badge cloning** is a real threat — attackers use devices to copy the signal from proximity cards. Mitigation: use **encrypted smart cards** instead of basic proximity cards.
