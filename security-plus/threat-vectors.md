@@ -223,3 +223,7 @@
 
 1. Lock and key 
 - Mechanical locks to protecte sensitive data and can be by-passed easily 
+
+2. Access Vestibules
+- Also called as mantrap
+- A person enters one door, the door closes and locks behind them and then the second door opens 
