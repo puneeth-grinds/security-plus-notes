@@ -253,3 +253,4 @@ Data Controller (decides why & how)
 > 🔑 **Subprocessor = processor's processor.** If the exam says "a cloud provider hired another company to handle storage" → the cloud provider is the **processor**, the hired company is the **subprocessor**.
 
 ## 8. Data Handling 
+- Data handling bridges policy and practice
