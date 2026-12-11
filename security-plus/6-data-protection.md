@@ -169,5 +169,6 @@ A **one-way** mathematical function that takes any input of any size and produce
 - It can be a high value of target since it will be static and attcackers can have time to find it 
 - Data at rest can be protectred by encryption 
 - File level or folder level xcan also be used
+- In cloud we can use KMS to manage the keys that protect data, also access cntrols can be used and also physical securty 
 
 2, Data at transit 
