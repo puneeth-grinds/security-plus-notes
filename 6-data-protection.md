@@ -58,4 +58,9 @@ Data is classified along two dimensions:
 
  5. Critical Data
  - Information so important that lost or exposure can cauyse severe damage to the organization is called Critical Data
+
+ Government and military clasification 
+ 1. Confidential 
+ - Lowest of the three classified government levels
+ - Disclosure can cause damage to national security 
  
