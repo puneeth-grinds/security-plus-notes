@@ -73,3 +73,8 @@ A **label applied to data** that tells everyone in the organization how critical
 > 🔑 **Government levels: Confidential < Secret < Top Secret.** Remember the damage escalation: damage → serious damage → **exceptionally grave** damage.
 
 > 🔑 **Restricted ≠ highest.** Restricted means **regulated data with legal handling rules** (PCI-DSS, HIPAA). Critical is about **organizational impact**. The exam may try to confuse these.
+
+## 3. Masking and Tokenization 
+- Solves the same basic problem 
+- Masking replaces characters with placeholder
+- Tokenization swaps the value with a substitute token 
