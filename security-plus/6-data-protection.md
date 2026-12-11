@@ -168,3 +168,6 @@ A **one-way** mathematical function that takes any input of any size and produce
 - data stored persistently on any medium, not activey moving or being used 
 - It can be a high value of target since it will be static and attcackers can have time to find it 
 - Data at rest can be protectred by encryption 
+- File level or folder level xcan also be used
+
+2, Data at transit 
