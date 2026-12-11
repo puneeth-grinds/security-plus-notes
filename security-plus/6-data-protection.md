@@ -189,20 +189,35 @@ Data moves through different states and is not always at rest — each state fac
 
 > 🔑 **KMS (Key Management Service)** is the cloud answer for data-at-rest key management. If the exam says "managing encryption keys for cloud-stored data" → **KMS**.
 
-## 6. Anonmymization Methods
-- Techniques used to strip identifying information out of a dataset so that the data can still be useful without exposing the peoople behind it 
-- There are 4 methods 
-1. Filtering 
-- The process of removing specific fields, columns or records from a dataset before it can be used or shared
-2. Deidentitfication 
-- Removes personal identification so it cannot lead back the person who is behind the data 
-- Can be done with Masking, Generalization and Pseudonymization
+---
 
-- HIPAA Safe harbot method 
-- Lists 18 specific identifiers that must be remocved for health data and be considered deidentfied 
+## 6. Anonymization Methods
 
-3. Obfuscation
-- Process of makin data unclear or unintellifible so thatr even if a unauthoried peson see ism they cannot exactly extract meaning oit of t 
+Techniques used to **strip identifying information** out of a dataset so the data can still be **useful without exposing the people behind it**.
 
-4. Data Transpose 
-- The technique of rearranginh ort restructuring data so that the relationshop betweern the fields are changes so it makes it harder to interpret 
+**Four methods:**
+
+| Method | What it does | Example |
+|--------|-------------|---------|
+| **Filtering** | **Removes specific fields, columns, or records** from a dataset before it's used or shared | Drop the "Name" and "SSN" columns before sharing a dataset with researchers |
+| **De-identification** | Removes personal identifiers so the data **cannot be traced back** to the person behind it | Replace names with codes, generalize ages to ranges |
+| **Obfuscation** | Makes data **unclear or unintelligible** so that even if an unauthorized person sees it, they **cannot extract meaning** from it | Scrambling text, adding noise to data |
+| **Data transposition** | **Rearranges or restructures** data so the **relationships between fields are changed**, making it harder to interpret | Shuffling column values across rows so no row represents a real person |
+
+**De-identification techniques:**
+
+| Technique | What it does |
+|-----------|-------------|
+| **Masking** | Replaces characters with placeholders (****) |
+| **Generalization** | Replaces specific values with broader categories (age 27 → "20-30") |
+| **Pseudonymization** | Replaces identifiers with **fake but consistent substitutes** (John Smith → Subject-0042) — mapping exists but is stored separately |
+
+**HIPAA Safe Harbor Method:**
+
+Lists **18 specific identifiers** that must be removed for health data to be considered de-identified — names, dates, phone numbers, SSNs, medical record numbers, etc. If all 18 are removed → data qualifies as de-identified under HIPAA.
+
+> 🔑 **Filtering = remove columns/fields. De-identification = remove identity. Obfuscation = make unreadable. Transposition = rearrange relationships.** Each does something different — the exam may ask you to pick the right one for a scenario.
+
+> 🔑 **HIPAA Safe Harbor = 18 identifiers.** If the exam asks "how many identifiers must be removed for HIPAA de-identification?" → **18**.
+
+> 🔑 **Pseudonymization ≠ anonymization.** Pseudonymized data can still be **re-identified** if someone has the mapping table. Truly anonymized data **cannot** be reversed.
