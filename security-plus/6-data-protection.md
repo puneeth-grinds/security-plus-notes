@@ -178,4 +178,5 @@ A **one-way** mathematical function that takes any input of any size and produce
 
 3. Data in use 
 - Data being processed by an application or held in memory 
-- 
+- Data must be readable for ther sstem tooeprate and hence security is a bit hard 
+- We can use new tech like AMD sev, Intel SGX can be used 
