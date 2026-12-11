@@ -191,3 +191,6 @@ Data moves through different states and is not always at rest — each state fac
 
 ## 6. Anonmymization Methods
 - Techniques used to strip identifying information out of a dataset so that the data can still be useful without exposing the peoople behind it 
+- There are 4 methods 
+1. Filtering 
+- The process of removing specific fields, columns or records from a dataset before it can be used or shared
