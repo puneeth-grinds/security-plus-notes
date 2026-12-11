@@ -61,7 +61,7 @@ Data is classified along two dimensions:
 
  Government and military clasification 
  1. Confidential 
- - Lowest of the three classified government levels
- - Disclosure can cause damage to national security 
+- Lowest of the three classified government levels
+- Disclosure can cause damage to national security 
 
- 2. 
+ 2. Secret 
