@@ -37,3 +37,4 @@ Data is classified along two dimensions:
 
 ## 2. Data Classification
 - A label that is applied to a data that tells everyone in the organization how critical is the data 
+- Data owner is the person who picks the classification of the data and not the IT team as the data owner understands the criticality of the data 
