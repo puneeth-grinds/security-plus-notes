@@ -163,3 +163,6 @@ A **one-way** mathematical function that takes any input of any size and produce
 
 ## 5. Data States
 - Data moves through diffrent state and is not always at rest and each state can have different threats
+
+1. data at rest 
+- data stored persistently on any medium, not activey moving or being used 
