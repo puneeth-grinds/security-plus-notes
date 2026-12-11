@@ -50,3 +50,6 @@ Data is classified along two dimensions:
 
 3. Confidential data
 - Information that would cause significant harm if it were disclosed
+- Business confiendtial data and not govt or military
+
+4. 
