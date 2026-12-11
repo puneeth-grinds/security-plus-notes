@@ -236,3 +236,5 @@ Lists **18 specific identifiers** that must be removed for health data to be con
 - Person or system that perform specific operation on data
 - Collection data, processingndata and storing data 
 
+5. data controller
+- Entity, usually an org, that decisdes why personal data is collected and how it will be processed
