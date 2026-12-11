@@ -252,26 +252,29 @@ Data Controller (decides why & how)
 
 > 🔑 **Subprocessor = processor's processor.** If the exam says "a cloud provider hired another company to handle storage" → the cloud provider is the **processor**, the hired company is the **subprocessor**.
 
-## 8. Data Handling 
-- Data handling bridges policy and practice
+---
 
-1. Endpoint 
-- any device that creates,stored or process data
-- Most data leakage can happen
-- Use DLP to prevent it, Full-disk encryption 
+## 8. Data Handling
 
-2. Marking and Labeling 
-- Attaching a visible or machine readable label to a pience of data the identifiers its classification and any handling rules
-- Example: Watermarks
+Data handling **bridges policy and practice** — it's how classification rules get applied in the real world.
 
-3. Geofencing 
-- Where data can be accessed from ands stored
-- Access based geofencing - nly allowed from a certain region to access data 
-- Storage based geofencing - ensures data resides in approved regions 
+| Practice | What it means | Key details |
+|----------|--------------|-------------|
+| **Endpoint** | Any device that creates, stores, or processes data (laptops, phones, servers, IoT) | **Most data leakage happens at endpoints** — use **DLP (Data Loss Prevention)** and **full-disk encryption** |
+| **Marking & Labeling** | Attaching a **visible or machine-readable label** to data that identifies its classification and handling rules | Examples: watermarks on documents, classification headers ("CONFIDENTIAL"), metadata tags |
+| **Geofencing** | Controls **where** data can be accessed from and stored, based on geographic boundaries | Two types below |
+| **Data location** | The actual **physical or logical location** where data is stored | Which data center, which country, which cloud region |
+| **Data placement** | Deciding **where to put** each piece of data based on **cost, sensitivity, performance, and compliance** | Sensitive data on encrypted storage; archival data on cheaper cold storage |
 
-4. Data Location 
-- Refers o actual physical or logical location where data location can be stored
+**Geofencing types:**
 
-5. Data Placement
-- Wher to put each piece of data based on cost, sensitivity etc.
+| Type | What it does | Example |
+|------|-------------|---------|
+| **Access-based geofencing** | Only allows data access **from certain regions** | Block logins from outside the country |
+| **Storage-based geofencing** | Ensures data **resides only in approved regions** | EU customer data must stay in EU data centers (GDPR compliance) |
 
+> 🔑 **Endpoints = biggest data leakage risk.** If the exam asks "where does most data leakage occur?" → **endpoints**. The fix = **DLP + full-disk encryption**.
+
+> 🔑 **Geofencing = geographic restriction.** Access-based = who can reach it from where. Storage-based = where the data physically lives. If the exam says "ensure EU data stays in EU data centers" → **storage-based geofencing**.
+
+> 🔑 **Marking ≠ classification.** Classification is the **decision** about how sensitive data is. Marking/labeling is the **visible tag** that communicates that decision to everyone who handles it.
