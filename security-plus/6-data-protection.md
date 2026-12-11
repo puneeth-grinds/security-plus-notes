@@ -222,3 +222,6 @@ Lists **18 specific identifiers** that must be removed for health data to be con
 
 ## 7. Data Protection roles 
 1. Data owner
+- Senior executive who is responsivle for the data securot ad makes stratergic decisions 
+
+2. 
