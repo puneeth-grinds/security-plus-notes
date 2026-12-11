@@ -328,4 +328,10 @@ Every piece of data goes through a lifecycle — from the moment it's **created*
 4. GIPA
 - Gramm-Leach-Bliley Act
 - How financial instituions handle non public data about their customers
-- Customers can opt our sharing certain data 
+- Customers can opt our sharing certain data and also getting financial data regarding false acts
+
+5. COPA
+- Childrens Online Priovacy ?Protection Act
+- Regulated oinline colectionof persnal iunformatuoj yunder afge of 13
+- POarents right ti reciew and need permiussio ns before taking 
+
