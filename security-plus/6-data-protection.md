@@ -224,4 +224,5 @@ Lists **18 specific identifiers** that must be removed for health data to be con
 1. Data owner
 - Senior executive who is responsivle for the data securot ad makes stratergic decisions 
 
-2. 
+2. Data custodian 
+- Handles day-to-day techincal operations of the system where data will be stored or maintained 
