@@ -13,3 +13,7 @@
 
 2. Personal Identifiable information 
 - data that can recognize a personal infornmation
+
+3. Financial Data
+- Bank account, Card humbers, transaction history and anything that is related to financial data 
+- Regulated by PCI-DSS and GLBA
