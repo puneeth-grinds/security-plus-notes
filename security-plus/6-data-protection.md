@@ -175,3 +175,7 @@ A **one-way** mathematical function that takes any input of any size and produce
 - Data moving from one location t anothjer location via wired network wireless network or internet is called as Data in transit 
 - Traffic sniffiong, on poath attach amd hijacking the communication path 
 - We can iuse protocols such as TLS, SSH, Ipsec and FTPS
+
+3. Data in use 
+- Data being processed by an application or held in memory 
+- 
