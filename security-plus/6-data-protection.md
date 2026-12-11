@@ -230,3 +230,9 @@ Lists **18 specific identifiers** that must be removed for health data to be con
 3. Data Steward
 - Focuses on datd quality, consistency and accuracy of the data 
 - clean duplicated, lable correctly 
+- SME - Subject market expert
+
+4. Data operator
+- Person or system that perform specific operation on data
+- Collection data, processingndata and storing data 
+
