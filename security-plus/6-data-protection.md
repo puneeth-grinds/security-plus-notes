@@ -65,3 +65,10 @@ Data is classified along two dimensions:
 - Disclosure can cause damage to national security 
 
  2. Secret 
+ - Disclouse could cause serious damage to national security 
+- Military deploymenrt platys 
+
+3. Top secret
+- Cause exceptionally damage to national secyrity 
+- nuclear related etc.
+
