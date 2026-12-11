@@ -320,3 +320,7 @@ Every piece of data goes through a lifecycle — from the moment it's **created*
 2. GDPR
 - General Data Protection Regulation 
 - Defines roles of data controller and data processor and require a lawful basis for processing data 
+
+3. PCI-DSS 
+- Payment Card Industry Data Security Standard
+- Not a govt law bu rather a contractual standard imposed by major card companies
