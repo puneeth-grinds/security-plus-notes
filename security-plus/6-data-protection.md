@@ -172,3 +172,4 @@ A **one-way** mathematical function that takes any input of any size and produce
 - In cloud we can use KMS to manage the keys that protect data, also access cntrols can be used and also physical securty 
 
 2, Data at transit 
+- Data moving from one location t anothjer location via wired network wireless network or internet is called as Data in transit 
