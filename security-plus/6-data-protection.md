@@ -1,4 +1,4 @@
-# DOMAIN 2 — Data Protection
+ # DOMAIN 2 — Data Protection
 
 ---
 
@@ -35,40 +35,41 @@ Data is classified along two dimensions:
 
 > 🔑 **PII is the broadest category** — it can overlap with PHI (a patient's name + diagnosis), financial data (name + account number), and child data. If data can identify a person, it's PII regardless of what else it is.
 
+---
+
 ## 2. Data Classification
-- A label that is applied to a data that tells everyone in the organization how critical is the data 
-- Data owner is the person who picks the classification of the data and not the IT team as the data owner understands the criticality of the data 
-- Data custodians are the IT team that provide the protection that the data classification requires
 
-1. Public data 
-- Information to anyone to see and has no restriction on it
-- It can be exposed but it needs integrity protetion and not confidentiality protection 
+A **label applied to data** that tells everyone in the organization how critical it is and how it should be handled.
 
-2. Sensitive data 
-- Information that can cause some harm if exposed is called as a sensitive data 
-- It is encrypted at rest and transit
+**Key roles:**
 
-3. Confidential data
-- Information that would cause significant harm if it were disclosed
-- Business confiendtial data and not govt or military
+| Role | Responsibility |
+|------|---------------|
+| **Data owner** | The **business person** who picks the classification — they understand the criticality of the data (NOT the IT team) |
+| **Data custodian** | The **IT team** that provides the technical protection the classification requires (encryption, access controls, backups) |
 
-4. Restricted data
-- Information that has explicit handlinfg rules attached to it, often because of legal or regulatory requirements
- Card holder inder PCI-DSS
+> Data owner decides the label → Data custodian enforces the protection.
 
- 5. Critical Data
- - Information so important that lost or exposure can cauyse severe damage to the organization is called Critical Data
+**Commercial / Business classification (lowest → highest):**
 
- Government and military clasification 
- 1. Confidential 
-- Lowest of the three classified government levels
-- Disclosure can cause damage to national security 
+| Level | Description | Example |
+|-------|-------------|---------|
+| **Public** | Available to anyone, no restrictions — but still needs **integrity protection** (not confidentiality) | Press releases, marketing materials |
+| **Sensitive** | Could cause **some harm** if exposed — encrypted **at rest and in transit** | Internal emails, employee directories |
+| **Confidential** | Would cause **significant harm** if disclosed — business-level confidentiality | Financial reports, strategic plans, trade secrets |
+| **Restricted** | Has **explicit handling rules** attached, often due to **legal or regulatory requirements** | Cardholder data under **PCI-DSS**, PHI under HIPAA |
+| **Critical** | So important that loss or exposure causes **severe damage** to the organization | Core IP, master encryption keys, disaster recovery plans |
 
- 2. Secret 
- - Disclouse could cause serious damage to national security 
-- Military deploymenrt platys 
+**Government / Military classification (lowest → highest):**
 
-3. Top secret
-- Cause exceptionally damage to national secyrity 
-- nuclear related etc.
+| Level | Disclosure impact | Example |
+|-------|------------------|---------|
+| **Confidential** | Lowest classified level — could cause **damage** to national security | Diplomatic cables |
+| **Secret** | Could cause **serious damage** to national security | Military deployment plans |
+| **Top Secret** | Could cause **exceptionally grave damage** to national security | Nuclear weapons data, intelligence sources |
 
+> 🔑 **Data owner = picks the classification. Data custodian = enforces the protection.** If the exam asks "who determines the classification level?" → **data owner** (the business stakeholder), NOT IT.
+
+> 🔑 **Government levels: Confidential < Secret < Top Secret.** Remember the damage escalation: damage → serious damage → **exceptionally grave** damage.
+
+> 🔑 **Restricted ≠ highest.** Restricted means **regulated data with legal handling rules** (PCI-DSS, HIPAA). Critical is about **organizational impact**. The exam may try to confuse these.
