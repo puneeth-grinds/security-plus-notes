@@ -115,3 +115,4 @@ Swaps the real value with a **substitute token** — the mapping between token a
 
 ## 4. Encryption and Hashing 
 - Encryption is a reversable mathematical transformation; turns readable plaintext into unreadable ciphertext ising an algorithm and a key 
+- Protect he confidentiality of the data 
