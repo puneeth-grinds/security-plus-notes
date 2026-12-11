@@ -226,3 +226,7 @@ Lists **18 specific identifiers** that must be removed for health data to be con
 
 2. Data custodian 
 - Handles day-to-day techincal operations of the system where data will be stored or maintained 
+
+3. Data Steward
+- Focuses on datd quality, consistency and accuracy of the data 
+- clean duplicated, lable correctly 
