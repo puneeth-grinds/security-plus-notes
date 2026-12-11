@@ -44,4 +44,5 @@ Data is classified along two dimensions:
 - Information to anyone to see and has no restriction on it
 - It can be exposed but it needs integrity protetion and not confidentiality protection 
 
-2. 
+2. Sensitive data 
+- Information that can cause some harm if exposed is called as a sensitive data 
