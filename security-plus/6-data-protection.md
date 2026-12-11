@@ -279,27 +279,33 @@ Data handling **bridges policy and practice** — it's how classification rules 
 
 > 🔑 **Marking ≠ classification.** Classification is the **decision** about how sensitive data is. Marking/labeling is the **visible tag** that communicates that decision to everyone who handles it.
 
-## 9. Data Management Lifecycle  
-- Every path cycle data goees through from the moment it was created ti the moment it is destroyed 
+---
 
-1. Creation 
-- Creation somteimes called as collection, where data enters org 
-- Classify, label, encrypt if necessary and ensure you have taken the data following the compliance 
+## 9. Data Management Lifecycle
 
-2. Management
-- Use or mantainence
-- Read updated, analyzed and incorporated 
+Every piece of data goes through a lifecycle — from the moment it's **created** to the moment it's **destroyed**.
 
-3. Distribution
-- Data leaves primary location and moves somewhere else 
-- Data is in motion, use TLS and ther protocls and also DLP
+| Stage | What happens | Key controls |
+|-------|-------------|-------------|
+| **1. Creation (Collection)** | Data enters the organization — generated internally or collected externally | **Classify and label** immediately, encrypt if necessary, ensure **compliance** with regulations governing collection |
+| **2. Management (Use/Maintenance)** | Data is read, updated, analyzed, and incorporated into business processes | Access controls, audit logging, integrity checks — ensure only authorized users can read/modify |
+| **3. Distribution** | Data leaves its primary location and moves somewhere else — data is **in motion** | **TLS** and other encryption protocols for transit, **DLP** to prevent unauthorized sharing |
+| **4. Retention** | Data is kept for a **defined period** after it's no longer in active use but before destruction | Follow **legal compliance** requirements for how long to keep it, maintain **backups** |
+| **5. Destruction** | Data is **permanently destroyed** when no longer needed | Methods below |
 
-4. retnetion
-- When data is kept for a defined period of time adter it is loger active use but before it is destroyed we need to see the legal complicance 
-- Also have a backup just in case
+**Data destruction methods:**
 
+| Method | How it works | Use case |
+|--------|-------------|----------|
+| **Cryptographic erasure** | Destroy the **decryption key** — the encrypted data becomes permanently unreadable | Cloud environments, encrypted drives — fast and effective |
+| **Secure overwrite** | Overwrite data with random patterns using tools that meet **NIST 800-88** standards | Traditional hard drives — ensures data can't be recovered |
+| **Physical destruction** | **Shredding, degaussing, or incinerating** the storage media | End-of-life hardware, highest security requirements |
+| **Cloud destruction** | Document the removal process and obtain **certification** from the cloud provider | Cloud-hosted data — you can't physically touch the hardware |
 
-5. Destroy
-- Data is permanently destroyed
-- for traditional we can have crpthographic erasre were we destory the decryption key 
-- secure overridre tools that meet standards like NIST 800-88
+> 🔑 **Lifecycle order: Create → Manage → Distribute → Retain → Destroy.** The exam may ask you to put these in order or identify which stage a scenario falls into.
+
+> 🔑 **Cryptographic erasure = destroy the key, not the data.** If the exam says "fastest way to make encrypted data permanently unreadable" → **destroy the encryption key (cryptographic erasure)**.
+
+> 🔑 **NIST 800-88** is the standard for secure media sanitization. If the exam asks "which standard governs data destruction?" → **NIST 800-88**.
+
+> 🔑 **Classify at creation, not later.** If the exam asks "when should data be classified?" → **at the moment of creation/collection**.
