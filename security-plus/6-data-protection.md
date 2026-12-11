@@ -258,3 +258,6 @@ Data Controller (decides why & how)
 1. Endpoint 
 - any device that creates,stored or process data
 - Most data leakage can happen
+- Use DLP to prevent it, Full-disk encryption 
+
+2. 
