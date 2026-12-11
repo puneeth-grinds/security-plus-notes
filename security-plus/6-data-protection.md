@@ -268,3 +268,6 @@ Data Controller (decides why & how)
 - Where data can be accessed from ands stored
 - Access based geofencing - nly allowed from a certain region to access data 
 - Storage based geofencing - ensures data resides in approved regions 
+
+4. Data Location 
+- Refers o actual physical or logical location where data location can be stored
