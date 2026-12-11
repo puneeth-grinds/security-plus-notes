@@ -200,3 +200,6 @@ Data moves through different states and is not always at rest — each state fac
 
 3. HIPAA Safe harbot method 
 - Lists 18 specific identifiers that must be remocved for health data and be considered deidentfied 
+
+4. Obfuscation
+- Process of makin data unclear or unintellifible so thatr even if a unauthoried peson see ism they cannot exactly extract meaning oit of t 
