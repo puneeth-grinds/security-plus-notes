@@ -198,4 +198,5 @@ Data moves through different states and is not always at rest — each state fac
 - Removes personal identification so it cannot lead back the person who is behind the data 
 - Can be done with Masking, Generalization and Pseudonymization
 
-3. 
+3. HIPAA Safe harbot method 
+- Lists 18 specific identifiers that must be remocved for health data and be considered deidentfied 
