@@ -24,3 +24,6 @@
 
 5. Intellectual property IP
 - Property, blueprints, source codes, trade sources etc.
+
+6. Legal data
+- Contracts, Court filings, settlement agreements, and related to court/justice filings 
