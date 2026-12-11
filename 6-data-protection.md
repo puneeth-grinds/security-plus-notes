@@ -5,3 +5,7 @@
 - Regulatory catergory - What kind of infromation it represent and which law is gonna apply to it 
 - structured data - Information organized to a defined schema;easy to search and easy to protect 
 - unstructured data - Does not follow pre-defined schema, and can multiple data types adn can be hard to protect 
+
+- Category of data that is protected 
+1. Protected Health Information - PHI
+- Medical conditions, treatments and prescription
