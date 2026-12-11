@@ -114,4 +114,4 @@ Swaps the real value with a **substitute token** — the mapping between token a
 > 🔑 **Static masking = dev/test. Dynamic masking = production.** If the exam says "developers need realistic data without exposing real PII" → **static masking**.
 
 ## 4. Encryption and Hashing 
-- 
+- Encryption is a reversable mathematical transformation; turns readable plaintext into unreadable ciphertext ising an algorithm and a key 
