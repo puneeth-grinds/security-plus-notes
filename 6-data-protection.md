@@ -9,3 +9,6 @@
 - Category of data that is protected 
 1. Protected Health Information - PHI
 - Medical conditions, treatments and prescription
+- Regulated by HIPAA
+
+2. 
