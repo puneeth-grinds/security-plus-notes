@@ -96,14 +96,14 @@ Swaps the real value with a **substitute token** — the mapping between token a
 | Aspect | Detail |
 |--------|--------|
 | **How it works** | Real value → random token. The token has **no mathematical relationship** to the original |
-| **Reversible?** |  Yes — with access to the token vault |
+| **Reversible?** | ✅ Yes — with access to the token vault |
 | **Key use case** | **Payment processing** — Apple Pay, Google Pay use tokenization so merchants never see your real card number |
 
 **Masking vs Tokenization:**
 
 | | Masking | Tokenization |
 |--|--------|-------------|
-| **Reversible?** |  No — one-way |  Yes — via token vault |
+| **Reversible?** | ❌ No — one-way | ✅ Yes — via token vault |
 | **Original data** | Destroyed (static) or hidden (dynamic) | Stored securely in the vault |
 | **Best for** | Dev/test environments, display redaction | Payment systems, data-in-use protection |
 
@@ -113,12 +113,50 @@ Swaps the real value with a **substitute token** — the mapping between token a
 
 > 🔑 **Static masking = dev/test. Dynamic masking = production.** If the exam says "developers need realistic data without exposing real PII" → **static masking**.
 
-## 4. Encryption and Hashing 
-- Encryption is a reversable mathematical transformation; turns readable plaintext into unreadable ciphertext ising an algorithm and a key 
-- Protect he confidentiality of the data 
-- Symentric  - One key encrypts and decry pt the data 
-- Asyementric - 2 differnt keys, one key encrypt and different key to decrypt. RSA is an example 
+---
 
-- Hashing - One way mathematical function that takes any input, any size and produces a fixed length of output called hash digest 
-- One way and no key to reverse
-- Verifying integrity is the best use case 
+## 4. Encryption & Hashing
+
+Two fundamental techniques — one protects **confidentiality**, the other verifies **integrity**.
+
+**Encryption:**
+
+A **reversible** mathematical transformation that turns readable **plaintext** into unreadable **ciphertext** using an algorithm and a **key**. Protects **confidentiality** of data.
+
+| Type | How it works | Example |
+|------|-------------|---------|
+| **Symmetric encryption** | **One key** both encrypts and decrypts the data — same key on both sides | AES, DES, 3DES |
+| **Asymmetric encryption** | **Two different keys** — one key encrypts, a different key decrypts (public key + private key) | **RSA**, ECC, Diffie-Hellman |
+
+| | Symmetric | Asymmetric |
+|--|-----------|-----------|
+| **Keys** | 1 shared key | 2 keys (public + private) |
+| **Speed** | ✅ Fast | ❌ Slower |
+| **Key distribution problem** | ❌ Yes — how do you safely share the one key? | ✅ No — public key can be shared openly |
+| **Best for** | Bulk data encryption | Key exchange, digital signatures, small data |
+
+**Hashing:**
+
+A **one-way** mathematical function that takes any input of any size and produces a **fixed-length output** called a **hash digest**. There is **no key** — it cannot be reversed.
+
+| Aspect | Detail |
+|--------|--------|
+| **Reversible?** | ❌ No — one-way, no key to reverse |
+| **Output** | Always the same **fixed length** regardless of input size |
+| **Purpose** | Verifying **integrity** — has the data been tampered with? |
+| **How it works** | Hash the original → store the hash → hash again later → compare. If hashes match, data is unchanged |
+
+**Encryption vs Hashing:**
+
+| | Encryption | Hashing |
+|--|-----------|---------|
+| **Reversible?** | ✅ Yes — with the key | ❌ No — one-way |
+| **CIA focus** | **Confidentiality** | **Integrity** |
+| **Uses a key?** | ✅ Yes | ❌ No |
+| **Output size** | Varies with input | Always **fixed length** |
+
+> 🔑 **Encryption = confidentiality (CIA). Hashing = integrity (CIA).** If the exam asks "which ensures data hasn't been modified?" → **hashing**. "Which ensures data can't be read?" → **encryption**.
+
+> 🔑 **Symmetric = 1 key, fast, bulk data. Asymmetric = 2 keys, slower, key exchange.** If the exam says "encrypting a large database" → **symmetric**. "Securely exchanging keys over the internet" → **asymmetric**.
+
+> 🔑 **RSA = asymmetric.** If the exam mentions RSA → two keys (public/private pair).
