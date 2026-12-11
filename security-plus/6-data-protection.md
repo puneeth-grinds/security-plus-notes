@@ -161,23 +161,30 @@ A **one-way** mathematical function that takes any input of any size and produce
 
 > 🔑 **RSA = asymmetric.** If the exam mentions RSA → two keys (public/private pair).
 
+---
+
 ## 5. Data States
-- Data moves through diffrent state and is not always at rest and each state can have different threats
 
-1. data at rest 
-- data stored persistently on any medium, not activey moving or being used 
-- It can be a high value of target since it will be static and attcackers can have time to find it 
-- Data at rest can be protectred by encryption 
-- File level or folder level xcan also be used
-- In cloud we can use KMS to manage the keys that protect data, also access cntrols can be used and also physical securty 
+Data moves through different states and is not always at rest — each state faces **different threats** and requires **different protections**.
 
-2, Data at transit 
-- Data moving from one location t anothjer location via wired network wireless network or internet is called as Data in transit 
-- Traffic sniffiong, on poath attach amd hijacking the communication path 
-- We can iuse protocols such as TLS, SSH, Ipsec and FTPS
+**The three data states:**
 
-3. Data in use 
-- Data being processed by an application or held in memory 
-- Data must be readable for ther sstem tooeprate and hence security is a bit hard 
-- We can use new tech like AMD sev, Intel SGX can be used 
-- Homomorphic encryption is a more advances technique that allows certain mathematical operations to be performed directly on ciphertext 
+| State | What it means | Key threats | Key protections |
+|-------|--------------|-------------|-----------------|
+| **Data at rest** | Data stored persistently on any medium — **not actively moving or being used** (hard drives, databases, backups, USB drives) | High-value target because it's **static** — attackers have time to find and extract it | **Full-disk encryption (FDE)**, file/folder-level encryption, **KMS** (Key Management Service) in cloud, access controls, physical security |
+| **Data in transit** | Data **moving** from one location to another via wired network, wireless network, or the internet | **Traffic sniffing**, on-path attacks (man-in-the-middle), session hijacking | **TLS**, **SSH**, **IPsec**, **FTPS** — encrypt the communication channel |
+| **Data in use** | Data being **actively processed** by an application or held in **memory** (RAM) | Hardest to protect — data must be **readable** for the system to operate on it | **AMD SEV**, **Intel SGX** (hardware enclaves), **homomorphic encryption** |
+
+**Deep dive — Data in use protections:**
+
+| Technology | What it does |
+|-----------|-------------|
+| **AMD SEV (Secure Encrypted Virtualization)** | Encrypts VM memory so even the hypervisor can't read it |
+| **Intel SGX (Software Guard Extensions)** | Creates secure **enclaves** in memory — isolated regions that even the OS can't access |
+| **Homomorphic encryption** | Advanced technique that allows **mathematical operations on ciphertext** without decrypting it first — the data stays encrypted even while being processed |
+
+> 🔑 **Data at rest = encryption. Data in transit = TLS/SSH/IPsec. Data in use = hardest to protect.** The exam tests which protection matches which state.
+
+> 🔑 **Homomorphic encryption** = compute on encrypted data without decrypting. If the exam asks "which technique allows processing data without exposing plaintext?" → **homomorphic encryption**.
+
+> 🔑 **KMS (Key Management Service)** is the cloud answer for data-at-rest key management. If the exam says "managing encryption keys for cloud-stored data" → **KMS**.
