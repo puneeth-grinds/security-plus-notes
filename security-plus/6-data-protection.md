@@ -220,27 +220,34 @@ Lists **18 specific identifiers** that must be removed for health data to be con
 
 > 🔑 **HIPAA Safe Harbor = 18 identifiers.** If the exam asks "how many identifiers must be removed for HIPAA de-identification?" → **18**.
 
-## 7. Data Protection roles 
-1. Data owner
-- Senior executive who is responsivle for the data securot ad makes stratergic decisions 
+> 🔑 **Pseudonymization ≠ anonymization.** Pseudonymized data can still be **re-identified** if someone has the mapping table. Truly anonymized data **cannot** be reversed.
 
-2. Data custodian 
-- Handles day-to-day techincal operations of the system where data will be stored or maintained 
+---
 
-3. Data Steward
-- Focuses on datd quality, consistency and accuracy of the data 
-- clean duplicated, lable correctly 
-- SME - Subject market expert
+## 7. Data Protection Roles
 
-4. Data operator
-- Person or system that perform specific operation on data
-- Collection data, processingndata and storing data 
+Different people handle different aspects of data — the exam tests who does what.
 
-5. data controller
-- Entity, usually an org, that decisdes why personal data is collected and how it will be processed
-- Comes from GDPR
-- Legally accoiuntable for compliance
+| Role | Responsibility | Key detail |
+|------|---------------|------------|
+| **Data owner** | Senior executive responsible for data security — makes **strategic decisions** about the data | Decides classification level, NOT the IT team |
+| **Data custodian** | Handles **day-to-day technical operations** — the systems where data is stored and maintained | IT team — implements encryption, backups, access controls |
+| **Data steward** | Focuses on data **quality, consistency, and accuracy** | Cleans duplicates, ensures correct labeling — the **Subject Matter Expert (SME)** for the data |
+| **Data operator** | Person or system that **performs specific operations** on data | Collecting data, processing data, storing data — the hands-on workers |
+| **Data controller** | Entity (usually an org) that decides **why** personal data is collected and **how** it will be processed | **GDPR concept** — legally accountable for compliance |
+| **Data processor** | A **third party** that processes personal data **on behalf of** the data controller | Cloud provider storing your customer data = processor |
+| **Data subprocessor** | A **fourth party** hired **by the processor** to help with processing | Processor outsources part of the work to another company |
 
-6. data subprocessor
-- A data processor uis a third party tghat process pesona data behal of the data cntroller 
-- A data subprocessor is a fourth part that is hoired by the processor itself to help with the processing 
+**Chain of accountability (GDPR):**
+
+```
+Data Controller (decides why & how)
+  → Data Processor (third party, processes on their behalf)
+    → Data Subprocessor (fourth party, hired by processor)
+```
+
+> 🔑 **Data owner = strategic decisions. Data custodian = technical implementation. Data steward = data quality.** If the exam asks "who ensures data is accurate and free of duplicates?" → **data steward**.
+
+> 🔑 **Data controller vs Data processor** is a GDPR distinction. **Controller = decides why and how. Processor = does the work on their behalf.** The controller is **legally accountable**.
+
+> 🔑 **Subprocessor = processor's processor.** If the exam says "a cloud provider hired another company to handle storage" → the cloud provider is the **processor**, the hired company is the **subprocessor**.
