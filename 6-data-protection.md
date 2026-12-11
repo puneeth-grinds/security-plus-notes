@@ -52,4 +52,5 @@ Data is classified along two dimensions:
 - Information that would cause significant harm if it were disclosed
 - Business confiendtial data and not govt or military
 
-4. 
+4. Restricted data
+- Information that has explicit handlinfg rules attached to it, often because of legal or regulatory requirements
