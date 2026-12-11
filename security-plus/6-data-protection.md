@@ -180,3 +180,4 @@ A **one-way** mathematical function that takes any input of any size and produce
 - Data being processed by an application or held in memory 
 - Data must be readable for ther sstem tooeprate and hence security is a bit hard 
 - We can use new tech like AMD sev, Intel SGX can be used 
+- Homomorphic encryption is a more advances technique that allows certain mathematical operations to be performed directly on ciphertext 
