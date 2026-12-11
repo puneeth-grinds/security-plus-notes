@@ -78,6 +78,7 @@ A **label applied to data** that tells everyone in the organization how critical
 - Solves the same basic problem 
 - Masking replaces characters with placeholder
 - static masking - Masked version is permanently stored, replcaes the real data, common in dev and test env 
-- Dynamic masking - 
+- Dynamic masking - Applied on the fly, real value lies in db but while being displayed it gets masked 
+
 - Tokenization swaps the value with a substitute token 
  
