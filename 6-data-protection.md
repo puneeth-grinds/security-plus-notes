@@ -1,29 +1,36 @@
-# Data Protection - Domain 
+# DOMAIN 2 — Data Protection
+
+---
 
 ## 1. Data Types
-- Technical structure - how data is organized inside the system 
-- Regulatory catergory - What kind of infromation it represent and which law is gonna apply to it 
-- structured data - Information organized to a defined schema;easy to search and easy to protect 
-- unstructured data - Does not follow pre-defined schema, and can multiple data types adn can be hard to protect 
 
-- Category of data that is protected 
-1. Protected Health Information - PHI
-- Medical conditions, treatments and prescription
-- Regulated by HIPAA
+Data is classified along two dimensions:
 
-2. Personal Identifiable information 
-- data that can recognize a personal infornmation
+| Dimension | What it means |
+|-----------|--------------|
+| **Technical structure** | How data is **organized inside the system** — its format and schema |
+| **Regulatory category** | What **kind of information** it represents and **which laws apply** to it |
 
-3. Financial Data
-- Bank account, Card humbers, transaction history and anything that is related to financial data 
-- Regulated by PCI-DSS and GLBA
+**Technical structure:**
 
-4. child or minor data
-- Data about children and minor data
-- COPA is the regulatory under ageb of 13
+| Type | Description | Security implication |
+|------|-------------|---------------------|
+| **Structured data** | Organized in a **defined schema** (databases, spreadsheets, SQL tables) | **Easy to search and easy to protect** — you know exactly where it is and what it contains |
+| **Unstructured data** | Does **not follow a pre-defined schema** — documents, emails, images, videos, mixed data types | **Hard to protect** — scattered across systems, difficult to classify and monitor |
 
-5. Intellectual property IP
-- Property, blueprints, source codes, trade sources etc.
+**Regulatory categories of protected data:**
 
-6. Legal data
-- Contracts, Court filings, settlement agreements, and related to court/justice filings 
+| Category | What it covers | Key regulation |
+|----------|---------------|----------------|
+| **PHI (Protected Health Information)** | Medical conditions, treatments, prescriptions, health records | **HIPAA** |
+| **PII (Personally Identifiable Information)** | Any data that can **identify an individual** — name, SSN, email, address, DOB | Various (GDPR, state privacy laws) |
+| **Financial data** | Bank accounts, card numbers, transaction history, any financial records | **PCI-DSS** (cards) and **GLBA** (financial institutions) |
+| **Child / Minor data** | Data collected from children | **COPPA** — applies to children **under age 13** |
+| **Intellectual Property (IP)** | Patents, blueprints, source code, trade secrets, proprietary designs | Trade secret laws, NDAs, copyright |
+| **Legal data** | Contracts, court filings, settlement agreements, justice-related documents | Attorney-client privilege, court rules |
+
+> 🔑 **HIPAA = health data (PHI). PCI-DSS = payment card data. GLBA = financial institutions. COPPA = children under 13.** The exam tests which regulation matches which data type.
+
+> 🔑 **Structured = easy to protect. Unstructured = hard to protect.** If the exam asks "which data type is most difficult to classify and secure?" → **unstructured data**.
+
+> 🔑 **PII is the broadest category** — it can overlap with PHI (a patient's name + diagnosis), financial data (name + account number), and child data. If data can identify a person, it's PII regardless of what else it is.
