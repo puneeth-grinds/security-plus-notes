@@ -81,4 +81,4 @@ A **label applied to data** that tells everyone in the organization how critical
 - Dynamic masking - Applied on the fly, real value lies in db but while being displayed it gets masked 
 - Masking is a oneway process and cannot be reversed 
 - Tokenization swaps the value with a substitute token 
- 
+- Used in payment, applepay can be an example 
