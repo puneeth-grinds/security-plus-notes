@@ -310,28 +310,34 @@ Every piece of data goes through a lifecycle — from the moment it's **created*
 
 > 🔑 **Classify at creation, not later.** If the exam asks "when should data be classified?" → **at the moment of creation/collection**.
 
-## 10. Data Compliance 
-- Are regulatory frameworks that tell organizations what to do 
+---
 
-1. HIPAA 
-- Health Insurance Portability and Accountability Act (HIPAA)
-- Protected health information that can tie back to a indiviual 
+## 10. Data Compliance
 
-2. GDPR
-- General Data Protection Regulation 
-- Defines roles of data controller and data processor and require a lawful basis for processing data 
+Regulatory frameworks that tell organizations **what they must do** with specific types of data.
 
-3. PCI-DSS 
-- Payment Card Industry Data Security Standard
-- Not a govt law bu rather a contractual standard imposed by major card companies
+| Regulation | Full name | What it covers | Key details |
+|-----------|-----------|---------------|-------------|
+| **HIPAA** | Health Insurance Portability and Accountability Act | **Protected Health Information (PHI)** that can tie back to an individual | Governs healthcare providers, insurers, and their business associates |
+| **GDPR** | General Data Protection Regulation | **Personal data of EU residents** | Defines roles of **data controller** and **data processor**, requires a **lawful basis** for processing data, right to be forgotten |
+| **PCI-DSS** | Payment Card Industry Data Security Standard | **Payment card data** (credit/debit card numbers) | **Not a government law** — it's a **contractual standard** imposed by major card companies (Visa, Mastercard, etc.) |
+| **GLBA** | Gramm-Leach-Bliley Act | How **financial institutions** handle **non-public personal data** about their customers | Customers can **opt out** of sharing certain data; institutions must disclose data-sharing practices |
+| **COPPA** | Children's Online Privacy Protection Act | **Online collection of personal information** from children **under age 13** | Parents have the **right to review** collected data; organizations need **parental permission** before collecting |
 
-4. GIPA
-- Gramm-Leach-Bliley Act
-- How financial instituions handle non public data about their customers
-- Customers can opt our sharing certain data and also getting financial data regarding false acts
+**Quick reference — regulation to data type:**
 
-5. COPA
-- Childrens Online Priovacy ?Protection Act
-- Regulated oinline colectionof persnal iunformatuoj yunder afge of 13
-- POarents right ti reciew and need permiussio ns before taking 
+| Data type | Regulation |
+|-----------|-----------|
+| Health data (PHI) | **HIPAA** |
+| EU personal data | **GDPR** |
+| Payment cards | **PCI-DSS** |
+| Financial customer data | **GLBA** |
+| Children under 13 | **COPPA** |
 
+> 🔑 **PCI-DSS is NOT a law** — it's a contractual industry standard. If the exam asks "which compliance framework is not a government regulation?" → **PCI-DSS**.
+
+> 🔑 **GDPR = data controller + data processor + lawful basis.** If the exam mentions EU data protection or the right to be forgotten → **GDPR**.
+
+> 🔑 **GLBA ≠ GLBA.** Don't confuse **GLBA** (financial institutions) with **HIPAA** (health). Both protect personal data but in different industries.
+
+> 🔑 **COPPA = under 13 + parental consent.** If the exam says "a website collects data from 12-year-olds without parental permission" → **COPPA violation**.
