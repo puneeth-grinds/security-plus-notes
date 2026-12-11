@@ -194,3 +194,6 @@ Data moves through different states and is not always at rest — each state fac
 - There are 4 methods 
 1. Filtering 
 - The process of removing specific fields, columns or records from a dataset before it can be used or shared
+2. Deidentitfication 
+- Removes personal identification so it cannot lead back the person who is behind the data 
+3. 
