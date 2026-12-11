@@ -278,3 +278,6 @@ Data handling **bridges policy and practice** — it's how classification rules 
 > 🔑 **Geofencing = geographic restriction.** Access-based = who can reach it from where. Storage-based = where the data physically lives. If the exam says "ensure EU data stays in EU data centers" → **storage-based geofencing**.
 
 > 🔑 **Marking ≠ classification.** Classification is the **decision** about how sensitive data is. Marking/labeling is the **visible tag** that communicates that decision to everyone who handles it.
+
+## 9. Data Management Lifecycle  
+- Every path cycle data goees through from the moment it was created ti the moment it is destroyed 
