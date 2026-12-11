@@ -112,3 +112,6 @@ Swaps the real value with a **substitute token** — the mapping between token a
 > 🔑 **Apple Pay / Google Pay = tokenization.** Your real card number is swapped with a token — the merchant never sees it.
 
 > 🔑 **Static masking = dev/test. Dynamic masking = production.** If the exam says "developers need realistic data without exposing real PII" → **static masking**.
+
+## 4. Encryption and Hashing 
+- 
