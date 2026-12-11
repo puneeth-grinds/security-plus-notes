@@ -54,3 +54,5 @@ Data is classified along two dimensions:
 
 4. Restricted data
 - Information that has explicit handlinfg rules attached to it, often because of legal or regulatory requirements
+ Card holder inder PCI-DSS
+ 
