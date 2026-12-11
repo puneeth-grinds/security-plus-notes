@@ -120,3 +120,5 @@ Swaps the real value with a **substitute token** — the mapping between token a
 - Asyementric - 2 differnt keys, one key encrypt and different key to decrypt. RSA is an example 
 
 - Hashing - One way mathematical function that takes any input, any size and produces a fixed length of output called hash digest 
+- One way and no key to reverse
+- Verifying integrity is the best use case 
