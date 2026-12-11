@@ -324,3 +324,6 @@ Every piece of data goes through a lifecycle — from the moment it's **created*
 3. PCI-DSS 
 - Payment Card Industry Data Security Standard
 - Not a govt law bu rather a contractual standard imposed by major card companies
+
+4. GIPA
+- Gramm-Leach-Bliley Act
