@@ -21,3 +21,6 @@
 4. child or minor data
 - Data about children and minor data
 - COPA is the regulatory under ageb of 13
+
+5. Intellectual property IP
+- Property, blueprints, source codes, trade sources etc.
