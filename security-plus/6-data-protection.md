@@ -220,3 +220,4 @@ Lists **18 specific identifiers** that must be removed for health data to be con
 
 > 🔑 **HIPAA Safe Harbor = 18 identifiers.** If the exam asks "how many identifiers must be removed for HIPAA de-identification?" → **18**.
 
+## 7. Data Protection roles 
