@@ -196,4 +196,6 @@ Data moves through different states and is not always at rest — each state fac
 - The process of removing specific fields, columns or records from a dataset before it can be used or shared
 2. Deidentitfication 
 - Removes personal identification so it cannot lead back the person who is behind the data 
+- Can be done with Masking, Generalization and Pseudonymization
+
 3. 
