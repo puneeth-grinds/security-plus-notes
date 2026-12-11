@@ -286,4 +286,8 @@ Data handling **bridges policy and practice** — it's how classification rules 
 - Creation somteimes called as collection, where data enters org 
 - Classify, label, encrypt if necessary and ensure you have taken the data following the compliance 
 
-2. 
+2. Management
+- Use or mantainence
+- Read updated, analyzed and incorporated 
+
+3. 
