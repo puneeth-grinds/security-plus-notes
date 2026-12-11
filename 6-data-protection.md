@@ -42,3 +42,6 @@ Data is classified along two dimensions:
 
 1. Public data 
 - Information to anyone to see and has no restriction on it
+- It can be exposed but it needs integrity protetion and not confidentiality protection 
+
+2. 
