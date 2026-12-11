@@ -160,3 +160,6 @@ A **one-way** mathematical function that takes any input of any size and produce
 > 🔑 **Symmetric = 1 key, fast, bulk data. Asymmetric = 2 keys, slower, key exchange.** If the exam says "encrypting a large database" → **symmetric**. "Securely exchanging keys over the internet" → **asymmetric**.
 
 > 🔑 **RSA = asymmetric.** If the exam mentions RSA → two keys (public/private pair).
+
+## 5. Data States
+- Data moves through diffrent state and is not always at rest and each state can have different threats
