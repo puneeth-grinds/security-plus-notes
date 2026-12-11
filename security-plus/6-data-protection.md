@@ -251,3 +251,5 @@ Data Controller (decides why & how)
 > 🔑 **Data controller vs Data processor** is a GDPR distinction. **Controller = decides why and how. Processor = does the work on their behalf.** The controller is **legally accountable**.
 
 > 🔑 **Subprocessor = processor's processor.** If the exam says "a cloud provider hired another company to handle storage" → the cloud provider is the **processor**, the hired company is the **subprocessor**.
+
+## 8. Data Handling 
