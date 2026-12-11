@@ -11,4 +11,5 @@
 - Medical conditions, treatments and prescription
 - Regulated by HIPAA
 
-2. 
+2. Personal Identifiable information 
+- data that can recognize a personal infornmation
