@@ -34,3 +34,6 @@ Data is classified along two dimensions:
 > 🔑 **Structured = easy to protect. Unstructured = hard to protect.** If the exam asks "which data type is most difficult to classify and secure?" → **unstructured data**.
 
 > 🔑 **PII is the broadest category** — it can overlap with PHI (a patient's name + diagnosis), financial data (name + account number), and child data. If data can identify a person, it's PII regardless of what else it is.
+
+## 2. Data Classification
+- A label that is applied to a data that tells everyone in the organization how critical is the data 
