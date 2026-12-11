@@ -198,8 +198,11 @@ Data moves through different states and is not always at rest — each state fac
 - Removes personal identification so it cannot lead back the person who is behind the data 
 - Can be done with Masking, Generalization and Pseudonymization
 
-3. HIPAA Safe harbot method 
+- HIPAA Safe harbot method 
 - Lists 18 specific identifiers that must be remocved for health data and be considered deidentfied 
 
-4. Obfuscation
+3. Obfuscation
 - Process of makin data unclear or unintellifible so thatr even if a unauthoried peson see ism they cannot exactly extract meaning oit of t 
+
+4. Data Transpose 
+- The technique of rearranginh ort restructuring data so that the relationshop betweern the fields are changes so it makes it harder to interpret 
