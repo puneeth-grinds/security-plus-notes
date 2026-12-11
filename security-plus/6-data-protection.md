@@ -264,3 +264,7 @@ Data Controller (decides why & how)
 - Attaching a visible or machine readable label to a pience of data the identifiers its classification and any handling rules
 - Example: Watermarks
 
+3. Geofencing 
+- Where data can be accessed from ands stored
+- Access based geofencing - nly allowed from a certain region to access data 
+- Storage based geofencing - ensures data resides in approved regions 
