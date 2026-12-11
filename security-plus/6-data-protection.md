@@ -309,3 +309,8 @@ Every piece of data goes through a lifecycle — from the moment it's **created*
 > 🔑 **NIST 800-88** is the standard for secure media sanitization. If the exam asks "which standard governs data destruction?" → **NIST 800-88**.
 
 > 🔑 **Classify at creation, not later.** If the exam asks "when should data be classified?" → **at the moment of creation/collection**.
+
+## 10. Data Compliance 
+- Are regulatory frameworks that tell organizations what to do 
+
+1. HIPAA 
