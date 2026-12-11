@@ -17,3 +17,7 @@
 3. Financial Data
 - Bank account, Card humbers, transaction history and anything that is related to financial data 
 - Regulated by PCI-DSS and GLBA
+
+4. child or minor data
+- Data about children and minor data
+- COPA is the regulatory under ageb of 13
