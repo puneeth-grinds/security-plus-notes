@@ -240,3 +240,7 @@ Lists **18 specific identifiers** that must be removed for health data to be con
 - Entity, usually an org, that decisdes why personal data is collected and how it will be processed
 - Comes from GDPR
 - Legally accoiuntable for compliance
+
+6. data subprocessor
+- A data processor uis a third party tghat process pesona data behal of the data cntroller 
+- A data subprocessor is a fourth part that is hoired by the processor itself to help with the processing 
