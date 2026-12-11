@@ -316,3 +316,6 @@ Every piece of data goes through a lifecycle — from the moment it's **created*
 1. HIPAA 
 - Health Insurance Portability and Accountability Act (HIPAA)
 - Protected health information that can tie back to a indiviual 
+
+2. GDPR
+- General Data Protection Regulation 
