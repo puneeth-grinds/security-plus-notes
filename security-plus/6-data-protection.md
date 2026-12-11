@@ -188,3 +188,6 @@ Data moves through different states and is not always at rest — each state fac
 > 🔑 **Homomorphic encryption** = compute on encrypted data without decrypting. If the exam asks "which technique allows processing data without exposing plaintext?" → **homomorphic encryption**.
 
 > 🔑 **KMS (Key Management Service)** is the cloud answer for data-at-rest key management. If the exam says "managing encryption keys for cloud-stored data" → **KMS**.
+
+## 6. Anonmymization Methods
+- Techniques used to strip identifying information out of a dataset so that the data can still be useful without exposing the peoople behind it 
