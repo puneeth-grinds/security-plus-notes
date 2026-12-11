@@ -46,3 +46,7 @@ Data is classified along two dimensions:
 
 2. Sensitive data 
 - Information that can cause some harm if exposed is called as a sensitive data 
+- It is encrypted at rest and transit
+
+3. Confidential data
+- Information that would cause significant harm if it were disclosed
