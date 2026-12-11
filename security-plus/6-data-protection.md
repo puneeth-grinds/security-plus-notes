@@ -260,4 +260,7 @@ Data Controller (decides why & how)
 - Most data leakage can happen
 - Use DLP to prevent it, Full-disk encryption 
 
-2. 
+2. Marking and Labeling 
+- Attaching a visible or machine readable label to a pience of data the identifiers its classification and any handling rules
+- Example: Watermarks
+
