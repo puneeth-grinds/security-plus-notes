@@ -1,4 +1,4 @@
- # DOMAIN 2 — Data Protection
+# DOMAIN 2 — Data Protection
 
 ---
 
@@ -74,11 +74,41 @@ A **label applied to data** that tells everyone in the organization how critical
 
 > 🔑 **Restricted ≠ highest.** Restricted means **regulated data with legal handling rules** (PCI-DSS, HIPAA). Critical is about **organizational impact**. The exam may try to confuse these.
 
-## 3. Masking and Tokenization 
-- Solves the same basic problem 
-- Masking replaces characters with placeholder
-- static masking - Masked version is permanently stored, replcaes the real data, common in dev and test env 
-- Dynamic masking - Applied on the fly, real value lies in db but while being displayed it gets masked 
-- Masking is a oneway process and cannot be reversed 
-- Tokenization swaps the value with a substitute token 
-- Used in payment, applepay can be an example 
+---
+
+## 3. Masking & Tokenization
+
+Both solve the same basic problem: **protecting sensitive data by replacing it with something safe** — but they work differently.
+
+**Masking:**
+
+Replaces characters with **placeholders** (e.g., `1234-5678-9012-3456` → `****-****-****-3456`). **One-way process — cannot be reversed.**
+
+| Type | How it works | Use case |
+|------|-------------|----------|
+| **Static masking** | Masked version is **permanently stored**, replacing the real data entirely | **Dev and test environments** — developers work with realistic but fake data |
+| **Dynamic masking** | Applied **on the fly** at display time — the real value stays in the database, but users see the masked version | **Production systems** — different users see different levels of masking based on their role |
+
+**Tokenization:**
+
+Swaps the real value with a **substitute token** — the mapping between token and real value is stored in a secure **token vault**. Unlike masking, tokenization **is reversible** (if you have access to the vault).
+
+| Aspect | Detail |
+|--------|--------|
+| **How it works** | Real value → random token. The token has **no mathematical relationship** to the original |
+| **Reversible?** |  Yes — with access to the token vault |
+| **Key use case** | **Payment processing** — Apple Pay, Google Pay use tokenization so merchants never see your real card number |
+
+**Masking vs Tokenization:**
+
+| | Masking | Tokenization |
+|--|--------|-------------|
+| **Reversible?** |  No — one-way |  Yes — via token vault |
+| **Original data** | Destroyed (static) or hidden (dynamic) | Stored securely in the vault |
+| **Best for** | Dev/test environments, display redaction | Payment systems, data-in-use protection |
+
+> 🔑 **Masking = one-way, can't get original back. Tokenization = reversible via vault.** If the exam asks "which technique allows the original value to be retrieved?" → **tokenization**.
+
+> 🔑 **Apple Pay / Google Pay = tokenization.** Your real card number is swapped with a token — the merchant never sees it.
+
+> 🔑 **Static masking = dev/test. Dynamic masking = production.** If the exam says "developers need realistic data without exposing real PII" → **static masking**.
