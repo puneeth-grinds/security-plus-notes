@@ -238,3 +238,5 @@ Lists **18 specific identifiers** that must be removed for health data to be con
 
 5. data controller
 - Entity, usually an org, that decisdes why personal data is collected and how it will be processed
+- Comes from GDPR
+- Legally accoiuntable for compliance
