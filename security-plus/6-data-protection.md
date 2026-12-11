@@ -314,3 +314,5 @@ Every piece of data goes through a lifecycle — from the moment it's **created*
 - Are regulatory frameworks that tell organizations what to do 
 
 1. HIPAA 
+- Health Insurance Portability and Accountability Act (HIPAA)
+- Protected health information that can tie back to a indiviual 
