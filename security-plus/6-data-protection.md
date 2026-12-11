@@ -254,3 +254,7 @@ Data Controller (decides why & how)
 
 ## 8. Data Handling 
 - Data handling bridges policy and practice
+
+1. Endpoint 
+- any device that creates,stored or process data
+- Most data leakage can happen
