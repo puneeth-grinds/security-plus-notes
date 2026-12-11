@@ -284,5 +284,6 @@ Data handling **bridges policy and practice** — it's how classification rules 
 
 1. Creation 
 - Creation somteimes called as collection, where data enters org 
+- Classify, label, encrypt if necessary and ensure you have taken the data following the compliance 
 
 2. 
