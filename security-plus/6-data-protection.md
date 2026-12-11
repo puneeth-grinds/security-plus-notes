@@ -319,3 +319,4 @@ Every piece of data goes through a lifecycle — from the moment it's **created*
 
 2. GDPR
 - General Data Protection Regulation 
+- Defines roles of data controller and data processor and require a lawful basis for processing data 
