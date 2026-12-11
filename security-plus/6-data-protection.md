@@ -294,4 +294,5 @@ Data handling **bridges policy and practice** — it's how classification rules 
 - Data leaves primary location and moves somewhere else 
 - Data is in motion, use TLS and ther protocls and also DLP
 
-4. 
+4. retnetion
+- When data is kept for a defined period of time adter it is loger active use but before it is destroyed we need to see the legal complicance 
