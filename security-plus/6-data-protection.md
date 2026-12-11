@@ -302,4 +302,4 @@ Data handling **bridges policy and practice** — it's how classification rules 
 5. Destroy
 - Data is permanently destroyed
 - for traditional we can have crpthographic erasre were we destory the decryption key 
-- 
+- secure overridre tools that meet standards like NIST 800-88
