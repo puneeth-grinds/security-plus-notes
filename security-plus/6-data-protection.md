@@ -281,3 +281,8 @@ Data handling **bridges policy and practice** — it's how classification rules 
 
 ## 9. Data Management Lifecycle  
 - Every path cycle data goees through from the moment it was created ti the moment it is destroyed 
+
+1. Creation 
+- Creation somteimes called as collection, where data enters org 
+
+2. 
