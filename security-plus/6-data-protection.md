@@ -271,3 +271,7 @@ Data Controller (decides why & how)
 
 4. Data Location 
 - Refers o actual physical or logical location where data location can be stored
+
+5. Data Placement
+- Wher to put each piece of data based on cost, sensitivity etc.
+
