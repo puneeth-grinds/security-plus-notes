@@ -290,4 +290,8 @@ Data handling **bridges policy and practice** — it's how classification rules 
 - Use or mantainence
 - Read updated, analyzed and incorporated 
 
-3. 
+3. Distribution
+- Data leaves primary location and moves somewhere else 
+- Data is in motion, use TLS and ther protocls and also DLP
+
+4. 
