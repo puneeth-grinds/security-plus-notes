@@ -296,3 +296,10 @@ Data handling **bridges policy and practice** — it's how classification rules 
 
 4. retnetion
 - When data is kept for a defined period of time adter it is loger active use but before it is destroyed we need to see the legal complicance 
+- Also have a backup just in case
+
+
+5. Destroy
+- Data is permanently destroyed
+- for traditional we can have crpthographic erasre were we destory the decryption key 
+- 
