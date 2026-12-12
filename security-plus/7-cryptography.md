@@ -326,3 +326,5 @@ Combines **hashing + asymmetric encryption**.
 ## 10. Key management 
 - No matter how strong the encrypting algorithm is it will narrow down to the key management 
 1. Key length 
+- The number of bits used by a cryptograpghic key 
+- Longer the key = harder to break, and every additional bit takes the space more also 
