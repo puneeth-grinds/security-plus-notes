@@ -177,3 +177,8 @@ Encryption can be applied at different levels — from the entire disk down to i
 2. SHA-1  - Secure Hash Algorithm 
 - standard used for many years 
 - 160 bit digest 
+- Deprecated
+
+3. SHA-2
+- Family of SHA amilies and include sha-256, sha-384, sha-224 and sha-512
+- mostly used
