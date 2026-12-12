@@ -118,4 +118,7 @@ Two methods of *how* an algorithm processes plaintext.
 2. ECC
 - Elliptic Cuver Cryptography
 - Equivalent in. sercuyrity but much smaller sizes
-- ECDSA(digital signaturte) ECDH ECDHE are types of ECC
+- ECDSA(digital signaturte) ECDH ECDHE(TLS) are types of ECC
+
+3. Diffie Hellman
+- A key exchanhe algorithm that allows two parties to agree on a shared symmetric key over an untrusted network without ever transmitting the key itself
