@@ -239,3 +239,7 @@ The **framework** that makes large-scale asymmetric cryptography possible across
 
 1. Public CA's
 - Example: GoDaddy, Digicert etc.
+- Any browser or Os can trust 
+
+2. Private CAs
+- Enterprose set their oewn privatevPKI for their internal application etc.
