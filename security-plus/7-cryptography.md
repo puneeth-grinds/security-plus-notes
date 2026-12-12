@@ -302,3 +302,6 @@ Two methods to check if a certificate has been revoked:
 > 🔑 **CSR contains the public key, never the private key.** If the exam asks "what does a CSR include?" → public key + identity info. Private key stays with the requestor.
 
 > 🔑 **CRL vs OCSP:** CRL = download the whole list (can be stale). OCSP = real-time check for one cert (faster, more current).
+
+## 9. Digital Signatures 
+- A cryptographic signature that proves 3 things about a document: Autheticity, non-repudiation and confidentiality 
