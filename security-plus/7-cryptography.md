@@ -328,3 +328,4 @@ Combines **hashing + asymmetric encryption**.
 1. Key length 
 - The number of bits used by a cryptograpghic key 
 - Longer the key = harder to break, and every additional bit takes the space more also 
+- For Symmetric we can have 128 as minimum and 256 as more secure while for asymmetric it can be 2048 as trhe minimum and 072/4096 can the secure one
