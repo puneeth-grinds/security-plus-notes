@@ -358,3 +358,5 @@ How two parties share a cryptographic key before communicating.
 1. TLS
 - Transport Layer security 
 - Puts S in HTTPs and wrap multiple secure connections 
+- Uses handshake, and uses asymmetric for handshake and uses symmetric for bulk operation on ecnryption 
+ 
