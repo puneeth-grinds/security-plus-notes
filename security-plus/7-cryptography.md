@@ -230,3 +230,9 @@ The **framework** that makes large-scale asymmetric cryptography possible across
 1. Root CA 
 - Sits at the very top
 - The Root CA signs its own cert to attest to its own identity 
+
+2. Intermediate CAs
+- It is gonna be signed by Root
+
+3. End-Entity Certificate
+- These are certs that are signed by intermediate CA
