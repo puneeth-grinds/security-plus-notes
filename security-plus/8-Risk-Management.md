@@ -51,3 +51,7 @@ Process of identifying **critical business processes** and evaluating the impact
 
 ## 3. Risk Assessment 
 - Take the risks identified and rank/prioritixe them is called risk asessmentr 
+
+1. Scoring 
+- Process of rating each idenitfied risk absed on severitry 
+- It iwl rated oin the likelihood it weill occur and the business impact odf it 
