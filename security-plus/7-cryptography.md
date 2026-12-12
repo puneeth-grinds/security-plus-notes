@@ -243,3 +243,5 @@ The **framework** that makes large-scale asymmetric cryptography possible across
 
 2. Private CAs
 - Enterprose set their oewn privatevPKI for their internal application etc.
+
+Ca compromise can be catastrophic 
