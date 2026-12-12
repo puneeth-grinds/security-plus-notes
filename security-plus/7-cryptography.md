@@ -154,4 +154,9 @@ Encryption can be applied at
 - Bit locker
 - strength: if stolen when off, cant read anything 
 - weakness: once the system is booted and unloicked every authenticated user and every running process can see the decrypted data 
+- Protects against physical theft and not against malware 
 
+2. Partition Level Encryption 
+- Encrypt only a certain parition instead of the entire drive 
+- Protect sensitive data on a specific partition and when we want os parition to be unencrypted 
+ 
