@@ -12,3 +12,6 @@
 - Symmetric encryption makes use of the same key for both encyrption and decryption 
 - Sometimes also called as a private key or a shared key 
 - Plain text along with mathematical operations are performed such as substitution, permutations and bitwise XOR and provides cipher text and decrypter will run the same mathematical operation in reverse with the same shared key 
+- AES: 10-14 rounds of transformation will happen
+- Advantage - 100 to 1000 times faster than symmetricx algorithms 
+- Disadvantage - Key distribution problem, and both side requires the same key and the key should be transferred safely 
