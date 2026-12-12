@@ -413,31 +413,29 @@ Hardware and software tools that **protect cryptographic keys** and accelerate c
 
 > 🔑 **KMS** = manages key lifecycle (creation, rotation, revocation, destruction) centrally. Think AWS KMS, Azure Key Vault.
 
-## 13. Obfuscation 
-- Technique used to hide the existence or meaning oifd a sensitive data so analysis becomes difficult 
-- Used to slow down the attacker 
+---
 
-1. Stegnaogrpahyu 
-- hiding secret data in to an ordinary, non-secret carrier file or mesage ina. way that the very existence of the hidden data in concealed 
-- Hide data in a image 
-- We can use cryptogrpahy also fore this 
+## 13. Obfuscation
 
-2. Code Obfusction 
-- Transforming source code or compli ed code to make it harder for a. himan or anautomated toolt io udnrstand 
-- goal is to slow down who wants to undestand the sensiutive datya 
+Technique used to **hide the existence or meaning of sensitive data** so analysis becomes difficult. Goal: **slow down the attacker**, not stop them entirely.
 
-1. Identifier renaming
-- renaming meaningful names with something that doesnt make sense 
+### Steganography
 
-2. string encryption 
-- Hide sensitive string like API keys or URLs by encrypting them in the binary 
+- Hiding secret data inside an **ordinary carrier file** (image, audio, video) so the hidden data's **very existence is concealed**
+- Can be combined with **cryptography** — encrypt the data first, then hide it
 
-3. control Flow falttening 
-- Rearranghe ther natural structure of the code in to a complicated state machine that is harder to follow 
+### Code Obfuscation
 
-4. Dead code Insertion 
-- Add useless code to misguide someone who is following that code 
+Transforming source code or compiled code to make it **harder for humans or automated tools to understand**.
 
-5. Anti-debugging tricks 
-- detect when the program is runnning under a debugger and can then refuse to behave normnally 
+| Technique | What it does |
+|-----------|-------------|
+| **Identifier Renaming** | Replaces meaningful variable/function names with **nonsensical ones** |
+| **String Encryption** | Encrypts sensitive strings (API keys, URLs) in the binary — decrypted only at runtime |
+| **Control Flow Flattening** | Rearranges natural code structure into a **complicated state machine** that's harder to follow |
+| **Dead Code Insertion** | Adds **useless code** to mislead anyone reading/analyzing the program |
+| **Anti-Debugging Tricks** | Detects when the program is running under a **debugger** and refuses to behave normally |
 
+> 🔑 **Steganography hides that a message exists.** Encryption hides the message's meaning. They can be combined.
+
+> 🔑 **Code obfuscation ≠ encryption.** It makes code harder to read but doesn't make it unbreakable — it **slows down** reverse engineering.
