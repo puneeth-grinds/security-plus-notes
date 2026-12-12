@@ -40,3 +40,6 @@ Cataloging everything the organization owns or relies on that has value.
 
 4. RPO = Recovery Point objective
 - Maximum amount of data measured in time that business is willing t lose 
+
+5. MTTR - Mean time to repaid
+- Average time it takes to fix a failed system or component 
