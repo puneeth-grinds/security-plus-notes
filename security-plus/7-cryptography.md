@@ -323,20 +323,31 @@ Combines **hashing + asymmetric encryption**.
 
 > 🔑 **Sender signs with private key, receiver verifies with public key.** Don't confuse with encryption (encrypt with public, decrypt with private).
 
-## 10. Key management 
-- No matter how strong the encrypting algorithm is it will narrow down to the key management 
-1. Key length 
-- The number of bits used by a cryptograpghic key 
-- Longer the key = harder to break, and every additional bit takes the space more also 
-- For Symmetric we can have 128 as minimum and 256 as more secure while for asymmetric it can be 2048 as trhe minimum and 072/4096 can the secure one
-- 356 ECC provides the same securotu as of 3072 rsa
+---
 
-2. Key exchange 
-- Process of sharing a cryptographic key between 2 parties before thet start commun icating is called key exhcnag e 
-- We can use Diffie- hell man or RSA Key exhcange 
-1. Diffie-Hellman 
-- 2 partries agree on a shared secret key without sharinf the keyu actually
-- DHE creates a new key every session
+## 10. Key Management
 
-2. RSA Key exchange 
-- Client generates a randon symmetric session key, encrypts it usng the servers public key from the servers TLS crt abnd sends te ebcrypted key to the server 
+No matter how strong the algorithm — it all comes down to how well the keys are managed.
+
+### Key Length
+
+- Longer key = harder to break (each additional bit **doubles** the keyspace)
+
+| Type | Minimum | More Secure |
+|------|---------|-------------|
+| **Symmetric** | 128-bit | 256-bit |
+| **Asymmetric (RSA)** | 2048-bit | 3072 / 4096-bit |
+| **ECC** | 256-bit | 384-bit |
+
+- **256-bit ECC ≈ 3072-bit RSA** in security (same protection, much smaller key)
+
+### Key Exchange
+
+How two parties share a cryptographic key before communicating.
+
+| Method | How it works |
+|--------|-------------|
+| **Diffie-Hellman** | Two parties agree on a shared secret **without ever transmitting the key**. DHE = new key every session (forward secrecy) |
+| **RSA Key Exchange** | Client generates a random symmetric session key → encrypts it with the server's **public key** from TLS cert → sends it to the server |
+
+> 🔑 **DH vs RSA key exchange:** DH = both sides compute the key (never sent). RSA = client sends the key encrypted. DH with ephemeral keys (DHE/ECDHE) provides **forward secrecy** — RSA key exchange does not.
