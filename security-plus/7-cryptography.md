@@ -303,10 +303,22 @@ Two methods to check if a certificate has been revoked:
 
 > 🔑 **CRL vs OCSP:** CRL = download the whole list (can be stale). OCSP = real-time check for one cert (faster, more current).
 
-## 9. Digital Signatures 
-- A cryptographic signature that proves 3 things about a document: Autheticity, non-repudiation and integrity 
-- It combines hashing algorithm and asymmetric algorithm 
-- Sedner takes the docuent and runs through hash algorithm and encrypts the hash with their private key and then that produces a digitally signed document 
-- A digital signature does not provdide confidentiuality instead provides authenticity, non-repudiation adn integrity'
-- On the reciever side, the digitally signed document will be run through the same hashing algorithm to prove the data is not tampered
-and saves their nerated hash dogest, later recovers the original dogest with public key and then knows data is n ot tempaered and knws the sender has sent the data form thier oricvate jeuy 
+---
+
+## 9. Digital Signatures
+
+Proves three things: **Authenticity, Non-repudiation, and Integrity.** Does **NOT** provide confidentiality.
+
+Combines **hashing + asymmetric encryption**.
+
+**How it works:**
+
+| Step | Sender | Receiver |
+|------|--------|----------|
+| 1 | Runs document through a **hash algorithm** → produces hash digest | Runs the received document through the **same hash algorithm** → produces their own hash digest |
+| 2 | **Encrypts the hash with their private key** → digital signature | **Decrypts the signature with sender's public key** → recovers the original hash |
+| 3 | Sends document + digital signature | **Compares both hashes** — if they match → integrity confirmed + sender verified |
+
+> 🔑 **Digital signature ≠ confidentiality.** It proves who sent it (authenticity), that they can't deny it (non-repudiation), and that it wasn't altered (integrity). It does NOT hide the content.
+
+> 🔑 **Sender signs with private key, receiver verifies with public key.** Don't confuse with encryption (encrypt with public, decrypt with private).
