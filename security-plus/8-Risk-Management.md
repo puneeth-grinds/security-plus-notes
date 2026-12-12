@@ -66,4 +66,7 @@ Process of identifying **critical business processes** and evaluating the impact
 2. Financial risk 
 - Involves money loss like ransomeware etc
 
-3. 
+3. startergic risk 
+- Orgs liong term visiuon 
+
+4. 
