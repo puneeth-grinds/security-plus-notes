@@ -15,3 +15,7 @@
 - AES: 10-14 rounds of transformation will happen
 - Advantage - 100 to 1000 times faster than symmetricx algorithms 
 - Disadvantage - Key distribution problem, and both side requires the same key and the key should be transferred safely 
+
+2. Asymmetric Encryption 
+- A method of encyryptio in which a key pair is used instead of a single key 
+- Public key is publicly distributed while the private key is kept as a secret 
