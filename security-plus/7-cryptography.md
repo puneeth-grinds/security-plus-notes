@@ -11,3 +11,4 @@
 1. Symmetric Encryption
 - Symmetric encryption makes use of the same key for both encyrption and decryption 
 - Sometimes also called as a private key or a shared key 
+- Plain text along with mathematical operations are performed such as substitution, permutations and bitwise XOR and provides cipher text and decrypter will run the same mathematical operation in reverse with the same shared key 
