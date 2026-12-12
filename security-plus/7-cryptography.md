@@ -159,4 +159,8 @@ Encryption can be applied at
 2. Partition Level Encryption 
 - Encrypt only a certain parition instead of the entire drive 
 - Protect sensitive data on a specific partition and when we want os parition to be unencrypted 
+
+ 3. Volume level encryption 
+ - A volume s a logfical container that may span one ormore partitions or even one or more physical disks
+ - It protects everything isnder that logical volume 
  
