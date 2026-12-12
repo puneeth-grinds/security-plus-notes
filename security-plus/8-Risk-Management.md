@@ -100,4 +100,5 @@ controls already in place tro avoiud/motogate the risk
 - dis: results are subjective and need benchmarks before marking in scales 
 
 2. Quantiitauive Risk analysis 
-- 
+- Assigns hard nuimberical valyues to risk usually in dollars or pribablitlies 
+- More objective and specific 
