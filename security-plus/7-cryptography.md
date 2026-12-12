@@ -100,3 +100,6 @@ Two methods of *how* an algorithm processes plaintext.
 
 1. Symmetric Algorithms 
 - Use a single shared key and faster compared asymmetric 
+- AES: Advanced Encryption Standard
+- Itreplaces DES and 3DES and it supports 128 it, 192 bit and 256 bit 
+- DES, 3DES, RC4, Twofish and blowfish are deprecated 
