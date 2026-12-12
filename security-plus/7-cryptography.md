@@ -225,3 +225,8 @@ The **framework** that makes large-scale asymmetric cryptography possible across
 
 ## 6. Certificate Authorities - CA
 - Issue trusted certificates and they ahve the power to issue, manage and revoke digital certificate
+- they vouch for the person who he claims to be 
+
+1. Root CA 
+- Sits at the very top
+- The Root CA signs its own cert to attest to its own identity 
