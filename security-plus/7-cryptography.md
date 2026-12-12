@@ -397,3 +397,6 @@ Technologies that secure **data in transit**.
 
 ## 12. Cryptographgic tools 
 - Hard ware and software tools that protect the cryptographic keys and accelerate cryptogrpahic operations 
+
+1. Trusted Platform Module (TPM)
+- Cryptographic chip soldered to motherboartd ogf mist modern ciimputers
