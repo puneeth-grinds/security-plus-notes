@@ -236,3 +236,6 @@ The **framework** that makes large-scale asymmetric cryptography possible across
 
 3. End-Entity Certificate
 - These are certs that are signed by intermediate CA
+
+1. Public CA's
+- Example: GoDaddy, Digicert etc.
