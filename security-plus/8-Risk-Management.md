@@ -6,4 +6,5 @@
 
 1. Asset identification 
 - Process of cataloging everything the org owns or relkies on that and therefore has values 
-- It can be hardware assets, software assets and data assets 
+- It can be hardware assets(server laptyops), software assets(OS and busi ness app) and data assets(customer refords), people assets(employee)m intangible aseets(Customer trust)
+
