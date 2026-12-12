@@ -250,3 +250,5 @@ CAs **issue, manage, and revoke digital certificates** — they vouch that someo
 
 ## 7. Digital Certificate
 - A Document contains public key, information about the owner and the signature from the CA
+- follows X.509 which is published by international telecommunication union and defines the exact fields that go in to a digital certificate 
+ 
