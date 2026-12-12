@@ -248,31 +248,22 @@ CAs **issue, manage, and revoke digital certificates** — they vouch that someo
 
 > 🔑 **Chain of trust on the exam:** Root CA → Intermediate CA → End-Entity Certificate. The Root signs the Intermediate, the Intermediate signs the end cert.
 
-## 7. Digital Certificate
-- A Document contains public key, information about the owner and the signature from the CA
-- follows X.509 which is published by international telecommunication union and defines the exact fields that go in to a digital certificate 
+---
 
-1. Self-signed certificate
-- Subject and issuer are the same entity
-- Free and quick to generate 
-- no public browser or operating system will be trusted
+## 7. Digital Certificates
 
-2. Third party certificate
-- Issued and signed by a recognized public certificate authority 
-- trusted by browsers and OS
+A digital certificate contains: **public key + owner info + CA's digital signature**. Follows the **X.509** standard (published by ITU — defines the exact fields in a certificate).
 
-3. Wildcard certificate
-- A wildcard certificate is issued for a domain with an asterisk in front of it.
-- Example: *.diontraining.com
-- and this can be registered to multiple websites like www.diontraining.com, mail.diontraining.com, etc.
-- If private keys compromised attackers can impersonate 
+| Type | Detail |
+|------|--------|
+| **Self-signed** | Subject and issuer are the same. Free & quick, but **not trusted** by browsers/OS |
+| **Third-party** | Issued by a recognized public CA — **trusted** by browsers/OS |
+| **Wildcard** | Covers a domain + all subdomains: `*.example.com` → www, mail, api, etc. Risk: if private key is compromised, attacker can impersonate **all** subdomains |
+| **SAN (Subject Alternative Name)** | Lists **multiple specific hostnames** in a single certificate |
+| **Code signing** | Digitally signs software so users can confirm it **hasn't been tampered with** |
+| **Client certificate** | Installed on a user's device — authenticates the **user to a server** |
+| **Server certificate** | Identifies the **server to the client** — used during TLS handshake |
 
-4. SAN certicate 
-- Lists multiple specific hostnae in  single certificate 
+> 🔑 **Wildcard vs SAN:** Wildcard = `*.domain.com` (all subdomains). SAN = specific listed hostnames (can be completely different domains).
 
-5. code signing certificate 
-- Digitally sign softweares so users can confirm that the software is not tampered with 
-
-6. Client Certificate 
-- Installed on a users device
-- Authenticates user to a server 
+> 🔑 **X.509** = the standard for digital certificates. If the exam asks "what standard defines certificate format?" → X.509.
