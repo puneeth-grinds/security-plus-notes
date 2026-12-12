@@ -27,23 +27,24 @@ Cataloging everything the organization owns or relies on that has value.
 
 > 🔑 **No owner = no accountability.** The exam may ask "who is responsible for a risk?" → the **stakeholder/owner** assigned to that asset.
 
-## 2. Business Impact Analysis
-- Process of identifying critical business processes and evalutating the impact that would result if disrupted 
-1. Identification of critical business processes
-- Identify critical process for organization and rank them based on prioity
+---
 
-2. Impact Categories
-- Categorise the risks based on Financial impact, Operational impact and reputational impac
+## 2. Business Impact Analysis (BIA)
 
-3. RTO - Recovery time objective
-- Maximum amount of time a process can be doiwn beforee impact  becomes unacceptable 
+Process of identifying **critical business processes** and evaluating the impact if they are disrupted.
 
-4. RPO = Recovery Point objective
-- Maximum amount of data measured in time that business is willing t lose 
+1. **Identify critical processes** → rank them by priority
+2. **Categorize impact** → Financial, Operational, Reputational
 
-5. MTTR - Mean time to repaid
-- Average time it takes to fix a failed system or component 
+### Key Recovery Metrics
 
-6. MTBF - Mean time before failures
-- Number odf times the system runs in betweeb faukures'
-- higher number better the system 
+| Metric | Full Name | What it measures |
+|--------|-----------|-----------------|
+| **RTO** | Recovery Time Objective | Max time a process can be **down** before impact is unacceptable |
+| **RPO** | Recovery Point Objective | Max amount of **data loss** (measured in time) the business can tolerate |
+| **MTTR** | Mean Time to Repair | Average time to **fix** a failed system or component |
+| **MTBF** | Mean Time Between Failures | Average time a system **runs between failures** — higher = more reliable |
+
+> 🔑 **RTO = how long can we be down? RPO = how much data can we lose?** These two drive backup and disaster recovery planning.
+
+> 🔑 **MTTR = time to fix. MTBF = time between breaks.** High MTBF + low MTTR = a reliable, quickly recoverable system.
