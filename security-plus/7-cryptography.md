@@ -420,3 +420,7 @@ Hardware and software tools that **protect cryptographic keys** and accelerate c
 1. Stegnaogrpahyu 
 - hiding secret data in to an ordinary, non-secret carrier file or mesage ina. way that the very existence of the hidden data in concealed 
 - Hide data in a image 
+- We can use cryptogrpahy also fore this 
+
+2. Code Obfusction 
+- Transforming source code or compli ed code to make it harder for a. himan or anautomated toolt io udnrstand 
