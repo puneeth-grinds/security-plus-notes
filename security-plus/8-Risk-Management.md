@@ -10,3 +10,4 @@
 
 2.Stake holder ownership
 - Every asse and every risk that comes with that asset will clearly hgave a owner who is accounable for it 
+- It is going to be a manager or a Business leader 
