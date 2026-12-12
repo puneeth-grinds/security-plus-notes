@@ -190,3 +190,6 @@ Encryption can be applied at different levels — from the entire disk down to i
 5. HAMC - hash based messaged authenticated code 
 - Not a stadnalone and combines already exisiting algorithm 
 - Provides authentication and integrity
+
+Salting the hash 
+- Salt is a unique password created before hash and is combines weith the password begfore it is. hashed 
