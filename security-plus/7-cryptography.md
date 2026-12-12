@@ -269,3 +269,5 @@ A digital certificate contains: **public key + owner info + CA's digital signatu
 > 🔑 **X.509** = the standard for digital certificates. If the exam asks "what standard defines certificate format?" → X.509.
 
 - .cer / .crt holds certificates in .pem encoded format 
+
+## 8. Certificate Lifecycle 
