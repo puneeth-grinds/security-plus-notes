@@ -354,3 +354,7 @@ How two parties share a cryptographic key before communicating.
 
 ## 11. Transport Encryption
 - Any tech that secures data in transit 
+- There are  common:
+1. TLS
+- Transport Layer security 
+- Puts S in HTTPs and wrap multiple secure connections 
