@@ -193,3 +193,4 @@ Encryption can be applied at different levels — from the entire disk down to i
 
 Salting the hash 
 - Salt is a unique password created before hash and is combines weith the password begfore it is. hashed 
+- Salting is combined with slow hashing and also adds a factor  called pepper which will slow down the bruteforce attack and is called as key streching 
