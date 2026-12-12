@@ -269,3 +269,10 @@ CAs **issue, manage, and revoke digital certificates** — they vouch that someo
 
 4. SAN certicate 
 - Lists multiple specific hostnae in  single certificate 
+
+5. code signing certificate 
+- Digitally sign softweares so users can confirm that the software is not tampered with 
+
+6. Client Certificate 
+- Installed on a users device
+- Authenticates user to a server 
