@@ -181,4 +181,4 @@ Encryption can be applied at different levels — from the entire disk down to i
 
 3. SHA-2
 - Family of SHA amilies and include sha-256, sha-384, sha-224 and sha-512
-- mostly used
+- mostly used - TLS
