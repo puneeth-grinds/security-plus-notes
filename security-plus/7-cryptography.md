@@ -268,26 +268,37 @@ A digital certificate contains: **public key + owner info + CA's digital signatu
 
 > 🔑 **X.509** = the standard for digital certificates. If the exam asks "what standard defines certificate format?" → X.509.
 
-- .cer / .crt holds certificates in .pem encoded format 
+- Common file extensions: **.cer / .crt** = certificates in PEM-encoded format
 
-## 8. Certificate Lifecycle 
-1. Request 
-- CSR - Certificate signing request
-- entity requests for a cert where it contains public key, common name, org and country and 
-- Private key is generated at the same time but it does not go the CA
+---
 
-2. Issuance
-- Later the CA validate the details and sign tyhe cert with their own private key 
-- With details related to key extension, expiry date etc.
+## 8. Certificate Lifecycle
 
-3. Distribution and Use phase
-- It will be provided to users using se cases like TLS handsahake, signed emals etc.
-- The private key needs to be kept in safe else exposure of that can be dangerous and in case it needs to bve revoked 
+### 1. Request
 
-4. CRL - Certificate Revocation list
-- Digitaly signed and prvided by the CA
-- contains revoked certs serial numers
-- Clients periodically download the CRL 
+- **CSR (Certificate Signing Request)** — entity sends this to the CA
+- Contains: public key, common name, organization, country
+- **Private key is generated at the same time but never sent to the CA**
 
-5. Online certificate Status Protocol (OSCP)
-- Client sends a small query an OSCP responder checks the specifi8c certificaste and responds back 
+### 2. Issuance
+
+- CA validates the details and **signs the cert with the CA's own private key**
+- Includes: key extensions, expiry date, etc.
+
+### 3. Distribution & Use
+
+- Certificate is used in TLS handshakes, signed emails, etc.
+- **Private key must be kept safe** — if exposed, the cert must be revoked
+
+### 4. Revocation
+
+Two methods to check if a certificate has been revoked:
+
+| Method | How it works |
+|--------|-------------|
+| **CRL (Certificate Revocation List)** | List of revoked cert serial numbers, digitally signed by the CA. Clients **periodically download** the full list |
+| **OCSP (Online Certificate Status Protocol)** | Client sends a **real-time query** about a specific cert → OCSP responder checks and responds |
+
+> 🔑 **CSR contains the public key, never the private key.** If the exam asks "what does a CSR include?" → public key + identity info. Private key stays with the requestor.
+
+> 🔑 **CRL vs OCSP:** CRL = download the whole list (can be stale). OCSP = real-time check for one cert (faster, more current).
