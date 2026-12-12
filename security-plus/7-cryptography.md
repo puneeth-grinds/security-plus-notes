@@ -333,4 +333,6 @@ Combines **hashing + asymmetric encryption**.
 
 2. Key exchange 
 - Process of sharing a cryptographic key between 2 parties before thet start commun icating is called key exhcnag e 
-- 
+- We can use Diffie- hell man or RSA Key exhcange 
+1. Diffie-Hellman 
+- 2 partries agree on a shared secret key without sharinf the keyu actually
