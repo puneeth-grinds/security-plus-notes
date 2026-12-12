@@ -166,31 +166,31 @@ Encryption can be applied at different levels — from the entire disk down to i
 
 > 🔑 **More granular = more control but more key management.** Full-disk is simplest to manage; record-level gives most precision but hardest to maintain.
 
+---
+
 ## 4. Hashing and Salting
 
-- Hash is a oneway mathematical function that takes an input of any size and it produces a fixed length of output 
+A **hash** is a one-way mathematical function that takes input of any size and produces a **fixed-length output**. Cannot be reversed.
 
-1. MD5
-- Message Digest 5
-- Provides 128 digest and now is broken 
+| Algorithm | Digest Size | Status |
+|-----------|------------|--------|
+| **MD5** (Message Digest 5) | 128-bit | ❌ Broken |
+| **SHA-1** (Secure Hash Algorithm) | 160-bit | ❌ Deprecated |
+| **SHA-2** (family: SHA-224, SHA-256, SHA-384, SHA-512) | 224–512-bit | ✅ Most widely used — used in TLS |
+| **SHA-3** | Variable | ✅ Selected by NIST as backup for SHA-2 |
 
-2. SHA-1  - Secure Hash Algorithm 
-- standard used for many years 
-- 160 bit digest 
-- Deprecated
+**HMAC** (Hash-based Message Authentication Code)
+- Not a standalone algorithm — **combines a hash algorithm with a secret key**
+- Provides both **authentication** and **integrity**
 
-3. SHA-2
-- Family of SHA amilies and include sha-256, sha-384, sha-224 and sha-512
-- mostly used - TLS
+### Salting the Hash
 
-4. SHA-3
-- Selected by NIST
-- Backup for SHA-2
+- A **salt** is a unique random value added to the password **before** it is hashed
+- Prevents **rainbow table attacks** (precomputed hash lookups)
+- Same password + different salt = different hash → attackers can't match hashes across users
 
-5. HAMC - hash based messaged authenticated code 
-- Not a stadnalone and combines already exisiting algorithm 
-- Provides authentication and integrity
+> 🔑 **MD5 and SHA-1 are broken/deprecated.** If the exam asks "which hash is current?" → **SHA-2** (SHA-256 most common). SHA-3 is the backup.
 
-Salting the hash 
-- Salt is a unique password created before hash and is combines weith the password begfore it is. hashed 
-- Salting is combined with slow hashing and also adds a factor  called pepper which will slow down the bruteforce attack and is called as key streching 
+**Key Stretching** = salt + slow hashing + **pepper** (secret value stored separately) — deliberately slows down brute-force attacks.
+
+> 🔑 **Salt prevents rainbow tables.** Without salt, identical passwords produce identical hashes — easy to crack in bulk. **Salt** = unique per user, stored with hash. **Pepper** = secret, stored separately.
