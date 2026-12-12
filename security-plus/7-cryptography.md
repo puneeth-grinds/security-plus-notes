@@ -198,3 +198,6 @@ A **hash** is a one-way mathematical function that takes input of any size and p
 ## 5. Public Key Infrastructure 
 - PKI is the framework that makes large-scale asymmetric cryptography possible across internet 
 - Publick key cryptogrpahy refers to the algorithms while PKI refers to the framework which manages and has policies 
+1. Certification Authority (CA)
+- Digitally signs every public key t issues 
+- llows anyone reciebeing the key to verifu it 
