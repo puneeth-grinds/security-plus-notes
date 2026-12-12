@@ -256,3 +256,7 @@ CAs **issue, manage, and revoke digital certificates** — they vouch that someo
 - Subject and issuer are the same entity
 - Free and quick to generate 
 - no public browser or operating system will be trusted
+
+2. Third party certificate
+- Issued and signed by a recognized public certificate authority 
+- trusted by browsers and OS
