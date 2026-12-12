@@ -24,3 +24,6 @@
 - Example: RSA and ECC
 - Advantahe: solves key distribution, non-repudiation 
 - Disadvantage: Slower and is rarely used 
+
+3. Hybrid encryption
+- Methodology where we use both symmetric and asymetric encryption 
