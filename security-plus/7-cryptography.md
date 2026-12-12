@@ -379,3 +379,7 @@ How two parties share a cryptographic key before communicating.
 
 4. S/MIME
 - Email level encryption 
+
+HTTPS using TLS uses port 443
+SSH using TCP port 22
+IPSEC uses 50 for ESP and 51 for AH and IKE portt 500
