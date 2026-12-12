@@ -1,13 +1,28 @@
-# Domain 5 - Risk Management
-- Structured process needed by organizations to analyze, treat and report risk to prevent its objective 
+# DOMAIN 5 — Risk Management
 
-## 1. Risk Identification 
-- Proactive pricess of identifying and docymentiung the risks tgat could prevfent an orgnaizatrion from achieveing its objectives
+> **Risk Management** = structured process organizations use to **identify, analyze, treat, and report risk** to prevent threats to their objectives.
 
-1. Asset identification 
-- Process of cataloging everything the org owns or relkies on that and therefore has values 
-- It can be hardware assets(server laptyops), software assets(OS and busi ness app) and data assets(customer refords), people assets(employee)m intangible aseets(Customer trust)
+---
 
-2.Stake holder ownership
-- Every asse and every risk that comes with that asset will clearly hgave a owner who is accounable for it 
-- It is going to be a manager or a Business leader
+## 1. Risk Identification
+
+Proactive process of **identifying and documenting risks** that could prevent an organization from achieving its objectives.
+
+### Asset Identification
+
+Cataloging everything the organization owns or relies on that has value.
+
+| Asset Type | Examples |
+|-----------|----------|
+| **Hardware** | Servers, laptops, routers |
+| **Software** | Operating systems, business applications |
+| **Data** | Customer records, financial data |
+| **People** | Employees, contractors |
+| **Intangible** | Customer trust, brand reputation |
+
+### Stakeholder Ownership
+
+- Every asset and every risk tied to it must have a **clear owner** who is **accountable** for it
+- Typically a **manager or business leader**
+
+> 🔑 **No owner = no accountability.** The exam may ask "who is responsible for a risk?" → the **stakeholder/owner** assigned to that asset.
