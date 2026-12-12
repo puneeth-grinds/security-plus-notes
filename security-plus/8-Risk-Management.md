@@ -75,4 +75,7 @@ Process of identifying **critical business processes** and evaluating the impact
 5.  Reputational risk 
 - damaging public trust 
 
-6. 
+6. Technical/Cyber securioty trisk 
+- Cover malware, unpatched, vulns etc.
+
+7. 
