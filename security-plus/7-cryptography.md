@@ -19,3 +19,4 @@
 2. Asymmetric Encryption 
 - A method of encyryptio in which a key pair is used instead of a single key 
 - Public key is publicly distributed while the private key is kept as a secret 
+- Also called as public key cryptogrpahy 
