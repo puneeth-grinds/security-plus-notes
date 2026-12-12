@@ -432,4 +432,7 @@ Hardware and software tools that **protect cryptographic keys** and accelerate c
 2. string encryption 
 - Hide sensitive string like API keys or URLs by encrypting them in the binary 
 
-3. 
+3. control Flow falttening 
+- Rearranghe ther natural structure of the code in to a complicated state machine that is harder to follow 
+
+4. 
