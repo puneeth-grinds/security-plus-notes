@@ -169,3 +169,9 @@ Encryption can be applied at different levels — from the entire disk down to i
 ## 4. Hashing and Salting
 
 - Hash is a oneway mathematical function that takes an input of any size and it produces a fixed length of output 
+
+1. MD5
+- Message Digest 5
+- Provides 128 digest and now is broken 
+
+2. SHA-1  - Secure Hash Algorithm 
