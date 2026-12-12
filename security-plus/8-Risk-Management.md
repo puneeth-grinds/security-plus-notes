@@ -59,3 +59,5 @@ Process of identifying **critical business processes** and evaluating the impact
 - Qualitive scoring means gheat maps and graphs, while wuantituve is through numbers ad ybrid is both 
 
 2. Categorization
+- Proess of grouping similar risks based in tgheur attributed like source diomain etc,
+1. 
