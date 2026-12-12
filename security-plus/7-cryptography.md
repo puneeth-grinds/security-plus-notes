@@ -210,3 +210,5 @@ A **hash** is a one-way mathematical function that takes input of any size and p
 
 2. Private
 - Run by eenterprose interally 
+
+PKI provides confientiality, authenetication, integrity and non-repudiation 
