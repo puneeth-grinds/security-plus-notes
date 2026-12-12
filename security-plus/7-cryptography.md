@@ -118,4 +118,4 @@ Two methods of *how* an algorithm processes plaintext.
 2. ECC
 - Elliptic Cuver Cryptography
 - Equivalent in. sercuyrity but much smaller sizes
-- ECDSA ECDH ECDHE are types of ECC
+- ECDSA(digital signaturte) ECDH ECDHE are types of ECC
