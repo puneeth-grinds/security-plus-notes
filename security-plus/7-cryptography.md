@@ -222,3 +222,5 @@ The **framework** that makes large-scale asymmetric cryptography possible across
 > 🔑 **PKI ≠ public key cryptography.** PKI is the trust framework (CAs, certificates, policies). Public key crypto is just the math (RSA, ECC).
 
 > 🔑 **CA = the trust anchor.** If the exam asks "who validates a digital certificate?" → the **Certificate Authority**.
+
+## 6. Certificate Authorities - CA
