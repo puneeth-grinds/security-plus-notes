@@ -79,3 +79,7 @@ Each risk is rated on two factors: **likelihood** (how probable) × **impact** (
 > 🔑 **Risk = Likelihood × Impact.** A high-likelihood, high-impact risk goes to the top of the heat map. That's what gets addressed first.
 
 > 🔑 **Qualitative = subjective (heat maps). Quantitative = numbers (dollars).** The exam may ask which method uses a heat map → **qualitative**.
+
+ ## 4. Risk Analysis
+ - Analysing each identified risk deeper to understand better and more is called Risk analysis 
+ 
