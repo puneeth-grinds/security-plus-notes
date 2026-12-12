@@ -308,3 +308,5 @@ Two methods to check if a certificate has been revoked:
 - It combines hashing algorithm and asymmetric algorithm 
 - Sedner takes the docuent and runs through hash algorithm and encrypts the hash with their private key and then that produces a digitally signed document 
 - A digital signature does not provdide confidentiuality instead provides authenticity, non-repudiation adn integrity'
+- On the reciever side, the digitally signed document will be run through the same hashing algorithm to prove the data is not tampered
+and saves their nerated hash dogest, later recovers the original dogest with public key and then knows data is n ot tempaered and knws the sender has sent the data form thier oricvate jeuy 
