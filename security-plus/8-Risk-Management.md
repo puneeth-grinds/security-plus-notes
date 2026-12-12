@@ -85,4 +85,7 @@ Each risk is rated on two factors: **likelihood** (how probable) × **impact** (
  1. Impact
   - magnituder of harm if risk occurs
 
-  2. 
+  2. Likelihood
+   - Change of risk occuring in a timeframe 
+
+3. 
