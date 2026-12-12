@@ -7,5 +7,7 @@
 ---
 
 ## 1. Symmetric & Asymmetric Encryption
+
+1. Symmetric Encryption
 - Symmetric encryption makes use of the same key for both encyrption and decryption 
-- Asymmetric encryption makes use of 2 keys, while one key encrypts the other key is used for decryption 
+- Sometimes also called as a private key or a shared key 
