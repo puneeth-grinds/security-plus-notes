@@ -1,7 +1,9 @@
-# Cryptography - Domain 1
-- The practice and studying of writing and solving codes in order to hide the meaningf o a information from anyine who is not uspposed to see it 
-- Encryption is a process of converting plain readable text into cipher text with help of alogrithms is called as encryption 
-- Encryption protects the data in all its 3 states
+# DOMAIN 1 — Cryptography
 
-## 1. Symmetric Encryption and Asymmetric Encryption 
+> **Cryptography** = the practice and study of writing and solving codes to hide the meaning of information from anyone who is not supposed to see it.
 
+> **Encryption** = the process of converting plain readable text into **ciphertext** using algorithms. Encryption protects data in **all 3 states** (at rest, in transit, in use).
+
+---
+
+## 1. Symmetric & Asymmetric Encryption
