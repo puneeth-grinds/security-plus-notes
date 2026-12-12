@@ -201,3 +201,7 @@ A **hash** is a one-way mathematical function that takes input of any size and p
 1. Certification Authority (CA)
 - Digitally signs every public key t issues 
 - allows anyone reciebeing the key to verifu it 
+
+2. Key Escrow
+- Process of storing a public key with a trusted 3 rd party that can be recovered later if the org losses it 
+
