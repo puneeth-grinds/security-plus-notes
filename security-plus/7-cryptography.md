@@ -27,3 +27,6 @@
 
 3. Hybrid encryption
 - Methodology where we use both symmetric and asymetric encryption 
+
+- Example:
+Online banking -When we login to our online banking, web browseer and the banking server start out perfoirming assymetirc wencrytpion where they share a small size synnetric key over open internet and once we have the key, we can switch to symmetric key 
