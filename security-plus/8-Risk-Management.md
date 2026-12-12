@@ -64,3 +64,6 @@ Process of identifying **critical business processes** and evaluating the impact
 - Tied to dayto daty business process
 
 2. Financial risk 
+- Involves money loss like ransomeware etc
+
+3. 
