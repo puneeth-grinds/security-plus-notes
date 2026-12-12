@@ -26,3 +26,6 @@ Cataloging everything the organization owns or relies on that has value.
 - Typically a **manager or business leader**
 
 > 🔑 **No owner = no accountability.** The exam may ask "who is responsible for a risk?" → the **stakeholder/owner** assigned to that asset.
+
+## 2. Business Impact Analysis
+- Process of identifying critical business processes and evalutating the impact that would result if disrupted 
