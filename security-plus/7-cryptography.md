@@ -103,7 +103,8 @@ Two methods of *how* an algorithm processes plaintext.
 - AES: Advanced Encryption Standard
 - Itreplaces DES and 3DES and it supports 128 it, 192 bit and 256 bit 
 - DES, 3DES, RC4, Twofish and blowfish are deprecated 
-- DES is a blockcipher and 6 bit key
+- DES is a blockcipher and 56 bit key
 - 3DES is a created model to replace DES until the full replacesment for DES was discovered, and it uses DES but 3 times in a row
 - Blowfish was a free replacement created for DES and iut weas 64-bit sized and rarelyu uses today 
 - Twofish was the followup for Blowfsh and it was the finalist but AES won 
+- RC4 was a stream cipger and was used early but now considered brokenm 
