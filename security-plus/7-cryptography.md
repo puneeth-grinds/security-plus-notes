@@ -224,3 +224,4 @@ The **framework** that makes large-scale asymmetric cryptography possible across
 > 🔑 **CA = the trust anchor.** If the exam asks "who validates a digital certificate?" → the **Certificate Authority**.
 
 ## 6. Certificate Authorities - CA
+- Issue trusted certificates and they ahve the power to issue, manage and revoke digital certificate
