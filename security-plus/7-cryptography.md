@@ -114,3 +114,7 @@ Two methods of *how* an algorithm processes plaintext.
 - Rivest, Shamir and Adleman who were the creators 
 - Most widely uses and it is fenerated by factoring of 2 large prime numbers 
 - 1024-4096 bits is supported 
+
+2. ECC
+- Elliptic Cuver Cryptography
+- Equivalent in. sercuyrity but much smaller sizes
