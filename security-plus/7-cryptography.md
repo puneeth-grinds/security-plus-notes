@@ -112,3 +112,5 @@ Two methods of *how* an algorithm processes plaintext.
 2. Asymmetric algorithms 
 1. RSA 
 - Rivest, Shamir and Adleman who were the creators 
+- Most widely uses and it is fenerated by factoring of 2 large prime numbers 
+- 1024-4096 bits is supported 
