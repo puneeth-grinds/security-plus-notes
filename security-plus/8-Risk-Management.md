@@ -56,3 +56,6 @@ Process of identifying **critical business processes** and evaluating the impact
 - Process of rating each idenitfied risk absed on severitry 
 - It iwl rated oin the likelihood it weill occur and the business impact odf it 
 - Visualize using a heat map 
+- Qualitive scoring means gheat maps and graphs, while wuantituve is through numbers ad ybrid is both 
+
+2. Categorization
