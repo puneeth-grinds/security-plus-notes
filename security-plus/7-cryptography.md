@@ -205,3 +205,8 @@ A **hash** is a one-way mathematical function that takes input of any size and p
 2. Key Escrow
 - Process of storing a public key with a trusted 3 rd party that can be recovered later if the org losses it 
 
+1. Public PKI
+- Used byu the internet at large 
+
+2. Private
+- Run by eenterprose interally 
