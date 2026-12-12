@@ -166,4 +166,9 @@ Encryption can be applied at
 
  4.File-Level Encryptopm 
  - Indivoiual gfiles are encrypted while the rest of the disk remains unencrypted
+ - Adv: Provides granularity
+ - disAdv: metadata will also be visible etc.
+
+ 5. Database-level encryption
+ - Encryption is applied to the entire database file or specific data tables.,colums or rows 
  
