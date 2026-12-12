@@ -400,3 +400,4 @@ Technologies that secure **data in transit**.
 
 1. Trusted Platform Module (TPM)
 - Cryptographic chip soldered to motherboartd ogf mist modern ciimputers
+- Designed to perform cryptographic operations and store kets 
