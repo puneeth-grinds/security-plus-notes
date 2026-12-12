@@ -414,4 +414,5 @@ Hardware and software tools that **protect cryptographic keys** and accelerate c
 > 🔑 **KMS** = manages key lifecycle (creation, rotation, revocation, destruction) centrally. Think AWS KMS, Azure Key Vault.
 
 ## 13. Obfuscation 
-- Technique used to hide the existence or meaning oifd a sensitive data 
+- Technique used to hide the existence or meaning oifd a sensitive data so analysis becomes difficult
+
