@@ -429,4 +429,7 @@ Hardware and software tools that **protect cryptographic keys** and accelerate c
 1. Identifier renaming
 - renaming meaningful names with something that doesnt make sense 
 
-2. 
+2. string encryption 
+- Hide sensitive string like API keys or URLs by encrypting them in the binary 
+
+3. 
