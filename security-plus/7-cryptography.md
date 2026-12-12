@@ -147,3 +147,6 @@ Use a **single shared key** — faster than asymmetric.
  
 > 🔑 **Quantum breaks asymmetric, not symmetric.** AES-256 is still considered quantum-resistant. The threat is to RSA/ECC/DH.
  
+## 3. Encryption Levels
+Encryption can be applied at 
+1. Physical disk 
