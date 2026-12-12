@@ -412,3 +412,6 @@ Hardware and software tools that **protect cryptographic keys** and accelerate c
 > 🔑 **TPM = device-level, HSM = enterprise-level.** Both store keys in hardware. TPM is on the motherboard; HSM is a dedicated appliance.
 
 > 🔑 **KMS** = manages key lifecycle (creation, rotation, revocation, destruction) centrally. Think AWS KMS, Azure Key Vault.
+
+## 13. Obfuscation 
+- Technique used to hide the existence or meaning oifd a sensitive data 
