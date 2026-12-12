@@ -108,3 +108,7 @@ Two methods of *how* an algorithm processes plaintext.
 - Blowfish was a free replacement created for DES and iut weas 64-bit sized and rarelyu uses today 
 - Twofish was the followup for Blowfsh and it was the finalist but AES won 
 - RC4 was a stream cipger and was used early but now considered brokenm 
+
+2. Asymmetric algorithms 
+1. RSA 
+- Rivest, Shamir and Adleman who were the creators 
