@@ -1,4 +1,4 @@
- # DOMAIN 1 — Cryptography
+# DOMAIN 1 — Cryptography
 
 > **Cryptography** = the practice and study of writing and solving codes to hide the meaning of information from anyone who is not supposed to see it.
 
@@ -393,21 +393,22 @@ Technologies that secure **data in transit**.
 > 🔑 **AH vs ESP:** AH = no encryption (integrity/auth only). ESP = the full package (confidentiality + integrity + auth). If the exam asks "which IPsec protocol provides confidentiality?" → **ESP**.
 
 > 🔑 **Transport vs Tunnel mode:** Transport = payload only (host-to-host). Tunnel = entire packet wrapped (used in VPNs).
-- TLS 1.3 is the preferred model 
 
-## 12. Cryptographgic tools 
-- Hard ware and software tools that protect the cryptographic keys and accelerate cryptogrpahic operations 
+- **TLS 1.3** is the current preferred version
 
-1. Trusted Platform Module (TPM)
-- Cryptographic chip soldered to motherboartd ogf mist modern ciimputers
-- Designed to perform cryptographic operations and store kets 
-- It never leaves the chip in plain text 
+---
 
-2. Hardware security module - HSM
-- TPM scaled up for enterprise module 
+## 12. Cryptographic Tools
 
-3. Key management Service
-- Often a cloud servbice and centralized service that manages the entire lifecyle of cryptographic keys for an org
+Hardware and software tools that **protect cryptographic keys** and accelerate crypto operations.
 
-4. Secure Enclave 
-- Isolated coprocessor or trusted executin env built into main system-omn-chiop for modern comoutes 
+| Tool | What it is |
+|------|-----------|
+| **TPM (Trusted Platform Module)** | Crypto chip **soldered to the motherboard**. Performs crypto operations and stores keys — keys **never leave the chip in plaintext** |
+| **HSM (Hardware Security Module)** | **Enterprise-scale TPM** — dedicated hardware appliance for key management and crypto operations |
+| **KMS (Key Management Service)** | Often cloud-based — **centralized service** that manages the entire lifecycle of cryptographic keys for an org |
+| **Secure Enclave** | Isolated coprocessor / trusted execution environment built into the **system-on-chip** (e.g., Apple's Secure Enclave) |
+
+> 🔑 **TPM = device-level, HSM = enterprise-level.** Both store keys in hardware. TPM is on the motherboard; HSM is a dedicated appliance.
+
+> 🔑 **KMS** = manages key lifecycle (creation, rotation, revocation, destruction) centrally. Think AWS KMS, Azure Key Vault.
