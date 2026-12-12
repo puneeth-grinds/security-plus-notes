@@ -267,4 +267,5 @@ CAs **issue, manage, and revoke digital certificates** — they vouch that someo
 - and this can be registered to multiple websites like www.diontraining.com, mail.diontraining.com, etc.
 - If private keys compromised attackers can impersonate 
 
-4. 
+4. SAN certicate 
+- Lists multiple specific hostnae in  single certificate 
