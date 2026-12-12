@@ -60,4 +60,7 @@ Process of identifying **critical business processes** and evaluating the impact
 
 2. Categorization
 - Proess of grouping similar risks based in tgheur attributed like source diomain etc,
-1. 
+1. Operational risk 
+- Tied to dayto daty business process
+
+2. Financial risk 
