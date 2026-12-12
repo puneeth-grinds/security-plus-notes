@@ -70,6 +70,6 @@ Process of identifying **critical business processes** and evaluating the impact
 - Orgs liong term visiuon 
 
 4. Compliance and regulatory risk
-- Tied to laews and tegualtions 
+- Tied to laews and tegualtions like HIPAA etc.
 
-5. 
+5.  
