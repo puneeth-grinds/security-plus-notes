@@ -122,3 +122,4 @@ Two methods of *how* an algorithm processes plaintext.
 
 3. Diffie Hellman
 - A key exchanhe algorithm that allows two parties to agree on a shared symmetric key over an untrusted network without ever transmitting the key itself
+- ECDHE creates a key for every session 
