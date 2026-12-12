@@ -149,4 +149,9 @@ Use a **single shared key** — faster than asymmetric.
  
 ## 3. Encryption Levels
 Encryption can be applied at 
-1. Physical disk 
+1. full disk encryption 
+- Protects every single bit i the physical drive
+- Bit locker
+- strength: if stolen when off, cant read anything 
+- weakness: once the system is booted and unloicked every authenticated user and every running process can see the decrypted data 
+
