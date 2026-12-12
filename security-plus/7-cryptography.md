@@ -200,4 +200,4 @@ A **hash** is a one-way mathematical function that takes input of any size and p
 - Publick key cryptogrpahy refers to the algorithms while PKI refers to the framework which manages and has policies 
 1. Certification Authority (CA)
 - Digitally signs every public key t issues 
-- llows anyone reciebeing the key to verifu it 
+- allows anyone reciebeing the key to verifu it 
