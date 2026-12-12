@@ -393,3 +393,7 @@ Technologies that secure **data in transit**.
 > 🔑 **AH vs ESP:** AH = no encryption (integrity/auth only). ESP = the full package (confidentiality + integrity + auth). If the exam asks "which IPsec protocol provides confidentiality?" → **ESP**.
 
 > 🔑 **Transport vs Tunnel mode:** Transport = payload only (host-to-host). Tunnel = entire packet wrapped (used in VPNs).
+- TLS 1.3 is the preferred model 
+
+## 12. Cryptographgic tools 
+- Hard ware and software tools that protect the cryptographic keys and accelerate cryptogrpahic operations 
