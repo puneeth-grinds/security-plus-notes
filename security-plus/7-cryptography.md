@@ -255,3 +255,4 @@ CAs **issue, manage, and revoke digital certificates** — they vouch that someo
 1. Self-signed certificate
 - Subject and issuer are the same entity
 - Free and quick to generate 
+- no public browser or operating system will be trusted
