@@ -275,3 +275,4 @@ A digital certificate contains: **public key + owner info + CA's digital signatu
 - CSR - Certificate signing request
 - entity requests for a cert where it contains public key, common name, org and country and 
 - Private key is generated at the same time but it does not go the CA
+- Later CA performs validation and 
