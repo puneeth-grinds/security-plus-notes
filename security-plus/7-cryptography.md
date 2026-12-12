@@ -95,3 +95,8 @@ Two methods of *how* an algorithm processes plaintext.
 - **AES** = block cipher (128-bit blocks)
 
 > 🔑 **Exam shortcut:** See "padding" → block cipher. See "real-time" or "streaming" → stream cipher.
+
+## 2. Encryption Algorithms 
+
+1. Symmetric Algorithms 
+- Use a single shared key and faster compared asymmetric 
