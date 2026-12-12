@@ -96,8 +96,8 @@ Each risk is rated on two factors: **likelihood** (how probable) × **impact** (
 controls already in place tro avoiud/motogate the risk 
 
 1. Qualitative risk analysis 
-- usesdescriptive or catergorical scaled to evaluate the likelihood ad imapct
-- dis: results are subkective 
+- uses descriptive or catergorical scaled to evaluate the likelihood ad imapct
+- dis: results are subjective and need benchmarks before marking in scales 
 
 2. Quantiitauive Risk analysis 
 - 
