@@ -186,3 +186,6 @@ Encryption can be applied at different levels — from the entire disk down to i
 4. SHA-3
 - Selected by NIST
 - Backup for SHA-2
+
+5. HAMC - hash based messaged authenticated code 
+- Not a stadnalone and combines already exisiting algorithm 
