@@ -305,3 +305,5 @@ Two methods to check if a certificate has been revoked:
 
 ## 9. Digital Signatures 
 - A cryptographic signature that proves 3 things about a document: Autheticity, non-repudiation and integrity 
+- It combines hashing algorithm and asymmetric algorithm 
+- Sedner takes the docuent and runs through hash algorithm and encrypts the hash with their private key and then that produces a digitally signed document 
