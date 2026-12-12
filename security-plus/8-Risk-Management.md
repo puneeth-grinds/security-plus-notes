@@ -29,3 +29,7 @@ Cataloging everything the organization owns or relies on that has value.
 
 ## 2. Business Impact Analysis
 - Process of identifying critical business processes and evalutating the impact that would result if disrupted 
+1. Identification of critical business processes
+- Identify critical process for organization and rank them based on prioity
+
+2. 
