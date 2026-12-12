@@ -351,3 +351,6 @@ How two parties share a cryptographic key before communicating.
 | **RSA Key Exchange** | Client generates a random symmetric session key → encrypts it with the server's **public key** from TLS cert → sends it to the server |
 
 > 🔑 **DH vs RSA key exchange:** DH = both sides compute the key (never sent). RSA = client sends the key encrypted. DH with ephemeral keys (DHE/ECDHE) provides **forward secrecy** — RSA key exchange does not.
+
+## 11. Transport Encryption
+- Any tech that secures data in transit 
