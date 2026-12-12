@@ -90,3 +90,7 @@ Each risk is rated on two factors: **likelihood** (how probable) × **impact** (
 
 3. Owner
 - Owner of rtisk is respovible for managing it 
+
+4. Current mitigations
+- 
+controls already in place tro avoiud/motogate the risk 
