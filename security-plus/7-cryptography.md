@@ -194,3 +194,6 @@ A **hash** is a one-way mathematical function that takes input of any size and p
 **Key Stretching** = salt + slow hashing + **pepper** (secret value stored separately) — deliberately slows down brute-force attacks.
 
 > 🔑 **Salt prevents rainbow tables.** Without salt, identical passwords produce identical hashes — easy to crack in bulk. **Salt** = unique per user, stored with hash. **Pepper** = secret, stored separately.
+
+## 5. Public Key Infrastructure 
+- PKI is the framework that makes large-scale asymmetric cryptography possible across internet 
