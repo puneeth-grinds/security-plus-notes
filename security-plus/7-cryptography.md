@@ -1,4 +1,4 @@
-# DOMAIN 1 — Cryptography
+ # DOMAIN 1 — Cryptography
 
 > **Cryptography** = the practice and study of writing and solving codes to hide the meaning of information from anyone who is not supposed to see it.
 
@@ -352,34 +352,44 @@ How two parties share a cryptographic key before communicating.
 
 > 🔑 **DH vs RSA key exchange:** DH = both sides compute the key (never sent). RSA = client sends the key encrypted. DH with ephemeral keys (DHE/ECDHE) provides **forward secrecy** — RSA key exchange does not.
 
+---
+
 ## 11. Transport Encryption
-- Any tech that secures data in transit 
-- There are  common:
-1. TLS
-- Transport Layer security 
-- Puts S in HTTPs and wrap multiple secure connections 
-- Uses handshake, and uses asymmetric for handshake and uses symmetric for bulk operation on ecnryption 
 
- 2.SSH
- - Secure shell protocol
- - Remote login, remote command and executtion over an untrusted network 
+Technologies that secure **data in transit**.
 
-3. IPsec
-- Ineternet protocol security 
-- It runs at the network layer and encrypts entire IP packets transparetly to rhe application running above them 
-- Authentication header privided integritu and authhe tication but not confidentiality 
-- ESP provdies  Authenticity, Confidentiality and also integrity 
-- IKE - handles negotiation ofd te key
-- Itcan be operated at 2 mnodes:
-1. Transport mode 
-- Encrypts only payload of the IP packet 
+| Protocol | What it does | Key detail |
+|----------|-------------|------------|
+| **TLS** (Transport Layer Security) | Puts the **S in HTTPS** — secures web traffic | Asymmetric handshake → symmetric bulk encryption |
+| **SSH** (Secure Shell) | Remote login & command execution over untrusted networks | Port **22** |
+| **IPsec** (Internet Protocol Security) | Encrypts at the **network layer** — entire IP packets, transparent to apps above | See below |
+| **S/MIME** | **Email-level** encryption | Secures email content end-to-end |
 
-2. tunnel mode
-- Encrypts IP packjet and puts it in a new IP packet 
+### IPsec Components
 
-4. S/MIME
-- Email level encryption 
+| Component | Provides |
+|-----------|----------|
+| **AH** (Authentication Header) | Integrity + Authentication. ❌ No confidentiality |
+| **ESP** (Encapsulating Security Payload) | ✅ Confidentiality + Integrity + Authentication |
+| **IKE** (Internet Key Exchange) | Handles key negotiation |
 
-HTTPS using TLS uses port 443
-SSH using TCP port 22
-IPSEC uses 50 for ESP and 51 for AH and IKE portt 500
+### IPsec Modes
+
+| Mode | What's encrypted |
+|------|-----------------|
+| **Transport** | Only the **payload** of the IP packet |
+| **Tunnel** | Entire IP packet — wrapped inside a **new IP packet** |
+
+### Port Numbers
+
+| Protocol | Port |
+|----------|------|
+| **HTTPS (TLS)** | 443 |
+| **SSH** | 22 |
+| **IPsec ESP** | 50 |
+| **IPsec AH** | 51 |
+| **IKE** | 500 |
+
+> 🔑 **AH vs ESP:** AH = no encryption (integrity/auth only). ESP = the full package (confidentiality + integrity + auth). If the exam asks "which IPsec protocol provides confidentiality?" → **ESP**.
+
+> 🔑 **Transport vs Tunnel mode:** Transport = payload only (host-to-host). Tunnel = entire packet wrapped (used in VPNs).
