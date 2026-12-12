@@ -408,3 +408,6 @@ Technologies that secure **data in transit**.
 
 3. Key management Service
 - Often a cloud servbice and centralized service that manages the entire lifecyle of cryptographic keys for an org
+
+4. Secure Enclave 
+- Isolated coprocessor or trusted executin env built into main system-omn-chiop for modern comoutes 
