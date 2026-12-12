@@ -271,3 +271,6 @@ A digital certificate contains: **public key + owner info + CA's digital signatu
 - .cer / .crt holds certificates in .pem encoded format 
 
 ## 8. Certificate Lifecycle 
+1. Request 
+- CSR - Certificate signing request
+- entity requests for a cert where it contains public key, common name, org and country and 
