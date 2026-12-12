@@ -165,3 +165,5 @@ Encryption can be applied at different levels — from the entire disk down to i
 > 🔑 **FDE protects against physical theft, not malware.** Once the system is booted and unlocked, encryption is transparent — malware running as an authenticated process can read everything.
 
 > 🔑 **More granular = more control but more key management.** Full-disk is simplest to manage; record-level gives most precision but hardest to maintain.
+
+## 4. Hashing and Salting
