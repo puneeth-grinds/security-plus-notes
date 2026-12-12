@@ -281,3 +281,5 @@ A digital certificate contains: **public key + owner info + CA's digital signatu
 - With details related to key extension, expiry date etc.
 
 3. Distribution and Use phase
+- It will be provided to users using se cases like TLS handsahake, signed emals etc.
+- The private key needs to be kept in safe else exposure of that can be dangerous and in case it needs to bve revoked 
