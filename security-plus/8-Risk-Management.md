@@ -82,4 +82,7 @@ Each risk is rated on two factors: **likelihood** (how probable) × **impact** (
 
  ## 4. Risk Analysis
  - Analysing each identified risk deeper to understand better and more is called Risk analysis 
- 
+ 1. Impact
+  - magnituder of harm if risk occurs
+
+  2. 
