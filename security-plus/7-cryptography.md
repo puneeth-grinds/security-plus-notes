@@ -417,3 +417,5 @@ Hardware and software tools that **protect cryptographic keys** and accelerate c
 - Technique used to hide the existence or meaning oifd a sensitive data so analysis becomes difficult 
 - Used to slow down the attacker 
 
+1. Stegnaogrpahyu 
+- hiding secret data in to an ordinary, non-secret carrier file or mesage ina. way that the very existence of the hidden data in concealed 
