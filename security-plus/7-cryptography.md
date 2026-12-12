@@ -267,3 +267,5 @@ A digital certificate contains: **public key + owner info + CA's digital signatu
 > 🔑 **Wildcard vs SAN:** Wildcard = `*.domain.com` (all subdomains). SAN = specific listed hostnames (can be completely different domains).
 
 > 🔑 **X.509** = the standard for digital certificates. If the exam asks "what standard defines certificate format?" → X.509.
+
+- .cer / .crt holds certificates in .pem encoded format 
