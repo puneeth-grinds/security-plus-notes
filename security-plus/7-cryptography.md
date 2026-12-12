@@ -223,25 +223,27 @@ The **framework** that makes large-scale asymmetric cryptography possible across
 
 > 🔑 **CA = the trust anchor.** If the exam asks "who validates a digital certificate?" → the **Certificate Authority**.
 
-## 6. Certificate Authorities - CA
-- Issue trusted certificates and they ahve the power to issue, manage and revoke digital certificate
-- they vouch for the person who he claims to be 
+---
 
-1. Root CA 
-- Sits at the very top
-- The Root CA signs its own cert to attest to its own identity 
+## 6. Certificate Authorities (CA)
 
-2. Intermediate CAs
-- It is gonna be signed by Root
+CAs **issue, manage, and revoke digital certificates** — they vouch that someone is who they claim to be.
 
-3. End-Entity Certificate
-- These are certs that are signed by intermediate CA
+### Certificate Chain (Chain of Trust)
 
-1. Public CA's
-- Example: GoDaddy, Digicert etc.
-- Any browser or Os can trust 
+| Level | Role |
+|-------|------|
+| **Root CA** | Top of the chain — **signs its own certificate** (self-signed) |
+| **Intermediate CA** | Signed by the Root CA — issues certificates on its behalf |
+| **End-Entity Certificate** | Signed by an Intermediate CA — the cert your server/user actually uses |
 
-2. Private CAs
-- Enterprose set their oewn privatevPKI for their internal application etc.
+### Public vs Private CAs
 
-Ca compromise can be catastrophic 
+| Type | Example | Trust |
+|------|---------|-------|
+| **Public CA** | DigiCert, GoDaddy, Let's Encrypt | Trusted by any browser/OS by default |
+| **Private CA** | Enterprise-run internal PKI | Only trusted within the organization |
+
+> 🔑 **CA compromise is catastrophic** — if a Root CA is compromised, every certificate it ever issued is untrustworthy. This is why Root CAs are kept offline.
+
+> 🔑 **Chain of trust on the exam:** Root CA → Intermediate CA → End-Entity Certificate. The Root signs the Intermediate, the Intermediate signs the end cert.
