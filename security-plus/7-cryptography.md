@@ -174,4 +174,6 @@ Encryption can be applied at
 
  6. Record Level Encryption 
  - Encrypt specific sensitive filed while leaviung the rest of the data in plaintext 
+ - adv: even db admin cant read without key, disadv: managing key 
  
+ 7. 
