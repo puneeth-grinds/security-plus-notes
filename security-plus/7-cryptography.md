@@ -20,3 +20,4 @@
 - A method of encyryptio in which a key pair is used instead of a single key 
 - Public key is publicly distributed while the private key is kept as a secret 
 - Also called as public key cryptogrpahy 
+- Trapdoor function: easy to perform in one direction, exetremeley difficulat to reverse and requires a special secret information to reverse 
