@@ -175,3 +175,5 @@ Encryption can be applied at different levels — from the entire disk down to i
 - Provides 128 digest and now is broken 
 
 2. SHA-1  - Secure Hash Algorithm 
+- standard used for many years 
+- 160 bit digest 
