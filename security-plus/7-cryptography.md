@@ -163,4 +163,7 @@ Encryption can be applied at
  3. Volume level encryption 
  - A volume s a logfical container that may span one ormore partitions or even one or more physical disks
  - It protects everything isnder that logical volume 
+
+ 4.File-Level Encryptopm 
+ - Indivoiual gfiles are encrypted while the rest of the disk remains unencrypted
  
