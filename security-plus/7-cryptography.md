@@ -247,3 +247,6 @@ CAs **issue, manage, and revoke digital certificates** — they vouch that someo
 > 🔑 **CA compromise is catastrophic** — if a Root CA is compromised, every certificate it ever issued is untrustworthy. This is why Root CAs are kept offline.
 
 > 🔑 **Chain of trust on the exam:** Root CA → Intermediate CA → End-Entity Certificate. The Root signs the Intermediate, the Intermediate signs the end cert.
+
+## 7. Digital Certificate
+- A Document contains public key, information about the owner and the signature from the CA
