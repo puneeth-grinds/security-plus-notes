@@ -304,4 +304,4 @@ Two methods to check if a certificate has been revoked:
 > 🔑 **CRL vs OCSP:** CRL = download the whole list (can be stale). OCSP = real-time check for one cert (faster, more current).
 
 ## 9. Digital Signatures 
-- A cryptographic signature that proves 3 things about a document: Autheticity, non-repudiation and confidentiality 
+- A cryptographic signature that proves 3 things about a document: Autheticity, non-repudiation and integrity 
