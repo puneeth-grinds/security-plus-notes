@@ -43,3 +43,7 @@ Cataloging everything the organization owns or relies on that has value.
 
 5. MTTR - Mean time to repaid
 - Average time it takes to fix a failed system or component 
+
+6. MTBF - Mean time before failures
+- Number odf times the system runs in betweeb faukures'
+- higher number better the system 
