@@ -33,4 +33,8 @@ Online banking -When we login to our online banking, web browseer and the bankin
 - Asymetric encryptioon hanldes the key exchange and authetication while symmetric encryption deals with the bulk data 
 
 - Block cupher
-- Takes fixed size of plain text and convers to the same size of cipher text 
+- Takes fixed size of plain text and convers to the same size of cipher text, padding can be added at the final block
+
+- Stream cipher
+- encrypts one bit or o ne byter at a time and generates contuinousd keystem 
+
