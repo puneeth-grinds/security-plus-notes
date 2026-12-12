@@ -195,20 +195,30 @@ A **hash** is a one-way mathematical function that takes input of any size and p
 
 > 🔑 **Salt prevents rainbow tables.** Without salt, identical passwords produce identical hashes — easy to crack in bulk. **Salt** = unique per user, stored with hash. **Pepper** = secret, stored separately.
 
-## 5. Public Key Infrastructure 
-- PKI is the framework that makes large-scale asymmetric cryptography possible across internet 
-- Publick key cryptogrpahy refers to the algorithms while PKI refers to the framework which manages and has policies 
-1. Certification Authority (CA)
-- Digitally signs every public key t issues 
-- allows anyone reciebeing the key to verifu it 
+---
 
-2. Key Escrow
-- Process of storing a public key with a trusted 3 rd party that can be recovered later if the org losses it 
+## 5. Public Key Infrastructure (PKI)
 
-1. Public PKI
-- Used byu the internet at large 
+The **framework** that makes large-scale asymmetric cryptography possible across the internet. Public key cryptography = the algorithms; **PKI = the framework, policies, and management** around them.
 
-2. Private
-- Run by eenterprose interally 
+### Certificate Authority (CA)
 
-PKI provides confientiality, authenetication, integrity and non-repudiation 
+- **Digitally signs every public key it issues**
+- Allows anyone receiving the key to **verify it's authentic**
+
+### Key Escrow
+
+- Storing a copy of a key with a **trusted third party** so it can be recovered if the organization loses it
+
+### Public vs Private PKI
+
+| Type | Used by | Detail |
+|------|---------|--------|
+| **Public PKI** | The internet at large | CAs like DigiCert, Let's Encrypt — browsers trust them by default |
+| **Private PKI** | Enterprises internally | Organization runs its own CA for internal certificates |
+
+**PKI provides:** Confidentiality, Authentication, Integrity, and Non-repudiation.
+
+> 🔑 **PKI ≠ public key cryptography.** PKI is the trust framework (CAs, certificates, policies). Public key crypto is just the math (RSA, ECC).
+
+> 🔑 **CA = the trust anchor.** If the exam asks "who validates a digital certificate?" → the **Certificate Authority**.
