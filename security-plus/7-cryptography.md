@@ -403,7 +403,8 @@ Technologies that secure **data in transit**.
 - Designed to perform cryptographic operations and store kets 
 - It never leaves the chip in plain text 
 
-2. Hardware security module
+2. Hardware security module - HSM
 - TPM scaled up for enterprise module 
 
-3. Key management 
+3. Key management Service
+- Often a cloud servbice and centralized service that manages the entire lifecyle of cryptographic keys for an org
