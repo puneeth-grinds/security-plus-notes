@@ -264,3 +264,4 @@ CAs **issue, manage, and revoke digital certificates** — they vouch that someo
 3. Wildcard certificate
 - A wildcard certificate is issued for a domain with an asterisk in front of it.
 - Example: *.diontraining.com
+- and this can be registered to multiple websites like www.diontraining.com, mail.diontraining.com, etc.
