@@ -22,3 +22,5 @@
 - Also called as public key cryptogrpahy 
 - Trapdoor function: easy to perform in one direction, exetremeley difficulat to reverse and requires a special secret information to reverse 
 - Example: RSA and ECC
+- Advantahe: solves key distribution, non-repudiation 
+- Disadvantage: Slower and is rarely used 
