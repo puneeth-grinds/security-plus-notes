@@ -49,33 +49,33 @@ Process of identifying **critical business processes** and evaluating the impact
 
 > 🔑 **MTTR = time to fix. MTBF = time between breaks.** High MTBF + low MTTR = a reliable, quickly recoverable system.
 
-## 3. Risk Assessment 
-- Take the risks identified and rank/prioritixe them is called risk asessmentr 
+---
 
-1. Scoring 
-- Process of rating each idenitfied risk absed on severitry 
-- It iwl rated oin the likelihood it weill occur and the business impact odf it 
-- Visualize using a heat map 
-- Qualitive scoring means gheat maps and graphs, while wuantituve is through numbers ad ybrid is both 
+## 3. Risk Assessment
 
-2. Categorization
-- Proess of grouping similar risks based in tgheur attributed like source diomain etc,
-1. Operational risk 
-- Tied to dayto daty business process
+Taking identified risks and **ranking/prioritizing them** based on severity.
 
-2. Financial risk 
-- Involves money loss like ransomeware etc
+### Risk Scoring
 
-3. startergic risk 
-- Orgs liong term visiuon 
+Each risk is rated on two factors: **likelihood** (how probable) × **impact** (how damaging).
 
-4. Compliance and regulatory risk
-- Tied to laews and tegualtions like HIPAA etc.
+| Scoring Type | Method |
+|-------------|--------|
+| **Qualitative** | Heat maps, graphs — subjective ratings (High/Medium/Low) |
+| **Quantitative** | Numbers — dollar values, probabilities, formulas |
+| **Hybrid** | Combines both qualitative and quantitative |
 
-5.  Reputational risk 
-- damaging public trust 
+### Risk Categories
 
-6. Technical/Cyber securioty trisk 
-- Cover malware, unpatched, vulns etc.
+| Category | What it covers |
+|----------|---------------|
+| **Operational** | Day-to-day business process disruptions |
+| **Financial** | Monetary loss (e.g., ransomware payments, fraud) |
+| **Strategic** | Threats to the org's long-term vision and goals |
+| **Compliance / Regulatory** | Violations of laws and regulations (HIPAA, GDPR, etc.) |
+| **Reputational** | Damage to public trust and brand image |
+| **Technical / Cybersecurity** | Malware, unpatched vulnerabilities, system exploits |
 
-7. 
+> 🔑 **Risk = Likelihood × Impact.** A high-likelihood, high-impact risk goes to the top of the heat map. That's what gets addressed first.
+
+> 🔑 **Qualitative = subjective (heat maps). Quantitative = numbers (dollars).** The exam may ask which method uses a heat map → **qualitative**.
