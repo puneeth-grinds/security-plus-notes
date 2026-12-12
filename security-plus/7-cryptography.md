@@ -167,3 +167,5 @@ Encryption can be applied at different levels — from the entire disk down to i
 > 🔑 **More granular = more control but more key management.** Full-disk is simplest to manage; record-level gives most precision but hardest to maintain.
 
 ## 4. Hashing and Salting
+
+- Hash is a oneway mathematical function that takes an input of any size and it produces a fixed length of output 
