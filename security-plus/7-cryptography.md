@@ -367,3 +367,15 @@ How two parties share a cryptographic key before communicating.
 3. IPsec
 - Ineternet protocol security 
 - It runs at the network layer and encrypts entire IP packets transparetly to rhe application running above them 
+- Authentication header privided integritu and authhe tication but not confidentiality 
+- ESP provdies  Authenticity, Confidentiality and also integrity 
+- IKE - handles negotiation ofd te key
+- Itcan be operated at 2 mnodes:
+1. Transport mode 
+- Encrypts only payload of the IP packet 
+
+2. tunnel mode
+- Encrypts IP packjet and puts it in a new IP packet 
+
+4. S/MIME
+- Email level encryption 
