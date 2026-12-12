@@ -336,3 +336,7 @@ Combines **hashing + asymmetric encryption**.
 - We can use Diffie- hell man or RSA Key exhcange 
 1. Diffie-Hellman 
 - 2 partries agree on a shared secret key without sharinf the keyu actually
+- DHE creates a new key every session
+
+2. RSA Key exchange 
+- Client generates a randon symmetric session key, encrypts it usng the servers public key from the servers TLS crt abnd sends te ebcrypted key to the server 
