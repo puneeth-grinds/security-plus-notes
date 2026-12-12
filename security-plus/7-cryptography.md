@@ -435,4 +435,9 @@ Hardware and software tools that **protect cryptographic keys** and accelerate c
 3. control Flow falttening 
 - Rearranghe ther natural structure of the code in to a complicated state machine that is harder to follow 
 
-4. 
+4. Dead code Insertion 
+- Add useless code to misguide someone who is following that code 
+
+5. Anti-debugging tricks 
+- detect when the program is runnning under a debugger and can then refuse to behave normnally 
+
