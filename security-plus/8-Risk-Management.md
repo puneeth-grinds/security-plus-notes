@@ -48,3 +48,6 @@ Process of identifying **critical business processes** and evaluating the impact
 > 🔑 **RTO = how long can we be down? RPO = how much data can we lose?** These two drive backup and disaster recovery planning.
 
 > 🔑 **MTTR = time to fix. MTBF = time between breaks.** High MTBF + low MTTR = a reliable, quickly recoverable system.
+
+## 3. Risk Assessment 
+- Take the risks identified and rank/prioritixe them is called risk asessmentr 
