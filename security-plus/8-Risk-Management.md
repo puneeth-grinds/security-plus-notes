@@ -34,3 +34,7 @@ Cataloging everything the organization owns or relies on that has value.
 
 2. Impact Categories
 - Categorise the risks based on Financial impact, Operational impact and reputational impac
+
+3. RTO - Recovery time objective
+- Maximum amount of time a process can be doiwn beforee impact  becomes unacceptable 
+
