@@ -287,3 +287,7 @@ A digital certificate contains: **public key + owner info + CA's digital signatu
 4. CRL - Certificate Revocation list
 - Digitaly signed and prvided by the CA
 - contains revoked certs serial numers
+- Clients periodically download the CRL 
+
+5. Online certificate Status Protocol (OSCP)
+- Client sends a small query an OSCP responder checks the specifi8c certificaste and responds back 
