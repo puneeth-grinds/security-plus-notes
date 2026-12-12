@@ -171,4 +171,7 @@ Encryption can be applied at
 
  5. Database-level encryption
  - Encryption is applied to the entire database file or specific data tables.,colums or rows 
+
+ 6. Record Level Encryption 
+ - Encrypt specific sensitive filed while leaviung the rest of the data in plaintext 
  
