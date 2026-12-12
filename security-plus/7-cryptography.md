@@ -30,3 +30,4 @@
 
 - Example:
 Online banking -When we login to our online banking, web browseer and the banking server start out perfoirming assymetirc wencrytpion where they share a small size synnetric key over open internet and once we have the key, we can switch to symmetric key 
+- Asymetric encryptioon hanldes the key exchange and authetication while symmetric encryption deals with the bulk data 
