@@ -260,3 +260,7 @@ CAs **issue, manage, and revoke digital certificates** — they vouch that someo
 2. Third party certificate
 - Issued and signed by a recognized public certificate authority 
 - trusted by browsers and OS
+
+3. Wildcard certificate
+- A wildcard certificate is issued for a domain with an asterisk in front of it.
+- Example: *.diontraining.com
