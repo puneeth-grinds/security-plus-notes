@@ -67,65 +67,31 @@ Uses a **key pair** instead of a single key — also called **public key cryptog
 
 ### Hybrid Encryption
 
-Combines the best of both worlds — **asymmetric for key exchange, symmetric for bulk data**.
+**Asymmetric for key exchange → Symmetric for bulk data.** Best of both worlds.
 
-**How it works:**
 1. Asymmetric encryption securely sends the symmetric key
 2. Symmetric encryption handles the actual data (fast)
 
-**Real-world example — Online Banking:**
-1. Your browser and bank exchange keys using **asymmetric encryption** (RSA/ECC)
-2. Once connected, all data transfers use **symmetric encryption** (AES) for speed
+> This is exactly how **TLS/HTTPS** works — asymmetric handshake, symmetric session.
 
-> This is exactly how **TLS/HTTPS** works — the handshake is asymmetric, the session is symmetric.
-
-| Aspect | Role |
-|--------|------|
-| **Asymmetric** | Securely exchange the symmetric key |
-| **Symmetric** | Encrypt the actual bulk data (fast) |
-
-> 🔑 **If the exam asks "how does TLS work?" or "how does HTTPS secure data?"** → Hybrid encryption. Asymmetric for the handshake, symmetric for the session.
+> 🔑 **Exam asks "how does TLS/HTTPS secure data?"** → Hybrid encryption.
 
 ---
 
 ### Block Cipher vs Stream Cipher
 
-These are two **methods** of encrypting data — they describe *how* the algorithm processes the plaintext.
-
-#### Block Cipher
-
-- Encrypts data in **fixed-size blocks** (e.g., 128-bit blocks)
-- If the last block isn't full → **padding is added** to complete it
-- **AES** is a block cipher
-
-| Feature | Detail |
-|---------|--------|
-| **Unit** | Fixed-size blocks |
-| **Padding** | Added at the final block if needed |
-| **Example** | AES (128-bit blocks) |
-
-#### Stream Cipher
-
-- Encrypts **one bit or byte at a time**
-- Uses a **continuous keystream** (generated from key + IV)
-- Almost always **symmetric**
-- Faster for real-time data (voice, video streaming)
-
-| Feature | Detail |
-|---------|--------|
-| **Unit** | One bit/byte at a time |
-| **Keystream** | Continuous, generated from key + IV |
-| **Symmetric?** | Almost always yes |
-| **Example** | RC4, ChaCha20 |
-
-#### Block vs Stream — Quick Comparison
+Two methods of *how* an algorithm processes plaintext.
 
 | Feature | Block Cipher | Stream Cipher |
 |---------|-------------|---------------|
 | **Encrypts** | Fixed-size blocks | One bit/byte at a time |
 | **Padding** | Yes (final block) | No |
+| **Keystream** | No | Yes (continuous, from key + IV) |
 | **Speed** | Slower per unit | Faster for streaming |
-| **Use case** | File encryption, disk encryption | Real-time comms, video streaming |
+| **Use case** | File/disk encryption | Real-time comms, video |
 | **Example** | AES | RC4, ChaCha20 |
 
-> 🔑 **Block vs Stream on the exam:** Block = chunks with padding. Stream = continuous flow, no padding. If you see "padding" in a question → block cipher. If you see "real-time" or "streaming" → stream cipher.
+- Stream ciphers are almost always **symmetric**
+- **AES** = block cipher (128-bit blocks)
+
+> 🔑 **Exam shortcut:** See "padding" → block cipher. See "real-time" or "streaming" → stream cipher.
