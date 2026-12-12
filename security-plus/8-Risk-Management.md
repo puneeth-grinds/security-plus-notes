@@ -80,25 +80,26 @@ Each risk is rated on two factors: **likelihood** (how probable) × **impact** (
 
 > 🔑 **Qualitative = subjective (heat maps). Quantitative = numbers (dollars).** The exam may ask which method uses a heat map → **qualitative**.
 
- ## 4. Risk Analysis
- - Analysing each identified risk deeper to understand better and more is called Risk analysis 
- 1. Impact
-  - magnituder of harm if risk occurs
+---
 
-  2. Likelihood
-   - Change of risk occuring in a timeframe 
+## 4. Risk Analysis
 
-3. Owner
-- Owner of rtisk is respovible for managing it 
+Analyzing each identified risk **deeper** to understand its full picture.
 
-4. Current mitigations
-- 
-controls already in place tro avoiud/motogate the risk 
+### Four things to analyze per risk:
 
-1. Qualitative risk analysis 
-- uses descriptive or catergorical scaled to evaluate the likelihood ad imapct
-- dis: results are subjective and need benchmarks before marking in scales 
+| Factor | What it means |
+|--------|--------------|
+| **Impact** | Magnitude of harm if the risk occurs |
+| **Likelihood** | Chance of the risk occurring within a given timeframe |
+| **Owner** | Person responsible for managing the risk |
+| **Current Mitigations** | Controls already in place to avoid/reduce the risk |
 
-2. Quantiitauive Risk analysis 
-- Assigns hard nuimberical valyues to risk usually in dollars or pribablitlies 
-- More objective and specific 
+### Qualitative vs Quantitative Analysis
+
+| Type | Method | Limitation |
+|------|--------|-----------|
+| **Qualitative** | Descriptive/categorical scales (High/Medium/Low) | Subjective — needs agreed benchmarks before scoring |
+| **Quantitative** | Hard numerical values — dollars, probabilities | More objective and specific, but requires reliable data |
+
+> 🔑 **Risk Analysis ≠ Risk Assessment.** Assessment = rank and prioritize. Analysis = dig deeper into each risk (impact, likelihood, owner, existing controls).
