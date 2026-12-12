@@ -363,4 +363,7 @@ How two parties share a cryptographic key before communicating.
  2.SSH
  - Secure shell protocol
  - Remote login, remote command and executtion over an untrusted network 
-  
+
+3. IPsec
+- Ineternet protocol security 
+- It runs at the network layer and encrypts entire IP packets transparetly to rhe application running above them 
