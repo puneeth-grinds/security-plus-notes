@@ -425,3 +425,8 @@ Hardware and software tools that **protect cryptographic keys** and accelerate c
 2. Code Obfusction 
 - Transforming source code or compli ed code to make it harder for a. himan or anautomated toolt io udnrstand 
 - goal is to slow down who wants to undestand the sensiutive datya 
+
+1. Identifier renaming
+- renaming meaningful names with something that doesnt make sense 
+
+2. 
