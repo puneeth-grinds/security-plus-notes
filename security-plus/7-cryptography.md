@@ -359,4 +359,8 @@ How two parties share a cryptographic key before communicating.
 - Transport Layer security 
 - Puts S in HTTPs and wrap multiple secure connections 
 - Uses handshake, and uses asymmetric for handshake and uses symmetric for bulk operation on ecnryption 
- 
+
+ 2.SSH
+ - Secure shell protocol
+ - Remote login, remote command and executtion over an untrusted network 
+  
