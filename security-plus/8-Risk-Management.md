@@ -38,3 +38,5 @@ Cataloging everything the organization owns or relies on that has value.
 3. RTO - Recovery time objective
 - Maximum amount of time a process can be doiwn beforee impact  becomes unacceptable 
 
+4. RPO = Recovery Point objective
+- Maximum amount of data measured in time that business is willing t lose 
