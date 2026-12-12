@@ -322,3 +322,7 @@ Combines **hashing + asymmetric encryption**.
 > 🔑 **Digital signature ≠ confidentiality.** It proves who sent it (authenticity), that they can't deny it (non-repudiation), and that it wasn't altered (integrity). It does NOT hide the content.
 
 > 🔑 **Sender signs with private key, receiver verifies with public key.** Don't confuse with encryption (encrypt with public, decrypt with private).
+
+## 10. Key management 
+- No matter how strong the encrypting algorithm is it will narrow down to the key management 
+1. Key length 
