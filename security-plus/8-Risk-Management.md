@@ -172,3 +172,9 @@ What the organization does once a risk is fully analyzed.
 
 1. Expansionary appetite
 - Org is willing to take on more risk for the chance at higher retrurns 
+
+2. conservative appetite
+- Org deliberately keeps risk low even at the cost of slower growth 
+
+3. Neutralized or balanced
+- Trying to strike balance between both 
