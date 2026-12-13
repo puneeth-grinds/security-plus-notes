@@ -39,4 +39,8 @@ Structured process to **evaluate, compare, and choose** an outside company to pr
 2. Response Time SLO
 - how quickly the vendor should start working on a outage 
 
-3. 
+3. Resolution Time SLO
+- how quickly the problem is solved
+
+4. Performance SLO
+- Speed or throughput of the service provided
