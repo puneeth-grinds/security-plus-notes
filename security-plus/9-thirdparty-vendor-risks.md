@@ -7,3 +7,6 @@
 
 1. The request of proposal
 - Where the buyer describes the problem and asks vendors to submit a complete proposal that explains how they would solve it 
+
+2. Request for information
+- When an organization is in research phase and does not yet know enough to write a full request for proposal
