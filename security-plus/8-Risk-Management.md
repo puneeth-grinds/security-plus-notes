@@ -141,24 +141,27 @@ A **documented, living list** of all identified risks and the information needed
 
 > 🔑 **Risk register is a living document** — it gets updated as risks change, new risks appear, or controls are implemented.
 
-## 7. Risk Treatment stratergies
-- startergies the org use ince they deeply study the irsk 
-1. Transfer
-- shofts the dfinancial impactr od the tisk to a trhird party
-- Buying insurance 
-- It transfers the financial consequences but the underlying threat still remains in place 
+---
 
-2. Accepting the risk 
-- Acknowwldging risk exiosts and do n othin g about it 
-- Exemption - Excludes a party from a specific rule entierly
-- Exceptions -Allow a party to deviate fropmp the rule under defined conditions 
+## 7. Risk Treatment Strategies
 
-- Silent acceptance - Accept the risk and never tells anything to anyone about it
+What the organization does once a risk is fully analyzed.
 
-3. Avoiding the risk
- - chnaging the plan or activituy to aviud the riusk 
- - When ther risk is so high n o amount of mititgation or transfer will be able to accept it 
+| Strategy | What it means | Example |
+|----------|--------------|---------|
+| **Transfer** | Shift the **financial impact** to a third party | Buying insurance. Note: transfers the cost, but the **underlying threat still exists** |
+| **Accept** | Acknowledge the risk exists and **do nothing** about it | Risk is too low to justify the cost of mitigation |
+| **Avoid** | **Change the plan or activity** to eliminate the risk entirely | When risk is so high that no mitigation or transfer can bring it to acceptable levels |
+| **Mitigate** | Take action to **reduce the likelihood and/or impact** | Applying patches, adding firewalls, training employees |
 
- 4. Mitigate the risk 
- - Taking the action to redice its likelihoood and impactr of it 
- 
+### Acceptance Subtypes
+
+| Type | Detail |
+|------|--------|
+| **Exemption** | Excludes a party from a rule **entirely** |
+| **Exception** | Allows a party to deviate from a rule **under defined conditions** |
+| **Silent acceptance** | Accepts the risk **without informing anyone** — risky and not recommended |
+
+> 🔑 **Transfer ≠ eliminate.** Insurance transfers the financial burden, but the threat is still there. The exam loves this distinction.
+
+> 🔑 **Exemption vs Exception:** Exemption = rule doesn't apply at all. Exception = rule applies but with approved deviations.
