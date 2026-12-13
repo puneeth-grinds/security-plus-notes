@@ -166,15 +166,21 @@ What the organization does once a risk is fully analyzed.
 
 > 🔑 **Exemption vs Exception:** Exemption = rule doesn't apply at all. Exception = rule applies but with approved deviations.
 
+---
+
 ## 8. Risk Appetite and Tolerance
-- Risk appetite is the amount and type of risk that the org is able to accept based on its objective
-- Risk tolerance is operational threshod that defines when a risk has crossed the line and demands actions 
 
-1. Expansionary appetite
-- Org is willing to take on more risk for the chance at higher retrurns 
+- **Risk Appetite** = the amount and type of risk an org is **willing to accept** based on its objectives
+- **Risk Tolerance** = the operational **threshold** that defines when a risk has crossed the line and **demands action**
 
-2. conservative appetite
-- Org deliberately keeps risk low even at the cost of slower growth 
+### Appetite Types
 
-3. Neutralized or balanced
-- Trying to strike balance between both 
+| Type | Approach |
+|------|----------|
+| **Expansionary** | Willing to take on **more risk** for the chance at higher returns |
+| **Conservative** | Deliberately keeps risk **low**, even at the cost of slower growth |
+| **Neutral / Balanced** | Strikes a **balance** between risk-taking and caution |
+
+> 🔑 **Appetite = how much risk we WANT to take. Tolerance = the line where we MUST act.** Appetite is strategic (set by leadership); tolerance is the operational limit.
+
+> 🔑 **Exam example:** A startup (expansionary) accepts more risk than a bank (conservative). Both have tolerance thresholds that trigger action when crossed.
