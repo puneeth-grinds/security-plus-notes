@@ -169,3 +169,6 @@ What the organization does once a risk is fully analyzed.
 ## 8. Risk Appetite and Tolerance
 - Risk appetite is the amount and type of risk that the org is able to accept based on its objective
 - Risk tolerance is operational threshod that defines when a risk has crossed the line and demands actions 
+
+1. Expansionary appetite
+- Org is willing to take on more risk for the chance at higher retrurns 
