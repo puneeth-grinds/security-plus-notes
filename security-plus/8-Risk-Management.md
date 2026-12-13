@@ -120,3 +120,6 @@ The **quantitative side** of risk analysis — helps compare the **cost of a ris
 
 ## 6. Risk Register
 - Documented living list that the organization has identified, along with the infrtomation needed to manage each one 
+- Each row captures a defined set of rules and information for each risk
+1. Unique risk ID - unique id to identify each risk 
+2. 
