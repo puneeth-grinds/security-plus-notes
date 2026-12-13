@@ -13,3 +13,6 @@
 
 3. request for quote
 - when the org knows what exactly you want and the only question remaining is what it costs
+
+4. Expression of interest
+- Early informal indication for vendors would they like to compete for an upcoming opportunity 
