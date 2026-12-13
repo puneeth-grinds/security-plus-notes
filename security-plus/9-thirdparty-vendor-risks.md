@@ -44,3 +44,7 @@ Structured process to **evaluate, compare, and choose** an outside company to pr
 
 4. Performance SLO
 - Speed or throughput of the service provided
+
+5. Vendor monitoring 
+- where org do their service level moniutoring and concile it with the cendore report every month 
+
