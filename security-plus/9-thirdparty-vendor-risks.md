@@ -103,3 +103,6 @@ Ongoing oversight of vendors **throughout the contract lifecycle**.
 
 6. financial and ROI
 - should make economic sense
+
+7. Vendor lock in 
+- situation where the cost, time and oerational pain of switchiug away from a vendor is more than keepoing them is vendor lock in 
