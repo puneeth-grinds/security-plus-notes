@@ -84,3 +84,6 @@ Structured process to **evaluate, compare, and choose** an outside company to pr
 5. compliance attestation 
 - formal statement usually signed by a senior officer or by an independent audito, that the vendor meets a specific compliance 
  
+ 6. Penetration testing 
+  - Hire a test to attacjer the vendors produyct withiun the rules trghe provide
+  
