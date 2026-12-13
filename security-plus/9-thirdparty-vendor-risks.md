@@ -10,3 +10,6 @@
 
 2. Request for information
 - When an organization is in research phase and does not yet know enough to write a full request for proposal
+
+3. request for quote
+- when the org knows what exactly you want and the only question remaining is what it costs
