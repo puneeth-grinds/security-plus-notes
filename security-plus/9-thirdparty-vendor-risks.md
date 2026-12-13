@@ -19,3 +19,6 @@
 
 5. Due diligence
 - Orgs need toperform a deep background perfromance that we need to do before we sign up a contract
+
+6. Conflict of Interest
+- when someone involved in choosing the vendor has a personal or financial relationship that could improperlu influence their decision 
