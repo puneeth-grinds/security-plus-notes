@@ -140,3 +140,6 @@ A **documented, living list** of all identified risks and the information needed
 > 🔑 **Inherent risk = before controls. Residual risk = after controls.** The goal is to bring residual risk down to an acceptable level.
 
 > 🔑 **Risk register is a living document** — it gets updated as risks change, new risks appear, or controls are implemented.
+
+## 7. Risk Treatment stratergies
+- startergies the org use ince they deeply study the irsk 
