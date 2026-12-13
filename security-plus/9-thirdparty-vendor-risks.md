@@ -72,4 +72,5 @@ Structured process to **evaluate, compare, and choose** an outside company to pr
 1. Right to audit
 - Legal authority to inspect vendors environmewnts, co ntyrols and records 
 
-2. 
+2. Service level monitoring 
+- Measuring of vendor performance against the service legvel agreement 
