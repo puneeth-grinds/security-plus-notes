@@ -107,3 +107,6 @@ Analyzing each identified risk **deeper** to understand its full picture.
 ## 5. Risk Calculations 
 - It is the quantitative side of risk analysis 
 - Quantitative analysis helps us understand the cost of the risk to the cost of the control 
+
+1. SLE - Single loss expectancy 
+- The dollar amount expected to lose from a single occurance of the risk 
