@@ -49,3 +49,8 @@ Structured process to **evaluate, compare, and choose** an outside company to pr
 
 - Org performs its own **service-level monitoring** and reconciles it with the **vendor's report** on a regular basis (typically monthly)
 - Ensures the vendor is actually meeting the SLOs defined in the SLA
+
+## 3. Agreement Types
+
+1. Memorandum of understanding 
+- a written declaration of mutual intent between two or more parties 
