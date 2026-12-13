@@ -111,3 +111,6 @@ Analyzing each identified risk **deeper** to understand its full picture.
 1. SLE - Single loss expectancy 
 - The dollar amount expected to lose from a single occurance of the risk 
 - Formula is: Asset factor * Exposure factor
+
+2. Anualized Rate of occurance
+- The number of times per year a risk is expected to occur 
