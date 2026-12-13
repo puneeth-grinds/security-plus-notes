@@ -143,3 +143,5 @@ A **documented, living list** of all identified risks and the information needed
 
 ## 7. Risk Treatment stratergies
 - startergies the org use ince they deeply study the irsk 
+1. Transfer
+- shofts the dfinancial impactr od the tisk to a trhird party
