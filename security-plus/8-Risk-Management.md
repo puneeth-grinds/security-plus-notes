@@ -117,3 +117,6 @@ The **quantitative side** of risk analysis — helps compare the **cost of a ris
 | **ALE** | Annualized Loss Expectancy | Dollar amount expected to **lose per year** from this risk | SLE × ARO |
 
 > 🔑 **ALE = SLE × ARO.** If a server worth $100K has a 20% exposure factor (SLE = $20K) and fails twice a year (ARO = 2), then ALE = $40K/year. If the control costs less than $40K → worth implementing.
+
+## 6. Risk Register
+- Documented living list that the organization has identified, along with the infrtomation needed to manage each one 
