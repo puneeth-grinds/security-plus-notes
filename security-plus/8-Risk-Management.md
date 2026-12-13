@@ -159,4 +159,5 @@ A **documented, living list** of all identified risks and the information needed
  - chnaging the plan or activituy to aviud the riusk 
  - When ther risk is so high n o amount of mititgation or transfer will be able to accept it 
 
- 4. 
+ 4. Mitigate the risk 
+ - 
