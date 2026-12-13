@@ -103,3 +103,6 @@ Analyzing each identified risk **deeper** to understand its full picture.
 | **Quantitative** | Hard numerical values — dollars, probabilities | More objective and specific, but requires reliable data |
 
 > 🔑 **Risk Analysis ≠ Risk Assessment.** Assessment = rank and prioritize. Analysis = dig deeper into each risk (impact, likelihood, owner, existing controls).
+
+## 5. Risk Calculations 
+- It is the quantitative side of risk analysis 
