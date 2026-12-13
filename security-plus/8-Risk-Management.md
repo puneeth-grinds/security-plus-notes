@@ -152,3 +152,5 @@ A **documented, living list** of all identified risks and the information needed
 - Acknowwldging risk exiosts and do n othin g about it 
 - Exemption - Excludes a party from a specific rule entierly
 - Exceptions -Allow a party to deviate fropmp the rule under defined conditions 
+
+- Silent acceptance - Accept the risk and never tells anything to anyone about it
