@@ -105,17 +105,17 @@ Factors that limit what the org or vendor can do.
 
 > 🔑 **Geography matters for compliance.** Data stored in the EU falls under GDPR regardless of where the org is headquartered.
 
-## 6. Rules of engagement 
-- ground rules on what a vendor is allowed to do and what they are not allowed to do when theyt allowed toi dio iut and how thety are required to doi it while htey do it 
+---
 
-1. Permitted activities
-- what the vendor is allowed to do 
+## 6. Rules of Engagement
 
-2. Scope boundaries
-- Lines against the engagement 
+Ground rules defining what a vendor is **allowed to do**, **when** they can do it, and **how** they must do it.
 
-3. Methodologies
-- how the vendor will follow the work 
+| Rule | What it defines |
+|------|----------------|
+| **Permitted Activities** | What the vendor is **allowed** to do |
+| **Scope Boundaries** | Lines the vendor must **not cross** |
+| **Methodologies** | **How** the vendor will carry out the work |
+| **Reporting Requirements** | How, when, and to whom the vendor **communicates** findings or status |
 
-4. Reporting requirements
-- Define how, when and to whom the vendor communicates
+> 🔑 **Rules of engagement are critical for penetration testing.** Without clear scope boundaries, a pen tester could accidentally disrupt production systems or test out-of-scope assets.
