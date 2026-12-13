@@ -106,3 +106,4 @@ Analyzing each identified risk **deeper** to understand its full picture.
 
 ## 5. Risk Calculations 
 - It is the quantitative side of risk analysis 
+- Quantitative analysis helps us understand the cost of the risk to the cost of the control 
