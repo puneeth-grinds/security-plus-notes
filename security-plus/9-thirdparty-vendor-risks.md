@@ -29,3 +29,6 @@ Structured process to **evaluate, compare, and choose** an outside company to pr
 ## 2. Service-Level Agreements 
 1. SLA - Service Level Agreement
 - It is a formal and a written agreement between a service provider and a customer that defines what leve of service can be expected from the service provider to the customer
+
+2. Service Level Objective
+- The specific, measureable target that the organization is aiming to achieve
