@@ -6,4 +6,4 @@
 - Part of security perimeter
 
 1. The request of proposal
-- 
+- Where the buyer describes the problem and asks vendors to submit a complete proposal that explains how they would solve it 
