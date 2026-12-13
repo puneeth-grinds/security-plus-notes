@@ -65,3 +65,5 @@ Structured process to **evaluate, compare, and choose** an outside company to pr
 > 🔑 **MOU = intent (softer). MOA = obligations (stronger).** MOU says "we agree to work together." MOA says "here's exactly who does what."
 
 > 🔑 **MSA + SOW work together.** MSA = the umbrella agreement (general terms). SOW = the specific project details under that umbrella.
+
+## 4. Vendor monitoring 
