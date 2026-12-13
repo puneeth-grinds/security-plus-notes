@@ -91,3 +91,6 @@ Ongoing oversight of vendors **throughout the contract lifecycle**.
 
 2. Resource availability 
 - Refer to everything needed that goes beyound an org or vendors personnel
+
+3. Environment
+- Refers to where and how the vendor operates, including the technical env, physical env and the operational env 
