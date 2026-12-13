@@ -107,3 +107,8 @@ Factors that limit what the org or vendor can do.
 
 ## 6. Rules of engagement 
 - ground rules on what a vendor is allowed to do and what they are not allowed to do when theyt allowed toi dio iut and how thety are required to doi it while htey do it 
+
+1. Permitted activities
+- what the vendor is allowed to do 
+
+2. 
