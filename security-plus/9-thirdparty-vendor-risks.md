@@ -100,3 +100,6 @@ Ongoing oversight of vendors **throughout the contract lifecycle**.
 
 5. Gerography and jurisdication 
 - Where the vendor data lives physically and which government rules apply to that 
+
+6. financial and ROI
+- should make economic sense
