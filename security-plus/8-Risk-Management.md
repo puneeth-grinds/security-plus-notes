@@ -104,17 +104,16 @@ Analyzing each identified risk **deeper** to understand its full picture.
 
 > 🔑 **Risk Analysis ≠ Risk Assessment.** Assessment = rank and prioritize. Analysis = dig deeper into each risk (impact, likelihood, owner, existing controls).
 
-## 5. Risk Calculations 
-- It is the quantitative side of risk analysis 
-- Quantitative analysis helps us understand the cost of the risk to the cost of the control 
+---
 
-1. SLE - Single loss expectancy 
-- The dollar amount expected to lose from a single occurance of the risk 
-- Formula is: Asset factor * Exposure factor
+## 5. Risk Calculations
 
-2. Anualized Rate of occurance
-- The number of times per year a risk is expected to occur 
+The **quantitative side** of risk analysis — helps compare the **cost of a risk** vs the **cost of a control**.
 
-3. Anualized Loss Exptectancy 
-- The dollar amount that is expected to lose per year from this risk 
-- Formual is: SLE * ARO
+| Metric | Full Name | What it is | Formula |
+|--------|-----------|-----------|---------|
+| **SLE** | Single Loss Expectancy | Dollar amount lost from **one occurrence** | Asset Value × Exposure Factor |
+| **ARO** | Annualized Rate of Occurrence | Number of times per year the risk is **expected to occur** | — |
+| **ALE** | Annualized Loss Expectancy | Dollar amount expected to **lose per year** from this risk | SLE × ARO |
+
+> 🔑 **ALE = SLE × ARO.** If a server worth $100K has a 20% exposure factor (SLE = $20K) and fails twice a year (ARO = 2), then ALE = $40K/year. If the control costs less than $40K → worth implementing.
