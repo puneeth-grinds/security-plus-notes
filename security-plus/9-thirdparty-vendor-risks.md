@@ -117,4 +117,5 @@ Factors that limit what the org or vendor can do.
 3. Methodologies
 - how the vendor will follow the work 
 
-4. 
+4. Reporting requirements
+- Define how, when and to whom the vendor communicates
