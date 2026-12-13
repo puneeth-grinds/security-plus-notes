@@ -118,16 +118,25 @@ The **quantitative side** of risk analysis — helps compare the **cost of a ris
 
 > 🔑 **ALE = SLE × ARO.** If a server worth $100K has a 20% exposure factor (SLE = $20K) and fails twice a year (ARO = 2), then ALE = $40K/year. If the control costs less than $40K → worth implementing.
 
+---
+
 ## 6. Risk Register
-- Documented living list that the organization has identified, along with the infrtomation needed to manage each one 
-- Each row captures a defined set of rules and information for each risk
-1. Unique risk ID - unique id to identify each risk 
-2. Risk Description - decription about risk 
-3. Risk Category - operational and finaancial, regulatory, cyber security etc/
-4. Impact and Likelihood ratiinghs - chance of occuring and its iompact on business
-5. Inherent risk score - Severity of the risk before any controls are applied 
-6. Current mitigations or controls - Ideas to mitigate the risk's impact and likelihood 
-7. Residual risk score - Severity of the risk aftr mitigations 
-8. Treatment plan - Budget, deadlines and controls for the risk 
-9. Risk owner - Name indiviual for the risk 
-10. Review date and status - status of the risk 
+
+A **documented, living list** of all identified risks and the information needed to manage each one. Each row captures:
+
+| Field | What it records |
+|-------|----------------|
+| **Unique Risk ID** | Identifier for tracking |
+| **Risk Description** | What the risk is |
+| **Risk Category** | Operational, financial, regulatory, cybersecurity, etc. |
+| **Impact & Likelihood Ratings** | Chance of occurring and business impact |
+| **Inherent Risk Score** | Severity **before** any controls are applied |
+| **Current Mitigations / Controls** | What's already in place to reduce the risk |
+| **Residual Risk Score** | Severity **after** mitigations are applied |
+| **Treatment Plan** | Budget, deadlines, and planned controls |
+| **Risk Owner** | Named individual accountable for the risk |
+| **Review Date & Status** | Current status and next review date |
+
+> 🔑 **Inherent risk = before controls. Residual risk = after controls.** The goal is to bring residual risk down to an acceptable level.
+
+> 🔑 **Risk register is a living document** — it gets updated as risks change, new risks appear, or controls are implemented.
