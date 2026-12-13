@@ -57,3 +57,7 @@ Structured process to **evaluate, compare, and choose** an outside company to pr
 
 2. Memorandum of agreement
 - Describes a cooperative relationship and spells out specific roles, responsibilities and obligations of eacgh partie 
+
+3. non disclousre sgareement
+- Legal binding that requires parties t keep certtain information or data confidential 
+
