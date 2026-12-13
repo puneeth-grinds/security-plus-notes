@@ -1,24 +1,27 @@
-# Domain 5 - Third party vendor risks
-- Risks that come when organizationw depends on third party 
+# DOMAIN 5 — Third-Party Vendor Risks
 
-1. ## Vendor Selection 
-- structured process an organization uses to evaluate, compare, and ultimately choose an outside company to provide a product or a service 
-- Part of security perimeter
+> Risks that arise when an organization **depends on outside companies** for products or services. Vendors become part of the **security perimeter**.
 
-1. The request of proposal
-- Where the buyer describes the problem and asks vendors to submit a complete proposal that explains how they would solve it 
+---
 
-2. Request for information
-- When an organization is in research phase and does not yet know enough to write a full request for proposal
+## 1. Vendor Selection
 
-3. request for quote
-- when the org knows what exactly you want and the only question remaining is what it costs
+Structured process to **evaluate, compare, and choose** an outside company to provide a product or service.
 
-4. Expression of interest
-- Early informal indication for vendors would they like to compete for an upcoming opportunity 
+### Procurement Documents
 
-5. Due diligence
-- Orgs need toperform a deep background perfromance that we need to do before we sign up a contract
+| Document | When to use |
+|----------|------------|
+| **RFP (Request for Proposal)** | Buyer describes the problem → vendors submit a **complete proposal** explaining how they'd solve it |
+| **RFI (Request for Information)** | Org is in the **research phase** — doesn't know enough yet to write a full RFP |
+| **RFQ (Request for Quote)** | Org knows **exactly what they want** — only question left is **cost** |
+| **EOI (Expression of Interest)** | Early, informal check — would vendors **like to compete** for an upcoming opportunity? |
 
-6. Conflict of Interest
-- when someone involved in choosing the vendor has a personal or financial relationship that could improperlu influence their decision 
+### Key Considerations
+
+- **Due Diligence** — deep background check on the vendor **before signing a contract** (financials, security posture, reputation, compliance)
+- **Conflict of Interest** — when someone involved in choosing the vendor has a **personal or financial relationship** that could improperly influence their decision
+
+> 🔑 **RFI → RFP → RFQ** is the typical flow: research first, then full proposals, then pricing. The exam may ask which comes first when you're still exploring → **RFI**.
+
+> 🔑 **Due diligence happens BEFORE the contract is signed.** Not after. If the exam asks "when should vendor risk assessment occur?" → before signing.
