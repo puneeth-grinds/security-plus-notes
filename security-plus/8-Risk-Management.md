@@ -123,4 +123,5 @@ The **quantitative side** of risk analysis — helps compare the **cost of a ris
 - Each row captures a defined set of rules and information for each risk
 1. Unique risk ID - unique id to identify each risk 
 2. Risk Description - decription about risk 
-3. 
+3. Risk Category - operational and finaancial, regulatory, cyber security etc/
+4. 
