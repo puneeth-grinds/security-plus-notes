@@ -69,5 +69,7 @@ Structured process to **evaluate, compare, and choose** an outside company to pr
 ## 4. Vendor monitoring 
 - Monitoring the vendor through various attributes like right to audit, server level monitoring, vendor registry etc. thoughout the liecycle is called vendor moitoring 
 
-1. Right to auditr
+1. Right to audit
 - Legal authority to inspect vendors environmewnts, co ntyrols and records 
+
+2. 
