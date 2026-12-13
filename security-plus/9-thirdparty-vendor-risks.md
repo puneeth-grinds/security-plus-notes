@@ -54,3 +54,6 @@ Structured process to **evaluate, compare, and choose** an outside company to pr
 
 1. Memorandum of understanding 
 - a written declaration of mutual intent between two or more parties 
+
+2. Memorandum of agreement
+- Describes a cooperative relationship and spells out specific roles, responsibilities and obligations of eacgh partie 
