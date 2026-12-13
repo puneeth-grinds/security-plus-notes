@@ -129,3 +129,5 @@ The **quantitative side** of risk analysis — helps compare the **cost of a ris
 6. Current mitigations or controls - Ideas to mitigate the risk's impact and likelihood 
 7. Residual risk score - Severity of the risk aftr mitigations 
 8. Treatment plan - Budget, deadlines and controls for the risk 
+9. Risk owner - Name indiviual for the risk 
+10. Review date and status - status of the risk 
