@@ -32,3 +32,11 @@ Structured process to **evaluate, compare, and choose** an outside company to pr
 
 2. Service Level Objective
 - The specific, measureable target that the organization is aiming to achieve
+
+1. Availability SLO
+- Talks about the vendor keeping the service uptime in terms of per month 
+
+2. Response Time SLO
+- how quickly the vendor should start working on a outage 
+
+3. 
