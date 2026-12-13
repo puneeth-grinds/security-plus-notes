@@ -16,3 +16,6 @@
 
 4. Expression of interest
 - Early informal indication for vendors would they like to compete for an upcoming opportunity 
+
+5. Due diligence
+- Orgs need toperform a deep background perfromance that we need to do before we sign up a contract
