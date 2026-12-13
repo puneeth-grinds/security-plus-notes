@@ -61,3 +61,7 @@ Structured process to **evaluate, compare, and choose** an outside company to pr
 3. non disclousre sgareement
 - Legal binding that requires parties t keep certtain information or data confidential 
 
+4. Master servive agreement 
+- Framework that governs the ongoing relationship between two parties 
+
+4. 
