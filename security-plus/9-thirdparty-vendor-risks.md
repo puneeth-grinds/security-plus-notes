@@ -3,3 +3,7 @@
 
 1. ## Vendor Selection 
 - structured process an organization uses to evaluate, compare, and ultimately choose an outside company to provide a product or a service 
+- Part of security perimeter
+
+1. The request of proposal
+- 
