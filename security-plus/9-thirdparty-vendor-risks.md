@@ -67,3 +67,7 @@ Structured process to **evaluate, compare, and choose** an outside company to pr
 > 🔑 **MSA + SOW work together.** MSA = the umbrella agreement (general terms). SOW = the specific project details under that umbrella.
 
 ## 4. Vendor monitoring 
+- Monitoring the vendor through various attributes like right to audit, server level monitoring, vendor registry etc. thoughout the liecycle is called vendor moitoring 
+
+1. Right to auditr
+- Legal authority to inspect vendors environmewnts, co ntyrols and records 
