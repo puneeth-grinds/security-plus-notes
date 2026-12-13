@@ -86,4 +86,8 @@ Ongoing oversight of vendors **throughout the contract lifecycle**.
 > 🔑 **Right to audit** is a contract clause — without it, the org has no legal right to inspect the vendor's controls.
 
 ## 5. Limitations and constraints
-- 
+1. Staffing limitation 
+- Less staffs 
+
+2. Resource availability 
+- Refer to everything needed that goes beyound an org or vendors personnel
