@@ -114,4 +114,7 @@ Factors that limit what the org or vendor can do.
 2. Scope boundaries
 - Lines against the engagement 
 
-3. 
+3. Methodologies
+- how the vendor will follow the work 
+
+4. 
