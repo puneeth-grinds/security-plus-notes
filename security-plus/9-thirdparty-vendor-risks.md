@@ -85,24 +85,22 @@ Ongoing oversight of vendors **throughout the contract lifecycle**.
 
 > 🔑 **Right to audit** is a contract clause — without it, the org has no legal right to inspect the vendor's controls.
 
-## 5. Limitations and constraints
-1. Staffing limitation 
-- Less staffs 
+---
 
-2. Resource availability 
-- Refer to everything needed that goes beyound an org or vendors personnel
+## 5. Limitations and Constraints
 
-3. Environment
-- Refers to where and how the vendor operates, including the technical env, physical env and the operational env 
+Factors that limit what the org or vendor can do.
 
-4. Legal and regulatory factors
-- reulations and compliance 
+| Constraint | What it means |
+|-----------|--------------|
+| **Staffing** | Not enough people to manage or oversee vendor relationships |
+| **Resource Availability** | Everything beyond personnel — budget, tools, infrastructure |
+| **Environment** | Where and how the vendor operates — technical, physical, and operational environments |
+| **Legal & Regulatory** | Regulations and compliance requirements that restrict options |
+| **Geography & Jurisdiction** | Where vendor data **physically resides** and which **government rules** apply to it |
+| **Financial / ROI** | The vendor relationship must make **economic sense** |
+| **Vendor Lock-In** | When the cost, time, and operational pain of **switching away** from a vendor exceeds the cost of staying |
 
-5. Gerography and jurisdication 
-- Where the vendor data lives physically and which government rules apply to that 
+> 🔑 **Vendor lock-in** is a major exam topic. If switching costs are too high, the org loses negotiating power and flexibility. Mitigation: use open standards, avoid proprietary formats.
 
-6. financial and ROI
-- should make economic sense
-
-7. Vendor lock in 
-- situation where the cost, time and oerational pain of switchiug away from a vendor is more than keepoing them is vendor lock in 
+> 🔑 **Geography matters for compliance.** Data stored in the EU falls under GDPR regardless of where the org is headquartered.
