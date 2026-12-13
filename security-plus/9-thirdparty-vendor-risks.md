@@ -104,3 +104,6 @@ Factors that limit what the org or vendor can do.
 > 🔑 **Vendor lock-in** is a major exam topic. If switching costs are too high, the org loses negotiating power and flexibility. Mitigation: use open standards, avoid proprietary formats.
 
 > 🔑 **Geography matters for compliance.** Data stored in the EU falls under GDPR regardless of where the org is headquartered.
+
+## 6. Rules of engagement 
+- ground rules on what a vendor is allowed to do and what they are not allowed to do when theyt allowed toi dio iut and how thety are required to doi it while htey do it 
