@@ -124,4 +124,5 @@ The **quantitative side** of risk analysis — helps compare the **cost of a ris
 1. Unique risk ID - unique id to identify each risk 
 2. Risk Description - decription about risk 
 3. Risk Category - operational and finaancial, regulatory, cyber security etc/
-4. 
+4. Impact and Likelihood ratiinghs - chance of occuring and its iompact on business
+5. 
