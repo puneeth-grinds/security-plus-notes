@@ -111,4 +111,7 @@ Factors that limit what the org or vendor can do.
 1. Permitted activities
 - what the vendor is allowed to do 
 
-2. 
+2. Scope boundaries
+- Lines against the engagement 
+
+3. 
