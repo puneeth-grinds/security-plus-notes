@@ -98,4 +98,5 @@ Ongoing oversight of vendors **throughout the contract lifecycle**.
 4. Legal and regulatory factors
 - reulations and compliance 
 
-5. 
+5. Gerography and jurisdication 
+- Where the vendor data lives physically and which government rules apply to that 
