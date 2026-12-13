@@ -80,3 +80,7 @@ Structured process to **evaluate, compare, and choose** an outside company to pr
 
 4. Vendor assessment
 - Periodic re-evaluation of a vendors security and risk posture during thr life of contract 
+
+5. compliance attestation 
+- formal statement usually signed by a senior officer or by an independent audito, that the vendor meets a specific compliance 
+ 
