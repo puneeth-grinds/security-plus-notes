@@ -114,3 +114,7 @@ Analyzing each identified risk **deeper** to understand its full picture.
 
 2. Anualized Rate of occurance
 - The number of times per year a risk is expected to occur 
+
+3. Anualized Loss Exptectancy 
+- The dollar amount that is expected to lose per year from this risk 
+- Formual is: SLE * ARO
