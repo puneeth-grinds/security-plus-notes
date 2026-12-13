@@ -165,3 +165,6 @@ What the organization does once a risk is fully analyzed.
 > 🔑 **Transfer ≠ eliminate.** Insurance transfers the financial burden, but the threat is still there. The exam loves this distinction.
 
 > 🔑 **Exemption vs Exception:** Exemption = rule doesn't apply at all. Exception = rule applies but with approved deviations.
+
+## 8. Risk Appetite and Tolerance
+- Risk appetite is the amount and type of risk that the org is able to accept based on its objective
