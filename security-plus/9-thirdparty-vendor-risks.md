@@ -50,21 +50,18 @@ Structured process to **evaluate, compare, and choose** an outside company to pr
 - Org performs its own **service-level monitoring** and reconciles it with the **vendor's report** on a regular basis (typically monthly)
 - Ensures the vendor is actually meeting the SLOs defined in the SLA
 
+---
+
 ## 3. Agreement Types
 
-1. Memorandum of understanding 
-- a written declaration of mutual intent between two or more parties 
+| Agreement | What it is |
+|-----------|-----------|
+| **MOU (Memorandum of Understanding)** | Written declaration of **mutual intent** between two or more parties — not always legally binding |
+| **MOA (Memorandum of Agreement)** | Describes a cooperative relationship — spells out **specific roles, responsibilities, and obligations** of each party |
+| **NDA (Non-Disclosure Agreement)** | Legally binding — requires parties to keep certain **information confidential** |
+| **MSA (Master Service Agreement)** | **Framework** that governs the ongoing relationship between two parties — covers general terms |
+| **SOW (Statement of Work)** | Defines the **specific work** the provider will do — deliverables, timeline, milestones |
 
-2. Memorandum of agreement
-- Describes a cooperative relationship and spells out specific roles, responsibilities and obligations of eacgh partie 
+> 🔑 **MOU = intent (softer). MOA = obligations (stronger).** MOU says "we agree to work together." MOA says "here's exactly who does what."
 
-3. non disclousre sgareement
-- Legal binding that requires parties t keep certtain information or data confidential 
-
-4. Master servive agreement 
-- Framework that governs the ongoing relationship between two parties 
-
-5. statement of work 
-- Talks about the specific work that the provider will work on and also talk about deliverables, timeline, milestones etc.
-
-6. 
+> 🔑 **MSA + SOW work together.** MSA = the umbrella agreement (general terms). SOW = the specific project details under that umbrella.
