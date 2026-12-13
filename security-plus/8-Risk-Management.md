@@ -154,3 +154,9 @@ A **documented, living list** of all identified risks and the information needed
 - Exceptions -Allow a party to deviate fropmp the rule under defined conditions 
 
 - Silent acceptance - Accept the risk and never tells anything to anyone about it
+
+3. Avoiding the risk
+ - chnaging the plan or activituy to aviud the riusk 
+ - When ther risk is so high n o amount of mititgation or transfer will be able to accept it 
+
+ 4. 
