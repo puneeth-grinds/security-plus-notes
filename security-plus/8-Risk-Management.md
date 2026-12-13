@@ -147,3 +147,6 @@ A **documented, living list** of all identified risks and the information needed
 - shofts the dfinancial impactr od the tisk to a trhird party
 - Buying insurance 
 - It transfers the financial consequences but the underlying threat still remains in place 
+
+2. Accepting the risk 
+- Acknowwldging risk exiosts and do n othin g about it 
