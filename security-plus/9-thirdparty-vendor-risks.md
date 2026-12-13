@@ -66,24 +66,21 @@ Structured process to **evaluate, compare, and choose** an outside company to pr
 
 > 🔑 **MSA + SOW work together.** MSA = the umbrella agreement (general terms). SOW = the specific project details under that umbrella.
 
-## 4. Vendor monitoring 
-- Monitoring the vendor through various attributes like right to audit, server level monitoring, vendor registry etc. thoughout the liecycle is called vendor moitoring 
+---
 
-1. Right to audit
-- Legal authority to inspect vendors environmewnts, co ntyrols and records 
+## 4. Vendor Monitoring
 
-2. Service level monitoring 
-- Measuring of vendor performance against the service legvel agreement 
+Ongoing oversight of vendors **throughout the contract lifecycle**.
 
-3. Vendor registry 
-- centralized inventory of every third party users the org uses 
+| Activity | What it is |
+|----------|-----------|
+| **Right to Audit** | Legal authority to **inspect** the vendor's environments, controls, and records |
+| **Service Level Monitoring** | Measuring vendor performance **against the SLA** |
+| **Vendor Registry** | Centralized **inventory of every third party** the org uses |
+| **Vendor Assessment** | Periodic **re-evaluation** of a vendor's security and risk posture during the life of the contract |
+| **Compliance Attestation** | Formal statement — signed by a **senior officer or independent auditor** — that the vendor meets a specific compliance standard |
+| **Penetration Testing** | Hiring a tester to **attack the vendor's product** within agreed rules of engagement |
 
-4. Vendor assessment
-- Periodic re-evaluation of a vendors security and risk posture during thr life of contract 
+> 🔑 **Vendor monitoring is continuous, not one-time.** Due diligence happens before signing; vendor monitoring happens **throughout the contract**.
 
-5. compliance attestation 
-- formal statement usually signed by a senior officer or by an independent audito, that the vendor meets a specific compliance 
- 
- 6. Penetration testing 
-  - Hire a test to attacjer the vendors produyct withiun the rules trghe provide
-  
+> 🔑 **Right to audit** is a contract clause — without it, the org has no legal right to inspect the vendor's controls.
