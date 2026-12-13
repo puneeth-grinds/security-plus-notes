@@ -64,4 +64,7 @@ Structured process to **evaluate, compare, and choose** an outside company to pr
 4. Master servive agreement 
 - Framework that governs the ongoing relationship between two parties 
 
-4. 
+5. statement of work 
+- Talks about the specific work that the provider will work on and also talk about deliverables, timeline, milestones etc.
+
+6. 
