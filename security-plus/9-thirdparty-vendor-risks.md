@@ -78,4 +78,5 @@ Structured process to **evaluate, compare, and choose** an outside company to pr
 3. Vendor registry 
 - centralized inventory of every third party users the org uses 
 
-4. 
+4. Vendor assessment
+- Periodic re-evaluation of a vendors security and risk posture during thr life of contract 
