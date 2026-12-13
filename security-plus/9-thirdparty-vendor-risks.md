@@ -94,3 +94,8 @@ Ongoing oversight of vendors **throughout the contract lifecycle**.
 
 3. Environment
 - Refers to where and how the vendor operates, including the technical env, physical env and the operational env 
+
+4. Legal and regulatory factors
+- reulations and compliance 
+
+5. 
