@@ -84,3 +84,6 @@ Ongoing oversight of vendors **throughout the contract lifecycle**.
 > 🔑 **Vendor monitoring is continuous, not one-time.** Due diligence happens before signing; vendor monitoring happens **throughout the contract**.
 
 > 🔑 **Right to audit** is a contract clause — without it, the org has no legal right to inspect the vendor's controls.
+
+## 5. Limitations and constraints
+- 
