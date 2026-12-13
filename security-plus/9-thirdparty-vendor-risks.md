@@ -25,3 +25,5 @@ Structured process to **evaluate, compare, and choose** an outside company to pr
 > 🔑 **RFI → RFP → RFQ** is the typical flow: research first, then full proposals, then pricing. The exam may ask which comes first when you're still exploring → **RFI**.
 
 > 🔑 **Due diligence happens BEFORE the contract is signed.** Not after. If the exam asks "when should vendor risk assessment occur?" → before signing.
+
+## 2. Service-Level Agreements 
