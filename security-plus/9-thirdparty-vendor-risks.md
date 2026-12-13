@@ -74,3 +74,8 @@ Structured process to **evaluate, compare, and choose** an outside company to pr
 
 2. Service level monitoring 
 - Measuring of vendor performance against the service legvel agreement 
+
+3. Vendor registry 
+- centralized inventory of every third party users the org uses 
+
+4. 
