@@ -108,3 +108,9 @@ A group of representatives from across the org who meet regularly (often weekly)
 ## 5. Impact analysis 
 - Should we done prior to the change 
 - what is it gonna break when things go wrong and what is the impact of it 
+
+1. Technical
+- covers dorect affect on systems 
+
+2. operational 
+- day to day business pocess
