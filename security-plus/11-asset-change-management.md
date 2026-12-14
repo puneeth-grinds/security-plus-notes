@@ -127,4 +127,6 @@ A group of representatives from across the org who meet regularly (often weekly)
 
 2. regression testing. - Change has not broken anything that has vroken 
 
-3. 
+3. Performance testing - tests the performnace of sytem after chahne 
+
+4. 
