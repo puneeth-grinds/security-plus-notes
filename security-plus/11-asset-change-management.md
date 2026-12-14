@@ -93,3 +93,6 @@ Disposing of assets in a standard way to meet **compliance** and ensure no breac
 - technical stakeholders - Engineers or admins who will implement the changeb
 - business stakeholders - business users who are dependenet on the system change 
 - End user stakeholdes - the customerrs or emloyee who use the app
+
+4. SOP
+-  documented ste by step procedure 
