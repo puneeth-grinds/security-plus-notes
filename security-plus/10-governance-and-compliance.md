@@ -68,3 +68,6 @@
 
 ## 3. Security Policies
 - Policy is a high level document that states the organizations intent or what a organization will do 
+
+1. Bring your own device policy
+- Defines wheter the employees can use a personal device like phones, tablets etc. if so under what condition 
