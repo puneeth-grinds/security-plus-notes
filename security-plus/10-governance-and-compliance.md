@@ -115,3 +115,6 @@ Focused on the organization's data — how it will be **classified, kept, access
 | **Anti-Bribery** | Employees must not give or accept bribes for **unfair business advantages** |
 
 > 🔑 **Compliance training is mandatory, not optional.** It satisfies legal/regulatory requirements — failure to train can result in fines or legal liability for the org.
+
+## 6. Compliance monitoring 
+- monitoring if the org is following the compliance formed
