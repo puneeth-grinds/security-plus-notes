@@ -56,3 +56,8 @@ Describes how an asset moves from an idea → something we use → something we 
 
 ## 3. Asset Disposal
 - Dispoal of assets in a standard way to meet compliance and ensure there can be no breaches from that asset 
+
+1. Data sanitization 
+- Broad catergory of making the data unrecoverable from a storage nediuym 
+
+2. 
