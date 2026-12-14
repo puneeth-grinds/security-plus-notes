@@ -60,4 +60,5 @@ Describes how an asset moves from an idea → something we use → something we 
 1. Data sanitization 
 - Broad catergory of making the data unrecoverable from a storage nediuym 
 
-2. 
+2. Data wiping 
+- Overwriting exisiting data on a storage medium so orginal data canot be recvered
