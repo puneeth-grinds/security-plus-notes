@@ -184,3 +184,6 @@ The actual **execution stage** of change management.
 > 🔑 **Allow list vs Deny list:** Allow list = default deny, only listed items get through (more secure). Deny list = default allow, only listed items are blocked.
 
 > 🔑 **Legacy apps are a change management headache.** They often lack documentation, have unknown dependencies, and can't be easily tested.
+
+## 8. Documentation and version control
+- 
