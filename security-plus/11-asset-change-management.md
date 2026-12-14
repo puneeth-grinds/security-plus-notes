@@ -4,3 +4,7 @@
 
 ## 1. Asset management lifecycle 
 - DEscries how an asset moves from an idea to somethign we use ad something we et rid of when it is iumnwanted 
+
+1. Planning and scoping
+ - What probelm we are tryibngt t solve, what kind, how many, and what securoty we ned to provide to it 
+ 
