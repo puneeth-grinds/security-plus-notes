@@ -108,3 +108,5 @@ Focused on the organization's data — how it will be **classified, kept, access
 1. Data handling training 
 - Teach employess howe to idenity, classoify, store transmit and estory data based on its sensitiveity
 
+2. Anti money laundrying and counter terrorism training 
+- How to recognizie and report transactions designed to disguise the origin of illegal funds
