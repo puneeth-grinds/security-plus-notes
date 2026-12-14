@@ -190,4 +190,7 @@ A **data subject** is an individual whose data is being collected, processed, an
 2. Search warrant 
 - seize a specific evidence
 
-3. 
+3. Court order
+- Require almost any action a court has authority to tel 
+
+4. 
