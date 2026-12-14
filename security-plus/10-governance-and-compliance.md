@@ -139,3 +139,6 @@ Focused on the organization's data — how it will be **classified, kept, access
 
 5. Sanctions 
 - Restictions or prohibitiones posed by government on a compnay, indiviual or  acountry 
+
+6. Loss of license
+- The nost severe consequence and can stop business 
