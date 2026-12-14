@@ -193,3 +193,7 @@ The actual **execution stage** of change management.
 
 3. Version control
 - A system that tracks and amanges change to documents configuration controls, defitinions over time 
+- It provides rollbacks, whathas changed by whom and when 
+- collabration anmd audit trials are provoded
+
+4.
