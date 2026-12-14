@@ -122,3 +122,7 @@ A group of representatives from across the org who meet regularly (often weekly)
 - Monteory losses of anything breaks becaue of this chanege
 
 - Dependecny mapping - mostly things are depended on things in our aplication and change to any of these layers can cause catastrophica failures
+
+1. fucntional testing. - Verfies the changedoes what ot is suppsoed to dp
+
+2. 
