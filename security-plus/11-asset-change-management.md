@@ -188,4 +188,4 @@ The actual **execution stage** of change management.
 ## 8. Documentation and version control
 1. Updating diagrams
 - Network, syste, arch, data flow doagrams needs to be updated as we make changes
-- 
+- Take time to analyze why it happened and update tje procedure accordingly 
