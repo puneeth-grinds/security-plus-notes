@@ -68,3 +68,6 @@ Describes how an asset moves from an idea → something we use → something we 
 
 4. Physical destructtion 
 - Ensures device cannot be reused 
+
+5. Shredding
+- Cut the device to smaller fragments
