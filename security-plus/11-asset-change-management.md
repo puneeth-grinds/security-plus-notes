@@ -19,3 +19,6 @@ Ghost asset - where the asset is there physically bt there is no record of it in
 
 4. Monitor and asset tracking 
 - Daya to day operational pgase that lasts the longtest through its health and who has it 
+
+5.  Disposal ad decommisoning 
+- Covers data sanoitizatoion, hard3are destruction,cleaning from invenoruy and crtificate of destrcution 
