@@ -77,3 +77,6 @@
 
 3. Clean desk policy
 - Required sensitive documents, removeable media, sticky notes with passwords and printed reports will not be left over the desk 
+
+4. Information securoty policy - ISP
+- how the org will protect the confientiality, integrity and availabilitu of its data 
