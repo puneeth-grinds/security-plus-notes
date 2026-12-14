@@ -91,4 +91,5 @@ Disposing of assets in a standard way to meet **compliance** and ensure no breac
 3. Stakeholders
 - Affected by the change or affected by the chaange 
 - technical stakeholders - Engineers or admins who will implement the changeb
-- 
+- business stakeholders - business users who are dependenet on the system change 
+- End user stakeholdes - the customerrs or emloyee who use the app
