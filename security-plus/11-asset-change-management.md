@@ -18,4 +18,4 @@
 Ghost asset - where the asset is there physically bt there is no record of it in the inventory 
 
 4. Monitor and asset tracking 
-- Daya to day operational pgase that lasts the longtest 
+- Daya to day operational pgase that lasts the longtest through its health and who has it 
