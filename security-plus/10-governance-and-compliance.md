@@ -53,3 +53,8 @@
 
 - Plan 
 - hjigher level document on how g will responf ig someting major happens 
+
+1. Business continuity plans 
+- Used to decribe how org will run itd busniess when disruption happens 
+
+2. 
