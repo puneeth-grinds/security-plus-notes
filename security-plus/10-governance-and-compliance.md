@@ -183,3 +183,11 @@ A **data subject** is an individual whose data is being collected, processed, an
 
 2. Legal order
 - binding instruction from the court, a prostectutpor to do something 
+
+1. subpoena
+- compels the production of documents 
+
+2. Search warrant 
+- seize a specific evidence
+
+3. 
