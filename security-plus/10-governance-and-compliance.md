@@ -24,4 +24,7 @@
 2. Password standards
 - Passwork length, complexitu and other details that the org should follow 
 
-3. 
+3. Physical security standard
+- Physocal control needed
+
+4. 
