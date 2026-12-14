@@ -136,39 +136,51 @@ Done **prior to the change** — what breaks when things go wrong and what is th
 
 > 🔑 **Regression testing is the exam favorite.** It answers: "did the change break something that used to work?"
 
-## 6. Deploying changes 
-- Actual execution stage of change management 
-1. Backout planning 
- - Rollback plan - for reverting the change if it fails via snapshot or redeploying prev container image etc.
+---
 
-2. Fail forward straterg 
-- instead of reverting we can fix the problem by redeploying with the right change 
+## 6. Deploying Changes
 
-3. Maitainence window
-- Plan changes are implemented in the time where the hours of usage is less 
+The actual **execution stage** of change management.
 
-4. downtime 
- - System or servive down during the deployment 
+### Rollback & Recovery
 
-- Rolling deployment - few servers at. atime 
-- Bluegreen deplyment-  new env with change appplied while we keep a backupof old server t tak the traffic if somethign gores down 
-- Canary deployment - Direct smal percentagr os users to new change and fradually increase the count 
+| Strategy | What it means |
+|----------|--------------|
+| **Backout / Rollback Plan** | Revert the change if it fails — via **snapshot, previous container image**, etc. |
+| **Fail Forward** | Instead of reverting, **fix the problem** by redeploying with the correct change |
 
-## 7. Technical Implications 
-1. Allow lost and dey list
- - Specifies entite that are explicitly prohitbited from accesses and we ahve allow list for keaving entiteing in, usualy in firewall 
+### Deployment Timing
 
-2. Restricted activities
-- Some opeartions are flagged a restrited becayse oftheir potential impact on system health , security or compliance 
+| Concept | What it means |
+|---------|--------------|
+| **Maintenance Window** | Changes implemented when **usage is lowest** |
+| **Downtime** | System or service is **down during deployment** |
 
-3. Service restart 
-- Require restarting system services to take affect 
+### Deployment Strategies
 
-4. Application restart
-- Higher level that a service restart where we restart the appplication only
+| Strategy | How it works |
+|----------|-------------|
+| **Rolling Deployment** | Update a **few servers at a time** |
+| **Blue-Green Deployment** | New environment with change applied, **old environment kept as backup** to take traffic if something fails |
+| **Canary Deployment** | Direct a **small percentage of users** to the new change, gradually increase |
 
-5. Legacy applications 
-- An older piece of software riunning in a production network and replacing them can be critical 
+> 🔑 **Rollback vs Fail Forward:** Rollback = go back to what worked. Fail forward = push a fix instead of reverting. Both are valid strategies.
 
-6. Dependencies
-- Realtionship between systems, change to ibne thing can change other thing or make em fail 
+> 🔑 **Canary vs Blue-Green:** Canary = gradual user %. Blue-Green = full parallel environment swap.
+
+---
+
+## 7. Technical Implications
+
+| Implication | What it means |
+|-------------|--------------|
+| **Allow List & Deny List** | Allow list = entities **permitted** access. Deny list = entities **explicitly blocked**. Common in firewalls |
+| **Restricted Activities** | Operations flagged as restricted due to potential impact on **system health, security, or compliance** |
+| **Service Restart** | Restarting **system services** for changes to take effect |
+| **Application Restart** | Higher level than service restart — restarting the **entire application** |
+| **Legacy Applications** | Older software running in production — replacing them can be **critical and risky** |
+| **Dependencies** | Relationships between systems — a change to one thing can **break another** |
+
+> 🔑 **Allow list vs Deny list:** Allow list = default deny, only listed items get through (more secure). Deny list = default allow, only listed items are blocked.
+
+> 🔑 **Legacy apps are a change management headache.** They often lack documentation, have unknown dependencies, and can't be easily tested.
