@@ -129,4 +129,6 @@ A group of representatives from across the org who meet regularly (often weekly)
 
 3. Performance testing - tests the performnace of sytem after chahne 
 
-4. 
+4. Secrity testing - checks the change does not introduc new vulns 
+
+5. 
