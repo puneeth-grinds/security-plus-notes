@@ -93,4 +93,5 @@ A policy is a **high-level document** that states the organization's **intent** 
 2. Access control policy
 - how identiries are granted, permissions and authorization decision, like least privilge and seperation of duties 
 
-3. 
+3. Data disposal policy
+- Describes how secure the data is destroyed when it is not longer needed 
