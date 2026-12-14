@@ -160,3 +160,6 @@ Done **prior to the change** — what breaks when things go wrong and what is th
 
 2. Restricted activities
 - Some opeartions are flagged a restrited becayse oftheir potential impact on system health , security or compliance 
+
+3. Service restart 
+- Require restarting system services to take affect 
