@@ -95,3 +95,7 @@ A policy is a **high-level document** that states the organization's **intent** 
 
 3. Data disposal policy
 - Describes how secure the data is destroyed when it is not longer needed 
+
+4. Vulnerability Dusclousre policy
+ - security reseached how to safely report vulnerabilities in product or systems 
+ 
