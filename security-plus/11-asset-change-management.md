@@ -25,4 +25,4 @@ Describes how an asset moves from an idea → something we use → something we 
 > 🔑 **Ghost assets are a security risk.** No record means no patching, no monitoring, no accountability.
 
 ## 2. Asset Acquisition and tracking 
-- 
+1. Acquisition and procurement 
