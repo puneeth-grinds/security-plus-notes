@@ -40,3 +40,6 @@ Describes how an asset moves from an idea → something we use → something we 
 
 3. Monitoruign and asset tracking 
 -  mon itoring is trcking the health and pefromance while tracking iz its locaion and who owns it 
+
+Enumeration 
+- Systematically docovering devices connected to network 
