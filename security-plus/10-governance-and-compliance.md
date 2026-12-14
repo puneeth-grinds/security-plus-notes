@@ -98,4 +98,6 @@ A policy is a **high-level document** that states the organization's **intent** 
 
 4. Vulnerability Dusclousre policy
  - security reseached how to safely report vulnerabilities in product or systems 
- 
+
+5. Privacy policy
+- Describes how the org colelctus, uses and shares data 
