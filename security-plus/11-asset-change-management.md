@@ -54,22 +54,22 @@ Describes how an asset moves from an idea → something we use → something we 
 
 > 🔑 **Enumeration finds what you don't know about.** It's how you discover ghost assets and unauthorized devices on your network.
 
+---
+
 ## 3. Asset Disposal
-- Dispoal of assets in a standard way to meet compliance and ensure there can be no breaches from that asset 
 
-1. Data sanitization 
-- Broad catergory of making the data unrecoverable from a storage nediuym 
+Disposing of assets in a standard way to meet **compliance** and ensure no breaches from that asset.
 
-2. Data wiping 
-- Overwriting exisiting data on a storage medium so orginal data canot be recvered
+| Method | What it does |
+|--------|-------------|
+| **Data Sanitization** | Broad category — making data **unrecoverable** from a storage medium |
+| **Data Wiping** | **Overwriting** existing data so original data cannot be recovered |
+| **Degaussing** | Uses a **degausser** (powerful magnetic device) to randomize the magnetic domains — destroys data on magnetic media |
+| **Physical Destruction** | Ensures the device **cannot be reused** at all |
+| **Shredding** | Cuts the device into **smaller fragments** |
 
-3.Degausing 
-- Uses degauser a powerful magentic device to randomize the magentic domain of a device 
+**Certificate of Destruction** = formal document confirming the asset was properly destroyed. Can be issued by an **internal team or third party**.
 
-4. Physical destructtion 
-- Ensures device cannot be reused 
+> 🔑 **Degaussing only works on magnetic media** (HDDs, tapes). It does NOT work on SSDs or flash drives — those need wiping or physical destruction.
 
-5. Shredding
-- Cut the device to smaller fragments
-
-Certificate of destricytion shoild be cfeated and issued can be done via internal team or third party team 
+> 🔑 **Certificate of destruction = proof.** Without it, you can't prove the data was properly disposed of for compliance/audit purposes.
