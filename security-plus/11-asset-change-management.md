@@ -79,3 +79,6 @@ Disposing of assets in a standard way to meet **compliance** and ensure no breac
 
 1. change advisory board
 -  group of representatives from acros org who meet regularly, ofetn weekly to review the proposed changes
+
+1. Standard changes - pre approved and low risk 
+2. Normal chanfge - Non routine and require CAB review
