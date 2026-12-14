@@ -193,5 +193,5 @@ A **data subject** is an individual whose data is being collected, processed, an
 3. Court order
 - Require almost any action a court has authority to tel 
 
-4. National securoty letter
+4. National security letter
 - Special instrument used by the FBI to obtain certain record with a ourt order 
