@@ -3,3 +3,4 @@
 - Change management is a structured approac to introduce modification into the environment without breaking it 
 
 ## 1. Asset management lifecycle 
+- DEscries how an asset moves from an idea to somethign we use ad something we et rid of when it is iumnwanted 
