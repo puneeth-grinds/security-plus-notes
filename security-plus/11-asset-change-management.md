@@ -23,3 +23,6 @@ Describes how an asset moves from an idea → something we use → something we 
 > 🔑 **Acquisition vs Procurement:** Acquisition = the act of getting it. Procurement = the full process (budgets, vendors, approvals, contracts).
 
 > 🔑 **Ghost assets are a security risk.** No record means no patching, no monitoring, no accountability.
+
+## 2. Asset Acquisition and tracking 
+- 
