@@ -104,3 +104,7 @@ Focused on the organization's data — how it will be **classified, kept, access
 
 ## 5. Compliance training 
 - Madatory training provided by org to its workforce to satisfy a law, a regulation or an industry rewuireemt 
+
+1. Data handling training 
+- Teach employess howe to idenity, classoify, store transmit and estory data based on its sensitiveity
+
