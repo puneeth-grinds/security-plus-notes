@@ -134,4 +134,5 @@ Focused on the organization's data — how it will be **classified, kept, access
 3. Legal action 
 - Civl law suitds and crominal charges that can flow crom non-compliance 
 
-4. 
+4. Contractual breach 
+- Happens when a contract made ith the cutomer is broken, or a partner or even a vendpr
