@@ -80,3 +80,6 @@
 
 4. Information securoty policy - ISP
 - how the org will protect the confientiality, integrity and availabilitu of its data 
+
+5. Incident rsponse policy
+- Detects how the org will detect, contain, recover and learn from incidents
