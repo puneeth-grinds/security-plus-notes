@@ -84,20 +84,20 @@ A policy is a **high-level document** that states the organization's **intent** 
 
 > 🔑 **AUP vs BYOD:** AUP = rules for using company resources. BYOD = rules for using personal devices for work. Both can apply to the same employee.
 
-## 4. Data and Privacy Policy 
-- Focused on orgs data to determine how it will be classified, kept, accessed, modified and destroyed 
+---
 
-1. Data classification and retention policy 
-- Defines the catergory of the data like publci, internal etc and its retention of it 
+## 4. Data and Privacy Policy
 
-2. Access control policy
-- how identiries are granted, permissions and authorization decision, like least privilge and seperation of duties 
+Focused on the organization's data — how it will be **classified, kept, accessed, modified, and destroyed**.
 
-3. Data disposal policy
-- Describes how secure the data is destroyed when it is not longer needed 
+| Policy | What it covers |
+|--------|---------------|
+| **Data Classification & Retention** | Defines data categories (Public, Internal, Confidential, etc.) and **how long** data is kept |
+| **Access Control Policy** | How identities are granted permissions — **least privilege, separation of duties** |
+| **Data Disposal Policy** | How data is **securely destroyed** when no longer needed |
+| **Vulnerability Disclosure Policy** | How security researchers can **safely report vulnerabilities** in the org's products or systems |
+| **Privacy Policy** | How the org **collects, uses, and shares** personal data |
 
-4. Vulnerability Dusclousre policy
- - security reseached how to safely report vulnerabilities in product or systems 
+> 🔑 **Classification drives everything.** Once data is classified, the retention, access, and disposal policies follow from it.
 
-5. Privacy policy
-- Describes how the org colelctus, uses and shares data 
+> 🔑 **Vulnerability disclosure ≠ incident response.** Disclosure = external researchers reporting bugs. Incident response = org handling active security events.
