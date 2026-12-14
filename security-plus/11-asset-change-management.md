@@ -72,4 +72,4 @@ Describes how an asset moves from an idea → something we use → something we 
 5. Shredding
 - Cut the device to smaller fragments
 
-CErtificate of destricytion shoild be cfeated and issued can be done via internal team or third party team 
+Certificate of destricytion shoild be cfeated and issued can be done via internal team or third party team 
