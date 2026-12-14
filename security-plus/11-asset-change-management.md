@@ -36,6 +36,6 @@ Describes how an asset moves from an idea → something we use → something we 
 
 2. Assignemnt and accounting
 - Assignemnt is where we attach ot a person team or gorou
--m Account is having the detaisl in inventory 
+- Account is having the detaisl in inventory 
 
 3. 
