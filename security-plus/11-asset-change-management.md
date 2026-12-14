@@ -143,3 +143,6 @@ Done **prior to the change** — what breaks when things go wrong and what is th
 
 2. Fail forward straterg 
 - instead of reverting we can fix the problem by redeploying with the right change 
+
+3. Maitainence window
+- Plan changes are implemented in the time where the hours of usage is less 
