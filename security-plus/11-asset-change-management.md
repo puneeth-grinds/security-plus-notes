@@ -163,3 +163,6 @@ Done **prior to the change** — what breaks when things go wrong and what is th
 
 3. Service restart 
 - Require restarting system services to take affect 
+
+4. Application restart
+- Higher level that a service restart where we restart the appplication only
