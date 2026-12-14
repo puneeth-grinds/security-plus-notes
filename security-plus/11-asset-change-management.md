@@ -13,3 +13,4 @@
 
 3. Assignment and accounting 
 - assinment is the act of attaching that asset to a specific erson, team or department 
+- Accounting is recording the asset in the inventory with all of. its details 
