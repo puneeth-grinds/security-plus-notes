@@ -105,30 +105,33 @@ A group of representatives from across the org who meet regularly (often weekly)
 
 > 🔑 **Change owner ≠ implementer.** The owner requests and is accountable. The technical stakeholders actually do the work.
 
-## 5. Impact analysis 
-- Should we done prior to the change 
-- what is it gonna break when things go wrong and what is the impact of it 
+---
 
-1. Technical
-- covers dorect affect on systems 
+## 5. Impact Analysis
 
-2. operational 
-- day to day business pocess
+Done **prior to the change** — what breaks when things go wrong and what is the impact?
 
-3. Security impact
-- Covers any temporary weakening securotu congrols 
+### Impact Categories
 
-4. Financial impact
-- Monteory losses of anything breaks becaue of this chanege
+| Category | What it covers |
+|----------|---------------|
+| **Technical** | Direct effect on **systems** |
+| **Operational** | Effect on **day-to-day business processes** |
+| **Security** | Any temporary **weakening of security controls** |
+| **Financial** | Monetary losses if anything **breaks** because of the change |
 
-- Dependecny mapping - mostly things are depended on things in our aplication and change to any of these layers can cause catastrophica failures
+**Dependency Mapping** = identifying what depends on what — a change to any layer can cause **cascading failures**.
 
-1. fucntional testing. - Verfies the changedoes what ot is suppsoed to dp
+### Testing After Change
 
-2. regression testing. - Change has not broken anything that has vroken 
+| Test Type | What it verifies |
+|-----------|-----------------|
+| **Functional Testing** | The change does **what it's supposed to do** |
+| **Regression Testing** | The change has **not broken anything** that was already working |
+| **Performance Testing** | System **performance** is acceptable after the change |
+| **Security Testing** | The change does **not introduce new vulnerabilities** |
+| **UAT (User Acceptance Testing)** | Real **end users** can accomplish their tasks with the new change |
 
-3. Performance testing - tests the performnace of sytem after chahne 
+> 🔑 **Impact analysis comes BEFORE the change. Testing comes AFTER.** Both are required in change management.
 
-4. Secrity testing - checks the change does not introduc new vulns 
-
-5. UAT - real end users can accomplish the task with new change 
+> 🔑 **Regression testing is the exam favorite.** It answers: "did the change break something that used to work?"
