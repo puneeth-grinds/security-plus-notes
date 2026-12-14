@@ -136,3 +136,6 @@ Focused on the organization's data — how it will be **classified, kept, access
 
 4. Contractual breach 
 - Happens when a contract made ith the cutomer is broken, or a partner or even a vendpr
+
+5. Sanctions 
+- Restictions or prohibitiones posed by government on a compnay, indiviual or  acountry 
