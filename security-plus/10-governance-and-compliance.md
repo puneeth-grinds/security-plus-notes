@@ -144,28 +144,32 @@ Monitoring whether the org is **following its own compliance rules** and documen
 
 > 🔑 **Severity ladder:** Reputational damage → fines → lawsuits → contract breach → sanctions → loss of license (worst).
 
-## 8. Privacy rights and data subjects
-- Data subjecti is a inidivual whose data is been collected, processed and stored 
+---
 
-1. Right to be forgotten 
-- Data subject can request an org who has its data to be deleted 
+## 8. Privacy Rights and Data Subjects
 
-2. Opt in and Opt out 
-- Data subect needs to tke a action - opt in 
-- opt out - org can use its data unless the subject chooses to opt out 
+A **data subject** is an individual whose data is being collected, processed, and stored.
 
-3. Data correction 
-- Data subject can ask org to change its incorrect data 
+### Data Subject Rights
 
-4. Processing restictions 
-- Data sibject can limit the procesing of its data 
+| Right | What it means |
+|-------|--------------|
+| **Right to Be Forgotten** | Data subject can request the org **delete their data** |
+| **Opt-In** | Subject must **take action to allow** data use (consent first) |
+| **Opt-Out** | Org can use data **unless the subject chooses to stop it** |
+| **Data Correction** | Subject can ask the org to **fix incorrect data** |
+| **Processing Restrictions** | Subject can **limit** how their data is processed |
+| **Processing Prevention** | Subject can **completely stop** the processing of their data |
 
-5. Processing prevention 
-- Data subject can restrict the processing of their data 
+### Controller vs Processor
 
-6. Controller vs processor
-- controller -  why the peronal information is collected 
-- processor - will process the contaied personal infromation 
+| Role | What they do |
+|------|-------------|
+| **Controller** | Decides **why** personal information is collected (purpose and rules) |
+| **Processor** | Actually **processes** the collected personal information on behalf of the controller |
 
-7. Data ownership
--  who ha the legal rights for the data in a org 
+**Data Ownership** = who has the **legal rights** over data in an organization.
+
+> 🔑 **Opt-In vs Opt-Out:** Opt-in = no data use until you say yes. Opt-out = data is used until you say no. Opt-in is stricter (GDPR uses opt-in).
+
+> 🔑 **Controller vs Processor:** Controller = the decision-maker (your company). Processor = the handler (a cloud provider storing your data).
