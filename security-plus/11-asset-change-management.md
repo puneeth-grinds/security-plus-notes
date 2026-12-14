@@ -137,3 +137,4 @@ Done **prior to the change** — what breaks when things go wrong and what is th
 > 🔑 **Regression testing is the exam favorite.** It answers: "did the change break something that used to work?"
 
 ## 6. Deploying changes 
+- Actual execution stage of change management 
