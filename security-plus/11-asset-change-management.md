@@ -153,3 +153,7 @@ Done **prior to the change** — what breaks when things go wrong and what is th
 - Rolling deployment - few servers at. atime 
 - Bluegreen deplyment-  new env with change appplied while we keep a backupof old server t tak the traffic if somethign gores down 
 - Canary deployment - Direct smal percentagr os users to new change and fradually increase the count 
+
+## 7. Technical Implications 
+1. Allow lost and dey list
+ - Specifies entite that are explicitly prohitbited from accesses and we ahve allow list for keaving entiteing in, usualy in firewall 
