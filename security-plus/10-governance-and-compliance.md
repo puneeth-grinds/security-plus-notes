@@ -10,3 +10,8 @@
 
 2. Advisory
 - A published warning about a speicifc threat, vulnerabilitu of a misconfigurations 
+
+3. Implementation guide
+- How to document to deploy a technology
+
+4. 
