@@ -192,4 +192,4 @@ The actual **execution stage** of change management.
 - Take time to analyze why it happened and update tje procedure accordingly 
 
 3. Version control
-- 
+- A system that tracks and amanges change to documents configuration controls, defitinions over time 
