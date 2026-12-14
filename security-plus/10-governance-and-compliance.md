@@ -1,2 +1,3 @@
 # Governance and Compliance 
 - Governance is a collection of rules, roles and responsibilites that the organizations leadership uses to direct the security program and keep aligned with the bsiness
+- Complianc is the proof that org is following the governance
