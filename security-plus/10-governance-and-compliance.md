@@ -43,3 +43,6 @@
 
 - Procedure
 - step by step istruectution that tells someone how to do perform a task 
+
+1. SOP - Standrd operating procedures
+- A documented procedure for a routine business or tech task 
