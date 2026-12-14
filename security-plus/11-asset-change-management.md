@@ -104,3 +104,7 @@ A group of representatives from across the org who meet regularly (often weekly)
 > 🔑 **Standard vs Normal vs Emergency:** Standard = pre-approved, just do it. Normal = needs CAB approval. Emergency = do it now, document later.
 
 > 🔑 **Change owner ≠ implementer.** The owner requests and is accountable. The technical stakeholders actually do the work.
+
+## 5. Impact analysis 
+- Should we done prior to the change 
+- what is it gonna break when things go wrong and what is the impact of it 
