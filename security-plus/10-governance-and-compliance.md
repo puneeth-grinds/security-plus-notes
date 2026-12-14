@@ -16,3 +16,6 @@
 
 4. REference archotecture
 - Recommended design pattern 
+
+- Standard are required practice
+1. Baselines
