@@ -125,3 +125,7 @@ Focused on the organization's data — how it will be **classified, kept, access
 - A formal recognitiion by an indiviual that rthey have read, understood and agreed to gfolow a policy 
 
 ## 7. Consequences of non-compliance 
+1. Reputational damages
+- The loss of trust that customers and investors anmd public lose after a compliance failure
+
+2. 
