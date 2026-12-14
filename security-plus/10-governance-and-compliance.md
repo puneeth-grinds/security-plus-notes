@@ -157,4 +157,5 @@ Monitoring whether the org is **following its own compliance rules** and documen
 3. Data correction 
 - Data subject can ask org to change its incorrect data 
 
-4. 
+4. Processing restictions 
+- Data sibject can restrict the procesing of its data 
