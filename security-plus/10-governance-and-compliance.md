@@ -57,4 +57,5 @@
 1. Business continuity plans 
 - Used to decribe how org will run itd busniess when disruption happens 
 
-2. 
+2. DRP - Disaster recoery plan 
+- how orgwill recover its essemtials when something is disrupted 
