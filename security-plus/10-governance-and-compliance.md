@@ -66,20 +66,20 @@
 
 > 🔑 **SOP vs Runbook:** SOP = routine daily tasks. Runbook = technical response procedures (often used by IT/security teams during incidents).
 
+---
+
 ## 3. Security Policies
-- Policy is a high level document that states the organizations intent or what a organization will do 
 
-1. Bring your own device policy
-- Defines wheter the employees can use a personal device like phones, tablets etc. if so under what condition 
+A policy is a **high-level document** that states the organization's **intent** — what it will do.
 
-2. Acceptable use policy
-- what users are allowed to di with company related devices
+| Policy | What it covers |
+|--------|---------------|
+| **BYOD (Bring Your Own Device)** | Whether employees can use **personal devices** (phones, tablets) and under what conditions |
+| **AUP (Acceptable Use Policy)** | What users are **allowed to do** with company devices and resources |
+| **Clean Desk Policy** | Sensitive documents, removable media, sticky notes with passwords, and printed reports must **not be left unattended** on desks |
+| **ISP (Information Security Policy)** | How the org will protect the **confidentiality, integrity, and availability (CIA)** of its data |
+| **Incident Response Policy** | How the org will **detect, contain, recover from, and learn from** security incidents |
 
-3. Clean desk policy
-- Required sensitive documents, removeable media, sticky notes with passwords and printed reports will not be left over the desk 
+> 🔑 **Policy = intent (what). Procedure = execution (how).** A policy says "we will respond to incidents within 1 hour." A procedure says exactly who does what, step by step.
 
-4. Information securoty policy - ISP
-- how the org will protect the confientiality, integrity and availabilitu of its data 
-
-5. Incident rsponse policy
-- Detects how the org will detect, contain, recover and learn from incidents
+> 🔑 **AUP vs BYOD:** AUP = rules for using company resources. BYOD = rules for using personal devices for work. Both can apply to the same employee.
