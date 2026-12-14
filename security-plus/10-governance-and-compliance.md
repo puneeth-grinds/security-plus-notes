@@ -143,3 +143,5 @@ Monitoring whether the org is **following its own compliance rules** and documen
 | **Loss of License** | The **most severe** consequence — can stop the business entirely |
 
 > 🔑 **Severity ladder:** Reputational damage → fines → lawsuits → contract breach → sanctions → loss of license (worst).
+
+## 8. Privacy rights and data subjects
