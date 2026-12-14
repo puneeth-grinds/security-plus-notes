@@ -141,4 +141,5 @@ Done **prior to the change** — what breaks when things go wrong and what is th
 1. Backout planning 
  - Rollback plan - for reverting the change if it fails via snapshot or redeploying prev container image etc.
 
-2. 
+2. Fail forward straterg 
+- instead of reverting we can fix the problem by redeploying with the right change 
