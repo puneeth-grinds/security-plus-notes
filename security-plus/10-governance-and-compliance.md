@@ -150,4 +150,6 @@ Monitoring whether the org is **following its own compliance rules** and documen
 1. Right to be forgotten 
 - Data subject can request an org who has its data to be deleted 
 
-2. 
+2. Opt in and Opt out 
+- Data subect needs to tke a action - opt in 
+- opt out - org can use its data unless the subject chooses to opt out 
