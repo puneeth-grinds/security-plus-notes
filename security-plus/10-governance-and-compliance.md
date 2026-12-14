@@ -89,3 +89,6 @@ A policy is a **high-level document** that states the organization's **intent** 
 
 1. Data classification and retention policy 
 - Defines the catergory of the data like publci, internal etc and its retention of it 
+
+2. Access control policy
+- how identiries are granted, permissions and authorization decision 
