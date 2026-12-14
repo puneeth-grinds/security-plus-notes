@@ -55,4 +55,4 @@ Describes how an asset moves from an idea → something we use → something we 
 > 🔑 **Enumeration finds what you don't know about.** It's how you discover ghost assets and unauthorized devices on your network.
 
 ## 3. Asset Disposal
-- 
+- Dispoal of assets in a standard way to meet compliance and ensure there can be no breaches from that asset 
