@@ -65,3 +65,6 @@
 > 🔑 **BCP vs DRP:** BCP = keep the business running (operations focus). DRP = recover the systems (technical focus). BCP is broader; DRP is a subset of BCP.
 
 > 🔑 **SOP vs Runbook:** SOP = routine daily tasks. Runbook = technical response procedures (often used by IT/security teams during incidents).
+
+## 3. Security Policies
+- Policy is a high level document that states the organizations intent or what a organization will do 
