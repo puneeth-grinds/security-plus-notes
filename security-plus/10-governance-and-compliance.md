@@ -19,3 +19,6 @@
 
 - Standard are required practice
 1. Baselines
+- Minimum acceptable config for a system 
+
+2. 
