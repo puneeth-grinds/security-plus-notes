@@ -117,3 +117,6 @@ A group of representatives from across the org who meet regularly (often weekly)
 
 3. Security impact
 - Covers any temporary weakening securotu congrols 
+
+4. Financial impact
+- Monteory losses of anything breaks becaue of this chanege
