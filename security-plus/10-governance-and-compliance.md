@@ -4,3 +4,6 @@
 
 ## 1. Guidelines and standards 
 - Guidelines are recommeneded while standards are required
+- Guidelines helps you make good decision
+1. Benchmarks
+- 
