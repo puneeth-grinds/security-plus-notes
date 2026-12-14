@@ -118,3 +118,5 @@ Focused on the organization's data — how it will be **classified, kept, access
 
 ## 6. Compliance monitoring 
 - monitoring if the org is following the compliance formed and documenting it
+1. Attestation
+- A formal signed statement by a party taht says yes it is true 
