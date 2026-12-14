@@ -176,3 +176,7 @@ A **data subject** is an individual whose data is being collected, processed, an
 
 ## 9. Legal Compliance
 - The obligation to follow lawas and lawul directives that affect the org
+
+1. Legal hold
+- Sometimes called litigatiom hold 
+- Preserve all data ubjected to legal matter
