@@ -149,4 +149,5 @@ Done **prior to the change** — what breaks when things go wrong and what is th
 
 4. downtime 
  - System or servive down during the deployment 
- 
+
+Rolling deployment - few servers at. atime 
