@@ -120,3 +120,6 @@ Focused on the organization's data — how it will be **classified, kept, access
 - monitoring if the org is following the compliance formed and documenting it
 1. Attestation
 - A formal signed statement by a party taht says yes it is true 
+
+2. Acknowldgements
+- A formal recognitiion by an indiviual that rthey have read, understood and agreed to gfolow a policy 
