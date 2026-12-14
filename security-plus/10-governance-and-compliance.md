@@ -166,3 +166,6 @@ Monitoring whether the org is **following its own compliance rules** and documen
 6. Controller vs processor
 - controller -  why the peronal information is collected 
 - processor - will process the contaied personal infromation 
+
+7. Data ownership
+-  who ha the legal rights for the data in a org 
