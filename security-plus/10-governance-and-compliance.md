@@ -158,4 +158,9 @@ Monitoring whether the org is **following its own compliance rules** and documen
 - Data subject can ask org to change its incorrect data 
 
 4. Processing restictions 
-- Data sibject can restrict the procesing of its data 
+- Data sibject can limit the procesing of its data 
+
+5. Processing prevention 
+- Data subject can restrict the processing of their data 
+
+6. 
