@@ -180,3 +180,6 @@ A **data subject** is an individual whose data is being collected, processed, an
 1. Legal hold
 - Sometimes called litigatiom hold 
 - Preserve all data ubjected to legal matter
+
+2. Legal order
+- binding instruction from the court, a prostectutpor to do something 
