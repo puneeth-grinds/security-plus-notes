@@ -166,3 +166,6 @@ Done **prior to the change** — what breaks when things go wrong and what is th
 
 4. Application restart
 - Higher level that a service restart where we restart the appplication only
+
+5. Legacy applications 
+- An older piece of software riunning in a production network and replacing them can be critical 
