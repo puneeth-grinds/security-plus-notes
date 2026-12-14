@@ -1,31 +1,36 @@
-# Domain 5 - Governance and Compliance 
-- Governance is a collection of rules, roles and responsibilites that the organizations leadership uses to direct the security program and keep aligned with the bsiness
-- Complianc is the proof that org is following the governance
+# DOMAIN 5 — Governance and Compliance
 
-## 1. Guidelines and standards 
-- Guidelines are recommeneded while standards are required
-- Guidelines helps you make good decision
-1. Benchmarks
-- A published vendor specific configurations baseline for measuring systems 
+> **Governance** = collection of rules, roles, and responsibilities that leadership uses to **direct the security program** and keep it aligned with business objectives.
 
-2. Advisory
-- A published warning about a speicifc threat, vulnerabilitu of a misconfigurations 
+> **Compliance** = the **proof** that the organization is following its governance.
 
-3. Implementation guide
-- How to document to deploy a technology
+---
 
-4. REference archotecture
-- Recommended design pattern 
+## 1. Guidelines and Standards
 
-- Standard are required practice
-1. Baselines
-- Minimum acceptable config for a system 
+| | Guidelines | Standards |
+|--|-----------|-----------|
+| **Required?** | ❌ Recommended | ✅ Required |
+| **Purpose** | Help you make good decisions | Define mandatory practices |
 
-2. Password standards
-- Passwork length, complexitu and other details that the org should follow 
+### Guidelines (Recommended)
 
-3. Physical security standard
-- Physocal control needed
+| Type | What it is |
+|------|-----------|
+| **Benchmarks** | Published, vendor-specific configuration **baselines** for measuring systems (e.g., CIS Benchmarks) |
+| **Advisory** | Published warning about a specific **threat, vulnerability, or misconfiguration** |
+| **Implementation Guide** | How-to document for **deploying a technology** |
+| **Reference Architecture** | Recommended **design pattern** for building systems |
 
-4. Request for comments
-- Formal technical standard required by the orgs to follow 
+### Standards (Required)
+
+| Type | What it is |
+|------|-----------|
+| **Baselines** | Minimum acceptable **configuration** for a system |
+| **Password Standards** | Required password **length, complexity, rotation** rules |
+| **Physical Security Standards** | Required **physical controls** (locks, cameras, access cards) |
+| **RFC (Request for Comments)** | Formal **technical standards** the org is required to follow (e.g., internet protocols) |
+
+> 🔑 **Guidelines = should. Standards = must.** If the exam asks "which is mandatory?" → standard. "Which is a recommendation?" → guideline.
+
+> 🔑 **Benchmark vs Baseline:** Benchmark = vendor-published best practice to measure against. Baseline = your org's minimum required config.
