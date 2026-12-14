@@ -32,3 +32,4 @@ Describes how an asset moves from an idea → something we use → something we 
 1. Company credit card
 - Fast and small purchases
 - Indiviusal purhcase - reimubrsement 
+- Purcahe orders - large volume and these are ordes and needs the payment on terms like NET1 15, NET 30 or NET 60
