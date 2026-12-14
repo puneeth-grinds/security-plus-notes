@@ -125,4 +125,6 @@ A group of representatives from across the org who meet regularly (often weekly)
 
 1. fucntional testing. - Verfies the changedoes what ot is suppsoed to dp
 
-2. 
+2. regression testing. - Change has not broken anything that has vroken 
+
+3. 
