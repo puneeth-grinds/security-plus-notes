@@ -131,4 +131,4 @@ A group of representatives from across the org who meet regularly (often weekly)
 
 4. Secrity testing - checks the change does not introduc new vulns 
 
-5. 
+5. UAT - real end users can accomplish the task with new change 
