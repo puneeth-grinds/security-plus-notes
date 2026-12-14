@@ -116,29 +116,30 @@ Focused on the organization's data — how it will be **classified, kept, access
 
 > 🔑 **Compliance training is mandatory, not optional.** It satisfies legal/regulatory requirements — failure to train can result in fines or legal liability for the org.
 
-## 6. Compliance monitoring 
-- monitoring if the org is following the compliance formed and documenting it
-1. Attestation
-- A formal signed statement by a party taht says yes it is true 
+---
 
-2. Acknowldgements
-- A formal recognitiion by an indiviual that rthey have read, understood and agreed to gfolow a policy 
+## 6. Compliance Monitoring
 
-## 7. Consequences of non-compliance 
-1. Reputational damages
-- The loss of trust that customers and investors anmd public lose after a compliance failure
+Monitoring whether the org is **following its own compliance rules** and documenting it.
 
-2. Financial penalities
-- Monetaory fines imposed by regulators 
+| Method | What it is |
+|--------|-----------|
+| **Attestation** | A **formal signed statement** by a party confirming something is true (e.g., "we are compliant") |
+| **Acknowledgement** | A formal recognition by an **individual** that they have read, understood, and agreed to follow a policy |
 
-3. Legal action 
-- Civl law suitds and crominal charges that can flow crom non-compliance 
+> 🔑 **Attestation vs Acknowledgement:** Attestation = org-level signed confirmation. Acknowledgement = individual-level "I read and agree."
 
-4. Contractual breach 
-- Happens when a contract made ith the cutomer is broken, or a partner or even a vendpr
+---
 
-5. Sanctions 
-- Restictions or prohibitiones posed by government on a compnay, indiviual or  acountry 
+## 7. Consequences of Non-Compliance
 
-6. Loss of license
-- The nost severe consequence and can stop business 
+| Consequence | What it means |
+|-------------|--------------|
+| **Reputational Damage** | Loss of trust from customers, investors, and the public after a compliance failure |
+| **Financial Penalties** | Monetary **fines imposed by regulators** |
+| **Legal Action** | Civil lawsuits and criminal charges resulting from non-compliance |
+| **Contractual Breach** | Breaking a contract with a **customer, partner, or vendor** |
+| **Sanctions** | Restrictions or prohibitions imposed by a **government** on a company, individual, or country |
+| **Loss of License** | The **most severe** consequence — can stop the business entirely |
+
+> 🔑 **Severity ladder:** Reputational damage → fines → lawsuits → contract breach → sanctions → loss of license (worst).
