@@ -53,3 +53,6 @@ Describes how an asset moves from an idea → something we use → something we 
 > 🔑 **PO vs Credit Card:** Credit card = quick small buys. PO = formal large purchases with payment terms (NET 30 = pay within 30 days).
 
 > 🔑 **Enumeration finds what you don't know about.** It's how you discover ghost assets and unauthorized devices on your network.
+
+## 3. Asset Disposal
+- 
