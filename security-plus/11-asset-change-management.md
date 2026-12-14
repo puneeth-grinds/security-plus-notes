@@ -16,3 +16,6 @@
 - Accounting is recording the asset in the inventory with all of. its details 
 
 Ghost asset - where the asset is there physically bt there is no record of it in the inventory 
+
+4. Monitor and asset tracking 
+- Daya to day operational pgase that lasts the longtest 
