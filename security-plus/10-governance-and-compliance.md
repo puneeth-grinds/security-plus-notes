@@ -75,4 +75,5 @@
 2. Acceptable use policy
 - what users are allowed to di with company related devices
 
-3. 
+3. Clean desk policy
+- Required sensitive documents, removeable media, sticky notes with passwords and printed reports will not be left over the desk 
