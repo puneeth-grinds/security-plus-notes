@@ -46,3 +46,7 @@
 
 1. SOP - Standrd operating procedures
 - A documented procedure for a routine business or tech task 
+- ensures nothing gets missed
+
+2.Runbooks
+- Procedure focused on technical and operational response 
