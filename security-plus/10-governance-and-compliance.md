@@ -3,4 +3,4 @@
 - Complianc is the proof that org is following the governance
 
 ## 1. Guidelines and standards 
-- 
+- Guidelines are recommeneded while standards are required
