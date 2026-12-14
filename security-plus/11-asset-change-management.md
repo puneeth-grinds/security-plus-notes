@@ -38,4 +38,5 @@ Describes how an asset moves from an idea → something we use → something we 
 - Assignemnt is where we attach ot a person team or gorou
 - Account is having the detaisl in inventory 
 
-3. 
+3. Monitoruign and asset tracking 
+-  mon itoring is trcking the health and pefromance while tracking iz its locaion and who owns it 
