@@ -195,3 +195,6 @@ A **data subject** is an individual whose data is being collected, processed, an
 
 4. National security letter
 - Special instrument used by the FBI to obtain certain record with a ourt order 
+
+Data retention rquirements
+- The laws and regulation that mandate how long specoific catergors of data must be keot 
