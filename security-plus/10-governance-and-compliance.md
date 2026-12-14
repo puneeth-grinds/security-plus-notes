@@ -40,3 +40,6 @@
 - standard - how strictly it should be followed
 - procedure - how it will be done 
 - plan - how org will responf ig something major happens 
+
+- Procedure
+- step by step istruectution that tells someone how to do perform a task 
