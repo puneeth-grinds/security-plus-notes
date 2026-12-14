@@ -146,3 +146,7 @@ Done **prior to the change** — what breaks when things go wrong and what is th
 
 3. Maitainence window
 - Plan changes are implemented in the time where the hours of usage is less 
+
+4. downtime 
+ - System or servive down during the deployment 
+ 
