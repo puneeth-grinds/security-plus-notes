@@ -128,4 +128,5 @@ Focused on the organization's data — how it will be **classified, kept, access
 1. Reputational damages
 - The loss of trust that customers and investors anmd public lose after a compliance failure
 
-2. 
+2. Financial penalities
+- Monetaory fines imposed by regulators 
