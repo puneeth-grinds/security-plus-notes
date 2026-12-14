@@ -62,3 +62,6 @@ Describes how an asset moves from an idea → something we use → something we 
 
 2. Data wiping 
 - Overwriting exisiting data on a storage medium so orginal data canot be recvered
+
+3.Degausing 
+- Uses degauser a powerful magentic device to randomize the magentic domain of a device 
