@@ -123,3 +123,5 @@ Focused on the organization's data — how it will be **classified, kept, access
 
 2. Acknowldgements
 - A formal recognitiion by an indiviual that rthey have read, understood and agreed to gfolow a policy 
+
+## 7. Consequences of non-compliance 
