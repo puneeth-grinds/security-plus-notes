@@ -114,3 +114,6 @@ A group of representatives from across the org who meet regularly (often weekly)
 
 2. operational 
 - day to day business pocess
+
+3. Security impact
+- Covers any temporary weakening securotu congrols 
