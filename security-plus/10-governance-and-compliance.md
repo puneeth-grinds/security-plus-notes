@@ -27,4 +27,5 @@
 3. Physical security standard
 - Physocal control needed
 
-4. 
+4. Request for comments
+- Formal technical standard required by the orgs to follow 
