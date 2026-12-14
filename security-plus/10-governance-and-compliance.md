@@ -145,3 +145,4 @@ Monitoring whether the org is **following its own compliance rules** and documen
 > 🔑 **Severity ladder:** Reputational damage → fines → lawsuits → contract breach → sanctions → loss of license (worst).
 
 ## 8. Privacy rights and data subjects
+- Data subjecti is a inidivual whose data is been collected, processed and stored 
