@@ -111,3 +111,6 @@ Focused on the organization's data — how it will be **classified, kept, access
 2. Anti money laundrying and counter terrorism training 
 - How to recognizie and report transactions designed to disguise the origin of illegal funds
 - Tahces empoloyee how t recognize funds that are favoring terrorism 
+
+3. Anti-bribery ttainsin 
+- teach employee to give/accept bribery for providing illegal unfar busines afbives of the org 
