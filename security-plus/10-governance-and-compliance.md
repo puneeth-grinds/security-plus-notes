@@ -174,27 +174,27 @@ A **data subject** is an individual whose data is being collected, processed, an
 
 > 🔑 **Controller vs Processor:** Controller = the decision-maker (your company). Processor = the handler (a cloud provider storing your data).
 
+---
+
 ## 9. Legal Compliance
-- The obligation to follow lawas and lawul directives that affect the org
 
-1. Legal hold
-- Sometimes called litigatiom hold 
-- Preserve all data ubjected to legal matter
+The obligation to follow **laws and lawful directives** that affect the organization.
 
-2. Legal order
-- binding instruction from the court, a prostectutpor to do something 
+### Legal Hold (Litigation Hold)
 
-1. subpoena
-- compels the production of documents 
+A directive to **preserve all data** related to a legal matter — no deleting, no modifying.
 
-2. Search warrant 
-- seize a specific evidence
+### Legal Orders
 
-3. Court order
-- Require almost any action a court has authority to tel 
+| Type | What it does |
+|------|-------------|
+| **Subpoena** | Compels the **production of documents** |
+| **Search Warrant** | Authorizes seizure of **specific evidence** |
+| **Court Order** | Requires almost **any action** a court has authority to order |
+| **National Security Letter (NSL)** | Special instrument used by the **FBI** to obtain certain records **without a court order** |
 
-4. National security letter
-- Special instrument used by the FBI to obtain certain record with a ourt order 
+**Data Retention Requirements** = laws and regulations that mandate **how long** specific categories of data must be kept.
 
-Data retention rquirements
-- The laws and regulation that mandate how long specoific catergors of data must be keot 
+> 🔑 **Legal hold = don't touch anything.** Once a legal hold is in place, normal retention/disposal policies are overridden — you keep everything relevant.
+
+> 🔑 **NSL is unique:** It's the only one that does NOT require a court order — it comes directly from the FBI.
