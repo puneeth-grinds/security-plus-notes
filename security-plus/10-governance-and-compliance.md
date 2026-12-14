@@ -153,3 +153,8 @@ Monitoring whether the org is **following its own compliance rules** and documen
 2. Opt in and Opt out 
 - Data subect needs to tke a action - opt in 
 - opt out - org can use its data unless the subject chooses to opt out 
+
+3. Data correction 
+- Data subject can ask org to change its incorrect data 
+
+4. 
