@@ -117,4 +117,4 @@ Focused on the organization's data — how it will be **classified, kept, access
 > 🔑 **Compliance training is mandatory, not optional.** It satisfies legal/regulatory requirements — failure to train can result in fines or legal liability for the org.
 
 ## 6. Compliance monitoring 
-- monitoring if the org is following the compliance formed
+- monitoring if the org is following the compliance formed and documenting it
