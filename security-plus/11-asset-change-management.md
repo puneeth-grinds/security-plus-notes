@@ -185,15 +185,25 @@ The actual **execution stage** of change management.
 
 > 🔑 **Legacy apps are a change management headache.** They often lack documentation, have unknown dependencies, and can't be easily tested.
 
-## 8. Documentation and version control
-1. Updating diagrams
-- Network, syste, arch, data flow doagrams needs to be updated as we make changes
-2. Procedure and policies
-- Take time to analyze why it happened and update tje procedure accordingly 
+---
 
-3. Version control
-- A system that tracks and amanges change to documents configuration controls, defitinions over time 
-- It provides rollbacks, whathas changed by whom and when 
-- collabration anmd audit trials are provoded
+## 8. Documentation and Version Control
 
-4.
+### What to Update After Changes
+
+| Item | Why |
+|------|-----|
+| **Diagrams** | Network, system, architecture, and data flow diagrams must be **updated as changes are made** |
+| **Procedures & Policies** | Analyze why issues happened and **update procedures accordingly** |
+
+### Version Control
+
+A system that **tracks and manages changes** to documents, configurations, and definitions over time.
+
+- Provides **rollbacks** — revert to a previous version
+- Tracks **what changed, by whom, and when**
+- Enables **collaboration and audit trails**
+
+> 🔑 **Version control isn't just for code.** It applies to policies, configurations, diagrams — anything that changes over time and needs an audit trail.
+
+> 🔑 **If it's not documented, it didn't happen.** Updated diagrams and procedures are how you prove compliance during audits.
