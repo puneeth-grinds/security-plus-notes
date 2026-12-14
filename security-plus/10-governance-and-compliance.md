@@ -71,3 +71,8 @@
 
 1. Bring your own device policy
 - Defines wheter the employees can use a personal device like phones, tablets etc. if so under what condition 
+
+2. Acceptable use policy
+- what users are allowed to di with company related devices
+
+3. 
