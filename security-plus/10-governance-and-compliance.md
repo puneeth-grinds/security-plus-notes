@@ -34,3 +34,6 @@
 > 🔑 **Guidelines = should. Standards = must.** If the exam asks "which is mandatory?" → standard. "Which is a recommendation?" → guideline.
 
 > 🔑 **Benchmark vs Baseline:** Benchmark = vendor-published best practice to measure against. Baseline = your org's minimum required config.
+
+## 2. Procedures and plans 
+- 
