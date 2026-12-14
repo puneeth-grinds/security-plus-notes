@@ -7,3 +7,6 @@
 - Guidelines helps you make good decision
 1. Benchmarks
 - A published vendor specific configurations baseline for measuring systems 
+
+2. Advisory
+- A published warning about a speicifc threat, vulnerabilitu of a misconfigurations 
