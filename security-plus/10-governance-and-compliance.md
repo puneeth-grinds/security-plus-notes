@@ -101,3 +101,6 @@ Focused on the organization's data — how it will be **classified, kept, access
 > 🔑 **Classification drives everything.** Once data is classified, the retention, access, and disposal policies follow from it.
 
 > 🔑 **Vulnerability disclosure ≠ incident response.** Disclosure = external researchers reporting bugs. Incident response = org handling active security events.
+
+## 5. Compliance training 
+- Madatory training provided by org to its workforce to satisfy a law, a regulation or an industry rewuireemt 
