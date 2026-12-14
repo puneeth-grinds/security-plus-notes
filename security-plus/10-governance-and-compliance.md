@@ -91,4 +91,6 @@ A policy is a **high-level document** that states the organization's **intent** 
 - Defines the catergory of the data like publci, internal etc and its retention of it 
 
 2. Access control policy
-- how identiries are granted, permissions and authorization decision 
+- how identiries are granted, permissions and authorization decision, like least privilge and seperation of duties 
+
+3. 
