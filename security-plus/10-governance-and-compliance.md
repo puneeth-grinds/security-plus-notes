@@ -14,4 +14,5 @@
 3. Implementation guide
 - How to document to deploy a technology
 
-4. 
+4. REference archotecture
+- Recommended design pattern 
