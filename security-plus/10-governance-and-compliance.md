@@ -102,15 +102,16 @@ Focused on the organization's data — how it will be **classified, kept, access
 
 > 🔑 **Vulnerability disclosure ≠ incident response.** Disclosure = external researchers reporting bugs. Incident response = org handling active security events.
 
-## 5. Compliance training 
-- Madatory training provided by org to its workforce to satisfy a law, a regulation or an industry rewuireemt 
+---
 
-1. Data handling training 
-- Teach employess howe to idenity, classoify, store transmit and estory data based on its sensitiveity
+## 5. Compliance Training
 
-2. Anti money laundrying and counter terrorism training 
-- How to recognizie and report transactions designed to disguise the origin of illegal funds
-- Tahces empoloyee how t recognize funds that are favoring terrorism 
+**Mandatory training** provided by the org to satisfy a law, regulation, or industry requirement.
 
-3. Anti-bribery ttainsin 
-- teach employee to give/accept bribery for providing illegal unfar busines afbives of the org 
+| Training Type | What it teaches |
+|--------------|----------------|
+| **Data Handling** | How to identify, classify, store, transmit, and destroy data based on its **sensitivity** |
+| **AML / CTF (Anti-Money Laundering / Counter-Terrorism Financing)** | How to recognize and report transactions designed to **disguise illegal funds** or **finance terrorism** |
+| **Anti-Bribery** | Employees must not give or accept bribes for **unfair business advantages** |
+
+> 🔑 **Compliance training is mandatory, not optional.** It satisfies legal/regulatory requirements — failure to train can result in fines or legal liability for the org.
