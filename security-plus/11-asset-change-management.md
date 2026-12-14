@@ -86,3 +86,4 @@ Disposing of assets in a standard way to meet **compliance** and ensure no breac
 
 2. Ownership
 - Change owneror requetor 
+- does the request, moitors and document and will held responsible for the change 
