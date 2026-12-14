@@ -21,4 +21,7 @@
 1. Baselines
 - Minimum acceptable config for a system 
 
-2. 
+2. Password standards
+- Passwork length, complexitu and other details that the org should follow 
+
+3. 
