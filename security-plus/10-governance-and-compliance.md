@@ -35,27 +35,33 @@
 
 > 🔑 **Benchmark vs Baseline:** Benchmark = vendor-published best practice to measure against. Baseline = your org's minimum required config.
 
-## 2. Procedures and plans 
-- Policy -  what org will do
-- standard - how strictly it should be followed
-- procedure - how it will be done 
-- plan - how org will responf ig something major happens 
+---
 
-- Procedure
-- step by step istruectution that tells someone how to do perform a task 
+## 2. Procedures and Plans
 
-1. SOP - Standrd operating procedures
-- A documented procedure for a routine business or tech task 
-- ensures nothing gets missed
+### The Hierarchy
 
-2.Runbooks
-- Procedure focused on technical and operational response 
+| Level | Purpose |
+|-------|---------|
+| **Policy** | What the org **will do** |
+| **Standard** | How strictly it **should be followed** |
+| **Procedure** | **How** it will be done (step-by-step) |
+| **Plan** | How the org will **respond if something major happens** |
 
-- Plan 
-- hjigher level document on how g will responf ig someting major happens 
+### Procedures (Step-by-Step Instructions)
 
-1. Business continuity plans 
-- Used to decribe how org will run itd busniess when disruption happens 
+| Type | What it is |
+|------|-----------|
+| **SOP (Standard Operating Procedure)** | Documented procedure for a **routine** business or tech task — ensures nothing gets missed |
+| **Runbook** | Procedure focused on **technical and operational response** (e.g., incident handling steps) |
 
-2. DRP - Disaster recoery plan 
-- how orgwill recover its essemtials when something is disrupted 
+### Plans (High-Level Response Documents)
+
+| Type | What it is |
+|------|-----------|
+| **BCP (Business Continuity Plan)** | How the org will **keep running its business** during a disruption |
+| **DRP (Disaster Recovery Plan)** | How the org will **recover its essential systems** after a disruption |
+
+> 🔑 **BCP vs DRP:** BCP = keep the business running (operations focus). DRP = recover the systems (technical focus). BCP is broader; DRP is a subset of BCP.
+
+> 🔑 **SOP vs Runbook:** SOP = routine daily tasks. Runbook = technical response procedures (often used by IT/security teams during incidents).
