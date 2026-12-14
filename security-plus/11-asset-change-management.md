@@ -7,4 +7,6 @@
 
 1. Planning and scoping
  - What probelm we are tryibngt t solve, what kind, how many, and what securoty we ned to provide to it 
- 
+
+2. Acquisition and procurement
+- act of obtaining the asset is acquisiton and procurement is the broader process around it 
