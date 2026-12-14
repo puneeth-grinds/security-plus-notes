@@ -27,3 +27,4 @@ Describes how an asset moves from an idea → something we use → something we 
 ## 2. Asset Acquisition and tracking 
 1. Acquisition and procurement 
 - Acquisition is the act of getting and procurement is everything around it lke vendors, ecurity checks etc.
+- Procurement can differ between hardware and software as well 
