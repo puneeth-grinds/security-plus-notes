@@ -74,25 +74,33 @@ Disposing of assets in a standard way to meet **compliance** and ensure no breac
 
 > 🔑 **Certificate of destruction = proof.** Without it, you can't prove the data was properly disposed of for compliance/audit purposes.
 
-## 4. Change management process
-- Structured approach that organizatins use to review, approve, and track every modification made to their env 
+---
 
-1. change advisory board
--  group of representatives from acros org who meet regularly, ofetn weekly to review the proposed changes
+## 4. Change Management Process
 
-1. Standard changes - pre approved and low risk 
-2. Normal chanfge - Non routine and require CAB review
-3. Emergency change - Urgent change 
+A structured approach to **review, approve, and track** every modification made to the environment.
 
-2. Ownership
-- Change owneror requetor 
-- does the request, moitors and document and will held responsible for the change 
+### Change Advisory Board (CAB)
 
-3. Stakeholders
-- Affected by the change or affected by the chaange 
-- technical stakeholders - Engineers or admins who will implement the changeb
-- business stakeholders - business users who are dependenet on the system change 
-- End user stakeholdes - the customerrs or emloyee who use the app
+A group of representatives from across the org who meet regularly (often weekly) to **review proposed changes**.
 
-4. SOP
--  documented ste by step procedure 
+| Change Type | What it is |
+|-------------|-----------|
+| **Standard Change** | **Pre-approved**, low risk — no CAB review needed |
+| **Normal Change** | Non-routine — **requires CAB review** |
+| **Emergency Change** | Urgent — expedited approval, documented **after the fact** |
+
+### Key Roles
+
+| Role | Responsibility |
+|------|---------------|
+| **Change Owner / Requestor** | Submits the request, monitors, documents, and is **held responsible** for the change |
+| **Technical Stakeholders** | Engineers/admins who **implement** the change |
+| **Business Stakeholders** | Business users **dependent on** the system being changed |
+| **End-User Stakeholders** | Customers or employees who **use the application** |
+
+**SOP** = documented **step-by-step procedure** for executing the change.
+
+> 🔑 **Standard vs Normal vs Emergency:** Standard = pre-approved, just do it. Normal = needs CAB approval. Emergency = do it now, document later.
+
+> 🔑 **Change owner ≠ implementer.** The owner requests and is accountable. The technical stakeholders actually do the work.
