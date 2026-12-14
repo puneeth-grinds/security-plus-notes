@@ -6,4 +6,4 @@
 - Guidelines are recommeneded while standards are required
 - Guidelines helps you make good decision
 1. Benchmarks
-- 
+- A published vendor specific configurations baseline for measuring systems 
