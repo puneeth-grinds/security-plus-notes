@@ -73,3 +73,6 @@ Disposing of assets in a standard way to meet **compliance** and ensure no breac
 > 🔑 **Degaussing only works on magnetic media** (HDDs, tapes). It does NOT work on SSDs or flash drives — those need wiping or physical destruction.
 
 > 🔑 **Certificate of destruction = proof.** Without it, you can't prove the data was properly disposed of for compliance/audit purposes.
+
+## 4. Change management process
+- Structured approach that organizatins use to review, approve, and track every modification made to their env 
