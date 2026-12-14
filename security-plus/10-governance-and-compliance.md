@@ -163,4 +163,6 @@ Monitoring whether the org is **following its own compliance rules** and documen
 5. Processing prevention 
 - Data subject can restrict the processing of their data 
 
-6. 
+6. Controller vs processor
+- controller -  why the peronal information is collected 
+- processor - will process the contaied personal infromation 
