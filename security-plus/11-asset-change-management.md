@@ -1,24 +1,25 @@
-# Domain 1 and Domain 4 - Asset and Change management 
-- Asset management is the process of identiufying, tracking and maintainng hardware, software and data assets the org own 
-- Change management is a structured approac to introduce modification into the environment without breaking it 
+# DOMAIN 1 & 4 — Asset and Change Management
 
-## 1. Asset management lifecycle 
-- DEscries how an asset moves from an idea to somethign we use ad something we et rid of when it is iumnwanted 
+> **Asset Management** = the process of identifying, tracking, and maintaining hardware, software, and data assets the org owns.
 
-1. Planning and scoping
- - What probelm we are tryibngt t solve, what kind, how many, and what securoty we ned to provide to it 
+> **Change Management** = a structured approach to introduce modifications into the environment without breaking it.
 
-2. Acquisition and procurement
-- act of obtaining the asset is acquisiton and procurement is the broader process around it 
+---
 
-3. Assignment and accounting 
-- assinment is the act of attaching that asset to a specific erson, team or department 
-- Accounting is recording the asset in the inventory with all of. its details 
+## 1. Asset Management Lifecycle
 
-Ghost asset - where the asset is there physically bt there is no record of it in the inventory 
+Describes how an asset moves from an idea → something we use → something we get rid of.
 
-4. Monitor and asset tracking 
-- Daya to day operational pgase that lasts the longtest through its health and who has it 
+| Phase | What happens |
+|-------|-------------|
+| **Planning & Scoping** | Define the problem, what kind of asset, how many, and what **security** it needs |
+| **Acquisition & Procurement** | Acquisition = **obtaining** the asset. Procurement = the **broader process** around it (vendor selection, contracts, approvals) |
+| **Assignment & Accounting** | Assignment = attaching the asset to a **person, team, or department**. Accounting = recording it in **inventory** with all details |
+| **Monitoring & Asset Tracking** | Day-to-day operational phase — **longest phase** — tracking health, location, and who has it |
+| **Disposal & Decommissioning** | Data sanitization, hardware destruction, removing from inventory, **certificate of destruction** |
 
-5.  Disposal ad decommisoning 
-- Covers data sanoitizatoion, hard3are destruction,cleaning from invenoruy and crtificate of destrcution 
+**Ghost Asset** = an asset that exists **physically** but has **no record** in the inventory.
+
+> 🔑 **Acquisition vs Procurement:** Acquisition = the act of getting it. Procurement = the full process (budgets, vendors, approvals, contracts).
+
+> 🔑 **Ghost assets are a security risk.** No record means no patching, no monitoring, no accountability.
