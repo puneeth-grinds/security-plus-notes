@@ -10,3 +10,6 @@
 
 2. Acquisition and procurement
 - act of obtaining the asset is acquisiton and procurement is the broader process around it 
+
+3. Assignment and accounting 
+- assinment is the act of attaching that asset to a specific erson, team or department 
