@@ -173,3 +173,6 @@ A **data subject** is an individual whose data is being collected, processed, an
 > 🔑 **Opt-In vs Opt-Out:** Opt-in = no data use until you say yes. Opt-out = data is used until you say no. Opt-in is stricter (GDPR uses opt-in).
 
 > 🔑 **Controller vs Processor:** Controller = the decision-maker (your company). Processor = the handler (a cloud provider storing your data).
+
+## 9. Legal Compliance
+- The obligation to follow lawas and lawul directives that affect the org
