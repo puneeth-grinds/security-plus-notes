@@ -130,3 +130,8 @@ Focused on the organization's data — how it will be **classified, kept, access
 
 2. Financial penalities
 - Monetaory fines imposed by regulators 
+
+3. Legal action 
+- Civl law suitds and crominal charges that can flow crom non-compliance 
+
+4. 
