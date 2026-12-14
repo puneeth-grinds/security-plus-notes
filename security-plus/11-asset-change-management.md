@@ -65,3 +65,6 @@ Describes how an asset moves from an idea → something we use → something we 
 
 3.Degausing 
 - Uses degauser a powerful magentic device to randomize the magentic domain of a device 
+
+4. Physical destructtion 
+- Ensures device cannot be reused 
