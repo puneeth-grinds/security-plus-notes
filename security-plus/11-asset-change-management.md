@@ -83,3 +83,6 @@ Disposing of assets in a standard way to meet **compliance** and ensure no breac
 1. Standard changes - pre approved and low risk 
 2. Normal chanfge - Non routine and require CAB review
 3. Emergency change - Urgent change 
+
+2. Ownership
+- Change owneror requetor 
