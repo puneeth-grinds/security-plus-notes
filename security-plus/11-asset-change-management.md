@@ -186,4 +186,6 @@ The actual **execution stage** of change management.
 > 🔑 **Legacy apps are a change management headache.** They often lack documentation, have unknown dependencies, and can't be easily tested.
 
 ## 8. Documentation and version control
+1. Updating diagrams
+- Network, syste, arch, data flow doagrams needs to be updated as we make changes
 - 
