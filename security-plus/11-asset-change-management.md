@@ -169,3 +169,6 @@ Done **prior to the change** — what breaks when things go wrong and what is th
 
 5. Legacy applications 
 - An older piece of software riunning in a production network and replacing them can be critical 
+
+6. Dependencies
+- Realtionship between systems, change to ibne thing can change other thing or make em fail 
