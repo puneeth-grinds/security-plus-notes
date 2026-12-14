@@ -146,3 +146,8 @@ Monitoring whether the org is **following its own compliance rules** and documen
 
 ## 8. Privacy rights and data subjects
 - Data subjecti is a inidivual whose data is been collected, processed and stored 
+
+1. Right to be forgotten 
+- Data subject can request an org who has its data to be deleted 
+
+2. 
