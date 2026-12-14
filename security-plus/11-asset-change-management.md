@@ -24,22 +24,32 @@ Describes how an asset moves from an idea → something we use → something we 
 
 > 🔑 **Ghost assets are a security risk.** No record means no patching, no monitoring, no accountability.
 
-## 2. Asset Acquisition and tracking 
-1. Acquisition and procurement 
-- Acquisition is the act of getting and procurement is everything around it lke vendors, ecurity checks etc.
-- Procurement can differ between hardware and software as well 
+---
 
-1. Company credit card
-- Fast and small purchases
-- Indiviusal purhcase - reimubrsement 
-- Purcahe orders - large volume and these are ordes and needs the payment on terms like NET1 15, NET 30 or NET 60
+## 2. Asset Acquisition and Tracking
 
-2. Assignemnt and accounting
-- Assignemnt is where we attach ot a person team or gorou
-- Account is having the detaisl in inventory 
+### Procurement Methods
 
-3. Monitoruign and asset tracking 
--  mon itoring is trcking the health and pefromance while tracking iz its locaion and who owns it 
+| Method | When to use |
+|--------|-----------|
+| **Company Credit Card** | Fast, **small purchases** |
+| **Individual Purchase (Reimbursement)** | Employee buys it, org pays them back |
+| **Purchase Orders (PO)** | **Large volume** orders — payment on terms like NET 15, NET 30, or NET 60 |
 
-Enumeration 
-- Systematically docovering devices connected to network 
+### Assignment & Accounting
+
+- **Assignment** = attach the asset to a **person, team, or group**
+- **Accounting** = record all details in **inventory**
+
+### Monitoring vs Tracking
+
+| | Focus |
+|--|-------|
+| **Monitoring** | Tracking the **health and performance** of the asset |
+| **Tracking** | Tracking its **location and who owns it** |
+
+**Enumeration** = systematically **discovering all devices** connected to a network.
+
+> 🔑 **PO vs Credit Card:** Credit card = quick small buys. PO = formal large purchases with payment terms (NET 30 = pay within 30 days).
+
+> 🔑 **Enumeration finds what you don't know about.** It's how you discover ghost assets and unauthorized devices on your network.
