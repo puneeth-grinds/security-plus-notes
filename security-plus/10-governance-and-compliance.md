@@ -83,3 +83,6 @@ A policy is a **high-level document** that states the organization's **intent** 
 > 🔑 **Policy = intent (what). Procedure = execution (how).** A policy says "we will respond to incidents within 1 hour." A procedure says exactly who does what, step by step.
 
 > 🔑 **AUP vs BYOD:** AUP = rules for using company resources. BYOD = rules for using personal devices for work. Both can apply to the same employee.
+
+## 4. Data and Privacy Policy 
+- Focused on orgs data to determine how it will be classified, kept, accessed, modified and destroyed 
