@@ -36,4 +36,7 @@
 > 🔑 **Benchmark vs Baseline:** Benchmark = vendor-published best practice to measure against. Baseline = your org's minimum required config.
 
 ## 2. Procedures and plans 
-- 
+- Policy -  what org will do
+- standard - how strictly it should be followed
+- procedure - how it will be done 
+- plan - how org will responf ig something major happens 
