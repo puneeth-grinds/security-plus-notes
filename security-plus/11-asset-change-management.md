@@ -76,3 +76,6 @@ Disposing of assets in a standard way to meet **compliance** and ensure no breac
 
 ## 4. Change management process
 - Structured approach that organizatins use to review, approve, and track every modification made to their env 
+
+1. change advisory board
+-  group of representatives from acros org who meet regularly, ofetn weekly to review the proposed changes
