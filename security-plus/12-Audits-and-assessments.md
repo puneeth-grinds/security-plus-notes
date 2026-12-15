@@ -8,3 +8,6 @@
 
 - Statistical sampling is a random selction so each item. has an equal chance of being selected.
 - Judgemental sampling makes auditor pick risky or unusual items 
+
+2. Questionaries and surveys
+- A set of questions and surveys that are semt bu the auditor the employee, system owners 
