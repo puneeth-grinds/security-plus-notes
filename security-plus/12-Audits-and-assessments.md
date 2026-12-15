@@ -225,4 +225,5 @@ Compares the org's performance to **peers or industry standards**.
 - It is flexible and structued ay to describe and provode an orgs security goals 
 
 2. PCI-DSS
-- 
+- not govt but formed by major payment card orgs 
+- And applies to org that make use of card data 
