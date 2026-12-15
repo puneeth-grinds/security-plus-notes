@@ -39,22 +39,27 @@ Using **multiple different technology platforms** to avoid all services dependin
 
 > 🔑 **Trade-off: diversity increases resilience but adds complexity.** More platforms = more skills needed to manage them.
 
-## 3. Redudancy Stratergies
-- Archiectureal techniques to distribute workloads and tolerate failures so the service remains available 
+---
 
-1. Load balancing 
-- The process of distributing workload acorss multiple resources so no each resource gets overloaded
+## 3. Redundancy Strategies
 
-2. Clustering 
-- Tying mutiple servers to a single server so it acts as a single system 
-- ACtive passive cluter - One node handles all the wwork while other waits for failovers 
-- Active Active clsuter - Both nodes sahre the workload among them
+Architectural techniques to **distribute workloads and tolerate failures** so the service remains available.
 
-3. Auto scaling 
-The automatic addition or removal of server based on the demand 
+| Strategy | What it does |
+|----------|-------------|
+| **Load Balancing** | Distributes workload across multiple resources so **no single resource gets overloaded** |
+| **Clustering** | Ties multiple servers together so they act as a **single system** |
+| **Auto-Scaling** | Automatic **addition or removal** of servers based on demand |
+| **High Availability (HA)** | Designing systems to keep running with **minimal downtime** |
+| **Multi-Cloud** | Distributes workloads across **different cloud providers** |
 
-4. High availability
-- Keeping a system up with less downtime 
+### Clustering Types
 
-5. Multi ckloud systen 
-- Distribute work among different cloud providers
+| Type | How it works |
+|------|-------------|
+| **Active-Passive** | One node handles all work, the other **waits on standby** for failover |
+| **Active-Active** | Both nodes **share the workload** simultaneously |
+
+> 🔑 **Active-Active = both working. Active-Passive = one working, one waiting.** Active-Active gives better performance; Active-Passive is simpler.
+
+> 🔑 **Auto-scaling ≠ load balancing.** Load balancing distributes traffic across existing servers. Auto-scaling adds or removes servers based on demand. They often work together.
