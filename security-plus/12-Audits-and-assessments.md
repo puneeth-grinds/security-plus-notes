@@ -243,3 +243,4 @@ Provide a **standard definition of what good security looks like**.
 > 🔑 **PCI-DSS is NOT a government standard** — it's created by the payment card industry (Visa, Mastercard, etc.). GDPR and HIPAA are government regulations.
 
 ## 10. funcational and behavioral testing 
+- Function testing is the tetsing if the system is functionining in the way it has to 
