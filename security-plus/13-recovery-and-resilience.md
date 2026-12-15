@@ -16,3 +16,6 @@
 3. cold site
 - Bare minimum with only one building power and no servers are ready to go and no data 
 - cheapet but takes more recovery time than others 
+
+- Selecting depends on RTO - Recovery time objective and it deoends on the placement of the geographic place.
+- Keeping the recovery and proimar at the same site can have the damages same when an disaster occurs
