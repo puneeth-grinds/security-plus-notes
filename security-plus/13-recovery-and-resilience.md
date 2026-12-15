@@ -41,3 +41,6 @@ Using **multiple different technology platforms** to avoid all services dependin
 
 ## 3. Redudancy Stratergies
 - Archiectureal techniques to distribute workloads and tolerate failures so the service remains available 
+
+1. Load balancing 
+- The process of distributing workload acorss multiple resources so no each resource gets overloaded
