@@ -40,4 +40,4 @@ Using **multiple different technology platforms** to avoid all services dependin
 > 🔑 **Trade-off: diversity increases resilience but adds complexity.** More platforms = more skills needed to manage them.
 
 ## 3. Redudancy Stratergies
-- 
+- Archiectureal techniques to distribute workloads and tolerate failures so the service remains available 
