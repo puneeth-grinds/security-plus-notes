@@ -46,4 +46,6 @@ Four data-gathering mechanisms for audits and assessments.
 
 5. Installation - Malware establishment 
 
-6. 
+6. Command and control - Connecting back to the attackers infrastrructyre 
+
+7. Action on objective - Intent behind the attack 
