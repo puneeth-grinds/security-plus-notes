@@ -83,3 +83,6 @@ Architectural techniques to **distribute workloads and tolerate failures** so th
 
 4. RAID 6
 - stripping with doube parity; It is RAID 5 with a second parity that can survive failure of 2 drives
+
+5. RAID 10 
+- 
