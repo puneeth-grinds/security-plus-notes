@@ -81,3 +81,5 @@ Architectural techniques to **distribute workloads and tolerate failures** so th
 > 🔑 **RAID 0 = fast but NO redundancy. RAID 1 = mirrored. RAID 5 = parity (1 failure). RAID 6 = double parity (2 failures). RAID 10 = mirror + stripe.**
 
 > 🔑 **RAID 0 is the exam trap.** It looks like redundancy because it's RAID, but it provides ZERO fault tolerance — it's performance only.
+
+> RAID IS NEVER A SUBSTITUTE FOR REAL BACKUPS
