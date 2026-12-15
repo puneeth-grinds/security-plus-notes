@@ -117,3 +117,5 @@ Performed by **parties outside the org**.
 > 🔑 **Internal = we check ourselves. External = someone else checks us.** Self-assessment is prep work before the real audit.
 
 > 🔑 **Independent third-party audit is the gold standard.** No business relationship = no bias = highest credibility.
+
+## 5. Gap analysis and benchmarking 
