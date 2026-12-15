@@ -244,3 +244,8 @@ Provide a **standard definition of what good security looks like**.
 
 ## 10. funcational and behavioral testing 
 - Function testing is the tetsing if the system is functionining in the way it has to 
+1. Unit testing. - testing indiviual component 
+2. Integration - multiple compnoent
+3. system - enf to end 
+4.UAT - users yest
+5. Regression test -  run prev test to esure nothing is brokem 
