@@ -175,3 +175,13 @@ Compares the org's performance to **peers or industry standards**.
 > 🔑 **Pen testing is authorized.** Without authorization, it's just hacking. The rules of engagement define what's allowed.
 
 ## 7. Pen test methodologies
+- Methodolgy dependson the goal 
+
+1. Known environment yest
+- Tester are gven complete information about the env 
+
+2. Partial know env test: 
+- Partial details are let know for the testers
+
+3. Unknown env test:
+= no infroamtion about the env is given 
