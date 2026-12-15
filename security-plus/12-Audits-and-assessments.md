@@ -100,3 +100,9 @@ What drives how often audits happen:
 
 3. Self assessment 
 - Business or team evaluates its own system before the internal/external audit 
+
+2 External audits
+- Parties done outside the org
+
+1. Examination
+- A detaile inspection performed by a regulator
