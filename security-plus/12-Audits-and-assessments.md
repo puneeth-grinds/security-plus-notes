@@ -111,5 +111,8 @@ What drives how often audits happen:
 - DEtaled review done by a third party on a orgs security posture 
 - Less formal and used before an actual audit
 
-3. REgulator audit 
+3. Regulator audit 
 - Perfoemed by or on behalf on a government regulator to verify the compliance 
+
+4. Independent 3rd patty audit 
+- Performed by a qualified outside firm that has no business relation with the org 
