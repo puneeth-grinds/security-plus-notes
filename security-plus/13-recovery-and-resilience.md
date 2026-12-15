@@ -51,3 +51,4 @@ Using **multiple different technology platforms** to avoid all services dependin
 - Active Active clsuter - Both nodes sahre the workload among them
 
 3. Auto scaling 
+The automatic addition or removal of server based on the demand 
