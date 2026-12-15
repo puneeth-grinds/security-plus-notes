@@ -185,3 +185,8 @@ Compares the org's performance to **peers or industry standards**.
 
 3. Unknown env test: - black box test 
 = no infroamtion about the env is given 
+
+- All this depends on cpst ad time 
+- unknown - most time and expensive but realisticx 
+
+- known - less time and less expensive 
