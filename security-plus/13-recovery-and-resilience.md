@@ -64,27 +64,20 @@ Architectural techniques to **distribute workloads and tolerate failures** so th
 
 > 🔑 **Auto-scaling ≠ load balancing.** Load balancing distributes traffic across existing servers. Auto-scaling adds or removes servers based on demand. They often work together.
 
-## 4. Storage redudancy 
-- RAID - Redudant Array of Independent Disk
-- Combines multiple physical drives into a single logical storage that the OS sees as one volume 
-- Btter performance and fault tolerance 
+---
 
-1. RAID 0
- - uses Stripping with no parity; stripping is data splitting into blocks and the blocks are wrotten across all of the drives in an array 
-- Provides no redudnacy but big boost in performance
+## 4. Storage Redundancy (RAID)
 
-2. RAID 1
-- Uses mirroring; Every block of data is written to 2 drove at th same time 
-- Excellent fault tolerance uses 2 drives
+**RAID (Redundant Array of Independent Disks)** — combines multiple physical drives into a single logical volume for better **performance and/or fault tolerance**.
 
-3. RAID 5
-- atripping with Parity;  A calulcated value that recontructys he lost data when a drive fals 
-- at least 3 drives
+| RAID Level | Method | Min Drives | Redundancy | Key Point |
+|-----------|--------|-----------|------------|-----------|
+| **RAID 0** | Striping (no parity) | 2 | **None** | Performance boost only — one drive fails, all data lost |
+| **RAID 1** | Mirroring | 2 | **Excellent** | Every block written to 2 drives simultaneously |
+| **RAID 5** | Striping + parity | 3 | Survives **1 drive** failure | Parity = calculated value that reconstructs lost data |
+| **RAID 6** | Striping + double parity | 4 | Survives **2 drive** failures | RAID 5 with a second parity block |
+| **RAID 10** | Mirroring + striping | 4 (always even) | **High** | Combines RAID 1 + RAID 0 — high cost, high performance + redundancy |
 
-4. RAID 6
-- stripping with doube parity; It is RAID 5 with a second parity that can survive failure of 2 drives
+> 🔑 **RAID 0 = fast but NO redundancy. RAID 1 = mirrored. RAID 5 = parity (1 failure). RAID 6 = double parity (2 failures). RAID 10 = mirror + stripe.**
 
-5. RAID 10 
-- Combines mirroring and stripping 
-- at least 4 drives and should always be even 
-- high cost
+> 🔑 **RAID 0 is the exam trap.** It looks like redundancy because it's RAID, but it provides ZERO fault tolerance — it's performance only.
