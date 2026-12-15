@@ -26,4 +26,7 @@ Alternate sites the org can **fail over to** when a disaster takes out the prima
 ## 2. Platform Diversity 
 - Practise of usng multiple dofferet tech platforms to avoid having all the services depend on a single ppoint of faiuliure
 
-1. More than one type of vendor, one type of hardware and virtualization technology
+1. More than one type of vendor, one type of hardware and virtualization 
+
+1. Vendor platform dvesity 
+- Uing mre than ne software vemdpr pr loud provider fr critical services
