@@ -89,30 +89,31 @@ What drives how often audits happen:
 
 > 🔑 **Higher risk + higher change = more frequent audits.** A stable, low-risk system doesn't need monthly auditing.
 
-## 4. Internal and External audits
-- Internal audit is conducted by the orgs own internal audit or security team and checks if thr system i operating effectively 
+---
 
-1. Compliance audit
-- checks if the org is meeting a specific law or regulatory requirement 
+## 4. Internal and External Audits
 
-2. Audit committe ovesight 
-- A subcommitte of the baord of mements of the org who are recponsile for over seeing the integrity of the org financial controls and compliance 
+### Internal Audits
 
-3. Self assessment 
-- Business or team evaluates its own system before the internal/external audit 
+Conducted by the org's **own internal audit or security team** — checks if systems are operating effectively.
 
-2 External audits
-- Parties done outside the org
+| Type | What it is |
+|------|-----------|
+| **Compliance Audit** | Checks if the org is meeting a specific **law or regulatory requirement** |
+| **Audit Committee Oversight** | A subcommittee of the **board of directors** responsible for overseeing the integrity of financial controls and compliance |
+| **Self-Assessment** | A business or team **evaluates its own systems** before the internal/external audit |
 
-1. Examination
-- A detaile inspection performed by a 
+### External Audits
 
-2. External assessment
-- DEtaled review done by a third party on a orgs security posture 
-- Less formal and used before an actual audit
+Performed by **parties outside the org**.
 
-3. Regulator audit 
-- Perfoemed by or on behalf on a government regulator to verify the compliance 
+| Type | What it is |
+|------|-----------|
+| **Examination** | A **detailed inspection** performed by an external auditor |
+| **External Assessment** | Detailed review by a third party on the org's **security posture** — less formal, often done **before** an actual audit |
+| **Regulatory Audit** | Performed by or on behalf of a **government regulator** to verify compliance |
+| **Independent Third-Party Audit** | Performed by a qualified **outside firm with no business relationship** with the org |
 
-4. Independent 3rd patty audit 
-- Performed by a qualified outside firm that has no business relation with the org 
+> 🔑 **Internal = we check ourselves. External = someone else checks us.** Self-assessment is prep work before the real audit.
+
+> 🔑 **Independent third-party audit is the gold standard.** No business relationship = no bias = highest credibility.
