@@ -76,3 +76,8 @@ Four corners of every attack — like a diamond:
 
 1. regulatory-requirements 
 - Based on th regulatory requireents that audit needs to happen PCI-DSS 2 times a year 
+2. Risk profile
+- Risk or the severity of the system. Risk systems are evalutated more fequently 
+3. Rate of change 
+- For a constant changing syste it is beter to havre contunous auituing 
+'
