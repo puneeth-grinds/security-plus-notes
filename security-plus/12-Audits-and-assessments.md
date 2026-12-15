@@ -25,3 +25,8 @@ Four data-gathering mechanisms for audits and assessments.
 > 🔑 **Statistical = unbiased, random. Judgmental = targeted, risk-based.** If the exam asks "which sampling method ensures equal chance?" → statistical.
 
 > 🔑 **Assertion ≠ proof.** An assertion is management *claiming* something is true — the auditor still has to verify it.
+
+## 2. references and sources
+- There are 3 rederence models 
+1. MITRE ATT&CK frame work 
+- A globally accessible knoweldge base of adversay tactics, techniuries and procedures and its is maintainer by MITRE Corportation and updated contuinoisly 
