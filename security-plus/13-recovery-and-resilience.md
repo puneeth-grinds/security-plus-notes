@@ -77,4 +77,5 @@ Architectural techniques to **distribute workloads and tolerate failures** so th
 - Uses mirroring; Every block of data is written to 2 drove at th same time 
 - Excellent fault tolerance 
 
-3. 
+3. RAID 5
+- Parity;  A calulcated value that recontructys he lost data when a drive fals 
