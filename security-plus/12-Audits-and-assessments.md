@@ -183,5 +183,5 @@ Compares the org's performance to **peers or industry standards**.
 2. Partial know env test: 
 - Partial details are let know for the testers
 
-3. Unknown env test:
+3. Unknown env test: - black box test 
 = no infroamtion about the env is given 
