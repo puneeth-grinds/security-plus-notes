@@ -56,4 +56,5 @@ The automatic addition or removal of server based on the demand
 4. High availability
 - Keeping a system up with less downtime 
 
-5. 
+5. Multi ckloud systen 
+- Distribute work among different cloud providers
