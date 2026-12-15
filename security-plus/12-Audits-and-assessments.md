@@ -70,3 +70,6 @@ Four corners of every attack — like a diamond:
 1. Audit charter
 - Document that authorizes the audit amd its scope 
 - Prevents scopre creep - Auditing expanding than what it needs to have 
+
+2. Audit frequency 
+- How frequenetly the audit is done 
