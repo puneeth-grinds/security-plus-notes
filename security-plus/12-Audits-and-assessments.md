@@ -11,3 +11,6 @@
 
 2. Questionaries and surveys
 - A set of questions and surveys that are semt bu the auditor the employee, system owners 
+
+3. Interview
+- One on one or smal group interview where the auditor questions the SME or the system ownerw 
