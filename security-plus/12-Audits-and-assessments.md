@@ -120,4 +120,10 @@ Performed by **parties outside the org**.
 
 ## 5. Gap analysis and benchmarking 
 - Gap analysis compares org current state to a target state 
+1. Define the taret state 
+- Usually a framework, standard or a regualtion 
+
+2. Assess the current state and the systems we have 
+3. Identify the gaps between the current state and the target by ljining the two up control by control
+4. 
 - Benchmarking compares the org perforance to its peers or recognized industry standards
