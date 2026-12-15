@@ -158,4 +158,7 @@ Compares the org's performance to **peers or industry standards**.
 - PCI DSS says there should be regular penetration test being conducted 
 
 4. Training the defenders
-- 
+- Give them live scenario to practise against
+
+5. Demo risk to eexectives
+- show demo so executives know ehere to make the budget 
