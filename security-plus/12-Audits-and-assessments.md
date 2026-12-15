@@ -174,31 +174,30 @@ Compares the org's performance to **peers or industry standards**.
 
 > 🔑 **Pen testing is authorized.** Without authorization, it's just hacking. The rules of engagement define what's allowed.
 
-## 7. Pen test methodologies
-- Methodolgy dependson the goal 
+---
 
-1. Known environment yest
-- Tester are gven complete information about the env 
+## 7. Pen Test Methodologies
 
-2. Partial know env test: - Grey box test
-- Partial details are let know for the testers
+### Environment Knowledge
 
-3. Unknown env test: - black box test 
-= no infroamtion about the env is given 
+| Type | Old Name | What the tester knows |
+|------|----------|----------------------|
+| **Known Environment** | White box | **Complete information** about the environment |
+| **Partially Known Environment** | Grey box | **Partial details** given to the tester |
+| **Unknown Environment** | Black box | **No information** about the environment |
 
-- All this depends on cpst ad time 
-- unknown - most time and expensive but realisticx 
+- Unknown = most **time and expensive** but most **realistic**
+- Known = less **time and less expensive**
 
-- known - less time and less expensive 
+### Team Types
 
-1. Offensive tests - Red team
-- When testers attempt ot brean into org
+| Team | Role |
+|------|------|
+| **Red Team (Offensive)** | Attempts to **break into** the org |
+| **Blue Team (Defensive)** | Responsible for **detecting and stopping** attacks |
+| **Purple Team (Integrated)** | Brings **both teams together** to collaborate and improve |
+| **Physical Pen Test** | Tests the **physical security** of the org (locks, badges, tailgating) |
 
-2. Defensive tests - Blue team
-- REsponible for detecting the attempt and topping sttacks 
+> 🔑 **Known/Unknown/Partially Known replaced White/Grey/Black box** on the SY0-701 exam. Know both terms.
 
-3. Intergrated testing. - purple teaming 
-- Brings both the teams together
-
-4. Physical penetration teting 
-- Physical security of the org 
+> 🔑 **Purple team = red + blue working together.** Not adversarial — collaborative improvement.
