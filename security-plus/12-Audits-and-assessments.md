@@ -230,3 +230,6 @@ Compares the org's performance to **peers or industry standards**.
 
 3. ISO 27001
 - Internation standard for information security management system
+
+4. GDPR
+- Europes and general data protection for personal data of people liing in eu
