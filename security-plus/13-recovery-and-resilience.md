@@ -11,3 +11,7 @@
 
 2. Warm sites
 - Partially operational and contains the most of the hardware in place and the data is not always latest 
+- A bit cheaper in terms of cost compared to hit site but the recovery time can be high 
+
+3. cold site
+- Bare minimum with only one building power and no servers are ready to go and no data 
