@@ -2,3 +2,6 @@
 - It is a way in which the org proves itself tl its customers, regulators and board of directos that security program is working 
 
 ## 1. Data Gathering
+- there are 4 data gathering mechanism for audit and assesments
+1. Sampling 
+- Selecting a representative subset of data, transctions or systems from a larger population and examining that subset to draw conclusions 
