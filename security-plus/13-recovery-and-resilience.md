@@ -22,3 +22,6 @@ Alternate sites the org can **fail over to** when a disaster takes out the prima
 > 🔑 **Hot = ready now (expensive). Warm = mostly ready (moderate). Cold = empty building (cheap but slow).** The exam tests cost vs speed trade-offs.
 
 > 🔑 **Never co-locate recovery and primary sites.** A hurricane, flood, or earthquake that hits one will hit the other. Geographic separation is critical.
+
+## 2. Platform Diversity 
+- 
