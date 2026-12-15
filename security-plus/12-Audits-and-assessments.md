@@ -164,6 +164,6 @@ Compares the org's performance to **peers or industry standards**.
 - show demo so executives know ehere to make the budget 
 
 1. Planning phase
-- Where the mot of the work determine where the pen test will succeed or not 
+- Where the mot of the work determine where the pen test will succeed or not and it dependend on time window and scopes and techniques 
 
-2. 
+2. Execution phase 
