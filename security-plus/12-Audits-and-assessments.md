@@ -48,4 +48,4 @@ Four data-gathering mechanisms for audits and assessments.
 
 6. Command and control - Connecting back to the attackers infrastrructyre 
 
-7. Action on objective - Intent behind the attack 
+7. Action on objective - Intent behind the attack
