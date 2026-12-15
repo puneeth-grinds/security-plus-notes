@@ -167,3 +167,4 @@ Compares the org's performance to **peers or industry standards**.
 - Where the mot of the work determine where the pen test will succeed or not and it dependend on time window and scopes and techniques 
 
 2. Execution phase 
+- Where the actual teting occurs and it begins with reconnsance 
