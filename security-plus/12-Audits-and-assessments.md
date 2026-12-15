@@ -180,7 +180,7 @@ Compares the org's performance to **peers or industry standards**.
 1. Known environment yest
 - Tester are gven complete information about the env 
 
-2. Partial know env test: 
+2. Partial know env test: - Grey box test
 - Partial details are let know for the testers
 
 3. Unknown env test: - black box test 
