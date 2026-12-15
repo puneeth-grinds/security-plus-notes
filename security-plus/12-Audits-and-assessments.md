@@ -221,4 +221,4 @@ Compares the org's performance to **peers or industry standards**.
 - They provide a standard definition of what a good security looks like 
 
 1. NIST Cyber secrity framework 
-- 
+- US national instiute of standrd technology
