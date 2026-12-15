@@ -149,4 +149,7 @@ Compares the org's performance to **peers or industry standards**.
 ## 6. Penetration testing 
 - Authorized simulated cyber atatcks, againt system and applications 
 1. Identifyibg vulnerabilities
-- Identiy exploitable vulns 
+- Identiy exploitable vulns and see the impact
+
+2. Validating existing controls
+- 
