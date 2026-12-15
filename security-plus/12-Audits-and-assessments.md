@@ -252,3 +252,6 @@ Provide a **standard definition of what good security looks like**.
 
 - Bheaviprial testing 
 - How sutem behaves for real users usong it
+1. usability testing  - wtah real. users interact
+2. Performance and load testing. - how it behaves in hevay load
+3. 
