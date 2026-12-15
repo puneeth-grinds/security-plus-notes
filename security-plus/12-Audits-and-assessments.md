@@ -49,3 +49,6 @@ Four data-gathering mechanisms for audits and assessments.
 6. Command and control - Connecting back to the attackers infrastrructyre 
 
 7. Action on objective - Intent behind the attack
+
+3. Diamon model of intruion analysis 
+- Like a dioamon it represemt the 4 corners of a dversary attackk 
