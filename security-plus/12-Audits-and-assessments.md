@@ -162,3 +162,8 @@ Compares the org's performance to **peers or industry standards**.
 
 5. Demo risk to eexectives
 - show demo so executives know ehere to make the budget 
+
+1. Planning phase
+- Where the mot of the work determine where the pen test will succeed or not 
+
+2. 
