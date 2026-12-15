@@ -195,4 +195,4 @@ Compares the org's performance to **peers or industry standards**.
 - When testers attempt ot brean into org
 
 2. Defensive tests
-- 
+- REsponible for detecting the attempt and topping sttacks 
