@@ -201,3 +201,6 @@ Compares the org's performance to **peers or industry standards**.
 > 🔑 **Known/Unknown/Partially Known replaced White/Grey/Black box** on the SY0-701 exam. Know both terms.
 
 > 🔑 **Purple team = red + blue working together.** Not adversarial — collaborative improvement.
+
+## 8.  Reconnassiance
+- Tester or attackers learns everything that he needs to know about rhe target 
