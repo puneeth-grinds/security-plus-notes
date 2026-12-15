@@ -15,3 +15,4 @@
 
 3. cold site
 - Bare minimum with only one building power and no servers are ready to go and no data 
+- cheapet but takes more recovery time than others 
