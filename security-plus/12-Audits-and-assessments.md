@@ -62,3 +62,6 @@ Four corners of every attack — like a diamond:
 > 🔑 **MITRE ATT&CK = what attackers do. Kill Chain = attack stages in order. Diamond Model = the four elements of any attack.**
 
 > 🔑 **Kill Chain order matters for the exam.** Recon → Weaponize → Deliver → Exploit → Install → C2 → Actions.
+
+## 3. Audit scoping 
+- 
