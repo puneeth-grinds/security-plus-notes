@@ -37,4 +37,9 @@ Four data-gathering mechanisms for audits and assessments.
 1. Reconnaissance
  - Attacker gaining information about the target 
 
-2. 
+2. Weaponizatiom 
+- Creating a malicious payload 
+
+3. DElivery - sending it to the targetv 
+
+4. 
