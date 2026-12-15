@@ -68,3 +68,7 @@ Architectural techniques to **distribute workloads and tolerate failures** so th
 - RAID - Redudant Array of Independent Disk
 - Combines multiple physical drives into a single logical storage that the OS sees as one volume 
 - Btter performance and fault tolerance 
+
+1. RAID 0
+ - Stripping with no parity; stripping is data splitting into blocks and the blocks are wrotten across all of the drives in an array 
+ 
