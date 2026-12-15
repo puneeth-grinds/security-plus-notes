@@ -73,3 +73,6 @@ Four corners of every attack — like a diamond:
 
 2. Audit frequency 
 - How frequenetly the audit is done 
+
+1. regulatory-requirements 
+- Based on th regulatory requireents that audit needs to happen PCI-DSS 2 times a year 
