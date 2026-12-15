@@ -190,3 +190,9 @@ Compares the org's performance to **peers or industry standards**.
 - unknown - most time and expensive but realisticx 
 
 - known - less time and less expensive 
+
+1. Offensive tests
+- When testers attempt ot brean into org
+
+2. Defensive tests
+- 
