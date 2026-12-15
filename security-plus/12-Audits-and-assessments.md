@@ -52,3 +52,7 @@ Four data-gathering mechanisms for audits and assessments.
 
 3. Diamon model of intruion analysis 
 - Like a dioamon it represemt the 4 corners of a dversary attackk 
+1. Adversaru - group conducting the attack 
+2. Capability - tool or technique used to perfrom the attack 
+3. Infrastructure - System used to conduct the attack 
+4. Victim - system/entity being exploited
