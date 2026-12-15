@@ -94,3 +94,6 @@ What drives how often audits happen:
 
 1. Compliance audit
 - checks if the org is meeting a specific law or regulatory requirement 
+
+2. Audit committe ovesight 
+- A subcommitte of the baord of mements of the org who are recponsile for over seeing the integrity of the org financial controls and compliance 
