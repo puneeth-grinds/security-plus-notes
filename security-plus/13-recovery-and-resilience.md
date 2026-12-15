@@ -35,3 +35,4 @@ Alternate sites the org can **fail over to** when a disaster takes out the prima
 - Using equipment from than one hardware manufacturer
 
 3.Virtualized diversity 
+- Use more than one. hypervisor or containe platform across the env 
