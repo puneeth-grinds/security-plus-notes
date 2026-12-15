@@ -10,4 +10,4 @@
 - Adv is they have very low recover time and disadb is high cost
 
 2. Warm sites
-- 
+- Partially operational and contains the most of the hardware in place and the data is not always latest 
