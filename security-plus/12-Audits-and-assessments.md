@@ -88,3 +88,6 @@ What drives how often audits happen:
 > 🔑 **Audit charter = scope control.** Without it, auditors can keep expanding what they examine (scope creep).
 
 > 🔑 **Higher risk + higher change = more frequent audits.** A stable, low-risk system doesn't need monthly auditing.
+
+## 4. Internal and External audits
+- 
