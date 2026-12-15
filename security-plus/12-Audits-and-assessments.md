@@ -233,3 +233,6 @@ Compares the org's performance to **peers or industry standards**.
 
 4. GDPR
 - Europes and general data protection for personal data of people liing in eu
+
+5. HIPAA  - Health insurance portability and accountaible Act
+- For managing personal health records for an indiviual in a secure way 
