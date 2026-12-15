@@ -63,3 +63,6 @@ Architectural techniques to **distribute workloads and tolerate failures** so th
 > 🔑 **Active-Active = both working. Active-Passive = one working, one waiting.** Active-Active gives better performance; Active-Passive is simpler.
 
 > 🔑 **Auto-scaling ≠ load balancing.** Load balancing distributes traffic across existing servers. Auto-scaling adds or removes servers based on demand. They often work together.
+
+## 4. Storage redudancy 
+- 
