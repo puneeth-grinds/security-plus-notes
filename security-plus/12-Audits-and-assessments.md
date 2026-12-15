@@ -105,4 +105,6 @@ What drives how often audits happen:
 - Parties done outside the org
 
 1. Examination
-- A detaile inspection performed by a regulator
+- A detaile inspection performed by a 
+
+2. 
