@@ -119,3 +119,5 @@ Performed by **parties outside the org**.
 > 🔑 **Independent third-party audit is the gold standard.** No business relationship = no bias = highest credibility.
 
 ## 5. Gap analysis and benchmarking 
+- Gap analysis compares org current state to a target state 
+- Benchmarking compares the org perforance to its peers or recognized industry standards
