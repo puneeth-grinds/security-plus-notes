@@ -107,4 +107,5 @@ What drives how often audits happen:
 1. Examination
 - A detaile inspection performed by a 
 
-2. 
+2. External assessment
+- DEtaled review done by a third party on a orgs security posture 
