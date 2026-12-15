@@ -1,19 +1,27 @@
-# Domain 5 - Audits and Assessments 
-- It is a way in which the org proves itself tl its customers, regulators and board of directos that security program is working 
+# DOMAIN 5 — Audits and Assessments
+
+> How the org **proves** to customers, regulators, and the board of directors that the security program is working.
+
+---
 
 ## 1. Data Gathering
-- there are 4 data gathering mechanism for audit and assesments
-1. Sampling 
-- Selecting a representative subset of data, transctions or systems from a larger population and examining that subset to draw conclusions 
 
-- Statistical sampling is a random selction so each item. has an equal chance of being selected.
-- Judgemental sampling makes auditor pick risky or unusual items 
+Four data-gathering mechanisms for audits and assessments.
 
-2. Questionaries and surveys
-- A set of questions and surveys that are semt bu the auditor the employee, system owners 
+| Method | What it is |
+|--------|-----------|
+| **Sampling** | Selecting a **representative subset** of data, transactions, or systems from a larger population to draw conclusions |
+| **Questionnaires & Surveys** | A set of questions sent by the auditor to **employees and system owners** |
+| **Interviews** | One-on-one or small group sessions where the auditor questions **SMEs or system owners** |
+| **Assertion** | A **formal statement by management** or a system owner that something is true |
 
-3. Interview
-- One on one or smal group interview where the auditor questions the SME or the system ownerw 
+### Sampling Types
 
-4. Assertion
-- Formal statement made by management a syste owner that something is truye 
+| Type | How it works |
+|------|-------------|
+| **Statistical Sampling** | **Random** selection — each item has an **equal chance** of being picked |
+| **Judgmental Sampling** | Auditor **picks risky or unusual items** deliberately |
+
+> 🔑 **Statistical = unbiased, random. Judgmental = targeted, risk-based.** If the exam asks "which sampling method ensures equal chance?" → statistical.
+
+> 🔑 **Assertion ≠ proof.** An assertion is management *claiming* something is true — the auditor still has to verify it.
