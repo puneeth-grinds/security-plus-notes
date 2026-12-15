@@ -23,16 +23,18 @@ Alternate sites the org can **fail over to** when a disaster takes out the prima
 
 > 🔑 **Never co-locate recovery and primary sites.** A hurricane, flood, or earthquake that hits one will hit the other. Geographic separation is critical.
 
-## 2. Platform Diversity 
-- Practise of usng multiple dofferet tech platforms to avoid having all the services depend on a single ppoint of faiuliure
+---
 
-1. More than one type of vendor, one type of hardware and virtualization 
+## 2. Platform Diversity
 
-1. Vendor platform dvesity 
-- Uing mre than ne software vemdpr pr loud provider fr critical services
+Using **multiple different technology platforms** to avoid all services depending on a single point of failure.
 
-2. Hardware diversity 
-- Using equipment from than one hardware manufacturer
+| Type | What it means |
+|------|--------------|
+| **Vendor / Platform Diversity** | Use more than one **software vendor or cloud provider** for critical services |
+| **Hardware Diversity** | Use equipment from more than one **hardware manufacturer** |
+| **Virtualization Diversity** | Use more than one **hypervisor or container platform** across the environment |
 
-3.Virtualized diversity 
-- Use more than one. hypervisor or containe platform across the env 
+> 🔑 **Diversity = no single point of failure.** If one vendor, hardware line, or hypervisor has a vulnerability or outage, the others keep running.
+
+> 🔑 **Trade-off: diversity increases resilience but adds complexity.** More platforms = more skills needed to manage them.
