@@ -191,8 +191,13 @@ Compares the org's performance to **peers or industry standards**.
 
 - known - less time and less expensive 
 
-1. Offensive tests
+1. Offensive tests - Red team
 - When testers attempt ot brean into org
 
-2. Defensive tests
+2. Defensive tests - Blue team
 - REsponible for detecting the attempt and topping sttacks 
+
+3. Intergrated testing. - purple teaming 
+- Brings both the teams together
+
+4. 
