@@ -65,4 +65,5 @@ Architectural techniques to **distribute workloads and tolerate failures** so th
 > 🔑 **Auto-scaling ≠ load balancing.** Load balancing distributes traffic across existing servers. Auto-scaling adds or removes servers based on demand. They often work together.
 
 ## 4. Storage redudancy 
-- 
+- RAID - Redudant Array of Independent Disk
+- Combines multiple physical drives into a single logical storage that the OS sees as one volume 
