@@ -64,4 +64,4 @@ Four corners of every attack — like a diamond:
 > 🔑 **Kill Chain order matters for the exam.** Recon → Weaponize → Deliver → Exploit → Install → C2 → Actions.
 
 ## 3. Audit scoping 
-- 
+- It talks on two questions, what are we auditing adn how frequently are we gonna do it 
