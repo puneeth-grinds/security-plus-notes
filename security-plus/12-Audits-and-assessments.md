@@ -109,3 +109,7 @@ What drives how often audits happen:
 
 2. External assessment
 - DEtaled review done by a third party on a orgs security posture 
+- Less formal and used before an actual audit
+
+3. REgulator audit 
+- Perfoemed by or on behalf on a government regulator to verify the compliance 
