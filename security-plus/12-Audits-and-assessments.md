@@ -125,5 +125,6 @@ Performed by **parties outside the org**.
 
 2. Assess the current state and the systems we have 
 3. Identify the gaps between the current state and the target by ljining the two up control by control
-4. 
+4. Remediation roadmap that covers the gap 
+
 - Benchmarking compares the org perforance to its peers or recognized industry standards
