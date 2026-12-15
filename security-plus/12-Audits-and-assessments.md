@@ -14,3 +14,6 @@
 
 3. Interview
 - One on one or smal group interview where the auditor questions the SME or the system ownerw 
+
+4. Assertion
+- Formal statement made by management a syste owner that something is truye 
