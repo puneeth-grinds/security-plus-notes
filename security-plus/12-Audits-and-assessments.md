@@ -249,3 +249,6 @@ Provide a **standard definition of what good security looks like**.
 3. system - enf to end 
 4.UAT - users yest
 5. Regression test -  run prev test to esure nothing is brokem 
+
+- Bheaviprial testing 
+- How sutem behaves for real users usong it
