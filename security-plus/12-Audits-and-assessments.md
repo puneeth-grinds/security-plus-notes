@@ -5,3 +5,6 @@
 - there are 4 data gathering mechanism for audit and assesments
 1. Sampling 
 - Selecting a representative subset of data, transctions or systems from a larger population and examining that subset to draw conclusions 
+
+- Statistical sampling is a random selction so each item. has an equal chance of being selected.
+- Judgemental sampling makes auditor pick risky or unusual items 
