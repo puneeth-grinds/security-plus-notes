@@ -254,4 +254,6 @@ Provide a **standard definition of what good security looks like**.
 - How sutem behaves for real users usong it
 1. usability testing  - wtah real. users interact
 2. Performance and load testing. - how it behaves in hevay load
-3. 
+3. stress testing - how it is going to. break 
+4. negative testing. - of ot camn hanle gracefully or crash 
+5. 
