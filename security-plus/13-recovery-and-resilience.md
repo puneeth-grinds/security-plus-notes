@@ -86,3 +86,4 @@ Architectural techniques to **distribute workloads and tolerate failures** so th
 
 5. RAID 10 
 - Combines mirroring and stripping 
+- at least 4 drives and should always be even 
