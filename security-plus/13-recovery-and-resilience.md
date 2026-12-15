@@ -24,4 +24,4 @@ Alternate sites the org can **fail over to** when a disaster takes out the prima
 > 🔑 **Never co-locate recovery and primary sites.** A hurricane, flood, or earthquake that hits one will hit the other. Geographic separation is critical.
 
 ## 2. Platform Diversity 
-- 
+- Practise of usng multiple dofferet tech platforms to avoid having all the services depend on a single ppoint of faiuliure 
