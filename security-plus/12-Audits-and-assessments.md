@@ -212,4 +212,5 @@ Compares the org's performance to **peers or industry standards**.
 2. DNS records - mail servers, name servers
 
 
-2. 
+2. Active reconnaisace 
+- Gatherig withninteracting with the ystem s
