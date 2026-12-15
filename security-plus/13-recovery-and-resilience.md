@@ -3,4 +3,9 @@
 - Recovery s th process that is performed to get the services back up opreating when something bd happens
 
 ## 1. Recovery Sites 
-- Alterbate sites that org can fail over to when a disaster akes out the priimary site is called Recovery sites 
+- Alterbate sites that org can fail over to when a disaster akes out the priimary site is called Recovery sites
+
+1. Hot sites
+- A fully equipped and fulluy operational and mirror the prmary in real time 
+
+2. 
