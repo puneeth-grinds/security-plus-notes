@@ -26,33 +26,39 @@ Four data-gathering mechanisms for audits and assessments.
 
 > 🔑 **Assertion ≠ proof.** An assertion is management *claiming* something is true — the auditor still has to verify it.
 
-## 2. references and sources
-- There are 3 rederence models 
-1. MITRE ATT&CK frame work 
-- A globally accessible knoweldge base of adversay tactics, techniuries and procedures and its is maintainer by MITRE Corportation and updated contuinoisly 
+---
 
-2. Cyber kill chain 
--  Breaks cyber attack into 7 stages
+## 2. References and Sources
 
-1. Reconnaissance
- - Attacker gaining information about the target 
+Three reference models used in security assessments.
 
-2. Weaponizatiom 
-- Creating a malicious payload 
+### 1. MITRE ATT&CK Framework
 
-3. DElivery - sending it to the targetv 
+A globally accessible **knowledge base of adversary tactics, techniques, and procedures (TTPs)**. Maintained by MITRE Corporation and updated continuously.
 
-4. Exploitation - When payload is triggered
+### 2. Cyber Kill Chain (7 Stages)
 
-5. Installation - Malware establishment 
+| Stage | What happens |
+|-------|-------------|
+| **1. Reconnaissance** | Attacker **gathers information** about the target |
+| **2. Weaponization** | Creating a **malicious payload** |
+| **3. Delivery** | **Sending** the payload to the target |
+| **4. Exploitation** | Payload is **triggered** |
+| **5. Installation** | Malware **establishes itself** on the system |
+| **6. Command & Control (C2)** | Connecting back to the **attacker's infrastructure** |
+| **7. Actions on Objectives** | The **intent** behind the attack (data theft, destruction, etc.) |
 
-6. Command and control - Connecting back to the attackers infrastrructyre 
+### 3. Diamond Model of Intrusion Analysis
 
-7. Action on objective - Intent behind the attack
+Four corners of every attack — like a diamond:
 
-3. Diamon model of intruion analysis 
-- Like a dioamon it represemt the 4 corners of a dversary attackk 
-1. Adversaru - group conducting the attack 
-2. Capability - tool or technique used to perfrom the attack 
-3. Infrastructure - System used to conduct the attack 
-4. Victim - system/entity being exploited
+| Corner | What it represents |
+|--------|-------------------|
+| **Adversary** | The group **conducting** the attack |
+| **Capability** | The tool or technique **used** to perform the attack |
+| **Infrastructure** | The systems **used to conduct** the attack |
+| **Victim** | The system/entity **being exploited** |
+
+> 🔑 **MITRE ATT&CK = what attackers do. Kill Chain = attack stages in order. Diamond Model = the four elements of any attack.**
+
+> 🔑 **Kill Chain order matters for the exam.** Recon → Weaponize → Deliver → Exploit → Install → C2 → Actions.
