@@ -242,18 +242,34 @@ Provide a **standard definition of what good security looks like**.
 
 > 🔑 **PCI-DSS is NOT a government standard** — it's created by the payment card industry (Visa, Mastercard, etc.). GDPR and HIPAA are government regulations.
 
-## 10. funcational and behavioral testing 
-- Function testing is the tetsing if the system is functionining in the way it has to 
-1. Unit testing. - testing indiviual component 
-2. Integration - multiple compnoent
-3. system - enf to end 
-4.UAT - users yest
-5. Regression test -  run prev test to esure nothing is brokem 
+---
 
-- Bheaviprial testing 
-- How sutem behaves for real users usong it
-1. usability testing  - wtah real. users interact
-2. Performance and load testing. - how it behaves in hevay load
-3. stress testing - how it is going to. break 
-4. negative testing. - of ot camn hanle gracefully or crash 
-5. Fuzz testibg - That automatically generates large number of malwares input and feeds them to a program 
+## 10. Functional and Behavioral Testing
+
+### Functional Testing
+
+Does the system **work as designed**?
+
+| Type | What it tests |
+|------|--------------|
+| **Unit Testing** | Individual **components** in isolation |
+| **Integration Testing** | Multiple **components working together** |
+| **System Testing** | **End-to-end** functionality of the entire system |
+| **UAT (User Acceptance Testing)** | **Real users** verify it meets their requirements |
+| **Regression Testing** | Re-run previous tests to ensure **nothing is broken** after changes |
+
+### Behavioral Testing
+
+How does the system **behave under real-world conditions**?
+
+| Type | What it tests |
+|------|--------------|
+| **Usability Testing** | How **real users interact** with the system |
+| **Performance / Load Testing** | How the system behaves under **heavy load** |
+| **Stress Testing** | At what point the system **breaks** |
+| **Negative Testing** | Whether the system **handles bad input gracefully** or crashes |
+| **Fuzz Testing** | Automatically generates **large volumes of random/malformed input** and feeds them to the program |
+
+> 🔑 **Functional = does it work? Behavioral = how does it behave?** Unit→Integration→System→UAT is the functional testing order from smallest to largest scope.
+
+> 🔑 **Fuzz testing is automated.** It throws random junk at the application to find crashes and vulnerabilities — no human writes each input.
