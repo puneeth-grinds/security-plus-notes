@@ -173,3 +173,5 @@ Compares the org's performance to **peers or industry standards**.
 > 🔑 **Planning phase determines pen test success.** Bad scope = bad results, no matter how skilled the tester.
 
 > 🔑 **Pen testing is authorized.** Without authorization, it's just hacking. The rules of engagement define what's allowed.
+
+## 7. Pen test methodologies
