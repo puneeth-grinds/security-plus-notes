@@ -155,3 +155,7 @@ Compares the org's performance to **peers or industry standards**.
 - Check if the current setups we have is blicking/ giving alerts on the simulated attacks we have made 
 
 3. Satisfying regulaotry and contractual requirements
+- PCI DSS says there should be regular penetration test being conducted 
+
+4. Training the defenders
+- 
