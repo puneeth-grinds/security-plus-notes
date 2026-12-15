@@ -97,3 +97,6 @@ What drives how often audits happen:
 
 2. Audit committe ovesight 
 - A subcommitte of the baord of mements of the org who are recponsile for over seeing the integrity of the org financial controls and compliance 
+
+3. Self assessment 
+- Business or team evaluates its own system before the internal/external audit 
