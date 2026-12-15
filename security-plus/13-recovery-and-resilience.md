@@ -47,3 +47,5 @@ Using **multiple different technology platforms** to avoid all services dependin
 
 2. Clustering 
 - Tying mutiple servers to a single server so it acts as a single system 
+- ACtive passive cluter - One node handles all the wwork while other waits for failovers 
+- Active Active clsuter - Both nodes sahre the workload among them
