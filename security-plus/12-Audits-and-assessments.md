@@ -204,3 +204,8 @@ Compares the org's performance to **peers or industry standards**.
 
 ## 8.  Reconnassiance
 - Tester or attackers learns everything that he needs to know about rhe target 
+
+1. Passive reconnassiance
+- Gathering about the target without directly interacting with the systems 
+
+2. 
