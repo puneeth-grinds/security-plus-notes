@@ -65,3 +65,4 @@ Four corners of every attack — like a diamond:
 
 ## 3. Audit scoping 
 - It talks on two questions, what are we auditing adn how frequently are we gonna do it 
+- audit scoping talk about what is included and also what is excluded in auditng 
