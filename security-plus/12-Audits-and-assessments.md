@@ -128,3 +128,9 @@ Performed by **parties outside the org**.
 4. Remediation roadmap that covers the gap 
 
 - Benchmarking compares the org perforance to its peers or recognized industry standards
+ 
+ 1. Peer benchmarking 
+ - compare to other peers of the same size of your org
+ 
+ 2. Standard benchmarking 
+ - Where the org compars itself to frameworks or standrds 
