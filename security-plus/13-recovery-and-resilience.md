@@ -44,3 +44,6 @@ Using **multiple different technology platforms** to avoid all services dependin
 
 1. Load balancing 
 - The process of distributing workload acorss multiple resources so no each resource gets overloaded
+
+2. Clustering 
+- Tying mutiple servers to a single server so it acts as a single system 
