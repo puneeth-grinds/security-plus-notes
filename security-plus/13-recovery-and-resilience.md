@@ -85,4 +85,4 @@ Architectural techniques to **distribute workloads and tolerate failures** so th
 - stripping with doube parity; It is RAID 5 with a second parity that can survive failure of 2 drives
 
 5. RAID 10 
-- 
+- Combines mirroring and stripping 
