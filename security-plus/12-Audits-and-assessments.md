@@ -256,4 +256,4 @@ Provide a **standard definition of what good security looks like**.
 2. Performance and load testing. - how it behaves in hevay load
 3. stress testing - how it is going to. break 
 4. negative testing. - of ot camn hanle gracefully or crash 
-5. 
+5. Fuzz testibg - That automatically generates large number of malwares input and feeds them to a program 
