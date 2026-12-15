@@ -145,3 +145,6 @@ Compares the org's performance to **peers or industry standards**.
 > 🔑 **Gap analysis = where are WE falling short? Benchmarking = how do we compare to OTHERS?**
 
 > 🔑 **Gap analysis leads to a remediation roadmap.** No roadmap = you found the gaps but didn't plan to fix them.
+
+## 6. Penetration testing 
+- Authorized simulated cyber atatcks, againt system and applications 
