@@ -168,3 +168,6 @@ Compares the org's performance to **peers or industry standards**.
 
 2. Execution phase 
 - Where the actual teting occurs and it begins with reconnsance 
+
+3. Reporting phase
+- Provides detailed report of heexecution ad evidence and the results of it 
