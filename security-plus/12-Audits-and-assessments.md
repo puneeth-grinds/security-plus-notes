@@ -202,37 +202,42 @@ Compares the org's performance to **peers or industry standards**.
 
 > 🔑 **Purple team = red + blue working together.** Not adversarial — collaborative improvement.
 
-## 8.  Reconnassiance
-- Tester or attackers learns everything that he needs to know about rhe target 
+---
 
-1. Passive reconnassiance
-- Gathering about the target without directly interacting with the systems 
+## 8. Reconnaissance
 
-1. Whoislookups - Domain owners
-2. DNS records - mail servers, name servers
+The first step in any pen test or attack — the tester/attacker **learns everything about the target**.
 
+| Type | What it is | Detectable? |
+|------|-----------|-------------|
+| **Passive Reconnaissance** | Gathering info **without directly interacting** with the target systems | No |
+| **Active Reconnaissance** | Gathering info **by interacting** with the target systems | Yes |
 
-2. Active reconnaisace 
-- Gatherig withninteracting with the ystem s
-- It can be detectable 
-- tools like NMAP can be used to do it like ports which servers are open etc.
+### Examples
 
-## 9. Frameworks and standards
-- They provide a standard definition of what a good security looks like 
+| Type | Techniques |
+|------|-----------|
+| **Passive** | WHOIS lookups (domain owners), DNS records (mail servers, name servers) |
+| **Active** | Port scanning with tools like **Nmap** (open ports, running services) |
 
-1. NIST Cyber secrity framework 
-- US national instiute of standrd technology
-- It is flexible and structued ay to describe and provode an orgs security goals 
+> 🔑 **Passive = no touch, no detection. Active = touching systems, can be detected.** If the exam asks "which recon type can be detected?" → active.
 
-2. PCI-DSS
-- not govt but formed by major payment card orgs 
-- And applies to org that make use of card data 
+> 🔑 **Nmap is the classic active recon tool.** WHOIS and DNS lookups are passive — you're querying public records, not the target's systems directly.
 
-3. ISO 27001
-- Internation standard for information security management system
+---
 
-4. GDPR
-- Europes and general data protection for personal data of people liing in eu
+## 9. Frameworks and Standards
 
-5. HIPAA  - Health insurance portability and accountaible Act
-- For managing personal health records for an indiviual in a secure way 
+Provide a **standard definition of what good security looks like**.
+
+| Framework | Who runs it | What it covers |
+|-----------|-----------|----------------|
+| **NIST Cybersecurity Framework** | US National Institute of Standards and Technology | Flexible, structured way to **describe and improve** an org's security goals |
+| **PCI-DSS** | Major payment card orgs (not government) | Applies to any org that **processes, stores, or transmits card data** |
+| **ISO 27001** | International Organization for Standardization | International standard for an **Information Security Management System (ISMS)** |
+| **GDPR** | European Union | **General Data Protection Regulation** — protects personal data of people living in the EU |
+| **HIPAA** | US Government | **Health Insurance Portability and Accountability Act** — secures personal health records |
+
+> 🔑 **NIST = flexible US framework. PCI-DSS = card data. ISO 27001 = international ISMS. GDPR = EU personal data. HIPAA = US health records.**
+
+> 🔑 **PCI-DSS is NOT a government standard** — it's created by the payment card industry (Visa, Mastercard, etc.). GDPR and HIPAA are government regulations.
