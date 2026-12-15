@@ -200,4 +200,5 @@ Compares the org's performance to **peers or industry standards**.
 3. Intergrated testing. - purple teaming 
 - Brings both the teams together
 
-4. 
+4. Physical penetration teting 
+- Physical security of the org 
