@@ -33,3 +33,8 @@ Four data-gathering mechanisms for audits and assessments.
 
 2. Cyber kill chain 
 -  Breaks cyber attack into 7 stages
+
+1. Reconnaissance
+ - Attacker gaining information about the target 
+
+2. 
