@@ -146,28 +146,30 @@ Compares the org's performance to **peers or industry standards**.
 
 > 🔑 **Gap analysis leads to a remediation roadmap.** No roadmap = you found the gaps but didn't plan to fix them.
 
-## 6. Penetration testing 
-- Authorized simulated cyber atatcks, againt system and applications 
-1. Identifyibg vulnerabilities
-- Identiy exploitable vulns and see the impact
+---
 
-2. Validating existing controls
-- Check if the current setups we have is blicking/ giving alerts on the simulated attacks we have made 
+## 6. Penetration Testing
 
-3. Satisfying regulaotry and contractual requirements
-- PCI DSS says there should be regular penetration test being conducted 
+**Authorized simulated cyber attacks** against systems and applications.
 
-4. Training the defenders
-- Give them live scenario to practise against
+### Why Pen Test?
 
-5. Demo risk to eexectives
-- show demo so executives know ehere to make the budget 
+| Purpose | What it does |
+|---------|-------------|
+| **Identify Vulnerabilities** | Find exploitable vulns and see the **impact** |
+| **Validate Existing Controls** | Check if current setups **block or alert** on simulated attacks |
+| **Satisfy Regulatory Requirements** | Standards like PCI-DSS require **regular pen testing** |
+| **Train the Defenders** | Give security teams **live scenarios** to practice against |
+| **Demo Risk to Executives** | Show leadership where to **allocate budget** |
 
-1. Planning phase
-- Where the mot of the work determine where the pen test will succeed or not and it dependend on time window and scopes and techniques 
+### Pen Test Phases
 
-2. Execution phase 
-- Where the actual teting occurs and it begins with reconnsance 
+| Phase | What happens |
+|-------|-------------|
+| **1. Planning** | Most critical — determines success. Defines **time window, scope, and techniques** |
+| **2. Execution** | Actual testing occurs — begins with **reconnaissance** |
+| **3. Reporting** | Detailed report of execution, **evidence, and results** |
 
-3. Reporting phase
-- Provides detailed report of heexecution ad evidence and the results of it 
+> 🔑 **Planning phase determines pen test success.** Bad scope = bad results, no matter how skilled the tester.
+
+> 🔑 **Pen testing is authorized.** Without authorization, it's just hacking. The rules of engagement define what's allowed.
