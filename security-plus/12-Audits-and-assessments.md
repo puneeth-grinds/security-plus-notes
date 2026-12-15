@@ -30,3 +30,6 @@ Four data-gathering mechanisms for audits and assessments.
 - There are 3 rederence models 
 1. MITRE ATT&CK frame work 
 - A globally accessible knoweldge base of adversay tactics, techniuries and procedures and its is maintainer by MITRE Corportation and updated contuinoisly 
+
+2. Cyber kill chain 
+-  Breaks cyber attack into 7 stages
