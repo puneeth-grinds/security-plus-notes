@@ -152,4 +152,6 @@ Compares the org's performance to **peers or industry standards**.
 - Identiy exploitable vulns and see the impact
 
 2. Validating existing controls
-- 
+- Check if the current setups we have is blicking/ giving alerts on the simulated attacks we have made 
+
+3. Satisfying regulaotry and contractual requirements
