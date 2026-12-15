@@ -38,3 +38,6 @@ Using **multiple different technology platforms** to avoid all services dependin
 > 🔑 **Diversity = no single point of failure.** If one vendor, hardware line, or hypervisor has a vulnerability or outage, the others keep running.
 
 > 🔑 **Trade-off: diversity increases resilience but adds complexity.** More platforms = more skills needed to manage them.
+
+## 3. Redudancy Stratergies
+- 
