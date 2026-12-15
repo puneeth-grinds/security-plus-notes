@@ -219,3 +219,6 @@ Compares the org's performance to **peers or industry standards**.
 
 ## 9. Frameworks and standards
 - They provide a standard definition of what a good security looks like 
+
+1. NIST Cyber secrity framework 
+- 
