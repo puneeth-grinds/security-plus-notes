@@ -90,4 +90,4 @@ What drives how often audits happen:
 > 🔑 **Higher risk + higher change = more frequent audits.** A stable, low-risk system doesn't need monthly auditing.
 
 ## 4. Internal and External audits
-- 
+- Internal audit is conducted by the orgs own internal audit or security team and checks if thr system i operating effectively 
