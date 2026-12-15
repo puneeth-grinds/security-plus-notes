@@ -7,5 +7,6 @@
 
 1. Hot sites
 - A fully equipped and fulluy operational and mirror the prmary in real time 
+- Adv is they have very low recover time and disadb is high cost
 
 2. 
