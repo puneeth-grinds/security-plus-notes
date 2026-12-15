@@ -118,19 +118,30 @@ Performed by **parties outside the org**.
 
 > 🔑 **Independent third-party audit is the gold standard.** No business relationship = no bias = highest credibility.
 
-## 5. Gap analysis and benchmarking 
-- Gap analysis compares org current state to a target state 
-1. Define the taret state 
-- Usually a framework, standard or a regualtion 
+---
 
-2. Assess the current state and the systems we have 
-3. Identify the gaps between the current state and the target by ljining the two up control by control
-4. Remediation roadmap that covers the gap 
+## 5. Gap Analysis and Benchmarking
 
-- Benchmarking compares the org perforance to its peers or recognized industry standards
- 
- 1. Peer benchmarking 
- - compare to other peers of the same size of your org
- 
- 2. Standard benchmarking 
- - Where the org compars itself to frameworks or standrds 
+### Gap Analysis
+
+Compares the org's **current state** to a **target state**.
+
+| Step | What to do |
+|------|-----------|
+| **1. Define Target State** | Usually a framework, standard, or regulation |
+| **2. Assess Current State** | Evaluate the systems and controls you have now |
+| **3. Identify Gaps** | Line up current vs target **control by control** |
+| **4. Remediation Roadmap** | Plan to close the gaps |
+
+### Benchmarking
+
+Compares the org's performance to **peers or industry standards**.
+
+| Type | What it compares to |
+|------|-------------------|
+| **Peer Benchmarking** | Other organizations of **similar size** |
+| **Standard Benchmarking** | Recognized **frameworks or standards** (e.g., NIST, ISO 27001) |
+
+> 🔑 **Gap analysis = where are WE falling short? Benchmarking = how do we compare to OTHERS?**
+
+> 🔑 **Gap analysis leads to a remediation roadmap.** No roadmap = you found the gaps but didn't plan to fix them.
