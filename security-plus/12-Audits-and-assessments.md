@@ -91,3 +91,6 @@ What drives how often audits happen:
 
 ## 4. Internal and External audits
 - Internal audit is conducted by the orgs own internal audit or security team and checks if thr system i operating effectively 
+
+1. Compliance audit
+- checks if the org is meeting a specific law or regulatory requirement 
