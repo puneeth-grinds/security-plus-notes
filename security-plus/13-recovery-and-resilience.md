@@ -75,3 +75,6 @@ Architectural techniques to **distribute workloads and tolerate failures** so th
 
 2. RAID 1
 - Uses mirroring; Every block of data is written to 2 drove at th same time 
+- Excellent fault tolerance 
+
+3. 
