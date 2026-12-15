@@ -241,3 +241,5 @@ Provide a **standard definition of what good security looks like**.
 > 🔑 **NIST = flexible US framework. PCI-DSS = card data. ISO 27001 = international ISMS. GDPR = EU personal data. HIPAA = US health records.**
 
 > 🔑 **PCI-DSS is NOT a government standard** — it's created by the payment card industry (Visa, Mastercard, etc.). GDPR and HIPAA are government regulations.
+
+## 10. funcational and behavioral testing 
