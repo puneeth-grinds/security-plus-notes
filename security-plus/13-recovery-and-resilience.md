@@ -71,4 +71,6 @@ Architectural techniques to **distribute workloads and tolerate failures** so th
 
 1. RAID 0
  - Stripping with no parity; stripping is data splitting into blocks and the blocks are wrotten across all of the drives in an array 
- 
+- Provides no redudnacy but big boost in performance
+
+2. 
