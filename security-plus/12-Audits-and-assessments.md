@@ -208,4 +208,8 @@ Compares the org's performance to **peers or industry standards**.
 1. Passive reconnassiance
 - Gathering about the target without directly interacting with the systems 
 
+1. Whoislookups - Domain owners
+2. DNS records - mail servers, name servers
+
+
 2. 
