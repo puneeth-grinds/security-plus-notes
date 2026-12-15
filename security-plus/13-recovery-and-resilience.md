@@ -67,3 +67,4 @@ Architectural techniques to **distribute workloads and tolerate failures** so th
 ## 4. Storage redudancy 
 - RAID - Redudant Array of Independent Disk
 - Combines multiple physical drives into a single logical storage that the OS sees as one volume 
+- Btter performance and fault tolerance 
