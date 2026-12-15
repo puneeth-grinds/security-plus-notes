@@ -42,4 +42,8 @@ Four data-gathering mechanisms for audits and assessments.
 
 3. DElivery - sending it to the targetv 
 
-4. 
+4. Exploitation - When payload is triggered
+
+5. Installation - Malware establishment 
+
+6. 
