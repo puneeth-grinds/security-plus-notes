@@ -222,3 +222,7 @@ Compares the org's performance to **peers or industry standards**.
 
 1. NIST Cyber secrity framework 
 - US national instiute of standrd technology
+- It is flexible and structued ay to describe and provode an orgs security goals 
+
+2. PCI-DSS
+- 
