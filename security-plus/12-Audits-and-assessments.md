@@ -218,4 +218,4 @@ Compares the org's performance to **peers or industry standards**.
 - tools like NMAP can be used to do it like ports which servers are open etc.
 
 ## 9. Frameworks and standards
-- 
+- They provide a standard definition of what a good security looks like 
