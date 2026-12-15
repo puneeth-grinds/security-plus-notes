@@ -63,21 +63,28 @@ Four corners of every attack — like a diamond:
 
 > 🔑 **Kill Chain order matters for the exam.** Recon → Weaponize → Deliver → Exploit → Install → C2 → Actions.
 
-## 3. Audit scoping 
-- It talks on two questions, what are we auditing adn how frequently are we gonna do it 
-- audit scoping talk about what is included and also what is excluded in auditng 
+---
 
-1. Audit charter
-- Document that authorizes the audit amd its scope 
-- Prevents scopre creep - Auditing expanding than what it needs to have 
+## 3. Audit Scoping
 
-2. Audit frequency 
-- How frequenetly the audit is done 
+Two key questions: **what are we auditing** and **how frequently**?
 
-1. regulatory-requirements 
-- Based on th regulatory requireents that audit needs to happen PCI-DSS 2 times a year 
-2. Risk profile
-- Risk or the severity of the system. Risk systems are evalutated more fequently 
-3. Rate of change 
-- For a constant changing syste it is beter to havre contunous auituing 
-'
+### Audit Charter
+
+A document that **authorizes the audit and defines its scope** — what's included AND what's excluded.
+
+**Scope Creep** = audit expanding beyond what it was supposed to cover. The charter prevents this.
+
+### Audit Frequency
+
+What drives how often audits happen:
+
+| Driver | Why |
+|--------|-----|
+| **Regulatory Requirements** | Laws/standards mandate it (e.g., PCI-DSS requires audits **twice a year**) |
+| **Risk Profile** | Higher-risk systems are evaluated **more frequently** |
+| **Rate of Change** | Constantly changing systems benefit from **continuous auditing** |
+
+> 🔑 **Audit charter = scope control.** Without it, auditors can keep expanding what they examine (scope creep).
+
+> 🔑 **Higher risk + higher change = more frequent audits.** A stable, low-risk system doesn't need monthly auditing.
