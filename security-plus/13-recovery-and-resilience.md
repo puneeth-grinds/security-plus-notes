@@ -33,3 +33,5 @@ Alternate sites the org can **fail over to** when a disaster takes out the prima
 
 2. Hardware diversity 
 - Using equipment from than one hardware manufacturer
+
+3.Virtualized diversity 
