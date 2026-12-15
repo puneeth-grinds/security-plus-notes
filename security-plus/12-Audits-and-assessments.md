@@ -214,3 +214,5 @@ Compares the org's performance to **peers or industry standards**.
 
 2. Active reconnaisace 
 - Gatherig withninteracting with the ystem s
+- It can be detectable 
+- tools like NMAP can be used to do it like ports which servers are open etc.
