@@ -30,3 +30,6 @@ Alternate sites the org can **fail over to** when a disaster takes out the prima
 
 1. Vendor platform dvesity 
 - Uing mre than ne software vemdpr pr loud provider fr critical services
+
+2. Hardware diversity 
+- Using equipment from than one hardware manufacturer
