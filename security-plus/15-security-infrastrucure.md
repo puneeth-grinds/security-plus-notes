@@ -26,3 +26,6 @@ Architectural choices that determine **how an environment is built, how traffic 
 1. User authentication 
 - Use strong authentication like MFA 
 - Continous authentication 
+
+2. Device Management
+- Zero trust also checks for the device from its inventory and other endpopints
