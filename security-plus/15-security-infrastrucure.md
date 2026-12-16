@@ -93,3 +93,5 @@ A method that lets a person or system **interact with another system from somewh
 > 🔑 **Port numbers are exam favorites: RDP 3389, VNC 5900, SSH 22.**
 
 > 🔑 **RDP exposed to the internet is a classic attack target.** Put it behind a VPN or gateway and use strong authentication.
+
+## 5. End-to-End Encrypted Messaging 
