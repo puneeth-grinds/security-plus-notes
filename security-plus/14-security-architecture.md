@@ -103,4 +103,7 @@ Technology that **runs physical processes** rather than business applications (f
 1. Independent scalabiliuty
  - Ability to scale one and required service at a time while keeping the iother services intact 
 
-2. 
+2.Technology Flexability
+- Each team can pick the right tech absed on their usecase 
+
+3. 
