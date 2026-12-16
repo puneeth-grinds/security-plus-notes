@@ -22,4 +22,7 @@ Delivery of **computing services over the internet** from a provider.
 ## 2. Cloud deployment models 
 - there are 3 clouud deployment models 
 
-1. 
+1. Public cloud 
+- The infrastructure is owned and operated by a third party provider and it is shared among different customers
+
+2. Private cloud
