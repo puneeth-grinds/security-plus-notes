@@ -57,4 +57,4 @@ Delivery of **computing services over the internet** from a provider.
 - Managing secrets to spin up servers needs to be checked carefully 
 
 3. Drift detection 
-- 
+- Happens when the live env changes but the Iac template doesnt 
