@@ -39,27 +39,41 @@ Creates **direct, brokered tunnels** for a **verified user and verified device**
 
 > 🔑 **ZTNA = access to one app, not the whole network.** Unlike a traditional VPN, which typically puts the user on the network.
 
-## 3. VPN and tunneling 
-- A tech that creates a secured network so 2 device can communicate as if they are sitting on the same network 
-- tunneling is the underlying mechanism which does this and encrypts the packets 
+---
 
-1. IPSec
-- Internet Protocol security and it operates at the network security layer
-- We also have AH - Authentication header - does not perivde confidential;ity while we have ESP - Encapsulating security Payload which provides all 3 
-- It is of 2 types and is used for site to site VPNs
-1. Transport mode tunnel - encrypts the Payload 
-2. Runnel mode - Encrpts the entire packet and puts into anothg er new IP packet 
+## 3. VPN and Tunneling
 
-2. TLS/SSL
-- Used for HTTPS 
-- Operates at Transport layer
-- and can use for building VPN 
-- Best for remote workforce 
+**VPN** creates a secured network so two devices can communicate **as if on the same network**. **Tunneling** is the underlying mechanism that does this and **encrypts the packets**.
 
-3. SSH
-- Secure shell and operates at application layer 
-- Provides confiedentialotu and iuntegrity and can also be used as a tunnel through ssh tunnel forwarding 
-- Admin access for indiviual services 
+| Protocol | Layer | Used for |
+|----------|-------|----------|
+| **IPsec** | **Network** layer | **Site-to-site VPNs** |
+| **TLS/SSL** | **Transport** layer | **HTTPS**, and building VPNs, best for the **remote workforce** |
+| **SSH** | **Application** layer | **Admin access** to individual services; provides **confidentiality and integrity**; supports **tunnel (port) forwarding** |
 
-- ?full tunnel - Sends every packet through the VPN tunnel 
-- Split tunnel - Sends only the corporate traffic to VPN anrd rest all to direct network 
+### IPsec Components
+
+| Component | What it provides |
+|-----------|-----------------|
+| **AH** (Authentication Header) | Authentication and integrity, **no confidentiality** |
+| **ESP** (Encapsulating Security Payload) | **All three**: confidentiality, integrity, and authentication |
+
+### IPsec Modes
+
+| Mode | What it encrypts |
+|------|-----------------|
+| **Transport Mode** | The **payload** only |
+| **Tunnel Mode** | The **entire packet**, then places it inside a **new IP packet** |
+
+### Tunnel Types
+
+| Type | How traffic flows |
+|------|------------------|
+| **Full Tunnel** | **Every packet** goes through the VPN tunnel |
+| **Split Tunnel** | Only **corporate traffic** goes through the VPN; the rest goes **directly to the internet** |
+
+> 🔑 **AH = no encryption. ESP = encryption plus integrity and authentication.** If the question needs confidentiality, the answer is ESP.
+
+> 🔑 **Transport mode = payload only. Tunnel mode = whole packet re-wrapped.** Tunnel mode is the one used between sites.
+
+> 🔑 **Split tunnel is faster but less secure.** Non-corporate traffic bypasses VPN inspection. Full tunnel sends everything through corporate controls.
