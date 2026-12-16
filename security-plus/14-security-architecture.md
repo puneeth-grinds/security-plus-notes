@@ -203,4 +203,5 @@ Factors to weigh when designing or choosing an architecture.
 6. Scalabilitu
 - Grow as demand grows- Vertoal scaling - making one syustem bigger. horizonal scaling - building multiple systems 
 
-7. 
+7. Risk
+- Every archtecure has a risk, being aware and paln to tackle it maytyters 
