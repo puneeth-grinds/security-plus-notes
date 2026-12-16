@@ -198,6 +198,8 @@ Process of determining the **resources an org needs** to meet expected demand �
 
 > 🔑 **Under-provisioning = outages. Over-provisioning = wasted money.** Capacity planning finds the balance.
 
+---
+
 ## 10. Recovery Metrics
 
 | Metric | Full Name | What it measures |
@@ -206,5 +208,12 @@ Process of determining the **resources an org needs** to meet expected demand �
 | **RPO** | Recovery Point Objective | Max amount of **data loss** (measured in time) the business can tolerate |
 | **MTTR** | Mean Time to Repair | Average time to **fix** a failed system or component |
 | **MTBF** | Mean Time Between Failures | Average time a system **runs between failures** — higher = more reliable |
-- shorter the RTO - more expensive recovery arcitecture 
-- Availability = MTBF/MTBF+MTTR
+
+### Key Formulas
+
+- **Availability = MTBF / (MTBF + MTTR)**
+- Shorter RTO = more expensive recovery architecture
+
+> 🔑 **RTO = time down. RPO = data lost.** RTO asks "how long can we be offline?" RPO asks "how much data can we afford to lose?"
+
+> 🔑 **MTBF = reliability. MTTR = repairability.** High MTBF + low MTTR = high availability. The formula is an exam favorite.
