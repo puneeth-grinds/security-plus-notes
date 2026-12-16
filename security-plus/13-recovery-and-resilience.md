@@ -168,24 +168,32 @@ Techniques to verify the **disaster recovery / resilience plan actually works** 
 
 > 🔑 **Failover testing needs a rollback plan.** If the failover itself fails, you need a way back to the primary system.
 
-## 8. Disaster Recovery and Business Contunity
-- disaster reovery is to revover orgs IT critical functions after disruption - Owner by Cybersecurity team 
-- Business continutint is the ability of the org to contiunue to operate during a disruption - Owned by senior leadership
+---
 
-## 9. Capacity Planning 
-- Process of determining the resources an org will need to meet expected demand, in a cost effective and a timely way 
-- It prevents under and also over 
+## 8. Disaster Recovery and Business Continuity
 
-1. Compute capacity
-- Processing power available to run the workloads 
+| Concept | What it is | Owned by |
+|---------|-----------|----------|
+| **Disaster Recovery (DR)** | Recover the org's **IT-critical functions** after a disruption | **Cybersecurity team** |
+| **Business Continuity (BC)** | Ability of the org to **continue operating** during a disruption | **Senior leadership** |
 
-2. Storage capactiy
-- How much data we can hold includint primary and secondary storage and backip sotage 
+> 🔑 **DR = get IT back up. BC = keep the business running.** DR is tactical (systems), BC is strategic (operations).
 
-3. Network capacity
-- Bandwidth, throughput and requsts our network can ahndle 
+> 🔑 **Ownership matters for the exam.** DR = cybersecurity team. BC = senior leadership / executive management.
 
-4. Personnel capacity
-- Includes how many people, their skills and how much do we need them 
+---
 
-5. 
+## 9. Capacity Planning
+
+Process of determining the **resources an org needs** to meet expected demand — cost-effectively and on time. Prevents both **under-provisioning** (not enough) and **over-provisioning** (wasted spend).
+
+| Capacity Type | What it covers |
+|--------------|----------------|
+| **Compute** | Processing power available to **run workloads** |
+| **Storage** | How much data can be held — **primary, secondary, and backup** storage |
+| **Network** | **Bandwidth, throughput, and requests** the network can handle |
+| **Personnel** | How many people, what **skills**, and how much they're needed |
+
+> 🔑 **Capacity planning isn't just hardware.** Personnel capacity (people and skills) is just as important — and easy to forget on the exam.
+
+> 🔑 **Under-provisioning = outages. Over-provisioning = wasted money.** Capacity planning finds the balance.
