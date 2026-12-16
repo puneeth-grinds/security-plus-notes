@@ -33,3 +33,6 @@ Delivery of **computing services over the internet** from a provider.
 > 🔑 **Public = shared, cheapest. Private = dedicated, costliest.** The exam ties each model to its main risk: public → side-channel/noisy neighbor, private → cost.
 
 > 🔑 **Community cloud = shared by orgs with common needs** (e.g., several hospitals or government agencies with the same compliance rules).
+
+## 3. Infrastructure as Code - IaC
+- 
