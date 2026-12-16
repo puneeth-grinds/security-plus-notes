@@ -20,4 +20,4 @@ Architectural choices that determine **how an environment is built, how traffic 
 > 🔑 **Secure zones = same trust level, same policy.** Traffic between zones of different trust is where security devices are placed to inspect it.
 
 ## 2.Zero Trust Architecture
-- 
+- Never trust and always verify 
