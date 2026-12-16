@@ -129,3 +129,4 @@ The dominant way modern, large-scale applications are built.
 > 🔑 **Compromise one service, move laterally to the rest.** Strong per-service authentication is the key defense.
 
 ## 6. Network Segmentation 
+- Breaking netwrok in isolated pieces which can block/slower the moment of attackers 
