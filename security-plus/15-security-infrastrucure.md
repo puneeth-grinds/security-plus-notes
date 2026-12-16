@@ -90,4 +90,4 @@ Creates **direct, brokered tunnels** for a **verified user and verified device**
 
 2. VNC
 - Virtual network computing 
-- 
+- Port TCP 5900
