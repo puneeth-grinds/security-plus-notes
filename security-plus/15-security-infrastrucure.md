@@ -42,3 +42,9 @@ Creates **direct, brokered tunnels** for a **verified user and verified device**
 ## 3. VPN and tunneling 
 - A tech that creates a secured network so 2 device can communicate as if they are sitting on the same network 
 - tunneling is the underlying mechanism which does this and encrypts the packets 
+
+1. IPSec
+- Internet Protocol security and it operates at the network security layer 
+- It is of 2 types and is used for site to site VPNs
+1. Transport mode tunnel - encrypts the Payload 
+2. Runnel mode - Encrpts the entire packet and puts into anothg er new IP packet 
