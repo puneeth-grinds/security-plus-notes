@@ -62,4 +62,4 @@ Creates **direct, brokered tunnels** for a **verified user and verified device**
 - Admin access for indiviual services 
 
 - ?full tunnel - Sends every packet through the VPN tunnel 
-- Split tunnel - 
+- Split tunnel - Sends only the corporate traffic to VPN anrd rest all to direct network 
