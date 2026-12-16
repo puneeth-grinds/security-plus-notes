@@ -41,3 +41,9 @@ Delivery of **computing services over the internet** from a provider.
 - Because the same code is used to build every env
 
 2. Version control
+- It can be checked into git and can review changes
+
+3. Speed
+- Can spin up servers with just in few minutes through a single pipeline
+
+4. 
