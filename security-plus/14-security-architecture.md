@@ -48,3 +48,6 @@ Delivery of **computing services over the internet** from a provider.
 
 4. Repeatbilitry
 - Deploy the same changes in single command in another region 
+
+- With these advantage we have risks as well 
+1. Template security
