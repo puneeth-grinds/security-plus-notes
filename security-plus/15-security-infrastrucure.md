@@ -101,3 +101,10 @@ A method that lets a person or system **interact with another system from somewh
 - developed by the nonprofit signal foundation 
 - And uses signal protocol
 - Provides forward secrecy and post compromised security
+
+2. WhatsApp
+- Owned by meta
+- Adopted the same signal protocol and E2E encryption is maintained 
+- But whatsApp collects metadata unlike signal 
+
+3. 
