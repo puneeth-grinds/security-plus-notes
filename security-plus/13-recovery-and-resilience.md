@@ -96,3 +96,6 @@ Architectural techniques to **distribute workloads and tolerate failures** so th
 
 3.Power Generator 
 - A machine that converts mechnaical energy from diesel or petrol to electrical energy 
+
+4. Surge protectors
+- Simple protector device that is used to protect the devices from sudden spike in power or voltage 
