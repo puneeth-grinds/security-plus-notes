@@ -39,4 +39,5 @@ Creates **direct, brokered tunnels** for a **verified user and verified device**
 
 > 🔑 **ZTNA = access to one app, not the whole network.** Unlike a traditional VPN, which typically puts the user on the network.
 
-## 3. 
+## 3. VPN and tunneling 
+- A tech that creates a secured network so 2 device can communicate as if they are sitting on the same network 
