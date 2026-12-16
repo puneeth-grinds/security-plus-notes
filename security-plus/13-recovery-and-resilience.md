@@ -103,3 +103,6 @@ Power can **surge, sag, drop, or disappear** — all critical threats to infrast
 
 ## 6. Backup stratergies
 - Practise and policies thgat determine how users copy our data, where they store and how those copies of data are used when they are needed 
+ 
+ 1. Retention
+ - how long the data will be kept before they are overwritten or deleted 
