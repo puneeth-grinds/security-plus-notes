@@ -197,3 +197,12 @@ Process of determining the **resources an org needs** to meet expected demand �
 > 🔑 **Capacity planning isn't just hardware.** Personnel capacity (people and skills) is just as important — and easy to forget on the exam.
 
 > 🔑 **Under-provisioning = outages. Over-provisioning = wasted money.** Capacity planning finds the balance.
+
+## 10. Recovery Metrics
+
+| Metric | Full Name | What it measures |
+|--------|-----------|-----------------|
+| **RTO** | Recovery Time Objective | Max time a process can be **down** before impact is unacceptable |
+| **RPO** | Recovery Point Objective | Max amount of **data loss** (measured in time) the business can tolerate |
+| **MTTR** | Mean Time to Repair | Average time to **fix** a failed system or component |
+| **MTBF** | Mean Time Between Failures | Average time a system **runs between failures** — higher = more reliable |
