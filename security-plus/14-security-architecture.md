@@ -140,4 +140,6 @@ The dominant way modern, large-scale applications are built.
 3.Security groups
 - firewall attached to a workload 
 
-2. 
+2. Physical segmentation 
+- Use seperate hardwares in short 
+- Air gap is a example of it 
