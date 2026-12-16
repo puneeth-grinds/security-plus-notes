@@ -61,4 +61,4 @@ Delivery of **computing services over the internet** from a provider.
 
 - Idempotence - running the same code 10 times should produce the same exact result 
 - Moodular Templates - resuse common building blocks 
-- 
+- Policy as code. - Let users write rules that block dangerous configs being deployed
