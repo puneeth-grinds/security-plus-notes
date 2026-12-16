@@ -24,5 +24,7 @@ Delivery of **computing services over the internet** from a provider.
 
 1. Public cloud 
 - The infrastructure is owned and operated by a third party provider and it is shared among different customers
+- Risk: Side channel attacks and noisy neighbours
 
 2. Private cloud
+- 
