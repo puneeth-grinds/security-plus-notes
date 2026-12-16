@@ -137,4 +137,5 @@ The dominant way modern, large-scale applications are built.
 2. Subnets
 - Logical division of an IP network 
 
-3. 
+3.Security groups
+- firewall attached to a workload 
