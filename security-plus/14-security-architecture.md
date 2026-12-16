@@ -130,3 +130,5 @@ The dominant way modern, large-scale applications are built.
 
 ## 6. Network Segmentation 
 - Breaking netwrok in isolated pieces which can block/slower the moment of attackers 
+1. Logical segmentation 
+- Uses software and config to create seperate network zones under the same physical hardware
