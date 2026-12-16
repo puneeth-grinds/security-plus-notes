@@ -94,3 +94,6 @@ Technology that **runs physical processes** rather than business applications (f
 > 🔑 **SCADA = broad supervision (multi-site). DCS = single facility. PLC = the controller on the floor.**
 
 > 🔑 **Air gap = physical isolation**, the classic protection for OT/ICS. No network path in or out.
+
+## 5. Microservices
+- Become the dominant way modern and large scale applications are built 
