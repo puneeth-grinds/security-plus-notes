@@ -72,3 +72,6 @@ Managing and provisioning infrastructure through **code / machine-readable files
 > 🔑 **Policy as Code is the guardrail.** It stops insecure configs (e.g., a public storage bucket) before they ever reach production.
 
 > 🔑 **Drift = live environment ≠ template.** Usually caused by manual changes made directly to servers.
+
+## 4. Operational technology - OT
+- Technology runs physical process rather than business applications 
