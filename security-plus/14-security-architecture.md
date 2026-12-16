@@ -165,4 +165,5 @@ Placing a **firewall around every single workload**, the most granular form of s
 
 ## 7. Technical Considerations 
 1. Availability - Percentage of uptime 
-2. 
+2. Resilience - Availability of syustem to operate under a disruption 
+3. 
