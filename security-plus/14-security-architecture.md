@@ -85,3 +85,6 @@ Managing and provisioning infrastructure through **code / machine-readable files
 
 3. PLC- Programmable logic controllers
 - Rugged compuyters that run code on indust rial floor 
+
+4. DCS - Distributed control systems 
+- control prcoesses that are confined to a single facility 
