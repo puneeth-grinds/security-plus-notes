@@ -150,3 +150,7 @@ Practices and policies that determine **how data is copied, where it's stored, a
 
 1. Failover testing 
 - Deliberate excericise where we shift the operations from a primary syste to a backup system to verify the failover actually works 
+- Schedules low window and with rollback plans 
+
+2. Simnulation 
+- A test whre users create a realistic represntation of a disaster scenario without disrupting anything in real 
