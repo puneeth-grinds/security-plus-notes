@@ -60,3 +60,6 @@ Creates **direct, brokered tunnels** for a **verified user and verified device**
 - Secure shell and operates at application layer 
 - Provides confiedentialotu and iuntegrity and can also be used as a tunnel through ssh tunnel forwarding 
 - Admin access for indiviual services 
+
+- ?full tunnel - Sends every packet through the VPN tunnel 
+- Split tunnel - 
