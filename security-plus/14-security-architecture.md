@@ -12,4 +12,5 @@
 3. Software as a serice - SaaS
 - Involves the provider running the entire applicatioon and we are responsible for managing data and etc.
 
-4
+4. Serverless computing 
+- We never think about configuroing or about the servers and everyuting is taken care while we only worry on yhe rfunctionality of our application 
