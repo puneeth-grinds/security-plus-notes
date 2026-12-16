@@ -1,18 +1,20 @@
-# domain 3 -  Security Infrastrucure
-- combinmation of hardware, software, networks, policies etc that work together to protect ther org from security threats is called 
+# DOMAIN 3 — Security Infrastructure
 
-## 1.  Infrastructure considerations
-- Architectural choices that determine how an env is built, how the traffic flows through and how easily an attacker can mov around 
+> The combination of **hardware, software, networks, and policies** that work together to protect the org from security threats.
 
-1. Device Placement
-- Where the security devives are physically and logically placed in our infrastructure 
+---
 
-2. Secure zones
-- It is logical group of systenes that share trhe same trust level and the same seurity policy is called secure zones
+## 1. Infrastructure Considerations
 
-3. Attack surface
-- Sum of every point that the atacker can interact and potentially exploit 
+Architectural choices that determine **how an environment is built, how traffic flows through it, and how easily an attacker can move around**.
 
-4. Diversity 
-- Using different vendors, technology etc. so one oitage will not be catastrophic for us 
+| Consideration | What it is |
+|---------------|-----------|
+| **Device Placement** | **Where** security devices are placed, both **physically and logically**, in the infrastructure |
+| **Secure Zones** | A **logical group of systems** that share the **same trust level and security policy** |
+| **Attack Surface** | The **sum of every point** an attacker can interact with and potentially exploit |
+| **Diversity** | Using **different vendors and technologies** so one outage or flaw isn't catastrophic |
 
+> 🔑 **Smaller attack surface = fewer ways in.** Reduce it by closing unused ports, removing unneeded services, and segmenting.
+
+> 🔑 **Secure zones = same trust level, same policy.** Traffic between zones of different trust is where security devices are placed to inspect it.
