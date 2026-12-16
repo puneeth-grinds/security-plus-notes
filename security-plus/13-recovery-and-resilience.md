@@ -116,4 +116,7 @@ Power can **surge, sag, drop, or disappear** — all critical threats to infrast
 - How much data users copy when we need irt 
 - Full backup - complete copy of the entire data when the backups run
 - Incremental - Copy only the data that has changed since the moist revent basckup
-- dfferential bakcip - Copies all the data that has changed sincer the last fullbackup
+- dfferential bakcip - Copies all the data that has changed sincer the last 
+
+4. Restoration Testing
+- Test the backjup data by restoring the data and checkingf if it works as iut needs t happen and happens oin a shcuedle 
