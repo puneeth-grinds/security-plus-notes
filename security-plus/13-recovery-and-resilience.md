@@ -94,4 +94,5 @@ Architectural techniques to **distribute workloads and tolerate failures** so th
 2. RPS - Redudant Power Supply
 - Installed inside the same server of network device
 
-3. 
+3.Power Generator 
+- A machine that converts mechnaical energy from diesel or petrol to electrical energy 
