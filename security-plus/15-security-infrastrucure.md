@@ -22,3 +22,6 @@ Architectural choices that determine **how an environment is built, how traffic 
 ## 2.Zero Trust Architecture
 - Never trust and always verify 
 - Every request must  be authenticated, authorized and evaluated 
+
+1. User authentication 
+- 
