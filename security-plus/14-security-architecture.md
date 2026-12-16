@@ -51,3 +51,6 @@ Delivery of **computing services over the internet** from a provider.
 
 - With these advantage we have risks as well 
 1. Template security
+- If attacker can modify the IaC template they can add a backdoor 
+
+2. 
