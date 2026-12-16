@@ -154,3 +154,6 @@ Practices and policies that determine **how data is copied, where it's stored, a
 
 2. Simnulation 
 - A test whre users create a realistic represntation of a disaster scenario without disrupting anything in real 
+
+1. Tabletopp simulations
+- Where the stakeholders gathered around a conference table or virtual meeting and the participants talking through how they would responf
