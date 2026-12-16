@@ -183,3 +183,5 @@ Factors to weigh when designing or choosing an architecture.
 > 🔑 **Availability = uptime %. Resilience = keeps working during a disruption.** Related but not the same: availability is measured, resilience is a capability.
 
 > 🔑 **Too-tight security backfires.** If controls hurt usability, users find workarounds that bypass them.
+
+## 8. Business Considerations 
