@@ -27,4 +27,6 @@ Delivery of **computing services over the internet** from a provider.
 - Risk: Side channel attacks and noisy neighbours
 
 2. Private cloud
-- 
+- The infrastructure is dedicated to a single org 
+
+3. 
