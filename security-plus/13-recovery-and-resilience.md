@@ -86,3 +86,6 @@ Architectural techniques to **distribute workloads and tolerate failures** so th
 
 ## 5. Power Reduduancy 
 - Power can surge, sag, drop and also disappear and it can be critical for the infrastructure and hence we need power reduduancy 
+
+1. UPS - Uninterupptable power supply
+-  A battery backed device that provides power to the equipment when the mail power fails 
