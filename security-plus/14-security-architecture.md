@@ -166,4 +166,5 @@ Placing a **firewall around every single workload**, the most granular form of s
 ## 7. Technical Considerations 
 1. Availability - Percentage of uptime 
 2. Resilience - Availability of syustem to operate under a disruption 
-3. 
+3. Proprietary vs Open source - Proprietary is vendor managed while open source is availbale publicly
+4. 
