@@ -133,3 +133,8 @@ The dominant way modern, large-scale applications are built.
 1. Logical segmentation 
 - Uses software and config to create seperate network zones under the same physical hardware
 - VLANs - They use tags insde the ethernet frames and create seperate broadcast dopmains 
+
+2. Subnets
+- Logical division of an IP network 
+
+3. 
