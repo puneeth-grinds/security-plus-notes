@@ -200,4 +200,7 @@ Factors to weigh when designing or choosing an architecture.
 5. Envirtonmental considerations
 - Includes physical environment cnditions 
 
-6. 
+6. Scalabilitu
+- Grow as demand grows- Vertoal scaling - making one syustem bigger. horizonal scaling - building multiple systems 
+
+7. 
