@@ -24,4 +24,5 @@ Architectural choices that determine **how an environment is built, how traffic 
 - Every request must  be authenticated, authorized and evaluated 
 
 1. User authentication 
-- 
+- Use strong authentication like MFA 
+- Continous authentication 
