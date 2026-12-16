@@ -178,3 +178,5 @@ Techniques to verify the **disaster recovery / resilience plan actually works** 
 
 1. Compute capacity
 - Processing power available to run the workloads 
+
+2. 
