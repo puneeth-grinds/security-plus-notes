@@ -127,3 +127,5 @@ The dominant way modern, large-scale applications are built.
 > 🔑 **Monolith = one block. Microservices = many small independent services.** Microservices gain scalability and resilience but pay with a bigger attack surface.
 
 > 🔑 **Compromise one service, move laterally to the rest.** Strong per-service authentication is the key defense.
+
+## 6. Network Segmentation 
