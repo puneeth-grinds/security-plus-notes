@@ -107,4 +107,7 @@ A method that lets a person or system **interact with another system from somewh
 - Adopted the same signal protocol and E2E encryption is maintained 
 - But whatsApp collects metadata unlike signal 
 
-3. 
+3. iMessage
+- apples proprietary 
+- Available between apple fevices
+- Fetches receipients public key from applies identity service and then encrypt with tht key before sendiung the message 
