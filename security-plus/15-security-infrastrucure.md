@@ -91,5 +91,5 @@ Creates **direct, brokered tunnels** for a **verified user and verified device**
 2. VNC
 - Virtual network computing 
 - Uses Remote Frame Buffer
--0 It can run on linux, windows and also macOS
+- It can run on linux, windows and also macOS
 - Port TCP 5900
