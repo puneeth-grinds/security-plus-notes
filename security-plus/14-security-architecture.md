@@ -108,3 +108,8 @@ Technology that **runs physical processes** rather than business applications (f
 
 3. Resilience
 - Failure of one servive doesnt impact trhe otgher, eachs ervice is resilient to each othrte 
+
+4. Faster Deployment 
+- Small teams can release their servuce manu times a day without coodrinatuing with everyone else 
+
+5. 
