@@ -191,4 +191,10 @@ Factors to weigh when designing or choosing an architecture.
 2. Dta classigication
 - Labeling data based on thir sensitivity 
 
-3. 
+3. Cost
+- Monetary decision for architecture 
+
+4. Ownership
+- who legallu owns the data and infrastructure 
+
+5. 
