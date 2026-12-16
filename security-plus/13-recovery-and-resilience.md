@@ -145,21 +145,25 @@ Practices and policies that determine **how data is copied, where it's stored, a
 
 > 🔑 **3-2-1-1-0 is the gold standard backup rule.** The "0 errors" part ties back to restoration testing — backups are useless if they can't be restored.
 
-## 7. Resilience testing 
-- Set of techniques to check if our Disaster recovery/Resilience plan workout before we realise the hard way 
+---
 
-1. Failover testing 
-- Deliberate excericise where we shift the operations from a primary syste to a backup system to verify the failover actually works 
-- Schedules low window and with rollback plans 
+## 7. Resilience Testing
 
-2. Simnulation 
-- A test whre users create a realistic represntation of a disaster scenario without disrupting anything in real 
+Techniques to verify the **disaster recovery / resilience plan actually works** before you need it for real.
 
-1. Tabletopp simulations
-- Where the stakeholders gathered around a conference table or virtual meeting and the participants talking through how they would responf
+| Method | What it does |
+|--------|-------------|
+| **Failover Testing** | Deliberately shift operations from primary to backup system to **verify failover works** — scheduled during low-traffic windows with rollback plans |
+| **Simulation** | Create a realistic disaster scenario **without disrupting** real operations |
+| **Parallel Processing** | Run primary and secondary systems **at the same time** to verify the backup can handle the load |
 
-2. Technical simulations 
-- run a attack simulated tocheck hw the technical sidfer of things iunfold from the participants
+### Simulation Types
 
-3. Parallel Processing 
-- Run primary and secondary systrem at the same time 
+| Type | How it works |
+|------|-------------|
+| **Tabletop Simulation** | Stakeholders gather (in person or virtual) and **talk through** how they would respond — discussion only, no real systems touched |
+| **Technical Simulation** | Run a **simulated attack** to test how the technical side unfolds from the participants |
+
+> 🔑 **Tabletop = discussion only. Technical simulation = hands-on test.** Tabletop is cheapest and easiest; technical simulation is more realistic.
+
+> 🔑 **Failover testing needs a rollback plan.** If the failover itself fails, you need a way back to the primary system.
