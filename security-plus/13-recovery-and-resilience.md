@@ -174,3 +174,4 @@ Techniques to verify the **disaster recovery / resilience plan actually works** 
 
 ## 9. Capacity Planning 
 - Process of determining the resources an org will need to meet expected demand, in a cost effective and a timely way 
+- It prevents under and also over provisioned
