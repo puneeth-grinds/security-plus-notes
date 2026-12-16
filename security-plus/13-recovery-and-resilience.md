@@ -147,3 +147,6 @@ Practices and policies that determine **how data is copied, where it's stored, a
 
 ## 7. Resilience testing 
 - Set of techniques to check if our Disaster recovery/Resilience plan workout before we realise the hard way 
+
+1. Failover testing 
+- Deliberate excericise where we shift the operations from a primary syste to a backup system to verify the failover actually works 
