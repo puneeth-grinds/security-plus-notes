@@ -78,23 +78,18 @@ Creates **direct, brokered tunnels** for a **verified user and verified device**
 
 > 🔑 **Split tunnel is faster but less secure.** Non-corporate traffic bypasses VPN inspection. Full tunnel sends everything through corporate controls.
 
+---
+
 ## 4. Remote Access
-- a methofd allowing an entity or a system or a erson to interact wth the system being somewhere othtr than the physical console 
 
-1. RDP - Remote desktop Protocol
-- Microsofts proprietary protocl 
-- TCP port 3389
-- Full windoes desktop experience
-- but never expose to directr internet and have precaution 
+A method that lets a person or system **interact with another system from somewhere other than its physical console**.
 
+| Protocol | Port | Platforms | Key Points |
+|----------|------|-----------|-----------|
+| **RDP** (Remote Desktop Protocol) | **TCP 3389** | Windows | **Microsoft proprietary**; full Windows desktop experience; **never expose directly to the internet** |
+| **VNC** (Virtual Network Computing) | **TCP 5900** | Linux, Windows, macOS | Uses the **Remote Frame Buffer (RFB)** protocol |
+| **SSH** (Secure Shell) | **TCP 22** | Linux, macOS through terminal| Encrypted command-line access; also used for **SFTP** file transfer |
 
-2. VNC
-- Virtual network computing 
-- Uses Remote Frame Buffer
-- It can run on linux, windows and also macOS
-- Port TCP 5900
+> 🔑 **Port numbers are exam favorites: RDP 3389, VNC 5900, SSH 22.**
 
-3. SSH
-- Secure shell protocol
-- ULinx, macOS
-- TCP port 22
+> 🔑 **RDP exposed to the internet is a classic attack target.** Put it behind a VPN or gateway and use strong authentication.
