@@ -76,3 +76,5 @@ Managing and provisioning infrastructure through **code / machine-readable files
 ## 4. Operational technology - OT
 - Technology runs physical process rather than business applications 
 - Here Safety and availability os the main while in IT iut is Confidentiality, Availability and integruty 
+
+1. Industrial Control System 
