@@ -57,3 +57,4 @@ Creates **direct, brokered tunnels** for a **verified user and verified device**
 
 3. SSH
 - Secure shell and operates at application layer 
+- Provides confiedentialotu and iuntegrity and can also be used as a tunnel through ssh tunnel forwarding 
