@@ -13,4 +13,6 @@
 3. Attack surface
 - Sum of every point that the atacker can interact and potentially exploit 
 
-4. 
+4. Diversity 
+- Using different vendors, technology etc. so one oitage will not be catastrophic for us 
+
