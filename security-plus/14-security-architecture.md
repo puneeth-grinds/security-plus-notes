@@ -114,4 +114,5 @@ Technology that **runs physical processes** rather than business applications (f
 
 Risk
 1. Larger attack surafce while monoltcs can expose one or 2 ports
-2. 
+2. authenticaton and authorozation - Each serbice needs to authorixer and if compromised atatcker can mnove easily 
+3. Increased complexity in motioring and logging
