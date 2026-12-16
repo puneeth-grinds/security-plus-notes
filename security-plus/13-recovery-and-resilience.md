@@ -157,3 +157,6 @@ Practices and policies that determine **how data is copied, where it's stored, a
 
 1. Tabletopp simulations
 - Where the stakeholders gathered around a conference table or virtual meeting and the participants talking through how they would responf
+
+2. Technical simulations 
+- run a attack simulated tocheck hw the technical sidfer of things iunfold from the participants
