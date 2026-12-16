@@ -52,3 +52,5 @@ Creates **direct, brokered tunnels** for a **verified user and verified device**
 
 2. TLS/SSL
 - Used for HTTPS 
+- Operates at Transport layer
+- 
