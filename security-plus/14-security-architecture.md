@@ -188,4 +188,7 @@ Factors to weigh when designing or choosing an architecture.
 1. data Sovereighty 
 - data is subjected to the laews of the country where the data is stored physicallu 
 
-2
+2. Dta classigication
+- Labeling data based on thir sensitivity 
+
+3. 
