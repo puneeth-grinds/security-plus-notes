@@ -3,3 +3,6 @@
 
 ## 1.  Infrastructure considerations
 - Architectural choices that determine how an env is built, how the traffic flows through and how easily an attacker can mov around 
+
+1. Device Placement
+- 
