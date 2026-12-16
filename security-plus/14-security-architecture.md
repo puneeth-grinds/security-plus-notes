@@ -1,16 +1,18 @@
-# Domain 3 - Security Architecture 
+# DOMAIN 3 — Security Architecture
 
-## 1. Cloud computing 
-- Process of deliverying of computing services over the internet from a provider is called cloud computing 
+---
 
-1. IaaS - Infrastructure as a servivce
-- Provides raw virtual machines, storage volumea nd network components and the customer is responsible for configuring and maintaing them 
+## 1. Cloud Computing
 
-2. Platform as a Service - PaaS
-- Involves the provideer managing the OS, middleware etc. while we only take care of deploying our applications 
+Delivery of **computing services over the internet** from a provider.
 
-3. Software as a serice - SaaS
-- Involves the provider running the entire applicatioon and we are responsible for managing data and etc.
+| Model | Provider manages | Customer manages |
+|-------|-----------------|------------------|
+| **IaaS** (Infrastructure as a Service) | Physical hardware | **OS, middleware, apps, data** — raw VMs, storage volumes, and network components that the customer configures and maintains |
+| **PaaS** (Platform as a Service) | Hardware, **OS, middleware** | **Deploying applications** (and their data) |
+| **SaaS** (Software as a Service) | The **entire application** | **Data** and user access |
+| **Serverless** | **Everything** — servers are never a concern | Only the **function/application logic** |
 
-4. Serverless computing 
-- We never think about configuroing or about the servers and everyuting is taken care while we only worry on yhe rfunctionality of our application 
+> 🔑 **Responsibility shifts to the provider as you go IaaS → PaaS → SaaS.** More control = more customer responsibility. More managed = less control.
+
+> 🔑 **Serverless ≠ no servers.** Servers still exist — the provider just handles them entirely. You only write the function.
