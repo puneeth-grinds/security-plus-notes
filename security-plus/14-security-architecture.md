@@ -143,3 +143,6 @@ The dominant way modern, large-scale applications are built.
 2. Physical segmentation 
 - Use seperate hardwares in short 
 - Air gap is a example of it 
+- Stronger than logival because attackers can b reak it 
+
+3- Microsegmentation - Placing firewall around every singfle workload 
