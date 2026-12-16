@@ -17,21 +17,19 @@ Delivery of **computing services over the internet** from a provider.
 
 > 🔑 **Serverless ≠ no servers.** Servers still exist — the provider just handles them entirely. You only write the function.
 
-> On prem: Means the customer owns and operates the hardware in their own building 
+> 🔑 **On-premises** = the customer owns and operates the hardware in their **own building**. No cloud provider involved.
 
-## 2. Cloud deployment models 
-- there are 3 clouud deployment models 
+---
 
-1. Public cloud 
-- The infrastructure is owned and operated by a third party provider and it is shared among different customers
-- Risk: Side channel attacks and noisy neighbours
+## 2. Cloud Deployment Models
 
-2. Private cloud
-- The infrastructure is dedicated to a single org 
-- Risk: Cost
+| Model | What it is | Key Risk |
+|-------|-----------|----------|
+| **Public Cloud** | Owned and operated by a **third-party provider**, shared among multiple customers | **Side-channel attacks** and **noisy neighbors** |
+| **Private Cloud** | Infrastructure **dedicated to a single organization** | **Cost** |
+| **Hybrid Cloud** | **Combination** of public and private cloud | Complexity of managing both |
+| **Community Cloud** | Shared between **several organizations with similar requirements** | Shared governance |
 
-3. Hybrid cloud
-- It is a combination of public and private cloud 
+> 🔑 **Public = shared, cheapest. Private = dedicated, costliest.** The exam ties each model to its main risk: public → side-channel/noisy neighbor, private → cost.
 
-4. Community Cloud
-- Shared between several orgnaizations that have similar requirements
+> 🔑 **Community cloud = shared by orgs with common needs** (e.g., several hospitals or government agencies with the same compliance rules).
