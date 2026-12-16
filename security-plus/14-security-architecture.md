@@ -35,4 +35,4 @@ Delivery of **computing services over the internet** from a provider.
 > 🔑 **Community cloud = shared by orgs with common needs** (e.g., several hospitals or government agencies with the same compliance rules).
 
 ## 3. Infrastructure as Code - IaC
-- 
+- practising and managing your infrastructure through codes/ machine readable files
