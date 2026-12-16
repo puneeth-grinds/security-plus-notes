@@ -173,3 +173,4 @@ Techniques to verify the **disaster recovery / resilience plan actually works** 
 - Business continutint is the ability of the org to contiunue to operate during a disruption - Owned by senior leadership
 
 ## 9. Capacity Planning 
+- Process of determining the resources an org will need to meet expected demand, in a cost effective and a timely way 
