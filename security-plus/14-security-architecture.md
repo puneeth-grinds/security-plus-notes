@@ -139,3 +139,5 @@ The dominant way modern, large-scale applications are built.
 
 3.Security groups
 - firewall attached to a workload 
+
+2. 
