@@ -88,3 +88,6 @@ Managing and provisioning infrastructure through **code / machine-readable files
 
 4. DCS - Distributed control systems 
 - control prcoesses that are confined to a single facility 
+
+1. Airgapped network 
+- A air gapped network is a network thjat is physically isolated from any other networks
