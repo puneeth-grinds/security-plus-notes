@@ -5,4 +5,4 @@
 - Architectural choices that determine how an env is built, how the traffic flows through and how easily an attacker can mov around 
 
 1. Device Placement
-- 
+- Where the security devives are physically and logically placed in our infrastructure 
