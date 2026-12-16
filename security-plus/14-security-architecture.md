@@ -28,5 +28,9 @@ Delivery of **computing services over the internet** from a provider.
 
 2. Private cloud
 - The infrastructure is dedicated to a single org 
+- Risk: Cost
 
-3. 
+3. Hybrid cloud
+- It is a combination of public and private cloud 
+
+4. 
