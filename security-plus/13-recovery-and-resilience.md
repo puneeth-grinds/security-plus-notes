@@ -184,3 +184,8 @@ Techniques to verify the **disaster recovery / resilience plan actually works** 
 
 3. Network capacity
 - Bandwidth, throughput and requsts our network can ahndle 
+
+4. Personnel capacity
+- Includes how many people, their skills and how much do we need them 
+
+5. 
