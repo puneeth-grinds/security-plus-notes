@@ -163,12 +163,23 @@ Placing a **firewall around every single workload**, the most granular form of s
 
 > 🔑 **Segmentation limits lateral movement.** If one segment is compromised, the attacker can't freely reach the rest.
 
-## 7. Technical Considerations 
-1. Availability - Percentage of uptime 
-2. Resilience - Availability of syustem to operate under a disruption 
-3. Proprietary vs Open source - Proprietary is vendor managed while open source is availbale publicly
-4. Usability - Should not be so tight users find workaround 
-5.Responsbility: Uderstading the responsibility of each
-6. Compute - Process capacity architecture can deliver
-7. Power requirements - Power or resource to run the infra
-8. 
+---
+
+## 7. Technical Considerations
+
+Factors to weigh when designing or choosing an architecture.
+
+| Consideration | What it means |
+|---------------|--------------|
+| **Availability** | **Percentage of uptime** |
+| **Resilience** | Ability of the system to **keep operating under a disruption** |
+| **Proprietary vs Open Source** | Proprietary is **vendor-managed**; open source is **publicly available** |
+| **Usability** | Controls shouldn't be **so tight that users create workarounds** |
+| **Responsibility** | Understanding **who is responsible for what** (e.g., provider vs customer) |
+| **Compute** | The **processing capacity** the architecture can deliver |
+| **Power Requirements** | The **power or resources** needed to run the infrastructure |
+| **Ease of Recovery** | **How quickly** the system can be recovered |
+
+> 🔑 **Availability = uptime %. Resilience = keeps working during a disruption.** Related but not the same: availability is measured, resilience is a capability.
+
+> 🔑 **Too-tight security backfires.** If controls hurt usability, users find workarounds that bypass them.
