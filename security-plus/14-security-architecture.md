@@ -197,4 +197,7 @@ Factors to weigh when designing or choosing an architecture.
 4. Ownership
 - who legallu owns the data and infrastructure 
 
-5. 
+5. Envirtonmental considerations
+- Includes physical environment cnditions 
+
+6. 
