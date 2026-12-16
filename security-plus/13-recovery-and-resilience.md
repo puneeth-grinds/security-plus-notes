@@ -167,3 +167,7 @@ Techniques to verify the **disaster recovery / resilience plan actually works** 
 > 🔑 **Tabletop = discussion only. Technical simulation = hands-on test.** Tabletop is cheapest and easiest; technical simulation is more realistic.
 
 > 🔑 **Failover testing needs a rollback plan.** If the failover itself fails, you need a way back to the primary system.
+
+## 8. Disaster Recovery and Business Contunity
+- disaster reovery is to revover orgs IT critical functions after disruption 
+- Business continutint is the ability of the org to contiunue to operate during a disruption 
