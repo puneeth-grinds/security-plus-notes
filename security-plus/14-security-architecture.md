@@ -36,3 +36,8 @@ Delivery of **computing services over the internet** from a provider.
 
 ## 3. Infrastructure as Code - IaC
 - practising and managing your infrastructure through codes/ machine readable files
+
+1. Consistency
+- Because the same code is used to build every env
+
+2. Version control
