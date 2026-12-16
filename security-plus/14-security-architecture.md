@@ -19,4 +19,7 @@ Delivery of **computing services over the internet** from a provider.
 
 > On prem: Means the customer owns and operates the hardware in their own building 
 
-## 2. 
+## 2. Cloud deployment models 
+- there are 3 clouud deployment models 
+
+1. 
