@@ -162,3 +162,5 @@ Placing a **firewall around every single workload**, the most granular form of s
 > 🔑 **Microsegmentation = one firewall per workload.** Even if an attacker lands on one workload, every other workload still has its own barrier.
 
 > 🔑 **Segmentation limits lateral movement.** If one segment is compromised, the attacker can't freely reach the rest.
+
+## 7. Technical Considerations 
