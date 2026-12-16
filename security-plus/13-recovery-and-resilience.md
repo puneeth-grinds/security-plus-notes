@@ -83,3 +83,6 @@ Architectural techniques to **distribute workloads and tolerate failures** so th
 > 🔑 **RAID 0 is the exam trap.** It looks like redundancy because it's RAID, but it provides ZERO fault tolerance — it's performance only.
 
 > RAID IS NEVER A SUBSTITUTE FOR REAL BACKUPS
+
+## 5. Power Reduduancy 
+- Power can surge, sag, drop and also disappear and it can be critical for the infrastructure and hence we need power reduduancy 
