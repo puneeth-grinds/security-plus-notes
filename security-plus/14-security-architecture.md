@@ -83,4 +83,5 @@ Managing and provisioning infrastructure through **code / machine-readable files
 2. Supervisory control and data acuqiitio - SCADA
 - Used to supervise broaded ICS
 
-3. 
+3. PLC- Programmable logic controllers
+- Rugged compuyters that run code on indust rial floor 
