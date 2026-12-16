@@ -18,3 +18,6 @@ Architectural choices that determine **how an environment is built, how traffic 
 > 🔑 **Smaller attack surface = fewer ways in.** Reduce it by closing unused ports, removing unneeded services, and segmenting.
 
 > 🔑 **Secure zones = same trust level, same policy.** Traffic between zones of different trust is where security devices are placed to inspect it.
+
+## 2.Zero Trust Architecture
+- 
