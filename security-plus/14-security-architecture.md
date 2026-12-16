@@ -60,3 +60,5 @@ Delivery of **computing services over the internet** from a provider.
 - Happens when the live env changes but the Iac template doesnt 
 
 - Idempotence - running the same code 10 times should produce the same exact result 
+- Moodular Templates - resuse common building blocks 
+- 
