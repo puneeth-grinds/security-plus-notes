@@ -101,22 +101,46 @@ Power can **surge, sag, drop, or disappear** — all critical threats to infrast
 
 > 🔑 **Surge protector ≠ UPS.** A surge protector only blocks spikes — it does NOT provide backup power during an outage.
 
-## 6. Backup stratergies
-- Practise and policies thgat determine how users copy our data, where they store and how those copies of data are used when they are needed 
- 
-1. Retention
-- how long the data will be kept before they are overwritten or deleted 
-- this can also depend on the regulatory rules 
-- Grandgfather-father-son scheme -Keep dailyu backups for a short time, weeklu backups longer and montly/yearly backups for even longer 
+---
 
-2. Immutability
-- The data cannot be modified or overwritten by anyone until a certain retentio period is over 
+## 6. Backup Strategies
 
-3. Scope
-- How much data users copy when we need irt 
-- Full backup - complete copy of the entire data when the backups run
-- Incremental - Copy only the data that has changed since the moist revent basckup
-- dfferential bakcip - Copies all the data that has changed sincer the last 
+Practices and policies that determine **how data is copied, where it's stored, and how copies are used** when needed.
 
-4. Restoration Testing
-- Test the backjup data by restoring the data and checkingf if it works as iut needs t happen and happens oin a shcuedle 
+### Key Concepts
+
+| Concept | What it means |
+|---------|--------------|
+| **Retention** | How long backup data is kept before being **overwritten or deleted** — often driven by regulatory requirements |
+| **Immutability** | Backup data **cannot be modified or deleted** by anyone until the retention period expires |
+| **Restoration Testing** | Regularly **test backups by restoring data** and verifying it works — done on a schedule |
+
+### Retention Scheme: Grandfather-Father-Son (GFS)
+
+- **Son** = daily backups, kept for a **short time**
+- **Father** = weekly backups, kept **longer**
+- **Grandfather** = monthly/yearly backups, kept **even longer**
+
+### Backup Scope
+
+| Type | What it copies |
+|------|---------------|
+| **Full Backup** | Complete copy of **all data** every time it runs |
+| **Incremental Backup** | Only data changed since the **most recent backup** (any type) |
+| **Differential Backup** | All data changed since the **last full backup** |
+
+> 🔑 **Incremental = since last backup (any). Differential = since last FULL backup.** Incremental is faster to create but slower to restore. Differential is the opposite.
+
+> 🔑 **Immutable backups are the ransomware defense.** If attackers can't modify or delete backups, the org can always restore clean data.
+
+### 3-2-1-1-0 Backup Rule
+
+| Number | Meaning |
+|--------|---------|
+| **3** | Keep **3 copies** of data |
+| **2** | Store on **2 different media types** |
+| **1** | Keep **1 copy offsite** |
+| **1** | Keep **1 immutable copy** |
+| **0** | **0 restoration errors** (verified by testing) |
+
+> 🔑 **3-2-1-1-0 is the gold standard backup rule.** The "0 errors" part ties back to restoration testing — backups are useless if they can't be restored.
