@@ -160,3 +160,6 @@ Practices and policies that determine **how data is copied, where it's stored, a
 
 2. Technical simulations 
 - run a attack simulated tocheck hw the technical sidfer of things iunfold from the participants
+
+3. Parallel Processing 
+- Run primary and secondary systrem at the same time 
