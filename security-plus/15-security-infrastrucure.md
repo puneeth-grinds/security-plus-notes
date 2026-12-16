@@ -6,3 +6,6 @@
 
 1. Device Placement
 - Where the security devives are physically and logically placed in our infrastructure 
+
+2. Secure zones
+- It is logical group of systenes that share trhe same trust level and the same seurity policy is called secure zones 
