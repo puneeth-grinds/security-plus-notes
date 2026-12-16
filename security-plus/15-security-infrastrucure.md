@@ -10,4 +10,7 @@
 2. Secure zones
 - It is logical group of systenes that share trhe same trust level and the same seurity policy is called secure zones
 
-3. 
+3. Attack surface
+- Sum of every point that the atacker can interact and potentially exploit 
+
+4. 
