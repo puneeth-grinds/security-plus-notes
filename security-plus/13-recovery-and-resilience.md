@@ -82,20 +82,21 @@ Architectural techniques to **distribute workloads and tolerate failures** so th
 
 > 🔑 **RAID 0 is the exam trap.** It looks like redundancy because it's RAID, but it provides ZERO fault tolerance — it's performance only.
 
-> RAID IS NEVER A SUBSTITUTE FOR REAL BACKUPS
+> 🔑 **RAID is NEVER a substitute for real backups.** RAID protects against drive failure, not ransomware, accidental deletion, or corruption.
 
-## 5. Power Reduduancy 
-- Power can surge, sag, drop and also disappear and it can be critical for the infrastructure and hence we need power reduduancy 
+---
 
-1. UPS - Uninterupptable power supply
--  A battery backed device that provides power to the equipment when the mail power fails 
-- Most UPS provides from few minutes to few hours of power backup 
+## 5. Power Redundancy
 
-2. RPS - Redudant Power Supply
-- Installed inside the same server of network device
+Power can **surge, sag, drop, or disappear** — all critical threats to infrastructure.
 
-3.Power Generator 
-- A machine that converts mechnaical energy from diesel or petrol to electrical energy 
+| Device | What it does |
+|--------|-------------|
+| **UPS (Uninterruptible Power Supply)** | Battery-backed device that provides power when **mains power fails** — typically minutes to hours |
+| **RPS (Redundant Power Supply)** | A second power supply installed **inside the same server or network device** |
+| **Power Generator** | Converts mechanical energy (diesel/petrol) to **electrical energy** for extended outages |
+| **Surge Protector** | Protects devices from **sudden spikes in power or voltage** |
 
-4. Surge protectors
-- Simple protector device that is used to protect the devices from sudden spike in power or voltage 
+> 🔑 **UPS = short-term bridge. Generator = long-term power.** UPS keeps things alive until the generator kicks in.
+
+> 🔑 **Surge protector ≠ UPS.** A surge protector only blocks spikes — it does NOT provide backup power during an outage.
