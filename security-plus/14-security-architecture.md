@@ -46,4 +46,5 @@ Delivery of **computing services over the internet** from a provider.
 3. Speed
 - Can spin up servers with just in few minutes through a single pipeline
 
-4. 
+4. Repeatbilitry
+- Deploy the same changes in single command in another region 
