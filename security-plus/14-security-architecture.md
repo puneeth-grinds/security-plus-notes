@@ -185,3 +185,7 @@ Factors to weigh when designing or choosing an architecture.
 > 🔑 **Too-tight security backfires.** If controls hurt usability, users find workarounds that bypass them.
 
 ## 8. Business Considerations 
+1. data Sovereighty 
+- data is subjected to the laews of the country where the data is stored physicallu 
+
+2
