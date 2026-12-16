@@ -73,21 +73,24 @@ Managing and provisioning infrastructure through **code / machine-readable files
 
 > 🔑 **Drift = live environment ≠ template.** Usually caused by manual changes made directly to servers.
 
-## 4. Operational technology - OT
-- Technology runs physical process rather than business applications 
-- Here Safety and availability os the main while in IT iut is Confidentiality, Availability and integruty 
+---
 
-1. Industrial Control System 
-- Computer based systems monitoring and controling industrial based processes
+## 4. Operational Technology (OT)
 
-2. Supervisory control and data acuqiitio - SCADA
-- Used to supervise broaded ICS
+Technology that **runs physical processes** rather than business applications (factories, power plants, utilities).
 
-3. PLC- Programmable logic controllers
-- Rugged compuyters that run code on indust rial floor 
+**Priority:** OT = **Safety and Availability**. IT = **Confidentiality, Integrity, Availability (CIA)**.
 
-4. DCS - Distributed control systems 
-- control prcoesses that are confined to a single facility 
+| Term | What it is |
+|------|-----------|
+| **ICS** (Industrial Control System) | Computer-based systems that **monitor and control industrial processes** |
+| **SCADA** (Supervisory Control and Data Acquisition) | Used to **supervise broader ICS**, often spread across multiple sites |
+| **PLC** (Programmable Logic Controller) | **Rugged computers** that run code on the **industrial floor** |
+| **DCS** (Distributed Control System) | Controls processes **confined to a single facility** |
+| **Air-Gapped Network** | A network **physically isolated** from all other networks |
 
-1. Airgapped network 
-- A air gapped network is a network thjat is physically isolated from any other networks
+> 🔑 **OT puts safety and availability first.** A patch that reboots a PLC could stop a production line or endanger people, so downtime is far costlier than in IT.
+
+> 🔑 **SCADA = broad supervision (multi-site). DCS = single facility. PLC = the controller on the floor.**
+
+> 🔑 **Air gap = physical isolation**, the classic protection for OT/ICS. No network path in or out.
