@@ -99,3 +99,8 @@ Technology that **runs physical processes** rather than business applications (f
 - Become the dominant way modern and large scale applications are built 
 - Monolithic - the userinterface, business logic and data access layer are all built as a single layer 
 - Microservicez - Opposite for monoltihic and each service is built as a seperate layer 
+
+1. Independent scalabiliuty
+ - Ability to scale one and required service at a time while keeping the iother services intact 
+
+2. 
