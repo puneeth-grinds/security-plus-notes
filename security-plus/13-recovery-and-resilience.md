@@ -100,3 +100,6 @@ Power can **surge, sag, drop, or disappear** — all critical threats to infrast
 > 🔑 **UPS = short-term bridge. Generator = long-term power.** UPS keeps things alive until the generator kicks in.
 
 > 🔑 **Surge protector ≠ UPS.** A surge protector only blocks spikes — it does NOT provide backup power during an outage.
+
+## 6. Backup stratergies
+- Practise and policies thgat determine how users copy our data, where they store and how those copies of data are used when they are needed 
