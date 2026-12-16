@@ -34,31 +34,41 @@ Delivery of **computing services over the internet** from a provider.
 
 > 🔑 **Community cloud = shared by orgs with common needs** (e.g., several hospitals or government agencies with the same compliance rules).
 
-## 3. Infrastructure as Code - IaC
-- practising and managing your infrastructure through codes/ machine readable files
+---
 
-1. Consistency
-- Because the same code is used to build every env
+## 3. Infrastructure as Code (IaC)
 
-2. Version control
-- It can be checked into git and can review changes
+Managing and provisioning infrastructure through **code / machine-readable files** instead of manual setup.
 
-3. Speed
-- Can spin up servers with just in few minutes through a single pipeline
+### Advantages
 
-4. Repeatbilitry
-- Deploy the same changes in single command in another region 
+| Advantage | Why |
+|-----------|-----|
+| **Consistency** | The same code builds **every environment** |
+| **Version Control** | Templates can be **checked into Git** and changes reviewed |
+| **Speed** | Spin up servers in **minutes** through a single pipeline |
+| **Repeatability** | Deploy the same changes with a **single command** in another region |
 
-- With these advantage we have risks as well 
-1. Template security
-- If attacker can modify the IaC template they can add a backdoor 
+### Risks
 
-2. Secret management 
-- Managing secrets to spin up servers needs to be checked carefully 
+| Risk | What it means |
+|------|--------------|
+| **Template Security** | If an attacker can **modify the IaC template**, they can add a backdoor to everything it builds |
+| **Secret Management** | Secrets used to spin up servers (keys, passwords) must be **handled carefully**, not hardcoded in templates |
+| **Drift Detection** | **Live environment changes but the IaC template doesn't** — the template no longer reflects reality |
 
-3. Drift detection 
-- Happens when the live env changes but the Iac template doesnt 
+### Best Practices
 
-- Idempotence - running the same code 10 times should produce the same exact result 
-- Moodular Templates - resuse common building blocks 
-- Policy as code. - Let users write rules that block dangerous configs being deployed
+| Concept | What it means |
+|---------|--------------|
+| **Idempotence** | Running the same code **10 times produces the exact same result** |
+| **Modular Templates** | **Reuse common building blocks** instead of rewriting them |
+| **Policy as Code** | Write **rules that block dangerous configurations** from being deployed |
+
+> 🔑 **IaC = consistency + speed, but a compromised template compromises everything built from it.** Protect templates like production code.
+
+> 🔑 **Idempotent = safe to re-run.** Same input, same result, no duplicate resources or side effects.
+
+> 🔑 **Policy as Code is the guardrail.** It stops insecure configs (e.g., a public storage bucket) before they ever reach production.
+
+> 🔑 **Drift = live environment ≠ template.** Usually caused by manual changes made directly to servers.
