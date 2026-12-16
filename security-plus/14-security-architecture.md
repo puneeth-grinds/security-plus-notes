@@ -18,3 +18,5 @@ Delivery of **computing services over the internet** from a provider.
 > 🔑 **Serverless ≠ no servers.** Servers still exist — the provider just handles them entirely. You only write the function.
 
 > On prem: Means the customer owns and operates the hardware in their own building 
+
+## 2. 
