@@ -95,25 +95,35 @@ Technology that **runs physical processes** rather than business applications (f
 
 > 🔑 **Air gap = physical isolation**, the classic protection for OT/ICS. No network path in or out.
 
+---
+
 ## 5. Microservices
-- Become the dominant way modern and large scale applications are built 
-- Monolithic - the userinterface, business logic and data access layer are all built as a single layer 
-- Microservicez - Opposite for monoltihic and each service is built as a seperate layer 
 
-1. Independent scalabiliuty
- - Ability to scale one and required service at a time while keeping the iother services intact 
+The dominant way modern, large-scale applications are built.
 
-2.Technology Flexability
-- Each team can pick the right tech absed on their usecase 
+| Architecture | How it's built |
+|--------------|---------------|
+| **Monolithic** | UI, business logic, and data access layer built as a **single unit** |
+| **Microservices** | The opposite — **each service is built as a separate, independent unit** |
 
-3. Resilience
-- Failure of one servive doesnt impact trhe otgher, eachs ervice is resilient to each othrte 
+### Advantages
 
-4. Faster Deployment 
-- Small teams can release their servuce manu times a day without coodrinatuing with everyone else 
+| Advantage | What it means |
+|-----------|--------------|
+| **Independent Scalability** | Scale **one required service** at a time without touching the others |
+| **Technology Flexibility** | Each team picks the **right tech for its use case** |
+| **Resilience** | **Failure of one service doesn't impact the others** |
+| **Faster Deployment** | Small teams release their service **many times a day** without coordinating with everyone |
 
-Risk
-1. Larger attack surafce while monoltcs can expose one or 2 ports
-2. authenticaton and authorozation - Each serbice needs to authorixer and if compromised atatcker can mnove easily 
-3. Increased complexity in motioring and logging
-4. Container and orchestration risk 
+### Risks
+
+| Risk | Why |
+|------|-----|
+| **Larger Attack Surface** | A monolith exposes one or two ports; microservices expose **many more** |
+| **Authentication and Authorization** | **Every service** must authenticate/authorize — if one is compromised, the attacker can **move laterally** |
+| **Monitoring and Logging Complexity** | Many services = logs and traces spread **across many places** |
+| **Container and Orchestration Risk** | Services typically run in containers, so **container and orchestrator (e.g., Kubernetes) security** become critical |
+
+> 🔑 **Monolith = one block. Microservices = many small independent services.** Microservices gain scalability and resilience but pay with a bigger attack surface.
+
+> 🔑 **Compromise one service, move laterally to the rest.** Strong per-service authentication is the key defense.
