@@ -104,9 +104,11 @@ Power can **surge, sag, drop, or disappear** — all critical threats to infrast
 ## 6. Backup stratergies
 - Practise and policies thgat determine how users copy our data, where they store and how those copies of data are used when they are needed 
  
- 1. Retention
- - how long the data will be kept before they are overwritten or deleted 
+1. Retention
+- how long the data will be kept before they are overwritten or deleted 
 - this can also depend on the regulatory rules 
 - Grandgfather-father-son scheme -Keep dailyu backups for a short time, weeklu backups longer and montly/yearly backups for even longer 
 
- 2. Immutability
+2. Immutability
+- The data cannot be modified or overwritten by anyone until a certain retentio period is over 
+ 
