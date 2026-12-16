@@ -96,3 +96,8 @@ A method that lets a person or system **interact with another system from somewh
 
 ## 5. End-to-End Encrypted Messaging 
 - Messages are encrypted on the senders device and only decrypted at the receipents device and this means een the company operating the messaging cannot read the messages 
+
+1. Signal
+- developed by the nonprofit signal foundation 
+- And uses signal protocol
+- Provides forward secrecy and post compromised security
