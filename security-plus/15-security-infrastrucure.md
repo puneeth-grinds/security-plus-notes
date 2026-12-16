@@ -19,19 +19,22 @@ Architectural choices that determine **how an environment is built, how traffic 
 
 > 🔑 **Secure zones = same trust level, same policy.** Traffic between zones of different trust is where security devices are placed to inspect it.
 
-## 2.Zero Trust Architecture
-- Never trust and always verify 
-- Every request must  be authenticated, authorized and evaluated 
+---
 
-1. User authentication 
-- Use strong authentication like MFA 
-- Continous authentication 
+## 2. Zero Trust Architecture
 
-2. Device Management
-- Zero trust also checks for the device from its inventory and other endpopints
+**Never trust, always verify.** Every request must be **authenticated, authorized, and evaluated**.
 
-3. Application Access Control
-- Trust the user and device first, if passed then decide what they are allowed to reach.
+| Pillar | What it means |
+|--------|--------------|
+| **User Authentication** | Strong authentication like **MFA**, plus **continuous authentication** |
+| **Device Management** | Checks the **device** against its **inventory** and other endpoint data |
+| **Application Access Control** | Trust the **user and device first**; only if both pass, decide **what they're allowed to reach** |
 
-- ZTNA - Zero trust network access
-- Create direct, brokered tunnels for a verified user and verified device to access a single sanctioned application 
+### ZTNA (Zero Trust Network Access)
+
+Creates **direct, brokered tunnels** for a **verified user and verified device** to access a **single sanctioned application**.
+
+> 🔑 **Zero trust = no implicit trust**, even for users already inside the network. Location doesn't grant trust.
+
+> 🔑 **ZTNA = access to one app, not the whole network.** Unlike a traditional VPN, which typically puts the user on the network.
