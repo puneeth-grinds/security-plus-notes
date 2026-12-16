@@ -80,3 +80,8 @@ Creates **direct, brokered tunnels** for a **verified user and verified device**
 
 ## 4. Remote Access
 - a methofd allowing an entity or a system or a erson to interact wth the system being somewhere othtr than the physical console 
+
+1. RDP - Remote desktop Protocol
+- Microsofts proprietary protocl 
+- TCP port 3389
+- Full windoes desktop experience
