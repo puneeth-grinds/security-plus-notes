@@ -53,4 +53,8 @@ Delivery of **computing services over the internet** from a provider.
 1. Template security
 - If attacker can modify the IaC template they can add a backdoor 
 
-2. 
+2. Secret management 
+- Managing secrets to spin up servers needs to be checked carefully 
+
+3. Drift detection 
+- 
