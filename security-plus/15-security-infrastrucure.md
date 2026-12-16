@@ -32,3 +32,6 @@ Architectural choices that determine **how an environment is built, how traffic 
 
 3. Application Access Control
 - Trust the user and device first, if passed then decide what they are allowed to reach.
+
+- ZTNA - Zero trust network access
+- Create direct, brokered tunnels for a verified user and verified device to access a single sanctioned application 
