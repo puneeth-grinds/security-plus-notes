@@ -41,3 +41,4 @@ Creates **direct, brokered tunnels** for a **verified user and verified device**
 
 ## 3. VPN and tunneling 
 - A tech that creates a secured network so 2 device can communicate as if they are sitting on the same network 
+- tunneling is the underlying mechanism which does this and encrypts the packets 
