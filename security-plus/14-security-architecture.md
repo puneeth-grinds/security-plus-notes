@@ -78,3 +78,4 @@ Managing and provisioning infrastructure through **code / machine-readable files
 - Here Safety and availability os the main while in IT iut is Confidentiality, Availability and integruty 
 
 1. Industrial Control System 
+- Computer based systems monitoring and controling industrial based processes
