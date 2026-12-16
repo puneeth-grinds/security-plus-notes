@@ -184,24 +184,27 @@ Factors to weigh when designing or choosing an architecture.
 
 > 🔑 **Too-tight security backfires.** If controls hurt usability, users find workarounds that bypass them.
 
-## 8. Business Considerations 
-1. data Sovereighty 
-- data is subjected to the laews of the country where the data is stored physicallu 
+---
 
-2. Dta classigication
-- Labeling data based on thir sensitivity 
+## 8. Business Considerations
 
-3. Cost
-- Monetary decision for architecture 
+| Consideration | What it means |
+|---------------|--------------|
+| **Data Sovereignty** | Data is subject to the **laws of the country where it is physically stored** |
+| **Data Classification** | **Labeling data by sensitivity** |
+| **Cost** | The **monetary** side of architecture decisions |
+| **Ownership** | **Who legally owns** the data and infrastructure |
+| **Environmental Considerations** | The **physical environment** conditions (e.g., heat, power, climate) |
+| **Scalability** | Ability to **grow as demand grows** |
+| **Risk** | Every architecture carries risk, so **being aware of it and planning to handle it** matters |
 
-4. Ownership
-- who legallu owns the data and infrastructure 
+### Scalability Types
 
-5. Envirtonmental considerations
-- Includes physical environment cnditions 
+| Type | How it grows |
+|------|-------------|
+| **Vertical Scaling** | Make **one system bigger** (more CPU, RAM) |
+| **Horizontal Scaling** | Build **multiple systems** and spread the load |
 
-6. Scalabilitu
-- Grow as demand grows- Vertoal scaling - making one syustem bigger. horizonal scaling - building multiple systems 
+> 🔑 **Data sovereignty = where the data physically sits decides which laws apply.** A key reason orgs pick cloud regions carefully.
 
-7. Risk
-- Every archtecure has a risk, being aware and paln to tackle it maytyters 
+> 🔑 **Vertical = bigger box. Horizontal = more boxes.** Horizontal scaling also improves resilience, since losing one node doesn't take everything down.
