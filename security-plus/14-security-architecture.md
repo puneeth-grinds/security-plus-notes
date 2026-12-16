@@ -168,4 +168,6 @@ Placing a **firewall around every single workload**, the most granular form of s
 2. Resilience - Availability of syustem to operate under a disruption 
 3. Proprietary vs Open source - Proprietary is vendor managed while open source is availbale publicly
 4. Usability - Should not be so tight users find workaround 
-5. 
+5.Responsbility: Uderstading the responsibility of each
+6. Compute - Process capacity architecture can deliver
+7. 
