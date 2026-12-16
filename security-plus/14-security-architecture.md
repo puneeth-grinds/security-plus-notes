@@ -9,4 +9,7 @@
 2. Platform as a Service - PaaS
 - Involves the provideer managing the OS, middleware etc. while we only take care of deploying our applications 
 
-3. 
+3. Software as a serice - SaaS
+- Involves the provider running the entire applicatioon and we are responsible for managing data and etc.
+
+4
