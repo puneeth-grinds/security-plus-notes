@@ -112,4 +112,5 @@ Technology that **runs physical processes** rather than business applications (f
 4. Faster Deployment 
 - Small teams can release their servuce manu times a day without coodrinatuing with everyone else 
 
-5. 
+Risk
+1. Larger attack surafce while monoltcs can expose one or 2 porta
