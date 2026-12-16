@@ -111,4 +111,9 @@ Power can **surge, sag, drop, or disappear** — all critical threats to infrast
 
 2. Immutability
 - The data cannot be modified or overwritten by anyone until a certain retentio period is over 
- 
+
+3. Scope
+- How much data users copy when we need irt 
+- Full backup - complete copy of the entire data when the backups run
+- Incremental - Copy only the data that has changed since the moist revent basckup
+- 
