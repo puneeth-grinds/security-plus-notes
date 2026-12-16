@@ -182,4 +182,5 @@ Techniques to verify the **disaster recovery / resilience plan actually works** 
 2. Storage capactiy
 - How much data we can hold includint primary and secondary storage and backip sotage 
 
-3. 
+3. Network capacity
+- Bandwidth, throughput and requsts our network can ahndle 
