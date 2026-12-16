@@ -164,3 +164,5 @@ Placing a **firewall around every single workload**, the most granular form of s
 > 🔑 **Segmentation limits lateral movement.** If one segment is compromised, the attacker can't freely reach the rest.
 
 ## 7. Technical Considerations 
+1. Availability - Percentage of uptime 
+2. 
