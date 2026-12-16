@@ -170,4 +170,5 @@ Placing a **firewall around every single workload**, the most granular form of s
 4. Usability - Should not be so tight users find workaround 
 5.Responsbility: Uderstading the responsibility of each
 6. Compute - Process capacity architecture can deliver
-7. 
+7. Power requirements - Power or resource to run the infra
+8. 
