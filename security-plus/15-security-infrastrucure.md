@@ -77,3 +77,6 @@ Creates **direct, brokered tunnels** for a **verified user and verified device**
 > 🔑 **Transport mode = payload only. Tunnel mode = whole packet re-wrapped.** Tunnel mode is the one used between sites.
 
 > 🔑 **Split tunnel is faster but less secure.** Non-corporate traffic bypasses VPN inspection. Full tunnel sends everything through corporate controls.
+
+## 4. Remote Access
+- a methofd allowing an entity or a system or a erson to interact wth the system being somewhere othtr than the physical console 
