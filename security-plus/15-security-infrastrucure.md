@@ -93,3 +93,8 @@ Creates **direct, brokered tunnels** for a **verified user and verified device**
 - Uses Remote Frame Buffer
 - It can run on linux, windows and also macOS
 - Port TCP 5900
+
+3. SSH
+- Secure shell protocol
+- ULinx, macOS
+- TCP port 22
