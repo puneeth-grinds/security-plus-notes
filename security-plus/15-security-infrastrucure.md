@@ -38,3 +38,5 @@ Creates **direct, brokered tunnels** for a **verified user and verified device**
 > 🔑 **Zero trust = no implicit trust**, even for users already inside the network. Location doesn't grant trust.
 
 > 🔑 **ZTNA = access to one app, not the whole network.** Unlike a traditional VPN, which typically puts the user on the network.
+
+## 3. 
