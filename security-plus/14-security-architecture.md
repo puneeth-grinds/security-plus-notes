@@ -34,4 +34,4 @@ Delivery of **computing services over the internet** from a provider.
 - It is a combination of public and private cloud 
 
 4. Community Cloud
-- 
+- Shared between several orgnaizations that have similar requirements
