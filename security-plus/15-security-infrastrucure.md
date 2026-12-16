@@ -85,3 +85,9 @@ Creates **direct, brokered tunnels** for a **verified user and verified device**
 - Microsofts proprietary protocl 
 - TCP port 3389
 - Full windoes desktop experience
+- but never expose to directr internet and have precaution 
+
+
+2. VNC
+- Virtual network computing 
+- 
