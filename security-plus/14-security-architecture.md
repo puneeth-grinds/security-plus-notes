@@ -128,21 +128,37 @@ The dominant way modern, large-scale applications are built.
 
 > 🔑 **Compromise one service, move laterally to the rest.** Strong per-service authentication is the key defense.
 
-## 6. Network Segmentation 
-- Breaking netwrok in isolated pieces which can block/slower the moment of attackers 
-1. Logical segmentation 
-- Uses software and config to create seperate network zones under the same physical hardware
-- VLANs - They use tags insde the ethernet frames and create seperate broadcast dopmains 
+---
 
-2. Subnets
-- Logical division of an IP network 
+## 6. Network Segmentation
 
-3.Security groups
-- firewall attached to a workload 
+Breaking a network into **isolated pieces** to **block or slow the movement of attackers**.
 
-2. Physical segmentation 
-- Use seperate hardwares in short 
-- Air gap is a example of it 
-- Stronger than logival because attackers can b reak it 
+### Logical Segmentation
 
-3- Microsegmentation - Placing firewall around every singfle workload 
+Uses **software and configuration** to create separate network zones on the **same physical hardware**.
+
+| Method | What it is |
+|--------|-----------|
+| **VLANs** | Use **tags inside Ethernet frames** to create separate **broadcast domains** |
+| **Subnets** | **Logical division** of an IP network |
+| **Security Groups** | A **firewall attached to a workload** |
+
+### Physical Segmentation
+
+Uses **separate hardware**. An **air gap** is an example.
+
+| Type | Strength |
+|------|---------|
+| **Logical** | Cheaper and flexible, but an attacker can potentially **break the software boundary** |
+| **Physical** | **Stronger**, since there's no shared hardware to break through |
+
+### Microsegmentation
+
+Placing a **firewall around every single workload**, the most granular form of segmentation.
+
+> 🔑 **Logical = software/config on shared hardware. Physical = separate hardware.** Physical is stronger but costlier and less flexible.
+
+> 🔑 **Microsegmentation = one firewall per workload.** Even if an attacker lands on one workload, every other workload still has its own barrier.
+
+> 🔑 **Segmentation limits lateral movement.** If one segment is compromised, the attacker can't freely reach the rest.
