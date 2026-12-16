@@ -169,5 +169,7 @@ Techniques to verify the **disaster recovery / resilience plan actually works** 
 > 🔑 **Failover testing needs a rollback plan.** If the failover itself fails, you need a way back to the primary system.
 
 ## 8. Disaster Recovery and Business Contunity
-- disaster reovery is to revover orgs IT critical functions after disruption 
-- Business continutint is the ability of the org to contiunue to operate during a disruption 
+- disaster reovery is to revover orgs IT critical functions after disruption - Owner by Cybersecurity team 
+- Business continutint is the ability of the org to contiunue to operate during a disruption - Owned by senior leadership
+
+## 9. Capacity Planning 
