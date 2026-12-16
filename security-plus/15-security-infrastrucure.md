@@ -44,7 +44,11 @@ Creates **direct, brokered tunnels** for a **verified user and verified device**
 - tunneling is the underlying mechanism which does this and encrypts the packets 
 
 1. IPSec
-- Internet Protocol security and it operates at the network security layer 
+- Internet Protocol security and it operates at the network security layer
+- We also have AH - Authentication header - does not perivde confidential;ity while we have ESP - Encapsulating security Payload which provides all 3 
 - It is of 2 types and is used for site to site VPNs
 1. Transport mode tunnel - encrypts the Payload 
 2. Runnel mode - Encrpts the entire packet and puts into anothg er new IP packet 
+
+2. TLS/SSL
+- Used for HTTPS 
