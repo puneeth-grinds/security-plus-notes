@@ -106,4 +106,5 @@ Technology that **runs physical processes** rather than business applications (f
 2.Technology Flexability
 - Each team can pick the right tech absed on their usecase 
 
-3. 
+3. Resilience
+- Failure of one servive doesnt impact trhe otgher, eachs ervice is resilient to each othrte 
