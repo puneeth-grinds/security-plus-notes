@@ -89,3 +89,9 @@ Architectural techniques to **distribute workloads and tolerate failures** so th
 
 1. UPS - Uninterupptable power supply
 -  A battery backed device that provides power to the equipment when the mail power fails 
+- Most UPS provides from few minutes to few hours of power backup 
+
+2. RPS - Redudant Power Supply
+- Installed inside the same server of network device
+
+3. 
