@@ -97,3 +97,4 @@ Technology that **runs physical processes** rather than business applications (f
 
 ## 5. Microservices
 - Become the dominant way modern and large scale applications are built 
+- Monolithic - the userinterface, business logic and data access layer are all built as a single layer 
