@@ -206,3 +206,4 @@ Process of determining the **resources an org needs** to meet expected demand â€
 | **RPO** | Recovery Point Objective | Max amount of **data loss** (measured in time) the business can tolerate |
 | **MTTR** | Mean Time to Repair | Average time to **fix** a failed system or component |
 | **MTBF** | Mean Time Between Failures | Average time a system **runs between failures** â€” higher = more reliable |
+- shorter the RTO - more expensive recovery arcitecture 
