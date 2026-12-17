@@ -64,3 +64,5 @@ The process of **verifying that a user is who they claim to be before issuing an
 > 🔑 **Deprovisioning must be timely.** A leftover account from a departed employee is an open door (an orphaned account).
 
 - Orphaned accounts - Accounts exits and is not attached to an entity/user
+
+## 3. Account Types
