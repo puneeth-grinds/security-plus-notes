@@ -120,3 +120,6 @@ Five authentication factors:
 
 4. OTP - One time password
 - Code valud for single login or a short window 
+
+5. Backup code
+- List of one time use codes and stored by uised just in case thr user looses the MFA
