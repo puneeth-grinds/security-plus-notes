@@ -127,3 +127,6 @@ Five authentication factors:
 ## . Federation and Single sign on 
 - Federation is establishing a trust between two or more seperate identity domains 
 - Users in one domain can access an account in another domain withgout actualluy having an account there 
+
+- Single sign on
+- User facing experience where users can login once and can then access many different applications 
