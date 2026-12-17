@@ -187,4 +187,7 @@ Five authentication factors:
 2. Complexity
 - mix of characters, and lower and upper case etc.
 
-3. 
+3. Reuse
+- Using same pwd across multiple site and it is very risky 
+
+4. 
