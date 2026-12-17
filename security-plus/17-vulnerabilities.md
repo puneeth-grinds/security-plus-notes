@@ -1,23 +1,24 @@
-# Domain 2 - Vulnerabilties
-- Weakness that threats can exploit to cause harm or damage 
+# DOMAIN 2 — Vulnerabilities
 
-## 1. Leagcy and rogue Systems 
-- these are devices that fall out of IT lifecycle management 
+> A **weakness that threats can exploit** to cause harm or damage.
 
-1. Unsupported products
-- these are products that are stopped supported by the vendor and it has no more technical support and no patches etc.
+---
 
-2. Unpatched system 
-- Device or application is still being supporeted by the vendor but there are no patches applied yet for the exisiting vulnerabilities
+## 1. Legacy and Rogue Systems
 
-3. Obsolete systems
-- Technolgies functionally replaces by newer aternatives, even if it is technically working 
+Devices that have **fallen out of IT lifecycle management**.
 
-4. Unmanaged system 
-- A device connetected to the network but it is not enrollend in any of the enterprised managed tools 
+| Type | What it is |
+|------|-----------|
+| **Unsupported Products** | Vendor has **stopped supporting** the product: **no technical support and no patches** |
+| **Unpatched Systems** | Device or app is **still supported** by the vendor, but **available patches haven't been applied** to existing vulnerabilities |
+| **Obsolete Systems** | Technology **functionally replaced by newer alternatives**, even if it still technically works |
+| **Unmanaged Systems** | A device **connected to the network** but **not enrolled in any enterprise management tools** |
+| **Rogue Device** | Hardware **connected to the enterprise network without authorization** |
+| **Shadow IT** | Any service employees **use without alerting the enterprise or the security team** |
 
-5. Rogue device
-- Piece of hardware that is connected to enterprise device without being authorized
+> 🔑 **Unsupported = vendor won't patch. Unpatched = vendor patched, you didn't apply it.** The exam tests this difference.
 
-6. Shadow IT
-- Any service that emplpyee use without alerting the enterprise or the security team 
+> 🔑 **Unmanaged ≠ rogue.** Unmanaged devices may be legitimate but invisible to management tools; rogue devices were never authorized at all.
+
+> 🔑 **Shadow IT is about services (cloud apps, tools), not hardware.** Rogue device is the hardware equivalent.
