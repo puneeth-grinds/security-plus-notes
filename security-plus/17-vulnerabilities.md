@@ -92,3 +92,5 @@ An attacker slips in **between check and use** to change the resource.
 > 🔑 **Verbose errors help attackers map the system.** Show users a generic message; log the details internally.
 
 > 🔑 **Silent swallowing hides attacks.** No log = no detection. **Fail-open** ties back to Domain 3 failure modes: a failing security check should **deny**, not allow.
+
+## 5. OS and virutalization vulnerabilities
