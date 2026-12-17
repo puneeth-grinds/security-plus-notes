@@ -44,3 +44,6 @@ Weaknesses created by **how systems are deployed and set up**.
 
 ## 3. Application Vulnerabilities
 - Weakness that exisits in the way that the application handles data, concurrent operations, extneral inputs etc.
+
+1. Race condition 
+- A vulnerbailituy that can change the systems behavior depending on the timiung and order of events occuring which are uncontrollapble 
