@@ -36,4 +36,6 @@ Devices that have **fallen out of IT lifecycle management**.
 -  repo can be set to public and anybody can see it, havin thr source code open and can also leak sensitive credentials in git and hence leading to an attacker to exploit it 
 
 4. Public Objecty stotrage 
-- 
+- Storage servuces like S3 making it ppublicly accessible can be catastrophic 
+
+5. 
