@@ -99,3 +99,5 @@ An attacker slips in **between check and use** to change the resource.
 
 1. Kernel flaw
 - Bug or weakness in the core of OS and can break the system 
+
+2. Privilige escalation path 
