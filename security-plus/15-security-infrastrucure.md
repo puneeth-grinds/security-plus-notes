@@ -112,20 +112,25 @@ Messages are **encrypted on the sender's device** and **only decrypted on the re
 
 > 🔑 **Forward secrecy = past messages stay safe** even if a key is later compromised.
 
-## 6. Security Servie Edge
-- Garterned defined service  
-- A cloud delivered security platform that combines multiple several core controls into a single service
-- Moves the security to the cloud.moving th secyrity and the application closer to the suer 
+---
 
-1. Secure Web Gateway SWG
-- Cloud delivered version of a web filtering proxy 
-- Every request goes through AWG and does filtering on malware inspection, TLS inspection etc.
+## 6. Security Service Edge (SSE)
 
+A **Gartner-defined** term. A **cloud-delivered security platform** that combines several core controls into a **single service**, moving security and applications **closer to the user**.
 
-2. Cloud Access Security Broker - CASB
-- Sits between the users and the sanctioned cloud application and provides visibility and controls over how the applications are used 
-- Inline mode: The inspector will be in data path and can inspect data in real time
-- API mode: Connects to cloud API and scans for issues there 
+| Component | What it does |
+|-----------|-------------|
+| **SWG** (Secure Web Gateway) | **Cloud-delivered web filtering proxy**; every request passes through it for **filtering, malware inspection, TLS inspection**, etc. |
+| **CASB** (Cloud Access Security Broker) | Sits **between users and sanctioned cloud applications**, giving **visibility and control** over how the apps are used |
+| **ZTNA** (Zero Trust Network Access) | After authentication, connects the **user and trusted device** only to the **specific application** they're allowed to use, **not the broader proxy/network** |
 
-3. Zero trust network Access = ZTNA
-- Insted of connecting the user to the proxy, the user and the trusted device after authentication will be connected to the application they are allowed to use and not th broader proxy 
+### CASB Modes
+
+| Mode | How it works |
+|------|-------------|
+| **Inline** | CASB sits **in the data path** and inspects data **in real time** |
+| **API** | CASB **connects to the cloud provider's API** and scans for issues there |
+
+> 🔑 **SWG = web filtering. CASB = cloud app visibility and control. ZTNA = app-specific access.** SSE bundles all three in the cloud.
+
+> 🔑 **Inline = real time (can block). API = scans the cloud service after the fact.** Inline can stop a bad upload as it happens; API mode finds issues already in the service.
