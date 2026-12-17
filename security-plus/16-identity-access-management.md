@@ -63,24 +63,31 @@ The process of **verifying that a user is who they claim to be before issuing an
 
 > 🔑 **Deprovisioning must be timely.** A leftover account from a departed employee is an open door (an orphaned account).
 
-- Orphaned accounts - Accounts exits and is not attached to an entity/user
+> 🔑 **Orphaned account** = an account that still exists but is **not attached to any entity or user**.
+
+---
 
 ## 3. Account Types
-- differnt accounts are set for different purposed and have their own security 
 
-1. User account 
-- Standard account assigned to an indiviual employee or contractor for theitr ay to day work 
+Different accounts serve different purposes and need their **own security controls**.
 
-2. Priviliged accounts
-- Elveated permissions and can have admin rights to perform actions on anothetr accounts 
-- Global account can have admin access for entire tenant 
-- Local account has admin access for a single system 
+| Account Type | What it is |
+|--------------|-----------|
+| **User Account** | Standard account assigned to an **individual employee or contractor** for **day-to-day work** |
+| **Privileged Account** | **Elevated permissions**; can have **admin rights** to perform actions on other accounts |
+| **Service Account** | **Non-human** account used by **apps, scripts, and systems** |
+| **Third-Party Account** | For users who are **not direct employees**, such as **contractors and vendors** |
+| **Emergency Access Account** | **Highly privileged** account used **only when the normal authentication path is unavailable** |
 
-3. Service Accounts
-- Non human accounrts used by apps, scripts and systems 
+### Privileged Account Scopes
 
-4. Third party accounts
-- Accounts created for users who are no direct employe to the org and are contractors and vendors 
+| Scope | Admin access over |
+|-------|------------------|
+| **Global** | The **entire tenant** |
+| **Local** | A **single system** |
 
-5. emergency access accounts
-- Highly priviliged accoutns used oly when normal autheticatipo path is not avaiabe 
+> 🔑 **Privileged accounts are the top target.** Compromising one gives an attacker control over other accounts, so they need the strongest protections.
+
+> 🔑 **Emergency (break-glass) accounts are a last resort.** Use only when normal authentication fails, and monitor and alert on every use.
+
+> 🔑 **Service accounts have no human owner logging in.** Restrict them to least privilege and avoid interactive logins.
