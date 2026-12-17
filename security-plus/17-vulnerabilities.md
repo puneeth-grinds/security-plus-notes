@@ -24,4 +24,4 @@ Devices that have **fallen out of IT lifecycle management**.
 > 🔑 **Shadow IT is about services (cloud apps, tools), not hardware.** Rogue device is the hardware equivalent.
 
 ## 2. Configuration vulnerabitlitews
-- 
+- Weakness created by the way we deploy and setup our configurations in our system
