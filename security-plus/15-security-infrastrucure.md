@@ -209,3 +209,5 @@ The set of processes that define **who and what can do what** at the infrastruct
 > 🔑 **Privilege creep happens when access is added but never removed**, for example after job changes. Regular access reviews are the fix.
 
 > 🔑 **gMSA = service account managed by AD.** AD handles its password automatically, so no human knows or manually rotates it.
+
+## 10. Failure Modes
