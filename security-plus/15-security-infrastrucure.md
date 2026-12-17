@@ -210,11 +210,17 @@ The set of processes that define **who and what can do what** at the infrastruct
 
 > 🔑 **gMSA = service account managed by AD.** AD handles its password automatically, so no human knows or manually rotates it.
 
+---
+
 ## 10. Failure Modes
-- A predefined behavior of a system when it stops working correctly 
 
-1. Fail closed system
-- In a fail closed system, it blocks the traffic and operations and the weill be locked down 
+A **predefined behavior** of a system when it **stops working correctly**.
 
-2. Fail Open 
-- Allows traffic to pass and access when the system fails and it can be very risky also preservers availability
+| Mode | What happens on failure | Trade-off |
+|------|------------------------|-----------|
+| **Fail Closed** | **Blocks** traffic and operations; the system is **locked down** | **Secure**, but hurts **availability** |
+| **Fail Open** | **Allows** traffic and access to pass | **Preserves availability**, but **very risky** |
+
+> 🔑 **Fail closed = security first. Fail open = availability first.** The exam asks which to choose based on what the system protects.
+
+> 🔑 **Example:** a firewall that fails closed blocks all traffic (secure, but outage). A firewall that fails open lets everything through (no outage, but unprotected).
