@@ -181,4 +181,5 @@ Five authentication factors:
 - a broader categorty of auythentication wjere it dfoes not not incvolve user typed password at all 
 
 ## 9. Password best practices
-- 
+1. Length - Additional character increases the hardness for it to be cracked
+- NIST recommends 8 characters for user choosen pwd
