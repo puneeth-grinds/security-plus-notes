@@ -5,4 +5,4 @@
 - these are devices that fall out of IT lifecycle management 
 
 1. Unsupported products
-- these are products that are stopped supported by the vendor and it 
+- these are products that are stopped supported by the vendor and it has no more technical support and no patches etc.
