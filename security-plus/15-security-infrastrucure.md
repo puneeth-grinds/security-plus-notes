@@ -127,4 +127,5 @@ Messages are **encrypted on the sender's device** and **only decrypted on the re
 - Inline mode: The inspector will be in data path and can inspect data in real time
 - API mode: Connects to cloud API and scans for issues there 
 
-3. 
+3. Zero trust network Access = ZTNA
+- Insted of connecting the user to the proxy, the user and the trusted device after authentication will be connected to the application they are allowed to use and not th broader proxy 
