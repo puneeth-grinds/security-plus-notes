@@ -160,3 +160,5 @@ A **Gartner-defined** term. A **cloud-delivered security platform** that combine
 > 🔑 **Explicit FTPS keeps port 21 and upgrades with AUTH TLS. Implicit FTPS uses port 990 and starts encrypted.**
 
 > 🔑 **MFT is a product category, not a protocol.** It adds audit trails, governance, and automation around file transfers.
+
+## 8. Out-of-Band Management 
