@@ -171,3 +171,6 @@ A **Gartner-defined** term. A **cloud-delivered security platform** that combine
 
 1. dedicated Console Access
 - Console server will be connected to every infratsrucyre ports like riouters etc.
+
+2. Dedicated management interfaces
+- most of the enterprise siwtchers and routers have a dedicated port to these networks which will n to be conencted to the production servers 
