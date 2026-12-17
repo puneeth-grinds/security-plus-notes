@@ -137,3 +137,7 @@ A **Gartner-defined** term. A **cloud-delivered security platform** that combine
 
 ## 7. File Transfer Security 
 - FTP is no longer trusted because it transfers everything, username, pwd and the file contents in clear text over TCP port 21
+
+1. SFTP - SSH File transfer Protocol
+- Seperate protocol that runs as a subsystem as SSH 
+- Uses TCP 22
