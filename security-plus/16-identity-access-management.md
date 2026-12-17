@@ -123,3 +123,6 @@ Five authentication factors:
 
 5. Backup code
 - List of one time use codes and stored by uised just in case thr user looses the MFA
+
+## . Federation and Single sign on 
+- Federation is establishing a trust between two or more seperate identity domains 
