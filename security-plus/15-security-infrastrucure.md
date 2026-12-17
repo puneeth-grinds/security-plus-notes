@@ -112,5 +112,6 @@ Messages are **encrypted on the sender's device** and **only decrypted on the re
 
 > 🔑 **Forward secrecy = past messages stay safe** even if a key is later compromised.
 
-## 6. Security Servie Edge 
+## 6. Security Servie Edge
+- Garterned defined service  
 - A cloud delivered security platform that combines multiple several core controls into a single service
