@@ -195,3 +195,6 @@ Five authentication factors:
 
 5. Age - setting minimum or maximum age
 - minimum age -  shortest time period before which it should be changed, maximum age - max number of days before pawd must be cahnged 
+
+6. compromiosed credental monitoring 
+- Practise on checkinf if the pwd has been compromised
