@@ -162,3 +162,4 @@ A **Gartner-defined** term. A **cloud-delivered security platform** that combine
 > 🔑 **MFT is a product category, not a protocol.** It adds audit trails, governance, and automation around file transfers.
 
 ## 8. Out-of-Band Management 
+- Administrating network and infrastructure devices over a dedicated networtk that is different from a production network is called OOB
