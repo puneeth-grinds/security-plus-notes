@@ -176,3 +176,6 @@ Five authentication factors:
 
 2. Password managers
 - Generates and stores strong password that the uyser touches 
+
+3. Passwordless authentication
+- a broader categorty of auythentication wjere it dfoes not not incvolve user typed password at all 
