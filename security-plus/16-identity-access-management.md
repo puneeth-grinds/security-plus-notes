@@ -73,3 +73,5 @@ The process of **verifying that a user is who they claim to be before issuing an
 
 2. Priviliged accounts
 - Elveated permissions and can have admin rights to perform actions on anothetr accounts 
+- Global account can have admin access for entire tenant 
+- Local account can 
