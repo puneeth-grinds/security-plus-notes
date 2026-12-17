@@ -114,3 +114,6 @@ Five authentication factors:
 
 2. Soft token 
 - Software performs the sae job that is donw vi hard tokem but runs on user owned device
+
+3. Biometrics
+- Siomething you are and it is physical 
