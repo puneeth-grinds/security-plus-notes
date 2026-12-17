@@ -201,3 +201,6 @@ Administering network and infrastructure devices over a **dedicated network sepa
 
 2. Least Privilige Access accounts
 - Every account belongigng to a human or a service account needs to have the elast privilge of permissions on what the resp9onsibility of that entity is and nothing more 
+
+3. Privilige Creep
+- The slow quiet accumulation of permissions on a single account 
