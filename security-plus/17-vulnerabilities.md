@@ -98,4 +98,4 @@ An attacker slips in **between check and use** to change the resource.
 - Master control that runs the operatios of a system 
 
 1. Kernel flaw
-- Bug or weakness in the core of OS
+- Bug or weakness in the core of OS and can break the system 
