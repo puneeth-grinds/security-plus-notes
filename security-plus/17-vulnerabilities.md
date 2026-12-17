@@ -70,3 +70,6 @@ An attacker slips in **between check and use** to change the resource.
 
 ## 3. Code Vulnerabilities
 - Flaws that live in the source code itself, written by developers during software deployment process
+
+1. Hardcoded secret
+- Any sensitive credential or piece of authentication data that has been written directrly into the source code of an application 
