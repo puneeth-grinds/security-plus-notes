@@ -119,3 +119,4 @@ Messages are **encrypted on the sender's device** and **only decrypted on the re
 
 1. Secure Web Gateway SWG
 - Cloud delivered version of a web filtering proxy 
+- Every request goes through AWG and does filtering on malware inspection, TLS inspection etc.
