@@ -96,3 +96,6 @@ An attacker slips in **between check and use** to change the resource.
 ## 5. OS and virutalization vulnerabilities
 1. OS based vulnearbilities
 - Master control that runs the operatios of a system 
+
+1. Kernel flaw
+- Bug or weakness in the core of OS
