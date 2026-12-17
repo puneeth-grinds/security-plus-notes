@@ -168,3 +168,5 @@ A **Gartner-defined** term. A **cloud-delivered security platform** that combine
 1. Provides reliable access furiong oiutages
 2. Isolated network
 3. REgulatory compliance 
+
+1. dedicated Console Access
