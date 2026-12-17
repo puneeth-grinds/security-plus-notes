@@ -12,3 +12,6 @@
 
 3. Obsolete systems
 - Technolgies functionally replaces by newer aternatives, even if it is technically working 
+
+4. Unmanaged system 
+- A device connetected to the network but it is not enrollend in any of the enterprised managed tools 
