@@ -91,3 +91,6 @@ Different accounts serve different purposes and need their **own security contro
 > 🔑 **Emergency (break-glass) accounts are a last resort.** Use only when normal authentication fails, and monitor and alert on every use.
 
 > 🔑 **Service accounts have no human owner logging in.** Restrict them to least privilege and avoid interactive logins.
+
+## 4. Authentication and MFA
+- Authentication is the process of verifiying identity of a user belongs that system or device 
