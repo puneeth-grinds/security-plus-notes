@@ -88,26 +88,26 @@ A method that lets a person or system **interact with another system from somewh
 |----------|------|-----------|-----------|
 | **RDP** (Remote Desktop Protocol) | **TCP 3389** | Windows | **Microsoft proprietary**; full Windows desktop experience; **never expose directly to the internet** |
 | **VNC** (Virtual Network Computing) | **TCP 5900** | Linux, Windows, macOS | Uses the **Remote Frame Buffer (RFB)** protocol |
-| **SSH** (Secure Shell) | **TCP 22** | Linux, macOS through terminal| Encrypted command-line access; also used for **SFTP** file transfer |
+| **SSH** (Secure Shell) | **TCP 22** | Linux, macOS (through the terminal) | Encrypted command-line access; also used for **SFTP** file transfer |
 
 > 🔑 **Port numbers are exam favorites: RDP 3389, VNC 5900, SSH 22.**
 
 > 🔑 **RDP exposed to the internet is a classic attack target.** Put it behind a VPN or gateway and use strong authentication.
 
-## 5. End-to-End Encrypted Messaging 
-- Messages are encrypted on the senders device and only decrypted at the receipents device and this means een the company operating the messaging cannot read the messages 
+---
 
-1. Signal
-- developed by the nonprofit signal foundation 
-- And uses signal protocol
-- Provides forward secrecy and post compromised security
+## 5. End-to-End Encrypted Messaging
 
-2. WhatsApp
-- Owned by meta
-- Adopted the same signal protocol and E2E encryption is maintained 
-- But whatsApp collects metadata unlike signal 
+Messages are **encrypted on the sender's device** and **only decrypted on the recipient's device**, so even the company operating the messaging service **cannot read them**.
 
-3. iMessage
-- apples proprietary 
-- Available between apple fevices
-- Fetches receipients public key from applies identity service and then encrypt with tht key before sendiung the message 
+| App | Key Points |
+|-----|-----------|
+| **Signal** | Developed by the nonprofit **Signal Foundation**; uses the **Signal Protocol**; provides **forward secrecy** and **post-compromise security** |
+| **WhatsApp** | Owned by **Meta**; adopted the **same Signal Protocol**, so E2E encryption is maintained; but **collects metadata**, unlike Signal |
+| **iMessage** | **Apple proprietary**; available **between Apple devices**; fetches the recipient's **public key from Apple's identity service**, then encrypts with it before sending |
+
+> 🔑 **E2E = only the two endpoints can read the message.** The provider's servers only ever see ciphertext.
+
+> 🔑 **Content encrypted does not mean metadata hidden.** WhatsApp encrypts message content but still collects metadata (who, when, how often). Signal collects far less.
+
+> 🔑 **Forward secrecy = past messages stay safe** even if a key is later compromised.
