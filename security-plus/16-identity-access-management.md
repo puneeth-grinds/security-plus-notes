@@ -78,3 +78,6 @@ The process of **verifying that a user is who they claim to be before issuing an
 
 3. Service Accounts
 - Non human accounrts used by apps, scripts and systems 
+
+4. Third party accounts
+- Accounts created for users who are no direct employe to the org and are contractors and vendors 
