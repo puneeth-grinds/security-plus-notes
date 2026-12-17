@@ -45,4 +45,7 @@ The process of **verifying that a user is who they claim to be before issuing an
 - Group/Role based assignement - Grant a permission to a group and then add the user to that group 
 
 3. Lifecycle changes
-- When an employee changes roles insde the compan like moving from sales to eng theitr permission also changed and hence we need to add new roles and removce the older one 
+- When an employee changes roles insde the compan like moving from sales to eng theitr permission also changed and hence we need to add new roles and removce the older one else will lead to priviligef creep
+
+4. Deprovisioning 
+- Removal/deletion of user accounts, removing permissions and revoking in a timely mannered 
