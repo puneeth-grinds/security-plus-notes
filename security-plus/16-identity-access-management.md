@@ -31,3 +31,7 @@ The process of **verifying that a user is who they claim to be before issuing an
 > 🔑 **Proofing = who are you really (once, at enrollment). Authentication = are you the same person (every login).**
 
 > 🔑 **Dynamic KBA is stronger than static.** Static answers (pet names, streets) can often be found on social media; dynamic questions come from records the attacker is less likely to know.
+
+## 2. Provisioning and Deprovisioning 
+- Provision - creation of user accounts, assigning permissions and granting access to systems 
+- 
