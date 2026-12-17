@@ -193,4 +193,5 @@ Five authentication factors:
 4. Expiration
 - change pwd after a fixed period 
 
-5. 
+5. Age - setting minimum or maximum age
+- minimum age -  shortest time period before which it should be changed, maximum age - max number of days before pawd must be cahnged 
