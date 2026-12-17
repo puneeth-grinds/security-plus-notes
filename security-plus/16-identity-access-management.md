@@ -173,4 +173,5 @@ Five authentication factors:
 1. passkey
  - Cryptoraphuc credentiual that replces that password
  - Private key will be on the users device and pblic key woll be on the server 
- 
+
+2. 
