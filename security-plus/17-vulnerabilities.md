@@ -67,3 +67,6 @@ An attacker slips in **between check and use** to change the resource.
 > 🔑 **Race condition = the gap between check and use.** Locking closes the gap.
 
 > 🔑 **Malicious update = trusted channel, bad payload.** Victims install the malware willingly because it looks like a legitimate update; a type of supply chain attack. Mitigate by verifying **digital signatures and hashes** on updates.
+
+## 3. Code Vulnerabilities
+- Flaws that live in the source code itself, written by developers during software deployment process
