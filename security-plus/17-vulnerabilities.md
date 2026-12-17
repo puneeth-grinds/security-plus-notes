@@ -79,4 +79,5 @@ An attacker slips in **between check and use** to change the resource.
 - ?Unsafe exception handling is the situation where the application either fails to handle those exception conditions or behave i such a way it can pose a security threat 
 
 1. Verbose error messages - Gives back the user on details that are meant to be internal like config details etc.
-2. 
+2. Exceptions swallowed silently - Applications catch exceptios and run normally without logging those excepton 
+3. Failopen behavior - Occurs when a security cehck exceptopn causes the sysetm to perform allow action rather than deny 
