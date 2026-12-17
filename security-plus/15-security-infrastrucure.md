@@ -170,3 +170,4 @@ A **Gartner-defined** term. A **cloud-delivered security platform** that combine
 3. REgulatory compliance 
 
 1. dedicated Console Access
+- Console server will be connected to every infratsrucyre ports like riouters etc.
