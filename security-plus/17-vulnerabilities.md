@@ -73,3 +73,6 @@ An attacker slips in **between check and use** to change the resource.
 
 1. Hardcoded secret
 - Any sensitive credential or piece of authentication data that has been written directrly into the source code of an application 
+
+2. Unsafe exception handling 
+- Exception handling is the code hat catches those errors and decides on how to respond
