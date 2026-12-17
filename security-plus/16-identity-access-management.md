@@ -41,4 +41,5 @@ The process of **verifying that a user is who they claim to be before issuing an
 - creation of user accounts, Group assignment
 
 2. Permission Assignment 
-- 
+- Direct assignement - Grant permission for a singel suer
+- Group/Role based assignement - Grant a permission to a group and then add the user to that group 
