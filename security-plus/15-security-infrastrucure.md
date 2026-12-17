@@ -174,3 +174,6 @@ A **Gartner-defined** term. A **cloud-delivered security platform** that combine
 
 2. Dedicated management interfaces
 - most of the enterprise siwtchers and routers have a dedicated port to these networks which will n to be conencted to the production servers 
+
+3. Logical Out of Band
+- Fully seperate VLANMS, physioca; hardwares and is seperate from the production infdra 
