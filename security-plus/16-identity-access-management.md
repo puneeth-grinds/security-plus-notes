@@ -92,10 +92,13 @@ Different accounts serve different purposes and need their **own security contro
 
 > 🔑 **Service accounts have no human owner logging in.** Restrict them to least privilege and avoid interactive logins.
 
-## 4. Authentication and MFA
-- Authentication is the process of verifiying identity of a user belongs that system or device 
+---
 
-Five authentication factors:
+## 4. Authentication and MFA
+
+**Authentication** verifies that the identity of a user belongs to that system or device.
+
+### Five Authentication Factors
 
 | Factor | Type | Example |
 |--------|------|---------|
@@ -103,98 +106,123 @@ Five authentication factors:
 | Something you **have** | Possession | Authenticator app, smart card |
 | Something you **are** | Biometric | Fingerprint, face scan |
 | Something you **do** | Behavioral | Typing pattern, gait |
-| Somewhere you **are** | Location | GPS, IP geolocation |. 
+| Somewhere you **are** | Location | GPS, IP geolocation |
 
-- all of the above are SFA - Single factor authetication 
-- We need MFA
-- MFA methods to know 
-1. Hard token
-- Physical device used to authenticate
-- Example: YubiKey
+Using any **one** factor alone is **SFA (Single-Factor Authentication)**. **MFA** combines **two or more different factors**.
 
-2. Soft token 
-- Software performs the sae job that is donw vi hard tokem but runs on user owned device
+### MFA Methods
 
-3. Biometrics
-- Siomething you are and it is physical 
+| Method | What it is |
+|--------|-----------|
+| **Hard Token** | **Physical device** used to authenticate (e.g., **YubiKey**) |
+| **Soft Token** | **Software** doing the same job as a hard token, but running on a **user-owned device** |
+| **Biometrics** | **Something you are**; based on a physical characteristic |
+| **OTP** (One-Time Password) | Code valid for **a single login or a short window** |
+| **Backup Code** | List of **one-time-use codes**, stored by the user **in case they lose their MFA** |
 
-4. OTP - One time password
-- Code valud for single login or a short window 
+> 🔑 **MFA = different factor types.** A password plus a PIN is still SFA, since both are "something you know".
 
-5. Backup code
-- List of one time use codes and stored by uised just in case thr user looses the MFA
+> 🔑 **Hard token = physical device. Soft token = app on your own device.**
 
-## 5. Federation and Single sign on 
-- Federation is establishing a trust between two or more seperate identity domains 
-- Users in one domain can access an account in another domain withgout actualluy having an account there 
+---
 
-- Single sign on
-- User facing experience where users can login once and can then access many different applications 
+## 5. Federation and Single Sign-On (SSO)
 
-1. SAML - Security assertiions markup language
-- Used in enterprises for single sign on 
-- Service provider redirects to Identity provider and then freom there we get a SAML sigbed certificate for the user and n ow the user can access the service 
+| Term | What it is |
+|------|-----------|
+| **Federation** | Establishing **trust between two or more separate identity domains**, so users in one domain can access an account in another **without having an account there** |
+| **SSO** | The **user-facing experience**: log in **once**, then access **many applications** |
 
-2. LDAP
-- Lighweright Directory Access Protocol
-- Used to query and manage directory services like microsoft active directort etc.
+### Protocols
 
-3. OAuth - open Authorization 
-- Grant applications limited access to users resources without sharing the users pwd
+| Protocol | What it does |
+|----------|-------------|
+| **SAML** (Security Assertion Markup Language) | Used in **enterprises for SSO**. The **service provider redirects to the identity provider**, which returns a **signed SAML assertion** for the user, who can then access the service |
+| **LDAP** (Lightweight Directory Access Protocol) | Used to **query and manage directory services** like **Microsoft Active Directory** |
+| **OAuth** (Open Authorization) | Grants applications **limited access to a user's resources without sharing the user's password** |
 
-## 6. Access Control Models 
-- Framework that defines ow access decisions are made
+> 🔑 **Federation = trust between domains. SSO = log in once.** Federation is the mechanism that often makes SSO possible across organizations.
 
- Type | How it works |
-|------|-------------|
-| **RBAC** (Role-Based) | Access based on job role (admin, analyst, viewer) |
-| **Rule-Based** | Access based on rules (certain IP, time of day) |
-| **ABAC** (Attribute-Based) | Access based on attributes (department + clearance + location) |
-| **DAC** (Discretionary) | Resource **owner** decides who else can access |
-| **MAC** (Mandatory) | Access based on **classification labels** — user clearance must match or exceed data label |
-- Time based access contreols - Access and permissiosn works only when they are in a certain time window
+> 🔑 **OAuth = authorization (what an app may access), not authentication.** SAML handles the "who are you" side for enterprise SSO.
 
-## 7. ACcess Mnagement and review
-- On going operational disciple of making sure that right poeple have the right amoiut of access adn follow principoles like least privilige t avoind privilifge creep etc is called acces management and review 
+---
 
-1. Authentication
-- Prove users identty when they want to access a system so we need to ensure we have th right authentcation mechanism in place accordingly 
+## 6. Access Control Models
 
-2. Policies
-- Logical and technical policies to ensure that we follow certain disciplines to provide the besty security 
-- Admin and business policies are readbale poloicies hoiw access and permissions should be granted woithin in an org 
+A framework that defines **how access decisions are made**.
 
-3. ACcess review
-- Periodic procerss that every user access is still appropriate for their role and work 
-- They are helped to catvch privilge creep, orphaned accounts and Policy violations 
+| Model | How it works |
+|-------|-------------|
+| **RBAC** (Role-Based) | Access based on **job role** (admin, analyst, viewer) |
+| **Rule-Based** | Access based on **rules** (certain IP, time of day) |
+| **ABAC** (Attribute-Based) | Access based on **attributes** (department + clearance + location) |
+| **DAC** (Discretionary) | The resource **owner** decides who else can access |
+| **MAC** (Mandatory) | Access based on **classification labels**; user clearance must **match or exceed** the data label |
 
-## 8. Modern password Concepts
+**Time-Based Access Controls:** access and permissions work **only within a certain time window**.
 
-1. passkey
- - Cryptoraphuc credentiual that replces that password
- - Private key will be on the users device and pblic key woll be on the server 
+> 🔑 **RBAC = role. Rule-based = rules. ABAC = attributes. DAC = owner decides. MAC = labels.**
 
-2. Password managers
-- Generates and stores strong password that the uyser touches 
+> 🔑 **MAC is the strictest**: users cannot change access, since the system enforces labels. DAC is the most flexible, since owners decide.
 
-3. Passwordless authentication
-- a broader categorty of auythentication wjere it dfoes not not incvolve user typed password at all 
+---
 
-## 9. Password best practices
-1. Length - Additional character increases the hardness for it to be cracked
-- NIST recommends 8 characters for user choosen pwd
+## 7. Access Management and Review
 
-2. Complexity
-- mix of characters, and lower and upper case etc.
+The **ongoing operational discipline** of making sure the **right people have the right amount of access**, following principles like **least privilege** to avoid **privilege creep**.
 
-3. Reuse
-- Using same pwd across multiple site and it is very risky 
+| Component | What it is |
+|-----------|-----------|
+| **Authentication** | **Prove user identity** before access, so the **right authentication mechanism** must be in place |
+| **Policies** | **Logical and technical policies** that enforce good security discipline. **Admin and business policies** are **readable rules** on how access and permissions should be granted within the org |
+| **Access Review** | **Periodic process** confirming every user's access is **still appropriate for their role and work** |
 
-4. Expiration
-- change pwd after a fixed period 
+Access reviews help catch:
 
-5. Age - setting minimum or maximum age
-- minimum age -  shortest time period before which it should be changed, maximum age - max number of days before pawd must be cahnged 
+- **Privilege creep**
+- **Orphaned accounts**
+- **Policy violations**
 
-6. compromiosed credental monitoring 
-- Practise on checkinf if the pwd has been compromised
+> 🔑 **Access review is the control that catches privilege creep and orphaned accounts.** Both slip in silently, so they need periodic checks.
+
+---
+
+## 8. Modern Password Concepts
+
+| Concept | What it is |
+|---------|-----------|
+| **Passkey** | A **cryptographic credential that replaces the password**; the **private key stays on the user's device** and the **public key is stored on the server** |
+| **Password Manager** | **Generates and stores strong passwords** for the user |
+| **Passwordless Authentication** | A **broader category** of authentication that involves **no user-typed password at all** |
+
+> 🔑 **Passkey = public/private key pair.** The server never holds a secret an attacker could steal in a breach, only the public key.
+
+> 🔑 **Passkeys are one form of passwordless authentication.** Passwordless is the category; passkeys are a specific method within it.
+
+---
+
+## 9. Password Best Practices
+
+| Practice | What it means |
+|----------|--------------|
+| **Length** | **More characters make a password harder to crack**. NIST recommends a **minimum of 8 characters** for user-chosen passwords |
+| **Complexity** | A **mix of characters**, including lowercase and uppercase |
+| **Reuse** | Using the **same password across multiple sites** is **very risky** |
+| **Expiration** | **Changing the password after a fixed period** |
+| **Age** | Setting a **minimum or maximum age** (see below) |
+| **Compromised Credential Monitoring** | **Checking whether a password has been compromised** (e.g., appeared in a breach) |
+
+### Password Age
+
+| Setting | What it means |
+|---------|--------------|
+| **Minimum Age** | The **shortest time** a password must be kept before it **can be changed** |
+| **Maximum Age** | The **maximum number of days** before the password **must be changed** |
+
+> 🔑 **Length beats complexity.** Each extra character multiplies the work needed to crack a password.
+
+> 🔑 **Minimum age stops users from cycling back to an old password** by changing it several times in a row. Maximum age forces periodic changes.
+
+> 🔑 **Reuse is the big risk.** One breached site exposes every other account that shares the password (credential stuffing).
+
+> 🔑 **Modern NIST guidance favors length and breach checking over forced rotation.** Change passwords when there is evidence of compromise, not just on a calendar.
