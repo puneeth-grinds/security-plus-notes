@@ -18,3 +18,6 @@
 
 5. Rogue device
 - Piece of hardware that is connected to enterprise device without being authorized
+
+6. Shadow IT
+- Any service that emplpyee use without alerting the enterprise or the security team 
