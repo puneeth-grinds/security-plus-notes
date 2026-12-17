@@ -146,3 +146,4 @@ A **Gartner-defined** term. A **cloud-delivered security platform** that combine
 2. FTPS  - FTP secure
 - Regular FTP with a TLS wrapper added above
 - Implicit FTPS - uses port 990 and TLS handshakes starts immediately
+- Explicit FTPS - TCP port 21 and client issues AUTH TLS to change the FTP to FTPS
