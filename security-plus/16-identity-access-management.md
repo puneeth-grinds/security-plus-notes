@@ -81,3 +81,6 @@ The process of **verifying that a user is who they claim to be before issuing an
 
 4. Third party accounts
 - Accounts created for users who are no direct employe to the org and are contractors and vendors 
+
+5. emergency access accounts
+- Highly priviliged accoutns used oly when normal autheticatipo path is not avaiabe 
