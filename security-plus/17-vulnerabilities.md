@@ -53,4 +53,4 @@ Weaknesses created by **how systems are deployed and set up**.
 - Use mutexes, semaphores etc to lock the resources from hte moemnt they are checked to use 
 
 2. Maicious update attack
-- 
+- When a threat actor compromises a legitimate software updae channel to install malicious actovotu/code 
