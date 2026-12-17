@@ -163,3 +163,4 @@ A **Gartner-defined** term. A **cloud-delivered security platform** that combine
 
 ## 8. Out-of-Band Management 
 - Administrating network and infrastructure devices over a dedicated networtk that is different from a production network is called OOB
+- In-band managing: Managing the network over the same production network 
