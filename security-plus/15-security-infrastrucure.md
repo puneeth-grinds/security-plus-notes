@@ -198,3 +198,6 @@ Administering network and infrastructure devices over a **dedicated network sepa
 1. Group managed Service accounts
 - Special Active directory account and introduced by microsoft
 - And they are desgined to run services behalf og a human 
+
+2. Least Privilige Access accounts
+- Every account belongigng to a human or a service account needs to have the elast privilge of permissions on what the resp9onsibility of that entity is and nothing more 
