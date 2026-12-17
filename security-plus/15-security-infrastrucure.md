@@ -111,3 +111,6 @@ Messages are **encrypted on the sender's device** and **only decrypted on the re
 > 🔑 **Content encrypted does not mean metadata hidden.** WhatsApp encrypts message content but still collects metadata (who, when, how often). Signal collects far less.
 
 > 🔑 **Forward secrecy = past messages stay safe** even if a key is later compromised.
+
+## 6. Security Servie Edge 
+- A cloud delivered security platform that combines multiple several core controls into a single service
