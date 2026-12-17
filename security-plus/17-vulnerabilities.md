@@ -9,4 +9,6 @@
 
 2. Unpatched system 
 - Device or application is still being supporeted by the vendor but there are no patches applied yet for the exisiting vulnerabilities
-- 
+
+3. Obsolete systems
+- Technolgies functionally replaces by newer aternatives, even if it is technically working 
