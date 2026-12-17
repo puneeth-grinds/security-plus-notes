@@ -117,3 +117,6 @@ Five authentication factors:
 
 3. Biometrics
 - Siomething you are and it is physical 
+
+4. OTP - One time password
+- Code valud for single login or a short window 
