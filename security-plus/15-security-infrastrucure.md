@@ -191,3 +191,6 @@ Administering network and infrastructure devices over a **dedicated network sepa
 > 🔑 **OOB = separate management network.** If production goes down, you can still reach and fix the devices.
 
 > 🔑 **In-band management is risky.** If the production network is down or compromised, you lose access to the very devices you need to fix, and management traffic is exposed to production threats.
+
+## 9. Identity Management 
+- 
