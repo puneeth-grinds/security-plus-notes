@@ -77,3 +77,6 @@ An attacker slips in **between check and use** to change the resource.
 2. Unsafe exception handling 
 - Exception handling is the code hat catches those errors and decides on how to respond
 - ?Unsafe exception handling is the situation where the application either fails to handle those exception conditions or behave i such a way it can pose a security threat 
+
+1. Verbose error messages - Gives back the user on details that are meant to be internal like config details etc.
+2. 
