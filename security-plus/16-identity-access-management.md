@@ -38,4 +38,7 @@ The process of **verifying that a user is who they claim to be before issuing an
 
 - Account lifecycle 
 1. Provisioning
-- creation of user accounts
+- creation of user accounts, Group assignment
+
+2. Permission Assignment 
+- 
