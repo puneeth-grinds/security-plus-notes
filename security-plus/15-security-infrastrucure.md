@@ -192,15 +192,20 @@ Administering network and infrastructure devices over a **dedicated network sepa
 
 > 🔑 **In-band management is risky.** If the production network is down or compromised, you lose access to the very devices you need to fix, and management traffic is exposed to production threats.
 
-## 9. Identity Management 
-- Set of process who and what are they defined to do in infrastructure level 
+---
 
-1. Group managed Service accounts
-- Special Active directory account and introduced by microsoft
-- And they are desgined to run services behalf og a human 
+## 9. Identity Management
 
-2. Least Privilige Access accounts
-- Every account belongigng to a human or a service account needs to have the elast privilge of permissions on what the resp9onsibility of that entity is and nothing more 
+The set of processes that define **who and what can do what** at the infrastructure level.
 
-3. Privilige Creep
-- The slow quiet accumulation of permissions on a single account 
+| Concept | What it is |
+|---------|-----------|
+| **gMSA** (Group Managed Service Account) | A **special Active Directory account** introduced by **Microsoft**, designed to **run services on behalf of a human** |
+| **Least Privilege Access** | Every account, **human or service**, gets **only the permissions its responsibility requires, and nothing more** |
+| **Privilege Creep** | The **slow, quiet accumulation of permissions** on a single account over time |
+
+> 🔑 **Least privilege applies to service accounts too**, not just people.
+
+> 🔑 **Privilege creep happens when access is added but never removed**, for example after job changes. Regular access reviews are the fix.
+
+> 🔑 **gMSA = service account managed by AD.** AD handles its password automatically, so no human knows or manually rotates it.
