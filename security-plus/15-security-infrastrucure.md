@@ -224,3 +224,5 @@ A **predefined behavior** of a system when it **stops working correctly**.
 > 🔑 **Fail closed = security first. Fail open = availability first.** The exam asks which to choose based on what the system protects.
 
 > 🔑 **Example:** a firewall that fails closed blocks all traffic (secure, but outage). A firewall that fails open lets everything through (no outage, but unprotected).
+
+> 🔑  Perimeter firewall usually fails close while Inline IPS deployments fail open 
