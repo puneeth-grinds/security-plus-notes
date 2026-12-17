@@ -108,4 +108,8 @@ Five authentication factors:
 - all of the above are SFA - Single factor authetication 
 - We need MFA
 - MFA methods to know 
-1. 
+1. Hard token
+- Physical device used to authenticate
+- Example: YubiKey
+
+2. 
