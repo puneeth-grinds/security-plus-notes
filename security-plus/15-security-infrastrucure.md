@@ -135,22 +135,28 @@ A **Gartner-defined** term. A **cloud-delivered security platform** that combine
 
 > 🔑 **Inline = real time (can block). API = scans the cloud service after the fact.** Inline can stop a bad upload as it happens; API mode finds issues already in the service.
 
-## 7. File Transfer Security 
-- FTP is no longer trusted because it transfers everything, username, pwd and the file contents in clear text over TCP port 21
+---
 
-1. SFTP - SSH File transfer Protocol
-- Seperate protocol that runs as a subsystem as SSH 
-- Uses TCP 22
-- Linux and Unix and used for uploading a file via script 
+## 7. File Transfer Security
 
-2. FTPS  - FTP secure
-- Regular FTP with a TLS wrapper added above
-- Implicit FTPS - uses port 990 and TLS handshakes starts immediately
-- Explicit FTPS - TCP port 21 and client issues AUTH TLS to change the FTP to FTPS
+**FTP is no longer trusted.** It sends everything, including **username, password, and file contents, in clear text** over **TCP port 21**.
 
-3. SCP - Secure Copy Protocol
-- Another protocol that runs over SSH on TCP
-- Instead it is used for simple file copy and copy file from A to B and cant transmit
+| Protocol | Port | Key Points |
+|----------|------|-----------|
+| **SFTP** (SSH File Transfer Protocol) | **TCP 22** | A **separate protocol** that runs as a **subsystem of SSH**; common on Linux/Unix; used for **uploading files via script** |
+| **FTPS** (FTP Secure) | **990** (implicit) / **21** (explicit) | **Regular FTP with a TLS wrapper** added on top |
+| **SCP** (Secure Copy Protocol) | **TCP 22** (over SSH) | Runs over SSH; used for **simple file copy from A to B** |
+| **MFT** (Managed File Transfer) | N/A | A **category of enterprise products** that wraps file transfer with **auditing, governance, and automation** |
 
-4. MFT - Managed file Transfer
-- A category of enterprose products that wraps file transfer with audits, governance and automation 
+### FTPS Modes
+
+| Mode | How it works |
+|------|-------------|
+| **Implicit FTPS** | Uses **port 990**; the **TLS handshake starts immediately** |
+| **Explicit FTPS** | Uses **TCP port 21**; the client issues **AUTH TLS** to upgrade FTP to FTPS |
+
+> 🔑 **SFTP ≠ FTPS.** SFTP = SSH-based (port 22). FTPS = FTP plus TLS (ports 990 or 21). The exam loves this confusion.
+
+> 🔑 **Explicit FTPS keeps port 21 and upgrades with AUTH TLS. Implicit FTPS uses port 990 and starts encrypted.**
+
+> 🔑 **MFT is a product category, not a protocol.** It adds audit trails, governance, and automation around file transfers.
