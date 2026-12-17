@@ -136,4 +136,4 @@ A **Gartner-defined** term. A **cloud-delivered security platform** that combine
 > 🔑 **Inline = real time (can block). API = scans the cloud service after the fact.** Inline can stop a bad upload as it happens; API mode finds issues already in the service.
 
 ## 7. File Transfer Security 
-- 
+- FTP is no longer trusted because it transfers everything, username, pwd and the file contents in clear text over TCP port 21
