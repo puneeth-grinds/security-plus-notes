@@ -211,3 +211,4 @@ The set of processes that define **who and what can do what** at the infrastruct
 > 🔑 **gMSA = service account managed by AD.** AD handles its password automatically, so no human knows or manually rotates it.
 
 ## 10. Failure Modes
+- A predefined behavior of a system when it stops working correctly 
