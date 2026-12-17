@@ -66,3 +66,4 @@ The process of **verifying that a user is who they claim to be before issuing an
 - Orphaned accounts - Accounts exits and is not attached to an entity/user
 
 ## 3. Account Types
+- differnt accounts are set for different purposed and have their own security 
