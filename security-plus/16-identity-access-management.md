@@ -152,4 +152,6 @@ Five authentication factors:
 | **ABAC** (Attribute-Based) | Access based on attributes (department + clearance + location) |
 | **DAC** (Discretionary) | Resource **owner** decides who else can access |
 | **MAC** (Mandatory) | Access based on **classification labels** — user clearance must match or exceed data label |
-- Time based access contreols - Access and permissiosn works only when they are in a certain time window 
+- Time based access contreols - Access and permissiosn works only when they are in a certain time window
+
+## 7. ACcess Mnagement and review
