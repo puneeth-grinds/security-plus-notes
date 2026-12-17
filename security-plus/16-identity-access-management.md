@@ -190,4 +190,7 @@ Five authentication factors:
 3. Reuse
 - Using same pwd across multiple site and it is very risky 
 
-4. 
+4. Expiration
+- change pwd after a fixed period 
+
+5. 
