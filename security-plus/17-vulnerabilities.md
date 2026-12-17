@@ -23,19 +23,21 @@ Devices that have **fallen out of IT lifecycle management**.
 
 > 🔑 **Shadow IT is about services (cloud apps, tools), not hardware.** Rogue device is the hardware equivalent.
 
-## 2. Configuration vulnerabitlitews
-- Weakness created by the way we deploy and setup our configurations in our system
+---
 
-1. Open ports and services
-- Every running services listens on a port and an open port to the network can invite the attackers to exploit theservice
+## 2. Configuration Vulnerabilities
 
-2. Misconfigurtation
-- A setting that is not optimcally tuned for security 
+Weaknesses created by **how systems are deployed and set up**.
 
-3. Public Repositories
--  repo can be set to public and anybody can see it, havin thr source code open and can also leak sensitive credentials in git and hence leading to an attacker to exploit it 
+| Type | What it is |
+|------|-----------|
+| **Open Ports and Services** | Every running service **listens on a port**; a port **open to the network** invites attackers to **exploit the service** |
+| **Misconfiguration** | A setting that is **not tuned for security** |
+| **Public Repositories** | A repo set to **public** lets anyone see the **source code**, and may **leak sensitive credentials** committed to Git, which an attacker can exploit |
+| **Public Object Storage** | Storage services like **Amazon S3** made **publicly accessible** can be **catastrophic** |
 
-4. Public Objecty stotrage 
-- Storage servuces like S3 making it ppublicly accessible can be catastrophic 
+> 🔑 **Close what you don't use.** Open ports and unneeded services widen the attack surface, so disable or block them.
 
-5. 
+> 🔑 **Public by mistake is the classic cloud breach.** Public S3 buckets and public repos with leaked secrets are among the most common real-world causes.
+
+> 🔑 **Never commit credentials to Git**, even in private repos. Once pushed, they remain in the history and are exposed if the repo ever goes public.
