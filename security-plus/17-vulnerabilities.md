@@ -32,4 +32,5 @@ Devices that have **fallen out of IT lifecycle management**.
 2. Misconfigurtation
 - A setting that is not optimcally tuned for security 
 
-3. 
+3. Public Repositories
+-  repo can be set to public and anybody can see it, havin thr source code open and can also leak sensitive credentials in git and hence leading to an attacker to exploit it 
