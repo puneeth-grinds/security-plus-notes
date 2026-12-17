@@ -103,4 +103,9 @@ Five authentication factors:
 | Something you **have** | Possession | Authenticator app, smart card |
 | Something you **are** | Biometric | Fingerprint, face scan |
 | Something you **do** | Behavioral | Typing pattern, gait |
-| Somewhere you **are** | Location | GPS, IP geolocation |
+| Somewhere you **are** | Location | GPS, IP geolocation |. 
+
+- all of the above are SFA - Single factor authetication 
+- We need MFA
+- MFA methods to know 
+1. 
