@@ -156,3 +156,6 @@ Five authentication factors:
 
 ## 7. ACcess Mnagement and review
 - On going operational disciple of making sure that right poeple have the right amoiut of access adn follow principoles like least privilige t avoind privilifge creep etc is called acces management and review 
+
+1. Authentication
+- Prove users identty when they want to access a system so we need to ensure we have th right authentcation mechanism in place accordingly 
