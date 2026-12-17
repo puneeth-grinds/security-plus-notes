@@ -67,3 +67,6 @@ The process of **verifying that a user is who they claim to be before issuing an
 
 ## 3. Account Types
 - differnt accounts are set for different purposed and have their own security 
+
+1. User account 
+- Standard account assigned to an indiviual employee or contractor for theitr ay to day work 
