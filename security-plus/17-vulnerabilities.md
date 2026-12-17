@@ -109,3 +109,6 @@ An attacker slips in **between check and use** to change the resource.
 
 1. VM escape
 - When an attacker breaks out of a guest VM and gains access to underlying hypervisor or to other VMSs reunnin the same host 
+
+2. Shared resource attacks 
+- Taking advantages of multiples virtual mach nes on the same physical h. ost sharing their resources like GPU, memory etc 
