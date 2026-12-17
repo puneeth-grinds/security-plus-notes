@@ -42,15 +42,28 @@ Weaknesses created by **how systems are deployed and set up**.
 
 > 🔑 **Never commit credentials to Git**, even in private repos. Once pushed, they remain in the history and are exposed if the repo ever goes public.
 
+---
+
 ## 3. Application Vulnerabilities
-- Weakness that exisits in the way that the application handles data, concurrent operations, extneral inputs etc.
 
-1. Race condition 
-- A vulnerbailituy that can change the systems behavior depending on the timiung and order of events occuring which are uncontrollapble 
+Weaknesses in **how an application handles data, concurrent operations, and external inputs**.
 
-- Time to check  - the moment when application verifies the status of the resource
-- Time of use -  the moment when the application uses the resource 
-- Use mutexes, semaphores etc to lock the resources from hte moemnt they are checked to use 
+| Type | What it is |
+|------|-----------|
+| **Race Condition** | A vulnerability where the system's behavior **changes depending on the timing and order of events** that **can't be controlled** |
+| **Malicious Update Attack** | A threat actor **compromises a legitimate software update channel** to install **malicious code** |
 
-2. Maicious update attack
-- When a threat actor compromises a legitimate software updae channel to install malicious actovotu/code 
+### Race Condition: TOCTOU
+
+| Term | What it is |
+|------|-----------|
+| **Time of Check (TOC)** | The moment the application **verifies the status of a resource** |
+| **Time of Use (TOU)** | The moment the application **actually uses the resource** |
+
+An attacker slips in **between check and use** to change the resource.
+
+**Fix:** use **mutexes, semaphores, or other locks** to hold the resource **from the moment it is checked until it is used**.
+
+> 🔑 **Race condition = the gap between check and use.** Locking closes the gap.
+
+> 🔑 **Malicious update = trusted channel, bad payload.** Victims install the malware willingly because it looks like a legitimate update; a type of supply chain attack. Mitigate by verifying **digital signatures and hashes** on updates.
