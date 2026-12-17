@@ -31,3 +31,5 @@ Devices that have **fallen out of IT lifecycle management**.
 
 2. Misconfigurtation
 - A setting that is not optimcally tuned for security 
+
+3. 
