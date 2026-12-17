@@ -124,7 +124,7 @@ Five authentication factors:
 5. Backup code
 - List of one time use codes and stored by uised just in case thr user looses the MFA
 
-## . Federation and Single sign on 
+## 5. Federation and Single sign on 
 - Federation is establishing a trust between two or more seperate identity domains 
 - Users in one domain can access an account in another domain withgout actualluy having an account there 
 
@@ -141,3 +141,4 @@ Five authentication factors:
 
 3. OAuth - open Authorization 
 - Grant applications limited access to users resources without sharing the users pwd
+
