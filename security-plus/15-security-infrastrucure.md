@@ -120,3 +120,9 @@ Messages are **encrypted on the sender's device** and **only decrypted on the re
 1. Secure Web Gateway SWG
 - Cloud delivered version of a web filtering proxy 
 - Every request goes through AWG and does filtering on malware inspection, TLS inspection etc.
+
+
+2. Cloud Access Security Broker - CASB
+- Sits between the users and the sanctioned cloud application and provides visibility and controls over how the applications are used 
+
+3. 
