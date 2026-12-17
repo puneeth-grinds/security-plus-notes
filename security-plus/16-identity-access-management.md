@@ -7,3 +7,7 @@
 
 1. Document verification 
 - Verification of govt issued IDs
+
+2. Biometric verification 
+- compares a measureable physical sample against a enrolled sample 
+ 
