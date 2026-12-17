@@ -115,3 +115,4 @@ Messages are **encrypted on the sender's device** and **only decrypted on the re
 ## 6. Security Servie Edge
 - Garterned defined service  
 - A cloud delivered security platform that combines multiple several core controls into a single service
+- Moves the security to the cloud.moving th secyrity and the application closer to the suer 
