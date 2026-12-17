@@ -41,3 +41,6 @@ Weaknesses created by **how systems are deployed and set up**.
 > 🔑 **Public by mistake is the classic cloud breach.** Public S3 buckets and public repos with leaked secrets are among the most common real-world causes.
 
 > 🔑 **Never commit credentials to Git**, even in private repos. Once pushed, they remain in the history and are exposed if the repo ever goes public.
+
+## 3. Application Vulnerabilities
+- Weakness that exisits in the way that the application handles data, concurrent operations, extneral inputs etc.
