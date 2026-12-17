@@ -134,3 +134,6 @@ A **Gartner-defined** term. A **cloud-delivered security platform** that combine
 > 🔑 **SWG = web filtering. CASB = cloud app visibility and control. ZTNA = app-specific access.** SSE bundles all three in the cloud.
 
 > 🔑 **Inline = real time (can block). API = scans the cloud service after the fact.** Inline can stop a bad upload as it happens; API mode finds issues already in the service.
+
+## 7. File Transfer Security 
+- 
