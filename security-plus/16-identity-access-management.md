@@ -112,4 +112,5 @@ Five authentication factors:
 - Physical device used to authenticate
 - Example: YubiKey
 
-2. 
+2. Soft token 
+- Software performs the sae job that is donw vi hard tokem but runs on user owned device
