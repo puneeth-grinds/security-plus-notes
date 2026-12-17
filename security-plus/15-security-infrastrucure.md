@@ -124,5 +124,7 @@ Messages are **encrypted on the sender's device** and **only decrypted on the re
 
 2. Cloud Access Security Broker - CASB
 - Sits between the users and the sanctioned cloud application and provides visibility and controls over how the applications are used 
+- Inline mode: The inspector will be in data path and can inspect data in real time
+- API mode: Connects to cloud API and scans for issues there 
 
 3. 
