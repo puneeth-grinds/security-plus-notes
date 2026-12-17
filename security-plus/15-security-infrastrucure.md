@@ -161,19 +161,33 @@ A **Gartner-defined** term. A **cloud-delivered security platform** that combine
 
 > 🔑 **MFT is a product category, not a protocol.** It adds audit trails, governance, and automation around file transfers.
 
-## 8. Out-of-Band Management 
-- Administrating network and infrastructure devices over a dedicated networtk that is different from a production network is called OOB
-- In-band managing: Managing the network over the same production network and risky
+---
 
-1. Provides reliable access furiong oiutages
-2. Isolated network
-3. REgulatory compliance 
+## 8. Out-of-Band Management
 
-1. dedicated Console Access
-- Console server will be connected to every infratsrucyre ports like riouters etc.
+Administering network and infrastructure devices over a **dedicated network separate from the production network**.
 
-2. Dedicated management interfaces
-- most of the enterprise siwtchers and routers have a dedicated port to these networks which will n to be conencted to the production servers 
+| Approach | What it is |
+|----------|-----------|
+| **Out-of-Band (OOB)** | Management happens on a **dedicated, separate network** |
+| **In-Band** | Management happens over the **same production network** — **risky** |
 
-3. Logical Out of Band
-- Fully seperate VLANMS, physioca; hardwares and is seperate from the production infdra 
+### Why OOB?
+
+| Benefit | Why |
+|---------|-----|
+| **Reliable access during outages** | Admins can still reach devices when the production network is **down** |
+| **Isolated network** | Management traffic is **kept away** from production traffic and users |
+| **Regulatory compliance** | Meets requirements to **separate management from production** |
+
+### OOB Methods
+
+| Method | How it works |
+|--------|-------------|
+| **Dedicated Console Access** | A **console server** is connected to the console ports of every infrastructure device (routers, switches, etc.) |
+| **Dedicated Management Interfaces** | Most enterprise switches and routers have a **dedicated management port** that is **never connected to production** |
+| **Logical Out-of-Band** | **Fully separate VLANs and hardware**, kept apart from the production infrastructure |
+
+> 🔑 **OOB = separate management network.** If production goes down, you can still reach and fix the devices.
+
+> 🔑 **In-band management is risky.** If the production network is down or compromised, you lose access to the very devices you need to fix, and management traffic is exposed to production threats.
