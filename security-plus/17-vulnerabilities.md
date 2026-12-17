@@ -6,3 +6,6 @@
 
 1. Unsupported products
 - these are products that are stopped supported by the vendor and it has no more technical support and no patches etc.
+
+2. Unpatched system 
+- Device or application is still being supporeted by the vendor but there are no patches applied yet for the exisiting vulnerabilities
