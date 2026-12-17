@@ -94,3 +94,5 @@ An attacker slips in **between check and use** to change the resource.
 > 🔑 **Silent swallowing hides attacks.** No log = no detection. **Fail-open** ties back to Domain 3 failure modes: a failing security check should **deny**, not allow.
 
 ## 5. OS and virutalization vulnerabilities
+1. OS based vulnearbilities
+- Master control that runs the operatios of a system 
