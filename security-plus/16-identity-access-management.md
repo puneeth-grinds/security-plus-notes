@@ -169,3 +169,8 @@ Five authentication factors:
 - They are helped to catvch privilge creep, orphaned accounts and Policy violations 
 
 ## 8. Modern password Concepts
+
+1. passkey
+ - Cryptoraphuc credentiual that replces that password
+ - Private key will be on the users device and pblic key woll be on the server 
+ 
