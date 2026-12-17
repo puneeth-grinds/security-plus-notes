@@ -25,3 +25,6 @@ Devices that have **fallen out of IT lifecycle management**.
 
 ## 2. Configuration vulnerabitlitews
 - Weakness created by the way we deploy and setup our configurations in our system
+
+1. Open ports and services
+- Every running services listens on a port and an open port to the network can invite the attackers to exploit theservice 
