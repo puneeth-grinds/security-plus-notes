@@ -13,3 +13,5 @@
 
 3. Knowledge based authentication
 - Asks the user a question that in theory the user must only know 
+- static KBA - Like First pet or street they grew up and user chooses their question 
+- Dynamic KBA - System pills questions from Credit bureau records or other data sources
