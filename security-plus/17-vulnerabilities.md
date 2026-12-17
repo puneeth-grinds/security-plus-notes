@@ -15,3 +15,6 @@
 
 4. Unmanaged system 
 - A device connetected to the network but it is not enrollend in any of the enterprised managed tools 
+
+5. Rogue device
+- Piece of hardware that is connected to enterprise device without being authorized
