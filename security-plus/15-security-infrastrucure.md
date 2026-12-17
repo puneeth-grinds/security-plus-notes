@@ -151,3 +151,6 @@ A **Gartner-defined** term. A **cloud-delivered security platform** that combine
 3. SCP - Secure Copy Protocol
 - Another protocol that runs over SSH on TCP
 - Instead it is used for simple file copy and copy file from A to B and cant transmit
+
+4. MFT - Managed file Transfer
+- A category of enterprose products that wraps file transfer with audits, governance and automation 
