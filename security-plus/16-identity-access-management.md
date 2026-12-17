@@ -139,4 +139,5 @@ Five authentication factors:
 - Lighweright Directory Access Protocol
 - Used to query and manage directory services like microsoft active directort etc.
 
-3. 
+3. OAuth - open Authorization 
+- Grant applications limited access to users resources without sharing the users pwd
