@@ -32,20 +32,35 @@ The process of **verifying that a user is who they claim to be before issuing an
 
 > 🔑 **Dynamic KBA is stronger than static.** Static answers (pet names, streets) can often be found on social media; dynamic questions come from records the attacker is less likely to know.
 
-## 2. Provisioning and Deprovisioning 
-- Provision - creation of user accounts, assigning permissions and granting access to systems 
-- Deprovisioning - Removal/deletion of user accounts, removing permissions and revoking 
+---
 
-- Account lifecycle 
-1. Provisioning
-- creation of user accounts, Group assignment
+## 2. Provisioning and Deprovisioning
 
-2. Permission Assignment 
-- Direct assignement - Grant permission for a singel suer
-- Group/Role based assignement - Grant a permission to a group and then add the user to that group 
+| Term | What it is |
+|------|-----------|
+| **Provisioning** | **Creating** user accounts, **assigning permissions**, and **granting access** to systems |
+| **Deprovisioning** | **Removing/deleting** accounts, **removing permissions**, and **revoking access** |
 
-3. Lifecycle changes
-- When an employee changes roles insde the compan like moving from sales to eng theitr permission also changed and hence we need to add new roles and removce the older one else will lead to priviligef creep
+### Account Lifecycle
 
-4. Deprovisioning 
-- Removal/deletion of user accounts, removing permissions and revoking in a timely mannered 
+| Stage | What happens |
+|-------|-------------|
+| **1. Provisioning** | Account is **created** and the user is assigned to **groups** |
+| **2. Permission Assignment** | Permissions are granted (see below) |
+| **3. Lifecycle Changes** | Employee **changes roles** (e.g., sales to engineering): **add the new role's permissions and remove the old ones** |
+| **4. Deprovisioning** | Account removed and access revoked **in a timely manner** |
+
+### Permission Assignment Methods
+
+| Method | How it works |
+|--------|-------------|
+| **Direct Assignment** | Grant a permission to a **single user** |
+| **Group / Role-Based Assignment** | Grant the permission to a **group**, then **add users to that group** |
+
+> 🔑 **Lifecycle changes without removing old access = privilege creep.** The old role's permissions pile up on top of the new ones.
+
+> 🔑 **Group/role-based assignment scales better than direct.** Change the group once and every member is updated; direct assignment means editing each user.
+
+> 🔑 **Deprovisioning must be timely.** A leftover account from a departed employee is an open door (an orphaned account).
+
+- Orphaned accounts - Accounts exits and is not attached to an entity/user
