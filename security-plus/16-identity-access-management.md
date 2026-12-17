@@ -4,3 +4,6 @@
 ## 1. Identity Proofing
 - Process of verifiying if the user who he claimns to be befor issuing an accpount 
 - Authentication means are you the same person who registered for this account while identity proofing checks if it is the person whom they claoim to be 
+
+1. Document verification 
+- Verification of govt issued IDs
