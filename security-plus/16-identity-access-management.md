@@ -10,4 +10,6 @@
 
 2. Biometric verification 
 - compares a measureable physical sample against a enrolled sample 
- 
+
+3. Knowledge based authentication
+- Asks the user a question that in theory the user must only know 
