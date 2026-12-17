@@ -103,3 +103,7 @@ An attacker slips in **between check and use** to change the resource.
 2. Privilige escalation path 
 - Sequence of steps an attacker can get an account from lower privilige to higher privilige attack 
 
+2. Virtualization Vulnerabilkitles
+- Single Server to running multople VMs
+- Hypervisior manages them 
+
