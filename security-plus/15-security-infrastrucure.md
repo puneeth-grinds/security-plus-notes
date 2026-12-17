@@ -147,3 +147,7 @@ A **Gartner-defined** term. A **cloud-delivered security platform** that combine
 - Regular FTP with a TLS wrapper added above
 - Implicit FTPS - uses port 990 and TLS handshakes starts immediately
 - Explicit FTPS - TCP port 21 and client issues AUTH TLS to change the FTP to FTPS
+
+3. SCP - Secure Copy Protocol
+- Another protocol that runs over SSH on TCP
+- Instead it is used for simple file copy and copy file from A to B and cant transmit
