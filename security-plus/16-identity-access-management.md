@@ -34,4 +34,4 @@ The process of **verifying that a user is who they claim to be before issuing an
 
 ## 2. Provisioning and Deprovisioning 
 - Provision - creation of user accounts, assigning permissions and granting access to systems 
-- 
+- Deprovisioning - Removal/deletion of user accounts, removing permissions and revoking access
