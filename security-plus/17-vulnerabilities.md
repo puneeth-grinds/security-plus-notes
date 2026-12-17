@@ -47,3 +47,6 @@ Weaknesses created by **how systems are deployed and set up**.
 
 1. Race condition 
 - A vulnerbailituy that can change the systems behavior depending on the timiung and order of events occuring which are uncontrollapble 
+
+- Time to check  - the moment when application verifies the status of the resource
+- Time of use -  the moment when the application uses the resource 
