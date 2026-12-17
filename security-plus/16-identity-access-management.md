@@ -94,3 +94,13 @@ Different accounts serve different purposes and need their **own security contro
 
 ## 4. Authentication and MFA
 - Authentication is the process of verifiying identity of a user belongs that system or device 
+
+Five authentication factors:
+
+| Factor | Type | Example |
+|--------|------|---------|
+| Something you **know** | Knowledge | Password, PIN |
+| Something you **have** | Possession | Authenticator app, smart card |
+| Something you **are** | Biometric | Fingerprint, face scan |
+| Something you **do** | Behavioral | Typing pattern, gait |
+| Somewhere you **are** | Location | GPS, IP geolocation |
