@@ -159,3 +159,8 @@ Five authentication factors:
 
 1. Authentication
 - Prove users identty when they want to access a system so we need to ensure we have th right authentcation mechanism in place accordingly 
+
+2. Policies
+- Logical and technical policies to ensure that we follow certain disciplines to provide the besty security 
+
+3. 
