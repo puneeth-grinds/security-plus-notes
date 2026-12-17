@@ -22,3 +22,6 @@ Devices that have **fallen out of IT lifecycle management**.
 > 🔑 **Unmanaged ≠ rogue.** Unmanaged devices may be legitimate but invisible to management tools; rogue devices were never authorized at all.
 
 > 🔑 **Shadow IT is about services (cloud apps, tools), not hardware.** Rogue device is the hardware equivalent.
+
+## 2. Configuration vulnerabitlitews
+- 
