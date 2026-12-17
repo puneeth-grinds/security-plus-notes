@@ -145,3 +145,10 @@ Five authentication factors:
 ## 6. Access Control Models 
 - Framework that defines ow access decisions are made
 
+ Type | How it works |
+|------|-------------|
+| **RBAC** (Role-Based) | Access based on job role (admin, analyst, viewer) |
+| **Rule-Based** | Access based on rules (certain IP, time of day) |
+| **ABAC** (Attribute-Based) | Access based on attributes (department + clearance + location) |
+| **DAC** (Discretionary) | Resource **owner** decides who else can access |
+| **MAC** (Mandatory) | Access based on **classification labels** — user clearance must match or exceed data label |
