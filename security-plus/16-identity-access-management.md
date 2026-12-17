@@ -162,5 +162,6 @@ Five authentication factors:
 
 2. Policies
 - Logical and technical policies to ensure that we follow certain disciplines to provide the besty security 
+- Admin and business policies are readbale poloicies hoiw access and permissions should be granted woithin in an org 
 
 3. 
