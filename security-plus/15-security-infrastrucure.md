@@ -141,3 +141,7 @@ A **Gartner-defined** term. A **cloud-delivered security platform** that combine
 1. SFTP - SSH File transfer Protocol
 - Seperate protocol that runs as a subsystem as SSH 
 - Uses TCP 22
+- Linux and Unix and used for uploading a file via script 
+
+2. FTPS  - FTP secure
+= 
