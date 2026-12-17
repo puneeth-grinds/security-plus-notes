@@ -133,4 +133,4 @@ Five authentication factors:
 
 1. SAML - Security assertiions markup language
 - Used in enterprises for single sign on 
-- 
+- Service provider redirects to Identity provider and then freom there we get a SAML sigbed certificate for the user and n ow the user can access the service 
