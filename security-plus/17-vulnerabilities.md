@@ -68,16 +68,27 @@ An attacker slips in **between check and use** to change the resource.
 
 > 🔑 **Malicious update = trusted channel, bad payload.** Victims install the malware willingly because it looks like a legitimate update; a type of supply chain attack. Mitigate by verifying **digital signatures and hashes** on updates.
 
-## 3. Code Vulnerabilities
-- Flaws that live in the source code itself, written by developers during software deployment process
+---
 
-1. Hardcoded secret
-- Any sensitive credential or piece of authentication data that has been written directrly into the source code of an application 
+## 4. Code Vulnerabilities
 
-2. Unsafe exception handling 
-- Exception handling is the code hat catches those errors and decides on how to respond
-- ?Unsafe exception handling is the situation where the application either fails to handle those exception conditions or behave i such a way it can pose a security threat 
+**Flaws that live in the source code itself**, written by developers during the software development process.
 
-1. Verbose error messages - Gives back the user on details that are meant to be internal like config details etc.
-2. Exceptions swallowed silently - Applications catch exceptios and run normally without logging those excepton 
-3. Failopen behavior - Occurs when a security cehck exceptopn causes the sysetm to perform allow action rather than deny 
+| Type | What it is |
+|------|-----------|
+| **Hardcoded Secret** | Any **sensitive credential or authentication data written directly into the application's source code** |
+| **Unsafe Exception Handling** | **Exception handling** is code that **catches errors and decides how to respond**. It is **unsafe** when the application **fails to handle exceptions** or **behaves in a way that creates a security threat** |
+
+### Unsafe Exception Handling Patterns
+
+| Pattern | What happens |
+|---------|-------------|
+| **Verbose Error Messages** | Gives users **details meant to stay internal** (e.g., configuration details) |
+| **Exceptions Swallowed Silently** | App **catches exceptions and runs normally without logging** them |
+| **Fail-Open Behavior** | A **security check exception causes the system to allow** the action **instead of denying** it |
+
+> 🔑 **Hardcoded secrets live forever in the source and its history.** Anyone with code access (or a public repo) gets the credentials. Store secrets in a secrets manager instead.
+
+> 🔑 **Verbose errors help attackers map the system.** Show users a generic message; log the details internally.
+
+> 🔑 **Silent swallowing hides attacks.** No log = no detection. **Fail-open** ties back to Domain 3 failure modes: a failing security check should **deny**, not allow.
