@@ -43,3 +43,6 @@ The process of **verifying that a user is who they claim to be before issuing an
 2. Permission Assignment 
 - Direct assignement - Grant permission for a singel suer
 - Group/Role based assignement - Grant a permission to a group and then add the user to that group 
+
+3. Lifecycle changes
+- When an employee changes roles insde the compan like moving from sales to eng theitr permission also changed and hence we need to add new roles and removce the older one 
