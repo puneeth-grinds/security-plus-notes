@@ -130,3 +130,7 @@ Five authentication factors:
 
 - Single sign on
 - User facing experience where users can login once and can then access many different applications 
+
+1. SAML - Security assertiions markup language
+- Used in enterprises for single sign on 
+- 
