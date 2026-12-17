@@ -194,3 +194,7 @@ Administering network and infrastructure devices over a **dedicated network sepa
 
 ## 9. Identity Management 
 - Set of process who and what are they defined to do in infrastructure level 
+
+1. Group managed Service accounts
+- Special Active directory account and introduced by microsoft
+- And they are desgined to run services behalf og a human 
