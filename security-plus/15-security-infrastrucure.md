@@ -193,4 +193,4 @@ Administering network and infrastructure devices over a **dedicated network sepa
 > 🔑 **In-band management is risky.** If the production network is down or compromised, you lose access to the very devices you need to fix, and management traffic is exposed to production threats.
 
 ## 9. Identity Management 
-- 
+- Set of process who and what are they defined to do in infrastructure level 
