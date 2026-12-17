@@ -76,4 +76,5 @@ The process of **verifying that a user is who they claim to be before issuing an
 - Global account can have admin access for entire tenant 
 - Local account has admin access for a single system 
 
-3. 
+3. Service Accounts
+- Non human accounrts used by apps, scripts and systems 
