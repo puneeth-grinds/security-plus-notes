@@ -155,3 +155,4 @@ Five authentication factors:
 - Time based access contreols - Access and permissiosn works only when they are in a certain time window
 
 ## 7. ACcess Mnagement and review
+- On going operational disciple of making sure that right poeple have the right amoiut of access adn follow principoles like least privilige t avoind privilifge creep etc is called acces management and review 
