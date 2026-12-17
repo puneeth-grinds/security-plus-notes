@@ -174,4 +174,5 @@ Five authentication factors:
  - Cryptoraphuc credentiual that replces that password
  - Private key will be on the users device and pblic key woll be on the server 
 
-2. 
+2. Password managers
+- Generates and stores strong password that the uyser touches 
