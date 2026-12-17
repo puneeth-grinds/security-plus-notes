@@ -9,3 +9,4 @@
 
 2. Unpatched system 
 - Device or application is still being supporeted by the vendor but there are no patches applied yet for the exisiting vulnerabilities
+- 
