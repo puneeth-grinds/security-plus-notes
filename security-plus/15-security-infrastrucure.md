@@ -216,4 +216,5 @@ The set of processes that define **who and what can do what** at the infrastruct
 1. Fail closed system
 - In a fail closed system, it blocks the traffic and operations and the weill be locked down 
 
-2. 
+2. Fail Open 
+- Allows traffic to pass and access when the system fails and it can be very risky 
