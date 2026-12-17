@@ -144,4 +144,4 @@ A **Gartner-defined** term. A **cloud-delivered security platform** that combine
 - Linux and Unix and used for uploading a file via script 
 
 2. FTPS  - FTP secure
-= 
+- Regular FTP with a TLS wrapper added above
