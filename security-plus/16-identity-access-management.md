@@ -179,3 +179,6 @@ Five authentication factors:
 
 3. Passwordless authentication
 - a broader categorty of auythentication wjere it dfoes not not incvolve user typed password at all 
+
+## 9. Password best practices
+- 
