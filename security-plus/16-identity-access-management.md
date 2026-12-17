@@ -143,3 +143,5 @@ Five authentication factors:
 - Grant applications limited access to users resources without sharing the users pwd
 
 ## 6. Access Control Models 
+- Framework that defines ow access decisions are made
+
