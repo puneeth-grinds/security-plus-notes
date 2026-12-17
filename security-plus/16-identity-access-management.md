@@ -70,3 +70,6 @@ The process of **verifying that a user is who they claim to be before issuing an
 
 1. User account 
 - Standard account assigned to an indiviual employee or contractor for theitr ay to day work 
+
+2. Priviliged accounts
+- Elveated permissions and can have admin rights to perform actions on anothetr accounts 
