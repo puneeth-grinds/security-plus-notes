@@ -71,3 +71,7 @@ An attacker injects a malicious script, usually **JavaScript**, into a trusted w
 
 ## 4. Buffer overflow
 - A buffer overflow attack happens when a program writes more data to a memory buffer than the buffer was desgined to hold is called as buffer overflow 
+
+
+1. What is a stack
+- A region of memoryt used to store local variables and function return address
