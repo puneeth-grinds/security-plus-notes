@@ -243,4 +243,6 @@ A flaw in **hardware or software that is unknown** (to the vendor) and has **no 
 3. Hallucination 
 - Occurs when a LLM sauys information which feels is right but nope it is fabricated or fake 
 
+- SLOPSQUATTING - Where attacklers register domais and publich malicious packages with exact names LLMs hallucinate and intall packages which will be malicious 
+
 4. 
