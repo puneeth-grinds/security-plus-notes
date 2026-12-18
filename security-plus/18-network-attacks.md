@@ -60,11 +60,25 @@ A **network of compromised devices** (called **bots** or **zombies**) that are *
 
 > 🔑 **Credential stuffing works because of password reuse** (ties to Domain 4 password best practices).
 
-## 3. Sniffing 
-- the process of intercepting network traffic and reading or analysixng the contents of those packets 
+---
 
-- On a wired network any packet going through the hub is broadcasted to every port and any device on that port can see the data 
-- On a switch it goes onlt to t he intended device tho 
-- On a wireless network, sniffing can be easy
-- For network sniffing we can use tools like wireshark and tcpdump 
-- tcpdump is a command line packet capture utility that ships with almsot every linux and unix system 
+## 3. Sniffing
+
+**Intercepting network traffic and reading or analyzing the contents of the packets.**
+
+| Network type | How easy is sniffing? |
+|--------------|----------------------|
+| **Wired with a hub** | Every packet is **broadcast to every port**, so **any connected device can see the data** |
+| **Wired with a switch** | Traffic goes **only to the intended device** |
+| **Wireless** | Sniffing is **easy**, since the signal travels through the air |
+
+### Sniffing Tools
+
+| Tool | What it is |
+|------|-----------|
+| **Wireshark** | **GUI** packet capture and analysis tool |
+| **tcpdump** | **Command-line packet capture utility** that ships with almost every **Linux and Unix** system |
+
+> 🔑 **Hub = broadcasts to everyone (easy to sniff). Switch = sends only to the destination.** A switch limits passive sniffing, but attackers can get around it with attacks like ARP poisoning or MAC flooding.
+
+> 🔑 **Encryption defeats sniffing.** A sniffer can still capture encrypted packets, but can't read the contents (use HTTPS, TLS, VPNs, WPA3).
