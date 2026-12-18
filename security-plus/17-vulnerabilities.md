@@ -112,3 +112,7 @@ An attacker slips in **between check and use** to change the resource.
 
 2. Shared resource attacks 
 - Taking advantages of multiples virtual mach nes on the same physical h. ost sharing their resources like GPU, memory etc 
+
+
+## 6. Cryptographic vulnerabilties
+- These are weakness in cryptographic algorithms, key sizes, implementation or protocols that we rely on to provide security
