@@ -109,3 +109,6 @@ When an attacker **forges a piece of information** so traffic or messages **look
 > 🔑 **SPF = who may send. DKIM = was it signed and unaltered. DMARC = policy on failures (none, quarantine, reject).**
 
 > 🔑 **IP spoofing is how DNS amplification works** (ties back to DDoS): the attacker forges the victim's IP as the source.
+
+## 5. On-Path Attacks
+- When an attacker positions himself in between two communicating parties to intercept an steal informatio is called as an on path attack 
