@@ -75,4 +75,7 @@ An attacker injects a malicious script, usually **JavaScript**, into a trusted w
 
 1. What is a stack
 - A region of memoryt used to store local variables and function return address
-- The goal is to overwrite thr return address to point to attacker controlled code 
+- The goal is to overwrite thr return address to point to attacker controlled code  and this is called smashing the stack 
+
+2. What is heap
+- Region of memory used for dynamic allocations like things you ask at runtime 
