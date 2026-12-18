@@ -68,3 +68,6 @@ An attacker injects a malicious script, usually **JavaScript**, into a trusted w
 🔑 Reflected = the payload sits in the **link** the victim clicks. Stored = the payload sits in the **database**. DOM-based = the payload never touches the server.
 
 > **Exam tip:** "Victim clicked a crafted link" points to reflected XSS. "Malicious comment shown to every visitor" points to stored XSS. The core fix is **output encoding**; CSP and HttpOnly limit the damage.
+
+## 4. Buffer overflow
+- A buffer overflow attack happens when a program writes more data to a memory buffer than the buffer was desgined to hold is called as buffer overflow 
