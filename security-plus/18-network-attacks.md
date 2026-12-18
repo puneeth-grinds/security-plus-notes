@@ -91,3 +91,5 @@ A **network of compromised devices** (called **bots** or **zombies**) that are *
 
 2. MAC Spoofing 
 - When an attacker changes the hardware address, also called as MAC address on. their networtk address to impersonate another device 
+
+3. 
