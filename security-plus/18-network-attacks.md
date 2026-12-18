@@ -170,3 +170,6 @@ An attacker **forces two communicating parties to fall back to a weaker, older, 
 
 1. Rogue Access Points
 - Wireless access points connected to a corportatwe network without authorization 
+
+2. Evil twin wifi networks
+- An evil twin is a special kind of rogue deviec that is desigfned to impersonate a legitimate one 
