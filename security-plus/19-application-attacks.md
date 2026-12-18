@@ -45,3 +45,6 @@ Like SQL injection, the application takes user input **without sanitization**, a
 🔑 Prevention for all of these is the same: **input validation and sanitization**, so user input is never treated as a command or query.
 
 > **Exam tip:** "Local file contents returned through an XML parser" points to XXE. "Small XML file crashes the server" points to an XML bomb. "Directory or Active Directory queries manipulated" points to LDAP injection.
+
+## 4. Cross-Site Scripting
+- Also referenced as XSS when an attacker injects malicious scripts, usually js into a trusted web page
