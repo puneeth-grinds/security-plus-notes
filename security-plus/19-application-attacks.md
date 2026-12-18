@@ -82,3 +82,6 @@ An attacker injects a malicious script, usually **JavaScript**, into a trusted w
 - When the attacker overflows a buffer that was allocated on the heap and overwrites the adjacent buffer too and redirect the code to their choosing (attackers code)
 
 shellcode: The pointed code will next open the shell command as that was the goal from beginnin g 
+
+- Preventions
+1.  Safe code practises - Perforn bounds checking automatically in modern language 
