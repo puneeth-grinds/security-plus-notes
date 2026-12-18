@@ -154,3 +154,7 @@ Weaknesses in the **cryptographic algorithms, key sizes, implementations, or pro
 2. Zero day exploit - refers to the code or working technique that is already takig the advantage it self
 3. Zero day attack - Refers to the actual attack carried out by the attacker using the zero day vuln 
  
+- Zero day are dangeruous
+1. No patch available 
+2. no signature available 
+3. Vendor and consumer have no knowledge 
