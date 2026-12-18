@@ -177,3 +177,5 @@ A flaw in **hardware or software that is unknown** (to the vendor) and has **no 
 
 2. Stale credential
 - Left unupdated credential attached to an entity now that is no longer exisiting 
+
+- Identity Provider vulnerabilities - The system that authenticates uses and issues tokens or assertions that other applications trust 
