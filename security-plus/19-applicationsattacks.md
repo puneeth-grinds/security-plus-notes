@@ -17,3 +17,5 @@
 
 2. Input validation or sanitization 
 - reject or escape characters that shpildnt appear in username 
+
+3. WAF - Web application firewall - to track SQL injection patterns and reject them 
