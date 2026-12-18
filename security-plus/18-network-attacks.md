@@ -130,3 +130,6 @@ An attacker **positions themselves between two communicating parties** to **inte
 
 ## 6. DNS Attacks
 -DNS are domain name system that translates human friendly names to IP address
+
+1. DNS Cache poisoning 
+- When the attacker spoils the cache of a DNS resolves with false records 
