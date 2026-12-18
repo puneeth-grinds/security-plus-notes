@@ -240,4 +240,7 @@ A flaw in **hardware or software that is unknown** (to the vendor) and has **no 
 2. Prompt injection 
 - Aversary inserts malicioys instructions to the prompt to overwrite the systems behavior 
 
-3. 
+3. Hallucination 
+- Occurs when a LLM sauys information which feels is right but nope it is fabricated or fake 
+
+4. 
