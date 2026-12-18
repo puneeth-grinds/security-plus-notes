@@ -101,3 +101,7 @@ A **network of compromised devices** (called **bots** or **zombies**) that are *
 - there are 3 types to fight email spoofing 
 1. SPF - Sender policy framework
 - A DNS Record listing IP addresses that are authorized to send email over a certain domain
+
+2. DKIM - Cryptographic signature for a email you used
+
+3. DMARC - Ties SPF and DKIM together 
