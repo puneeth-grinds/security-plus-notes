@@ -82,3 +82,6 @@ A **network of compromised devices** (called **bots** or **zombies**) that are *
 > 🔑 **Hub = broadcasts to everyone (easy to sniff). Switch = sends only to the destination.** A switch limits passive sniffing, but attackers can get around it with attacks like ARP poisoning or MAC flooding.
 
 > 🔑 **Encryption defeats sniffing.** A sniffer can still capture encrypted packets, but can't read the contents (use HTTPS, TLS, VPNs, WPA3).
+
+## 4. Spoofing 
+- 
