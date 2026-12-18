@@ -146,3 +146,6 @@ Weaknesses in the **cryptographic algorithms, key sizes, implementations, or pro
 > 🔑 **Don't invent your own crypto.** Use well-tested, standard libraries, since improper implementation is a common cause of real-world breaks.
 
 > 🔑 **SSL 2.0 and 3.0 are broken. TLS 1.0 and 1.1 are deprecated. Use TLS 1.2 or 1.3.**
+
+## 7. Zero ay Vulnerabilties
+- Flaw in hardware or software which is unknown and has no patch available 
