@@ -110,16 +110,20 @@ When an attacker **forges a piece of information** so traffic or messages **look
 
 > 🔑 **IP spoofing is how DNS amplification works** (ties back to DDoS): the attacker forges the victim's IP as the source.
 
+---
+
 ## 5. On-Path Attacks
-- When an attacker positions himself in between two communicating parties to intercept an steal informatio is called as an on path attack 
-- Also called as Man in the middle attack 
 
-1. ARP Poisoning 
-- when an attackers sends a fake ARP and link their MAC address to legitimate IP to steal infromation is called ARP poisooning 
+An attacker **positions themselves between two communicating parties** to **intercept and steal information**. Also called a **man-in-the-middle (MITM)** attack.
 
-2. SSL Stripping 
-- When an attacker types example.com with out mentioning the HTTPS, the server wil redirect to HTTPS and now SSL stripping happens where the page opens to the user with no HTTPS meaning there is no security encryptin and the attacker can see their packlets 
+| Attack | What it is |
+|--------|-----------|
+| **ARP Poisoning** | Attacker sends **fake ARP messages** that **link their MAC address to a legitimate IP**, so traffic flows through them and they can steal information |
+| **SSL Stripping** | The user types **example.com without specifying HTTPS**. The attacker sits in the middle and **keeps the user on plain HTTP** instead of letting them be redirected to HTTPS, so the page loads **with no encryption** and the attacker can **read the packets** |
+| **Session Hijacking** | Attacker **steals a valid session token** and **impersonates the victim** |
 
-3. Session Hijacking 
- - Attacker steals an valid session token and then they can attack impersonating the victim 
- 
+> 🔑 **SSL stripping exploits the first unencrypted request.** The victim never reaches the secure version of the site. **HSTS** (HTTP Strict Transport Security) defends against it by forcing browsers to use HTTPS.
+
+> 🔑 **Session hijacking skips the password entirely.** The token proves the user already logged in, so MFA doesn't help once the token is stolen. Defend with HTTPS, secure cookie flags, and short session lifetimes.
+
+> 🔑 **On-path = ARP poisoning is the setup, SSL stripping and session hijacking are what the attacker does from there.**
