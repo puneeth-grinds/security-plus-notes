@@ -27,3 +27,6 @@ An attack where the attacker exploits poor input handling by submitting maliciou
 
 ## 2. Commmand and code injection attacks 
 - Like the SQL Injection the applications takes the user input and without any sanitization the commands are executed in the underlying infrastructure 
+
+1. Operating system Comnmadn injection 
+- Occurs when an attacker is capable of executing his choice of commands in the underlying OS
