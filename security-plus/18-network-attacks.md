@@ -139,3 +139,6 @@ An attacker **positions themselves between two communicating parties** to **inte
 
 3. DNS Amplification 
 - Reflected DDoS technique that overwhelms the DNS servers
+
+4. DNS tunneling 
+- Hides non-DNS data like stolen files inside DNS queries or responses
