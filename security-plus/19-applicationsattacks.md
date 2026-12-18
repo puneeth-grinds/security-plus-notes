@@ -26,3 +26,4 @@ An attack where the attacker exploits poor input handling by submitting maliciou
 > **Exam tip:** Verbose database errors shown to the user point to error-based SQL injection. Fix the code with parameterized queries; input validation and a WAF support it.
 
 ## 2. Commmand and code injection attacks 
+- Like the SQL Injection the applications takes the user input and without any sanitization the commands are executed in the underlying infrastructure 
