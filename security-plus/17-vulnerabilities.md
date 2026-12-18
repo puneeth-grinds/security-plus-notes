@@ -227,4 +227,5 @@ A flaw in **hardware or software that is unknown** (to the vendor) and has **no 
 2. Mobike malware
 - Trojans and malwares used to attack users person al and fin ancial information 
 
-3. 
+3. Jailbroken and rooting devices
+- Process of by-passing manufcaturer built in security restrictions gains admin  access to os 
