@@ -98,3 +98,6 @@ A **network of compromised devices** (called **bots** or **zombies**) that are *
 4. Email Spoofing 
 - when an attacker forges the from address in an email so that the recipient sees a message that looks like it came from someone they trust 
 
+- there are 3 types to fight email spoofing 
+1. SPF - Sender policy framework
+- A DNS Record listing IP addresses that are authorized to send email over a certain domain
