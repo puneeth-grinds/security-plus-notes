@@ -199,3 +199,7 @@ A flaw in **hardware or software that is unknown** (to the vendor) and has **no 
 - can come from evil twin attacks or weak encryption 
 - Rogue access point - unauthorized access point is someone with the wrong intent connects ti yiuyr system 
 - Evil twin - A maliciouw AP that mimics a legiitmate corporate or public wifi netwotrk 
+
+2. Bluetooth security 
+- Eavesdropping, bluejacking etc.
+
