@@ -237,7 +237,7 @@ A flaw in **hardware or software that is unknown** (to the vendor) and has **no 
 1. Training data exposure
 - LLMs are trained on large data sets abd tgise data sets may hae sdensitive infromation of an org, and attakcers can try and recover it out 
 
-2. Prompt oinjection 
+2. Prompt injection 
 - Aversary inserts malicioys instructions to the prompt to overwrite the systems behavior 
 
 3. 
