@@ -219,30 +219,40 @@ A flaw in **hardware or software that is unknown** (to the vendor) and has **no 
 
 > 🔑 **RFID has a longer range than NFC**, so badges and tags can be read from further away. Shielded sleeves and encryption reduce the risk.
 
-## 10. Mobile Vulnerabilties
-1. BYOD risks
-- Bring your own device - and lets users use their personal smartphones and tablets to access corporate resources 
-- Risk is users might not patch the device and use MDM solution 
+---
 
-2. Mobike malware
-- Trojans and malwares used to attack users person al and fin ancial information 
+## 10. Mobile Vulnerabilities
 
-3. Jailbroken and rooting devices
-- Process of by-passing manufcaturer built in security restrictions gains admin  access to os 
+| Vulnerability | What it is |
+|---------------|-----------|
+| **BYOD Risks** | **Bring Your Own Device** lets users use **personal smartphones and tablets** to access **corporate resources**. Risk: users may **not patch** their devices, so an **MDM solution** is needed |
+| **Mobile Malware** | **Trojans and malware** that target users' **personal and financial information** |
+| **Jailbreaking and Rooting** | **Bypassing the manufacturer's built-in security restrictions** to gain **admin access** to the OS |
+| **Sideloading Apps** | Installing apps **from outside the official app store** |
 
-4. Sideloading apps
-- Practice of installing apps from outside the offical app store 
+> 🔑 **Jailbreaking = iOS. Rooting = Android.** Both remove the OS's built-in protections.
 
-## 11. LLM Vulnerabilties
-1. Training data exposure
-- LLMs are trained on large data sets abd tgise data sets may hae sdensitive infromation of an org, and attakcers can try and recover it out 
+> 🔑 **BYOD needs MDM.** Mobile Device Management enforces patching, encryption, and remote wipe on devices the company doesn't own.
 
-2. Prompt injection 
-- Aversary inserts malicioys instructions to the prompt to overwrite the systems behavior 
+> 🔑 **Sideloaded apps skip the store's vetting**, which is the main reason they are riskier.
 
-3. Hallucination 
-- Occurs when a LLM sauys information which feels is right but nope it is fabricated or fake 
+---
 
-- SLOPSQUATTING - Where attacklers register domais and publich malicious packages with exact names LLMs hallucinate and intall packages which will be malicious 
+## 11. LLM Vulnerabilities
 
-4. 
+| Vulnerability | What it is |
+|---------------|-----------|
+| **Training Data Exposure** | LLMs are trained on **large data sets** that may contain **sensitive organizational information**, and attackers can try to **extract it** |
+| **Prompt Injection** | An adversary **inserts malicious instructions into the prompt** to **override the system's intended behavior** |
+| **Hallucination** | The LLM states information that **sounds right but is fabricated or false** |
+| **Data Leakage** | **Sensitive information ending up where it shouldn't be** |
+
+### Slopsquatting
+
+Attackers **register domains and publish malicious packages** using the **exact names that LLMs hallucinate**. A developer who trusts the LLM's suggestion **installs the malicious package**.
+
+> 🔑 **Prompt injection = hijacking the model with instructions.** It's the LLM equivalent of injection attacks: untrusted input is treated as commands.
+
+> 🔑 **Slopsquatting = hallucination turned into a supply chain attack.** Always verify that a package exists and is legitimate before installing it, even if an LLM suggested it.
+
+> 🔑 **Hallucination is a reliability risk, not an attack.** It becomes a security issue when people act on fabricated output without checking it.
