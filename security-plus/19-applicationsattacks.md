@@ -14,3 +14,6 @@
 - Preventions
 1. Parameterized queries
 - Developer writes the SQL query with the placeholders and then passes the users query seperately 
+
+2. Input validation or sanitization 
+- reject or escape characters that shpildnt appear in username 
