@@ -62,3 +62,6 @@ A **network of compromised devices** (called **bots** or **zombies**) that are *
 
 ## 3. Sniffing 
 - the process of intercepting network traffic and reading or analysixng the contents of those packets 
+
+- On a wired network any packet going through the hub is broadcasted to every port and any device on that port can see the data 
+- On a switch it goes onlt to t he intended device tho 
