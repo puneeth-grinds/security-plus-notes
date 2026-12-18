@@ -7,3 +7,6 @@
 
 1. Error-based SQL Injection 
 - Broken SQL statements so the database can return a verbose error message 
+
+2. Blind SQL Injection 
+- 
