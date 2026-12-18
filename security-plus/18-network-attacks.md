@@ -5,3 +5,11 @@
 
 1. Flood attack
 - Specialized DoS attack where more packets are sent to a single server or a host 
+
+2. Ping flood
+- A variety of flood attack where user sends a ping request
+
+2. Syn flood
+- Sends the multiple TLS handshake but never complete the three way handshake 
+
+3. 
