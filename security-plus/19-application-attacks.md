@@ -63,3 +63,7 @@ Like SQL injection, the application takes user input **without sanitization**, a
 - This attack happens on the client side where the page reads the data from the URL, or a local storage amnd writes it into the page wothout sanitizing it 
 
 - Latyer they can steal cookies or write up a fake login. page to steal the credentials from the user 
+
+- There are ways i which we can prevent th is 
+1. Output Encoding 
+- When the user provided data is written into the page the dangerous characters should be encoded 
