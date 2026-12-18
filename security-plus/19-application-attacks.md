@@ -67,3 +67,8 @@ Like SQL injection, the application takes user input **without sanitization**, a
 - There are ways i which we can prevent th is 
 1. Output Encoding 
 - When the user provided data is written into the page the dangerous characters should be encoded 
+
+2. Input validation 
+- Applications should reject dangerous characters from the user input 
+
+3. 
