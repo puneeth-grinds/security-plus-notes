@@ -149,3 +149,8 @@ Weaknesses in the **cryptographic algorithms, key sizes, implementations, or pro
 
 ## 7. Zero ay Vulnerabilties
 - Flaw in hardware or software which is unknown and has no patch available 
+
+1. Zero day vulnerabiltiy - refers to the flaw itself 
+2. Zero day exploit - refers to the code or working technique that is already takig the advantage it self
+3. Zero day attack - Refers to the actual attack carried out by the attacker using the zero day vuln 
+ 
