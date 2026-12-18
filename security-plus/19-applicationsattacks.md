@@ -34,3 +34,7 @@ An attack where the attacker exploits poor input handling by submitting maliciou
 2. LDAP Injection 
 - Protocol used to manage directory services like Active directory 
 - Attacker can execute boolean codes to get the username and pwds and we need to prevent them through validation and sanitizatrion 
+
+3. XML Injections
+- XML is used by many web applications to extarct data 
+- If application takes input from user and parses it, an attacker can use it for his advantage
