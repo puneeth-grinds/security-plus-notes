@@ -32,4 +32,5 @@
 
 > 🔑 **DNS amplification = small spoofed requests, large responses sent to the victim.** The attacker spoofs the victim's IP, so DNS servers send their (much larger) replies to the victim.
 
-## 2. 
+## 2. Botnets 
+- A network of compromised devices called bots or zobines that are remotely controlled bty attacker without the owners knowledge 
