@@ -167,3 +167,6 @@ An attacker **forces two communicating parties to fall back to a weaker, older, 
 
 ## 9. Rogue Devices
 - Unauthorized piece of device on the network that an attacker or a careless insider plants 
+
+1. Rogue Access Points
+- Wireless access points connected to a corportatwe network without authorization 
