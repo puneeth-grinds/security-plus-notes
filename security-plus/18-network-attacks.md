@@ -14,3 +14,6 @@
 
 3. Permanent DoS 
 - an attack the exploits a security flaw by reflashing the firmwaer and breaking the device 
+
+4. fork bomb
+- creates large number of process and eats up the resource
