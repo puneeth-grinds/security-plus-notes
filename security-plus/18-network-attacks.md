@@ -129,3 +129,4 @@ An attacker **positions themselves between two communicating parties** to **inte
 > 🔑 **On-path = ARP poisoning is the setup, SSL stripping and session hijacking are what the attacker does from there.**
 
 ## 6. DNS Attacks
+-DNS are domain name system that translates human friendly names to IP address
