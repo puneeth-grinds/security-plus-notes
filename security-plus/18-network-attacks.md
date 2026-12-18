@@ -88,4 +88,6 @@ A **network of compromised devices** (called **bots** or **zombies**) that are *
 
 1. IP spoofing 
  - When attacker forges the IP address in the header of an IP packet 
- 
+
+2. MAC Spoofing 
+- When an attacker changes the hardware address, also called as MAC address on. their networtk address to impersonate another device 
