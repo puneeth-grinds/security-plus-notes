@@ -92,4 +92,5 @@ A **network of compromised devices** (called **bots** or **zombies**) that are *
 2. MAC Spoofing 
 - When an attacker changes the hardware address, also called as MAC address on. their networtk address to impersonate another device 
 
-3. 
+3. ARP Spoofing/ ARP poisoning 
+- When an attacker sends a fake Adress Resolution protocol (ARP) to link they MAC to a legitimiate IP so the packets comne to their device instead of the intended target 
