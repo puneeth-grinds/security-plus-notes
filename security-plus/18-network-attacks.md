@@ -149,3 +149,6 @@ An attacker **positions themselves between two communicating parties** to **inte
 
 ## 7. Protocol Downgrade attack 
 - When an attacker forces two communicating parties to fall back to a weaker, olderor more vulnerable version of a protocl than they would normally use to comminocate
+
+1. SSL Stripping 
+- Attacker sits in the path of communication and ensures the HTTP is not upgraded to HTTPS;
