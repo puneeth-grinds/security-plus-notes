@@ -155,3 +155,8 @@ An attacker **positions themselves between two communicating parties** to **inte
 
 2. POODLE
 - Forces client and server to fallback to SSL version and not the newer upgraded versions 
+
+3. FREAK and Logjam 
+- Exploit the export grade cryptography baked into earlier SSL and TLs versions 
+
+4. 
