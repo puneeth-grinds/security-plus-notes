@@ -152,3 +152,6 @@ An attacker **positions themselves between two communicating parties** to **inte
 
 1. SSL Stripping 
 - Attacker sits in the path of communication and ensures the HTTP is not upgraded to HTTPS;
+
+2. POODLE
+- Forces client and server to fallback to SSL version and not the newer upgraded versions 
