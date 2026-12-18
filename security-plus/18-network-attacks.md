@@ -47,4 +47,5 @@
 
 Bots are used for :
 1. DDos - Distribuyted denial of service
-2. 
+2. Credential stuffinhg - Takes comprmosed passwords from old sites and use them against other sites 
+3. 
