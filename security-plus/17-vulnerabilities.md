@@ -196,4 +196,4 @@ A flaw in **hardware or software that is unknown** (to the vendor) and has **no 
 ## 9. Wireless Vulnerabilities
 
 1. Wi-FI
-- can come from evil twin attacks or weak encryotion 
+- can come from evil twin attacks or weak encryption 
