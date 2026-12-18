@@ -232,3 +232,7 @@ A flaw in **hardware or software that is unknown** (to the vendor) and has **no 
 
 4. Sideloading apps
 - Practice of installing apps from outside the offical app store 
+
+## 11. LLM Vulnerabilties
+1. Training data exposure
+- LLMs are trained on large data sets abd tgise data sets may hae sdensitive infromation of an org
