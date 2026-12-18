@@ -120,4 +120,5 @@ An attacker slips in **between check and use** to change the resource.
 1. Weak algorithms 
 - One that has been mathematically broken 
 
-2. 
+2. Key sizes
+- 
