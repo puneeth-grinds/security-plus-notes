@@ -79,4 +79,4 @@ An attacker injects a malicious script, usually **JavaScript**, into a trusted w
 
 2. What is heap
 - Region of memory used for dynamic allocations like things you ask at runtime 
-- When the attacker overflows a buffer that was allocated on the heap and overwrites the adjacent buffer too
+- When the attacker overflows a buffer that was allocated on the heap and overwrites the adjacent buffer too and redirect the code to their choosing (attackers code)
