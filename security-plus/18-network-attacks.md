@@ -34,3 +34,4 @@
 
 ## 2. Botnets 
 - A network of compromised devices called bots or zobines that are remotely controlled bty attacker without the owners knowledge 
+- Botnets are used by DDoS, 
