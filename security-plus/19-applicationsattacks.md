@@ -25,22 +25,23 @@ An attack where the attacker exploits poor input handling by submitting maliciou
 
 > **Exam tip:** Verbose database errors shown to the user point to error-based SQL injection. Fix the code with parameterized queries; input validation and a WAF support it.
 
-## 2. Commmand and code injection attacks 
-- Like the SQL Injection the applications takes the user input and without any sanitization the commands are executed in the underlying infrastructure 
+## 2. Command and Code Injection Attacks
 
-1. Operating system Comnmadn injection 
-- Occurs when an attacker is capable of executing his choice of commands in the underlying OS
+Like SQL injection, the application takes user input **without sanitization**, and the input is executed on the underlying infrastructure.
 
-2. LDAP Injection 
-- Protocol used to manage directory services like Active directory 
-- Attacker can execute boolean codes to get the username and pwds and we need to prevent them through validation and sanitizatrion 
+| Attack | How it works |
+|---|---|
+| **OS command injection** | Attacker runs commands of their choice on the **underlying operating system** |
+| **LDAP injection** | LDAP is the protocol used to manage directory services such as **Active Directory**. Attacker injects boolean logic to pull out usernames and passwords |
+| **XML injection** | XML is used by many web apps to exchange data. If the app parses user-supplied XML, the attacker can abuse it (see below) |
 
-3. XML Injections
-- XML is used by many web applications to extarct data 
-- If application takes input from user and parses it, an attacker can use it for his advantage
+### XML injection types
 
-1. XXE Attack - XML External Entity
-- When an attacker submits an external file referneces to a local file or an internal resource file 
+| Type | How it works |
+|---|---|
+| **XXE** (XML External Entity) | Attacker submits XML that references an **external or local file**, or an internal resource, so the parser reads it and leaks it |
+| **XML bomb** | XML with **nested entities** that expand **exponentially** when parsed, exhausting resources (a DoS) |
 
-2. XML Bomb
-- An XML file that has nested entities which will parse exponentially when parsed
+🔑 Prevention for all of these is the same: **input validation and sanitization**, so user input is never treated as a command or query.
+
+> **Exam tip:** "Local file contents returned through an XML parser" points to XXE. "Small XML file crashes the server" points to an XML bomb. "Directory or Active Directory queries manipulated" points to LDAP injection.
