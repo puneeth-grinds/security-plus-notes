@@ -5,4 +5,5 @@
 - an attack technique where a user exploits a website because of its poor input handling through malicious input queries that the database then executes is called 
 - SQL is structured query language and it is a query language tot alk to db 
 
-1. SELECT to read data 
+1. Error-based SQL Injection 
+- Broken SQL statements so the database can return a verbose error message 
