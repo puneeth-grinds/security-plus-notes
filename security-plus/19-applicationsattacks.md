@@ -41,3 +41,6 @@ An attack where the attacker exploits poor input handling by submitting maliciou
 
 1. XXE Attack - XML External Entity
 - When an attacker submits an external file referneces to a local file or an internal resource file 
+
+2. XML Bomb
+- An XML file that has nested entities which will parse exponentially when parsed
