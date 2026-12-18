@@ -146,3 +146,6 @@ An attacker **positions themselves between two communicating parties** to **inte
 > 🔑 **DNS tunneling is a data exfiltration technique.** DNS traffic is often allowed through firewalls, so attackers hide data in it. Detect with unusual query volume, very long or random-looking domain names.
 
 > 🔑 **DNSSEC** protects against cache poisoning by digitally signing DNS records so resolvers can verify they are genuine.
+
+## 7. Protocol Downgrade attack 
+- When an attacker forces two communicating parties to fall back to a weaker, olderor more vulnerable version of a protocl than they would normally use to comminocate
