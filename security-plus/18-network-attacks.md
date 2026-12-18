@@ -31,3 +31,5 @@
 > 🔑 **DDoS = many sources (a botnet). DoS = one source.** Many sources makes it hard to block by filtering a single IP.
 
 > 🔑 **DNS amplification = small spoofed requests, large responses sent to the victim.** The attacker spoofs the victim's IP, so DNS servers send their (much larger) replies to the victim.
+
+## 2. 
