@@ -85,3 +85,7 @@ A **network of compromised devices** (called **bots** or **zombies**) that are *
 
 ## 4. Spoofing 
 - When an attacker forges some piece of infromation so the traffic and emssages looks like they came from someebody else 
+
+1. IP spoofing 
+ - When attacker forges the IP address in the header of an IP packet 
+ 
