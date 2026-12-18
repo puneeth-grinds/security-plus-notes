@@ -112,3 +112,4 @@ When an attacker **forges a piece of information** so traffic or messages **look
 
 ## 5. On-Path Attacks
 - When an attacker positions himself in between two communicating parties to intercept an steal informatio is called as an on path attack 
+- Also called as Man in the middle attack 
