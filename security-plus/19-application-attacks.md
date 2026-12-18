@@ -86,3 +86,5 @@ shellcode: The pointed code will next open the shell command as that was the goa
 - Preventions
 1.  Safe code practises - Perforn bounds checking automatically in modern language 
 2. Stack canary: A known random value that the sysem is gonna place in between known addresses and retrurn functuons 
+3. Data exectuion prevention - Marks regions of memory as non executable 
+4. 
