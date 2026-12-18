@@ -171,12 +171,24 @@ A flaw in **hardware or software that is unknown** (to the vendor) and has **no 
 
 > 🔑 **Signature-based detection fails against zero-days.** Behavior-based and anomaly-based detection, plus defense in depth (segmentation, least privilege), reduce the damage.
 
+---
+
 ## 8. Credential and Identity Provider Vulnerabilities
-1. Unmanaged credential
-- Credential that is not being tracked, rotated, or monitored as part of the formal identity governance
 
-2. Stale credential
-- Left unupdated credential attached to an entity now that is no longer exisiting 
+### Credential Vulnerabilities
 
-- Identity Provider - The system that authenticates uses and issues tokens or assertions that other applications trust 
-- Identity Provider vulnerabilities - Weakness in the identity providers if exploited can take thousandsa of applications down 
+| Type | What it is |
+|------|-----------|
+| **Unmanaged Credential** | A credential **not tracked, rotated, or monitored** as part of formal **identity governance** |
+| **Stale Credential** | A credential **left un-updated** and **attached to an entity that no longer exists** |
+
+### Identity Provider (IdP) Vulnerabilities
+
+| Term | What it is |
+|------|-----------|
+| **Identity Provider (IdP)** | The system that **authenticates users** and **issues tokens or assertions** that other applications trust |
+| **IdP Vulnerabilities** | Weaknesses in the IdP that, if exploited, can **compromise thousands of applications** at once |
+
+> 🔑 **Stale and unmanaged credentials are quiet backdoors.** Nobody is watching them, so misuse goes unnoticed. Fix with inventory, rotation, and removal at deprovisioning (ties to orphaned accounts in Domain 4).
+
+> 🔑 **The IdP is a single point of failure.** Every app trusts its tokens, so compromising it lets an attacker access all of them. Protect it with MFA, tight admin access, and monitoring.
