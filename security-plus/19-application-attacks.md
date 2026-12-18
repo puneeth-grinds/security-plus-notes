@@ -48,3 +48,7 @@ Like SQL injection, the application takes user input **without sanitization**, a
 
 ## 4. Cross-Site Scripting
 - Also referenced as XSS when an attacker injects malicious scripts, usually js into a trusted web page
+
+1. Reflected XSS
+- A malicious script is usally included in a request, often as a part of URL parameter 
+- Website immediately reflects that input without sanitizing the request 
