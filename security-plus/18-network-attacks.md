@@ -38,3 +38,8 @@
 
 1. Centralizexd c2
 - Every bot connects to one or small number of servers that is hold on a attacker
+
+2. Peer to Peer C2
+- Bots talk to each other instead of talking t a single servr 
+
+3. 
