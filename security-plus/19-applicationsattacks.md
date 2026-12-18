@@ -38,3 +38,5 @@ An attack where the attacker exploits poor input handling by submitting maliciou
 3. XML Injections
 - XML is used by many web applications to extarct data 
 - If application takes input from user and parses it, an attacker can use it for his advantage
+1. XXE Attack
+- When an attacker submits an external file referneces to a local file or an internal resource file 
