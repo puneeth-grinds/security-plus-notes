@@ -166,4 +166,4 @@ An attacker **forces two communicating parties to fall back to a weaker, older, 
 > 🔑 **Export-grade crypto = deliberately weakened encryption** from older US export rules. FREAK and Logjam trick servers into using it, then break it.
 
 ## 9. Rogue Devices
-- 
+- Unauthorized piece of device on the network that an attacker or a careless insider plants 
