@@ -133,3 +133,5 @@ An attacker **positions themselves between two communicating parties** to **inte
 
 1. DNS Cache poisoning 
 - When the attacker spoils the cache of a DNS resolves with false records 
+
+2. 
