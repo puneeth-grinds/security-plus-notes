@@ -73,3 +73,6 @@ Like SQL injection, the application takes user input **without sanitization**, a
 
 3. Content Security Policy - CSP Header
 - A header that sends the browsere and says execite the scripts from therse specific sources only 
+
+4. HTTPOnly and secure flags
+- It will ensure that JavaScript will not be allowed to read the cookie 
