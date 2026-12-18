@@ -17,3 +17,6 @@
 
 4. fork bomb
 - creates large number of process and eats up the resource
+- They are not worms 
+
+DDoS - Distributed denial of service is an advances DoS attack where they use multiple bots/ devbice to carry out DoS rathr than a singfe device 
