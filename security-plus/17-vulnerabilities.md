@@ -235,4 +235,6 @@ A flaw in **hardware or software that is unknown** (to the vendor) and has **no 
 
 ## 11. LLM Vulnerabilties
 1. Training data exposure
-- LLMs are trained on large data sets abd tgise data sets may hae sdensitive infromation of an org
+- LLMs are trained on large data sets abd tgise data sets may hae sdensitive infromation of an org, and attakcers can try and recover it out 
+
+2. 
