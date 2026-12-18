@@ -55,4 +55,5 @@ Like SQL injection, the application takes user input **without sanitization**, a
 - One way trip and not stored in server
 
 2. Stored XSS
-- 
+- Also known as persistent cross-site scripting 
+- Attacker submits the malicious script into a field that the website stores the database 
