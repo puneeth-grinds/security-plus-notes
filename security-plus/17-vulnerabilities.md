@@ -218,3 +218,6 @@ A flaw in **hardware or software that is unknown** (to the vendor) and has **no 
 > 🔑 **NFC is short range, but a relay attack extends it.** Two attacker devices pass the signal between a victim's card and a distant reader.
 
 > 🔑 **RFID has a longer range than NFC**, so badges and tags can be read from further away. Shielded sleeves and encryption reduce the risk.
+
+## 10. Mobile Vulnerabilties
+-  
