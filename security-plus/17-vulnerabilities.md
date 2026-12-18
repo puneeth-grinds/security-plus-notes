@@ -193,25 +193,28 @@ A flaw in **hardware or software that is unknown** (to the vendor) and has **no 
 
 > 🔑 **The IdP is a single point of failure.** Every app trusts its tokens, so compromising it lets an attacker access all of them. Protect it with MFA, tight admin access, and monitoring.
 
+---
+
 ## 9. Wireless Vulnerabilities
 
-1. Wi-FI
-- can come from evil twin attacks or weak encryption 
-- Rogue access point - unauthorized access point is someone with the wrong intent connects ti yiuyr system 
-- Evil twin - A maliciouw AP that mimics a legiitmate corporate or public wifi netwotrk 
+| Technology | Vulnerabilities and key points |
+|------------|-------------------------------|
+| **Wi-Fi** | Risks come from **evil twin attacks** and **weak encryption** (see below) |
+| **Bluetooth** | **Eavesdropping**, **bluejacking**, and similar attacks |
+| **Zigbee** | **Low-power wireless protocol** used in **home appliances** |
+| **Z-Wave** | **Low-power home automation** protocol, **similar to Zigbee** |
+| **NFC** (Near Field Communication) | **Very short-range** wireless used in **cards and tap-to-pay**; attackers use **two devices to extend the radius** (relay attack) |
+| **RFID** (Radio Frequency Identification) | **Wider range**; used in **inventory tracking, access control badges, and passport chips** |
 
-2. Bluetooth security 
-- Eavesdropping, bluejacking etc.
+### Wi-Fi Threats
 
-3. Zigbee
-- Low powered wirteless orotocl ysed in home appliances
+| Threat | What it is |
+|--------|-----------|
+| **Rogue Access Point** | An **unauthorized access point** connected to your network, often by someone with **malicious intent** |
+| **Evil Twin** | A **malicious AP that mimics a legitimate** corporate or public Wi-Fi network |
 
-4. Z-wave
-- Low powered home automation and is similar tpo Zigbee
+> 🔑 **Rogue AP = unauthorized AP on your network. Evil twin = fake copy of a legitimate network.** One is plugged into your network, the other imitates it.
 
-5. NFC - Near field communication
-- short radius wireless commuin cation used in cards etc.
-- Attackers uses 2 devices to extend the radius 
+> 🔑 **NFC is short range, but a relay attack extends it.** Two attacker devices pass the signal between a victim's card and a distant reader.
 
-6. RFID - radio frequency Identification 
-- Has a widerange and used in inventory tracking to sccess control badges and passport chips etc .
+> 🔑 **RFID has a longer range than NFC**, so badges and tags can be read from further away. Shielded sleeves and encryption reduce the risk.
