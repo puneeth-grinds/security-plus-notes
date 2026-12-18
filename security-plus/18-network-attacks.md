@@ -20,3 +20,4 @@
 - They are not worms 
 
 DDoS - Distributed denial of service is an advances DoS attack where they use multiple bots/ devbice to carry out DoS rathr than a singfe device 
+- DNS Amplification attack - Generate high volume of DNS requests from a spoof IP address 
