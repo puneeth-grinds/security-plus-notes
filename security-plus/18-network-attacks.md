@@ -147,16 +147,20 @@ An attacker **positions themselves between two communicating parties** to **inte
 
 > 🔑 **DNSSEC** protects against cache poisoning by digitally signing DNS records so resolvers can verify they are genuine.
 
-## 7. Protocol Downgrade attack 
-- When an attacker forces two communicating parties to fall back to a weaker, olderor more vulnerable version of a protocl than they would normally use to comminocate
+---
 
-1. SSL Stripping 
-- Attacker sits in the path of communication and ensures the HTTP is not upgraded to HTTPS;
+## 7. Protocol Downgrade Attacks
 
-2. POODLE
-- Forces client and server to fallback to SSL version and not the newer upgraded versions 
+An attacker **forces two communicating parties to fall back to a weaker, older, or more vulnerable version of a protocol** than they would normally use.
 
-3. FREAK and Logjam 
-- Exploit the export grade cryptography baked into earlier SSL and TLs versions 
+| Attack | What it is |
+|--------|-----------|
+| **SSL Stripping** | Attacker sits in the path and **prevents HTTP from being upgraded to HTTPS** |
+| **POODLE** | **Forces the client and server to fall back to an old SSL version** (SSL 3.0) instead of the newer protocols |
+| **FREAK and Logjam** | Exploit the **export-grade cryptography** baked into **earlier SSL and TLS versions** |
 
-4. 
+> 🔑 **Downgrade = make them use the weak version.** The attacker doesn't break strong crypto; they trick both sides into not using it.
+
+> 🔑 **Defense: disable old protocols.** Turn off SSL 2.0/3.0 and TLS 1.0/1.1 on servers so there is nothing to fall back to (ties to the broken protocols in Cryptographic Vulnerabilities). Use HSTS to stop SSL stripping.
+
+> 🔑 **Export-grade crypto = deliberately weakened encryption** from older US export rules. FREAK and Logjam trick servers into using it, then break it.
