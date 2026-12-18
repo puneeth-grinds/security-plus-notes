@@ -205,3 +205,8 @@ A flaw in **hardware or software that is unknown** (to the vendor) and has **no 
 
 3. Zigbee
 - Low powered wirteless orotocl ysed in home appliances
+
+4. Z-wave
+- Low powered home automation and is similar tpo Zigbee
+
+5. 
