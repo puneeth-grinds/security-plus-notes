@@ -13,4 +13,4 @@
 - Sends the multiple TLS handshake but never complete the three way handshake 
 
 3. Permanent DoS 
-- 
+- an attack the exploits a security flaw by reflashing the firmwaer and breaking the device 
