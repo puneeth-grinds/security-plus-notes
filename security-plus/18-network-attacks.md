@@ -116,3 +116,6 @@ When an attacker **forges a piece of information** so traffic or messages **look
 
 1. ARP Poisoning 
 - when an attackers sends a fake ARP and link their MAC address to legitimate IP to steal infromation is called ARP poisooning 
+
+2. SSL Stripping 
+- When an attacker types example.com with out mentioning the HTTPS, the server wil redirect to HTTPS and now SSL stripping happens where the page opens to the user with no HTTPS meaning there is no security encryptin and the attacker can see their packlets 
