@@ -137,4 +137,5 @@ An attacker **positions themselves between two communicating parties** to **inte
 2. DNS Hijacking 
 - The attacker takes control of DNS path itself 
 
-3. 
+3. DNS Amplification 
+- Reflected DDoS technique that overwhelms the DNS servers
