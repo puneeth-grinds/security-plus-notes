@@ -172,3 +172,7 @@ A flaw in **hardware or software that is unknown** (to the vendor) and has **no 
 > 🔑 **Signature-based detection fails against zero-days.** Behavior-based and anomaly-based detection, plus defense in depth (segmentation, least privilege), reduce the damage.
 
 ## 8. Credential and Identity Provider Vulnerabilities
+1. Unmanaged credential
+- Credential that is not being tracked, rotated, or monitored as part of the formal identity governance
+
+2. 
