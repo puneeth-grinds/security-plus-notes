@@ -213,4 +213,5 @@ A flaw in **hardware or software that is unknown** (to the vendor) and has **no 
 - short radius wireless commuin cation used in cards etc.
 - Attackers uses 2 devices to extend the radius 
 
-6. 
+6. RFID - radio frequency Identification 
+- Has a widerange and used in inventory tracking to sccess control badges and passport chips etc .
