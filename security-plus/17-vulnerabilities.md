@@ -176,4 +176,4 @@ A flaw in **hardware or software that is unknown** (to the vendor) and has **no 
 - Credential that is not being tracked, rotated, or monitored as part of the formal identity governance
 
 2. Stale credential
-- Left unupdated credential 
+- Left unupdated credential attached to an entity now that is no longer exisiting 
