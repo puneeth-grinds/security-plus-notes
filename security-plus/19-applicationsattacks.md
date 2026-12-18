@@ -30,3 +30,6 @@ An attack where the attacker exploits poor input handling by submitting maliciou
 
 1. Operating system Comnmadn injection 
 - Occurs when an attacker is capable of executing his choice of commands in the underlying OS
+
+2. LDAP Injection 
+- Protocol used to manage directory services like Active directory 
