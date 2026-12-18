@@ -33,3 +33,4 @@ An attack where the attacker exploits poor input handling by submitting maliciou
 
 2. LDAP Injection 
 - Protocol used to manage directory services like Active directory 
+- Attacker can execute boolean codes to get the username and pwds and we need to prevent them through validation and sanitizatrion 
