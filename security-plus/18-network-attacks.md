@@ -173,3 +173,6 @@ An attacker **forces two communicating parties to fall back to a weaker, older, 
 
 2. Evil twin wifi networks
 - An evil twin is a special kind of rogue deviec that is desigfned to impersonate a legitimate one 
+
+3. Rogue DHCP Servers
+- It assigns IP address and other stuffs to client and has no aitheitcation bu default, so if an attacker can do the task of an DHCP server he can offer malilcious infromation 
