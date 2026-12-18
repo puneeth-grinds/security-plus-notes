@@ -124,4 +124,6 @@ An attacker slips in **between check and use** to change the resource.
 - If the key is too short with a strong algorithm, the attacker can guess with bruteforce attack 
 - symmetric recommended are 256, Asymmetric: 2048 with 3072 or 4096 
 
-3. 
+3. Improper implementation 
+- With a strong algorithm and appropriate key eize having an improper implementation of those can lead to easy attacks
+
