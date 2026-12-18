@@ -24,3 +24,5 @@ An attack where the attacker exploits poor input handling by submitting maliciou
 🔑 **Parameterized queries are the BEST fix**, because they remove the problem at the code level. A WAF is a compensating control.
 
 > **Exam tip:** Verbose database errors shown to the user point to error-based SQL injection. Fix the code with parameterized queries; input validation and a WAF support it.
+
+## 2. Commmand and code injection attacks 
