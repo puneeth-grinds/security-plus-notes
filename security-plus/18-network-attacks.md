@@ -119,3 +119,7 @@ When an attacker **forges a piece of information** so traffic or messages **look
 
 2. SSL Stripping 
 - When an attacker types example.com with out mentioning the HTTPS, the server wil redirect to HTTPS and now SSL stripping happens where the page opens to the user with no HTTPS meaning there is no security encryptin and the attacker can see their packlets 
+
+3. Session Hijacking 
+ - Attacker steals an valid session token and then they can attack impersonating the victim 
+ 
