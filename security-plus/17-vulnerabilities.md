@@ -222,4 +222,9 @@ A flaw in **hardware or software that is unknown** (to the vendor) and has **no 
 ## 10. Mobile Vulnerabilties
 1. BYOD risks
 - Bring your own device - and lets users use their personal smartphones and tablets to access corporate resources 
-  
+- Risk is users might not patch the device and use MDM solution 
+
+2. Mobike malware
+- Trojans and malwares used to attack users person al and fin ancial information 
+
+3. 
