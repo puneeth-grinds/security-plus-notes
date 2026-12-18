@@ -203,3 +203,5 @@ A flaw in **hardware or software that is unknown** (to the vendor) and has **no 
 2. Bluetooth security 
 - Eavesdropping, bluejacking etc.
 
+3. Zigbee
+- Low powered wirteless orotocl ysed in home appliances
