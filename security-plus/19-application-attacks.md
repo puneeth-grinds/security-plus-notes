@@ -61,3 +61,5 @@ Like SQL injection, the application takes user input **without sanitization**, a
 3. DOM based XSS
 - The presentation of the page that the browser builds when it loads the html 
 - This attack happens on the client side where the page reads the data from the URL, or a local storage amnd writes it into the page wothout sanitizing it 
+
+- Latyer they can steal cookies or write up a fake login. page to steal the credentials from the user 
