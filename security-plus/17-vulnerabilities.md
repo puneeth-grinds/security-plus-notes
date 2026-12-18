@@ -229,3 +229,6 @@ A flaw in **hardware or software that is unknown** (to the vendor) and has **no 
 
 3. Jailbroken and rooting devices
 - Process of by-passing manufcaturer built in security restrictions gains admin  access to os 
+
+4. Sideloading apps
+- Practice of installing apps from outside the offical app store 
