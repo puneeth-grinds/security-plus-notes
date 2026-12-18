@@ -32,21 +32,30 @@
 
 > 🔑 **DNS amplification = small spoofed requests, large responses sent to the victim.** The attacker spoofs the victim's IP, so DNS servers send their (much larger) replies to the victim.
 
-## 2. Botnets 
-- A network of compromised devices called bots or zobines that are remotely controlled bty attacker without the owners knowledge 
-- Botnets are used by DDoS
+---
 
-1. Centralizexd c2
-- Every bot connects to one or small number of servers that is hold on a attacker
+## 2. Botnets
 
-2. Peer to Peer C2
-- Bots talk to each other instead of talking t a single servr 
+A **network of compromised devices** (called **bots** or **zombies**) that are **remotely controlled by an attacker** **without the owners' knowledge**. Botnets are what power DDoS attacks.
 
-3. domain generation algorithm 
-- Bots create 100's of domains and attackers needs to register only one domain to carry out the attack 
+### C2 (Command and Control) Models
 
-Bots are used for :
-1. DDos - Distribuyted denial of service
-2. Credential stuffinhg - Takes comprmosed passwords from old sites and use them against other sites 
-3. Cryptojacking - Mine cryptos on victims machine without the owner knowledge '
+| Model | How it works |
+|-------|-------------|
+| **Centralized C2** | Every bot connects to **one or a small number of servers** held by the attacker |
+| **Peer-to-Peer C2** | Bots **talk to each other** instead of a single server |
+| **Domain Generation Algorithm (DGA)** | Bots **generate hundreds of domains**; the attacker needs to **register only one** of them to issue commands |
 
+### What Botnets Are Used For
+
+| Use | What it is |
+|-----|-----------|
+| **DDoS** | Using many bots to flood a target |
+| **Credential Stuffing** | Taking **compromised passwords from old breaches** and **trying them on other sites** |
+| **Cryptojacking** | **Mining cryptocurrency** on the victim's machine **without the owner's knowledge** |
+
+> 🔑 **Centralized C2 is easiest to take down** (block or seize the server). P2P and DGA exist to make takedown harder.
+
+> 🔑 **DGA makes blocking domains hard.** Defenders would have to block hundreds of generated domains, while the attacker registers just one.
+
+> 🔑 **Credential stuffing works because of password reuse** (ties to Domain 4 password best practices).
