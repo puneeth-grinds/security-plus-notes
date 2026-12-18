@@ -220,4 +220,6 @@ A flaw in **hardware or software that is unknown** (to the vendor) and has **no 
 > 🔑 **RFID has a longer range than NFC**, so badges and tags can be read from further away. Shielded sleeves and encryption reduce the risk.
 
 ## 10. Mobile Vulnerabilties
--  
+1. BYOD risks
+- Bring your own device - and lets users use their personal smartphones and tablets to access corporate resources 
+  
