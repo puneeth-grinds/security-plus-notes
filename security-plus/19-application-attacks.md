@@ -57,3 +57,6 @@ Like SQL injection, the application takes user input **without sanitization**, a
 2. Stored XSS
 - Also known as persistent cross-site scripting 
 - Attacker submits the malicious script into a field that the website stores the database 
+
+3. DOM based XSS
+- The presentation of the page that the browser builds when it loads the html 
