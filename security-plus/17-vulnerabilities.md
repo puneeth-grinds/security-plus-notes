@@ -116,3 +116,8 @@ An attacker slips in **between check and use** to change the resource.
 
 ## 6. Cryptographic vulnerabilties
 - These are weakness in cryptographic algorithms, key sizes, implementation or protocols that we rely on to provide security
+
+1. Weak algorithms 
+- One that has been mathematically broken 
+
+2. 
