@@ -83,25 +83,29 @@ A **network of compromised devices** (called **bots** or **zombies**) that are *
 
 > 🔑 **Encryption defeats sniffing.** A sniffer can still capture encrypted packets, but can't read the contents (use HTTPS, TLS, VPNs, WPA3).
 
-## 4. Spoofing 
-- When an attacker forges some piece of infromation so the traffic and emssages looks like they came from someebody else 
+---
 
-1. IP spoofing 
- - When attacker forges the IP address in the header of an IP packet 
+## 4. Spoofing
 
-2. MAC Spoofing 
-- When an attacker changes the hardware address, also called as MAC address on. their networtk address to impersonate another device 
+When an attacker **forges a piece of information** so traffic or messages **look like they came from someone else**.
 
-3. ARP Spoofing/ ARP poisoning 
-- When an attacker sends a fake Adress Resolution protocol (ARP) to link they MAC to a legitimiate IP so the packets comne to their device instead of the intended target 
+| Type | What it is |
+|------|-----------|
+| **IP Spoofing** | Attacker **forges the IP address in the header of an IP packet** |
+| **MAC Spoofing** | Attacker **changes their hardware (MAC) address** to **impersonate another device** |
+| **ARP Spoofing / ARP Poisoning** | Attacker sends **fake ARP messages** that **link their MAC address to a legitimate IP**, so **packets come to their device** instead of the intended target |
+| **Email Spoofing** | Attacker **forges the "From" address** so the recipient sees a message that **looks like it came from someone they trust** |
 
-4. Email Spoofing 
-- when an attacker forges the from address in an email so that the recipient sees a message that looks like it came from someone they trust 
+### Three Defenses Against Email Spoofing
 
-- there are 3 types to fight email spoofing 
-1. SPF - Sender policy framework
-- A DNS Record listing IP addresses that are authorized to send email over a certain domain
+| Control | What it does |
+|---------|-------------|
+| **SPF** (Sender Policy Framework) | A **DNS record** listing the **IP addresses authorized to send email** for a domain |
+| **DKIM** (DomainKeys Identified Mail) | A **cryptographic signature** on each email |
+| **DMARC** | **Ties SPF and DKIM together**, and tells receivers **what to do when a message fails** |
 
-2. DKIM - Cryptographic signature for a email you used
+> 🔑 **ARP poisoning is the classic way around a switch.** It redirects traffic to the attacker, setting up an on-path (man-in-the-middle) attack or sniffing.
 
-3. DMARC - Ties SPF and DKIM together 
+> 🔑 **SPF = who may send. DKIM = was it signed and unaltered. DMARC = policy on failures (none, quarantine, reject).**
+
+> 🔑 **IP spoofing is how DNS amplification works** (ties back to DDoS): the attacker forges the victim's IP as the source.
