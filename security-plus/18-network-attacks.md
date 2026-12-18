@@ -128,17 +128,21 @@ An attacker **positions themselves between two communicating parties** to **inte
 
 > 🔑 **On-path = ARP poisoning is the setup, SSL stripping and session hijacking are what the attacker does from there.**
 
+---
+
 ## 6. DNS Attacks
--DNS are domain name system that translates human friendly names to IP address
 
-1. DNS Cache poisoning 
-- When the attacker spoils the cache of a DNS resolves with false records 
+**DNS (Domain Name System)** translates **human-friendly names into IP addresses**.
 
-2. DNS Hijacking 
-- The attacker takes control of DNS path itself 
+| Attack | What it is |
+|--------|-----------|
+| **DNS Cache Poisoning** | Attacker **corrupts a DNS resolver's cache with false records**, so users are sent to the wrong address |
+| **DNS Hijacking** | Attacker **takes control of the DNS path itself** (for example, the DNS settings or server) |
+| **DNS Amplification** | A **reflected DDoS technique** that uses **DNS servers to flood the victim** with large responses |
+| **DNS Tunneling** | **Hides non-DNS data**, like **stolen files**, **inside DNS queries or responses** |
 
-3. DNS Amplification 
-- Reflected DDoS technique that overwhelms the DNS servers
+> 🔑 **Cache poisoning = bad data in the resolver's cache. Hijacking = control of the DNS path.** Poisoning affects everyone who uses that resolver until the bad record expires.
 
-4. DNS tunneling 
-- Hides non-DNS data like stolen files inside DNS queries or responses
+> 🔑 **DNS tunneling is a data exfiltration technique.** DNS traffic is often allowed through firewalls, so attackers hide data in it. Detect with unusual query volume, very long or random-looking domain names.
+
+> 🔑 **DNSSEC** protects against cache poisoning by digitally signing DNS records so resolvers can verify they are genuine.
