@@ -84,4 +84,4 @@ A **network of compromised devices** (called **bots** or **zombies**) that are *
 > 🔑 **Encryption defeats sniffing.** A sniffer can still capture encrypted packets, but can't read the contents (use HTTPS, TLS, VPNs, WPA3).
 
 ## 4. Spoofing 
-- 
+- When an attacker forges some piece of infromation so the traffic and emssages looks like they came from someebody else 
