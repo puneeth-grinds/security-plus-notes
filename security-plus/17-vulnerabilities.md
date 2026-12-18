@@ -209,4 +209,8 @@ A flaw in **hardware or software that is unknown** (to the vendor) and has **no 
 4. Z-wave
 - Low powered home automation and is similar tpo Zigbee
 
-5. 
+5. NFC - Near field communication
+- short radius wireless commuin cation used in cards etc.
+- Attackers uses 2 devices to extend the radius 
+
+6. 
