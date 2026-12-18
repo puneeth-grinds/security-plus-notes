@@ -170,3 +170,5 @@ A flaw in **hardware or software that is unknown** (to the vendor) and has **no 
 > 🔑 **Vulnerability = flaw. Exploit = the tool. Attack = the act.** The exam tests whether you can tell the three apart.
 
 > 🔑 **Signature-based detection fails against zero-days.** Behavior-based and anomaly-based detection, plus defense in depth (segmentation, least privilege), reduce the damage.
+
+## 8. Credential and Identity Provider Vulnerabilities
