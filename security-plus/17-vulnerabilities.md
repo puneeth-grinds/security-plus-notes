@@ -192,3 +192,6 @@ A flaw in **hardware or software that is unknown** (to the vendor) and has **no 
 > 🔑 **Stale and unmanaged credentials are quiet backdoors.** Nobody is watching them, so misuse goes unnoticed. Fix with inventory, rotation, and removal at deprovisioning (ties to orphaned accounts in Domain 4).
 
 > 🔑 **The IdP is a single point of failure.** Every app trusts its tokens, so compromising it lets an attacker access all of them. Protect it with MFA, tight admin access, and monitoring.
+
+## 9. Wireless Vulnerabilities
+- 
