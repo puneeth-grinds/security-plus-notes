@@ -10,3 +10,7 @@
 
 2. Blind SQL Injection 
 - The attacker has to ask db true or false questions and has to understand how the application behaves 
+
+- Preventions
+1. Parameterized queries
+- Developer writes the SQL query with the placeholders and then passes the users query seperately 
