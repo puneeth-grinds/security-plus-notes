@@ -94,3 +94,7 @@ A **network of compromised devices** (called **bots** or **zombies**) that are *
 
 3. ARP Spoofing/ ARP poisoning 
 - When an attacker sends a fake Adress Resolution protocol (ARP) to link they MAC to a legitimiate IP so the packets comne to their device instead of the intended target 
+
+4. Email Spoofing 
+- when an attacker forges the from address in an email so that the recipient sees a message that looks like it came from someone they trust 
+
