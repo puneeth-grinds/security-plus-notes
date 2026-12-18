@@ -12,4 +12,5 @@
 2. Syn flood
 - Sends the multiple TLS handshake but never complete the three way handshake 
 
-3. 
+3. Permanent DoS 
+- 
