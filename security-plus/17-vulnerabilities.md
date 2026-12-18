@@ -179,4 +179,4 @@ A flaw in **hardware or software that is unknown** (to the vendor) and has **no 
 - Left unupdated credential attached to an entity now that is no longer exisiting 
 
 - Identity Provider - The system that authenticates uses and issues tokens or assertions that other applications trust 
-- Identity Provider vulnerabilities - 
+- Identity Provider vulnerabilities - Weakness in the identity providers if exploited can take thousandsa of applications down 
