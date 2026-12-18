@@ -194,4 +194,6 @@ A flaw in **hardware or software that is unknown** (to the vendor) and has **no 
 > 🔑 **The IdP is a single point of failure.** Every app trusts its tokens, so compromising it lets an attacker access all of them. Protect it with MFA, tight admin access, and monitoring.
 
 ## 9. Wireless Vulnerabilities
-- 
+
+1. Wi-FI
+- can come from evil twin attacks or weak encryotion 
