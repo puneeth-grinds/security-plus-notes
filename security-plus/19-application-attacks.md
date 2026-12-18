@@ -52,3 +52,7 @@ Like SQL injection, the application takes user input **without sanitization**, a
 1. Reflected XSS
 - A malicious script is usally included in a request, often as a part of URL parameter 
 - Website immediately reflects that input without sanitizing the request 
+- One way trip and not stored in server
+
+2. Stored XSS
+- 
