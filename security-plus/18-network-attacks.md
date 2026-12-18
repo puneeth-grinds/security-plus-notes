@@ -164,3 +164,6 @@ An attacker **forces two communicating parties to fall back to a weaker, older, 
 > 🔑 **Defense: disable old protocols.** Turn off SSL 2.0/3.0 and TLS 1.0/1.1 on servers so there is nothing to fall back to (ties to the broken protocols in Cryptographic Vulnerabilities). Use HSTS to stop SSL stripping.
 
 > 🔑 **Export-grade crypto = deliberately weakened encryption** from older US export rules. FREAK and Logjam trick servers into using it, then break it.
+
+## 9. Rogue Devices
+- 
