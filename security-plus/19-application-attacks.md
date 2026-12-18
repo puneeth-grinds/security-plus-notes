@@ -46,33 +46,25 @@ Like SQL injection, the application takes user input **without sanitization**, a
 
 > **Exam tip:** "Local file contents returned through an XML parser" points to XXE. "Small XML file crashes the server" points to an XML bomb. "Directory or Active Directory queries manipulated" points to LDAP injection.
 
-## 4. Cross-Site Scripting
-- Also referenced as XSS when an attacker injects malicious scripts, usually js into a trusted web page
+## 3. Cross-Site Scripting (XSS)
 
-1. Reflected XSS
-- A malicious script is usally included in a request, often as a part of URL parameter 
-- Website immediately reflects that input without sanitizing the request 
-- One way trip and not stored in server
+An attacker injects a malicious script, usually **JavaScript**, into a trusted web page. It then runs in the victim's browser, where it can **steal cookies** or show a **fake login page** to harvest credentials.
 
-2. Stored XSS
-- Also known as persistent cross-site scripting 
-- Attacker submits the malicious script into a field that the website stores the database 
+| Type | How it works |
+|---|---|
+| **Reflected** | Script is included in a request, often in a **URL parameter**. The site reflects the input straight back without sanitizing it. A one-way trip: **not stored** on the server |
+| **Stored** (persistent) | Attacker submits the script into a field the site **saves in its database**, and it runs for every visitor who loads that content |
+| **DOM-based** | Happens **client-side**. The DOM is the page structure the browser builds when it loads the HTML. The page reads data from the **URL or local storage** and writes it into the page without sanitizing it |
 
-3. DOM based XSS
-- The presentation of the page that the browser builds when it loads the html 
-- This attack happens on the client side where the page reads the data from the URL, or a local storage amnd writes it into the page wothout sanitizing it 
+### Preventions
 
-- Latyer they can steal cookies or write up a fake login. page to steal the credentials from the user 
+| Control | How it helps |
+|---|---|
+| **Output encoding** | Encode dangerous characters when user data is written into the page, so they display as text instead of running |
+| **Input validation** | Reject dangerous characters in user input |
+| **CSP** (Content Security Policy header) | Tells the browser to run scripts only from specific approved sources |
+| **HttpOnly and Secure cookie flags** | HttpOnly stops JavaScript from reading the cookie. Secure sends it only over HTTPS |
 
-- There are ways i which we can prevent th is 
-1. Output Encoding 
-- When the user provided data is written into the page the dangerous characters should be encoded 
+🔑 Reflected = the payload sits in the **link** the victim clicks. Stored = the payload sits in the **database**. DOM-based = the payload never touches the server.
 
-2. Input validation 
-- Applications should reject dangerous characters from the user input 
-
-3. Content Security Policy - CSP Header
-- A header that sends the browsere and says execite the scripts from therse specific sources only 
-
-4. HTTPOnly and secure flags
-- It will ensure that JavaScript will not be allowed to read the cookie 
+> **Exam tip:** "Victim clicked a crafted link" points to reflected XSS. "Malicious comment shown to every visitor" points to stored XSS. The core fix is **output encoding**; CSP and HttpOnly limit the damage.
