@@ -147,14 +147,26 @@ Weaknesses in the **cryptographic algorithms, key sizes, implementations, or pro
 
 > 🔑 **SSL 2.0 and 3.0 are broken. TLS 1.0 and 1.1 are deprecated. Use TLS 1.2 or 1.3.**
 
-## 7. Zero ay Vulnerabilties
-- Flaw in hardware or software which is unknown and has no patch available 
+---
 
-1. Zero day vulnerabiltiy - refers to the flaw itself 
-2. Zero day exploit - refers to the code or working technique that is already takig the advantage it self
-3. Zero day attack - Refers to the actual attack carried out by the attacker using the zero day vuln 
- 
-- Zero day are dangeruous
-1. No patch available 
-2. no signature available 
-3. Vendor and consumer have no knowledge 
+## 7. Zero-Day Vulnerabilities
+
+A flaw in **hardware or software that is unknown** (to the vendor) and has **no patch available**.
+
+| Term | What it refers to |
+|------|------------------|
+| **Zero-Day Vulnerability** | The **flaw itself** |
+| **Zero-Day Exploit** | The **code or working technique** that takes advantage of the flaw |
+| **Zero-Day Attack** | The **actual attack carried out** using the zero-day vulnerability |
+
+### Why Zero-Days Are Dangerous
+
+| Reason | What it means |
+|--------|--------------|
+| **No patch available** | There is **nothing to install** to fix it |
+| **No signature available** | Signature-based tools (antivirus, IDS/IPS) **can't recognize it** |
+| **No one knows** | **Vendor and customers are unaware** of the flaw |
+
+> 🔑 **Vulnerability = flaw. Exploit = the tool. Attack = the act.** The exam tests whether you can tell the three apart.
+
+> 🔑 **Signature-based detection fails against zero-days.** Behavior-based and anomaly-based detection, plus defense in depth (segmentation, least privilege), reduce the damage.
