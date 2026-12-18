@@ -67,3 +67,4 @@ A **network of compromised devices** (called **bots** or **zombies**) that are *
 - On a switch it goes onlt to t he intended device tho 
 - On a wireless network, sniffing can be easy
 - For network sniffing we can use tools like wireshark and tcpdump 
+- tcpdump is a command line packet capture utility that ships with almsot every linux and unix system 
