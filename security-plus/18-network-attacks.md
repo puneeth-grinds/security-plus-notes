@@ -165,14 +165,20 @@ An attacker **forces two communicating parties to fall back to a weaker, older, 
 
 > 🔑 **Export-grade crypto = deliberately weakened encryption** from older US export rules. FREAK and Logjam trick servers into using it, then break it.
 
-## 9. Rogue Devices
-- Unauthorized piece of device on the network that an attacker or a careless insider plants 
+---
 
-1. Rogue Access Points
-- Wireless access points connected to a corportatwe network without authorization 
+## 8. Rogue Devices
 
-2. Evil twin wifi networks
-- An evil twin is a special kind of rogue deviec that is desigfned to impersonate a legitimate one 
+An **unauthorized device on the network** that an **attacker or a careless insider plants**.
 
-3. Rogue DHCP Servers
-- It assigns IP address and other stuffs to client and has no aitheitcation bu default, so if an attacker can do the task of an DHCP server he can offer malilcious infromation 
+| Type | What it is |
+|------|-----------|
+| **Rogue Access Point** | A wireless access point **connected to the corporate network without authorization** |
+| **Evil Twin Wi-Fi Network** | A **special kind of rogue device** designed to **impersonate a legitimate one** |
+| **Rogue DHCP Server** | Hands out **IP addresses and other network settings** to clients. DHCP has **no authentication by default**, so an attacker acting as a DHCP server can **offer malicious information** |
+
+> 🔑 **Rogue AP = unauthorized AP on your network. Evil twin = fake copy of a legitimate network.** Both are rogue devices; the evil twin is the impersonating kind.
+
+> 🔑 **A rogue DHCP server can redirect all traffic.** It can hand out a malicious default gateway or DNS server, which sets up on-path attacks and DNS redirection. Defend with **DHCP snooping** on switches.
+
+> 🔑 **Careless insiders count too.** An employee plugging in a personal router or AP creates a rogue device with no malicious intent.
