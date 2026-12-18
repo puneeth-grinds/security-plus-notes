@@ -121,4 +121,6 @@ An attacker slips in **between check and use** to change the resource.
 - One that has been mathematically broken 
 
 2. Key sizes
-- 
+- If the key is too short with a strong algorithm, the attacker can guess with bruteforce attack 
+
+3. 
