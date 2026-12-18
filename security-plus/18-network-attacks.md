@@ -59,3 +59,6 @@ A **network of compromised devices** (called **bots** or **zombies**) that are *
 > 🔑 **DGA makes blocking domains hard.** Defenders would have to block hundreds of generated domains, while the attacker registers just one.
 
 > 🔑 **Credential stuffing works because of password reuse** (ties to Domain 4 password best practices).
+
+## 3. Sniffing 
+- the process of intercepting network traffic and reading or analysixng the contents of those packets 
