@@ -127,3 +127,5 @@ An attacker **positions themselves between two communicating parties** to **inte
 > 🔑 **Session hijacking skips the password entirely.** The token proves the user already logged in, so MFA doesn't help once the token is stolen. Defend with HTTPS, secure cookie flags, and short session lifetimes.
 
 > 🔑 **On-path = ARP poisoning is the setup, SSL stripping and session hijacking are what the attacker does from there.**
+
+## 6. DNS Attacks
