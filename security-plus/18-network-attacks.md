@@ -42,4 +42,5 @@
 2. Peer to Peer C2
 - Bots talk to each other instead of talking t a single servr 
 
-3. 
+3. domain generation algorithm 
+- Bots create 100's of domains and attackers needs to register only one domain to carry out the attack 
