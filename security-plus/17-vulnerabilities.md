@@ -127,4 +127,5 @@ An attacker slips in **between check and use** to change the resource.
 3. Improper implementation 
 - With a strong algorithm and appropriate key eize having an improper implementation of those can lead to easy attacks
 
-4. 
+4. Broken protocols
+- Protcols like TLS2.0 or 3.0 which are broken 
