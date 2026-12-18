@@ -69,22 +69,26 @@ An attacker injects a malicious script, usually **JavaScript**, into a trusted w
 
 > **Exam tip:** "Victim clicked a crafted link" points to reflected XSS. "Malicious comment shown to every visitor" points to stored XSS. The core fix is **output encoding**; CSP and HttpOnly limit the damage.
 
-## 4. Buffer overflow
-- A buffer overflow attack happens when a program writes more data to a memory buffer than the buffer was desgined to hold is called as buffer overflow 
+## 4. Buffer Overflow
 
+Happens when a program writes **more data to a memory buffer than the buffer was designed to hold**, spilling into adjacent memory.
 
-1. What is a stack
-- A region of memoryt used to store local variables and function return address
-- The goal is to overwrite thr return address to point to attacker controlled code  and this is called smashing the stack 
+| Memory region | What it holds | How the attack works |
+|---|---|---|
+| **Stack** | Local variables and function **return addresses** | Attacker overwrites the **return address** so it points to attacker-controlled code. This is called **smashing the stack** |
+| **Heap** | **Dynamic allocations**, memory requested at runtime | Attacker overflows a heap buffer, overwrites the **adjacent** buffer, and redirects execution to code of their choosing |
 
-2. What is heap
-- Region of memory used for dynamic allocations like things you ask at runtime 
-- When the attacker overflows a buffer that was allocated on the heap and overwrites the adjacent buffer too and redirect the code to their choosing (attackers code)
+- **Shellcode:** the attacker's payload, which opens a **shell** (command access). It is the goal of the attack from the beginning.
 
-shellcode: The pointed code will next open the shell command as that was the goal from beginnin g 
+### Preventions
 
-- Preventions
-1.  Safe code practises - Perforn bounds checking automatically in modern language 
-2. Stack canary: A known random value that the sysem is gonna place in between known addresses and retrurn functuons 
-3. Data exectuion prevention - Marks regions of memory as non executable 
-4. 
+| Control | How it helps |
+|---|---|
+| **Safe coding practices** | Modern languages perform **bounds checking** automatically |
+| **Stack canary** | A known random value placed **between the buffer and the return address**. If an overflow changes it, the program detects this and stops |
+| **DEP** (Data Execution Prevention) | Marks memory regions as **non-executable**, so injected shellcode cannot run |
+| **ASLR** (Address Space Layout Randomization) | **Randomizes** where program code and data sit in memory, so the attacker cannot predict the address to jump to |
+
+🔑 Stack = **return address** overwritten. Heap = **adjacent buffer** overwritten. Canary **detects**, DEP **blocks execution**, ASLR **hides locations**.
+
+> **Exam tip:** "Randomized memory locations" points to ASLR. "Memory marked non-executable" points to DEP. "Known value checked before a function returns" points to a stack canary.
