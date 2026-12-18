@@ -93,39 +93,56 @@ An attacker slips in **between check and use** to change the resource.
 
 > 🔑 **Silent swallowing hides attacks.** No log = no detection. **Fail-open** ties back to Domain 3 failure modes: a failing security check should **deny**, not allow.
 
-## 5. OS and virutalization vulnerabilities
-1. OS based vulnearbilities
-- Master control that runs the operatios of a system 
+---
 
-1. Kernel flaw
-- Bug or weakness in the core of OS and can break the system 
+## 5. OS and Virtualization Vulnerabilities
 
-2. Privilige escalation path 
-- Sequence of steps an attacker can get an account from lower privilige to higher privilige attack 
+### OS-Based Vulnerabilities
 
-2. Virtualization Vulnerabilkitles
-- Single Server to running multople VMs
-- Hypervisior manages them 
+The **operating system** is the master control that runs a system's operations.
 
-1. VM escape
-- When an attacker breaks out of a guest VM and gains access to underlying hypervisor or to other VMSs reunnin the same host 
+| Type | What it is |
+|------|-----------|
+| **Kernel Flaw** | A **bug or weakness in the core of the OS** that can **break the system** |
+| **Privilege Escalation Path** | A **sequence of steps** an attacker uses to move an account from **lower to higher privilege** |
 
-2. Shared resource attacks 
-- Taking advantages of multiples virtual mach nes on the same physical h. ost sharing their resources like GPU, memory etc 
+### Virtualization Vulnerabilities
 
+A **single server runs multiple VMs**, which a **hypervisor** manages.
 
-## 6. Cryptographic vulnerabilties
-- These are weakness in cryptographic algorithms, key sizes, implementation or protocols that we rely on to provide security
+| Type | What it is |
+|------|-----------|
+| **VM Escape** | An attacker **breaks out of a guest VM** and gains access to the **underlying hypervisor** or **other VMs on the same host** |
+| **Shared Resource Attacks** | Exploiting the fact that **multiple VMs on the same physical host share resources** like **GPU and memory** |
 
-1. Weak algorithms 
-- One that has been mathematically broken 
+> 🔑 **Kernel = the core of the OS.** A flaw there affects everything built on top of it, so attackers target it for full control.
 
-2. Key sizes
-- If the key is too short with a strong algorithm, the attacker can guess with bruteforce attack 
-- symmetric recommended are 256, Asymmetric: 2048 with 3072 or 4096 
+> 🔑 **VM escape is the worst virtualization flaw.** The hypervisor controls every VM on the host, so breaking out of one guest can expose them all.
 
-3. Improper implementation 
-- With a strong algorithm and appropriate key eize having an improper implementation of those can lead to easy attacks
+> 🔑 **Shared resource attacks connect to the "noisy neighbor" and side-channel risks** of public cloud (Domain 3 deployment models).
 
-4. Broken protocols
-- Protcols like TLS2.0 or 3.0 which are broken 
+---
+
+## 6. Cryptographic Vulnerabilities
+
+Weaknesses in the **cryptographic algorithms, key sizes, implementations, or protocols** we rely on for security.
+
+| Type | What it is |
+|------|-----------|
+| **Weak Algorithms** | An algorithm that has been **mathematically broken** |
+| **Short Key Sizes** | A **strong algorithm with a key that is too short** can be defeated by **brute force** |
+| **Improper Implementation** | A **strong algorithm and a proper key size** can still be attacked easily if **implemented badly** |
+| **Broken Protocols** | Protocols with **known flaws**, such as **SSL 2.0 and SSL 3.0** |
+
+### Recommended Key Sizes
+
+| Type | Recommended |
+|------|------------|
+| **Symmetric** | **256-bit** |
+| **Asymmetric (RSA)** | **2048-bit minimum**, with **3072 or 4096** for stronger protection |
+
+> 🔑 **Three things must all be right: strong algorithm, adequate key size, correct implementation.** One weak link breaks the whole chain.
+
+> 🔑 **Don't invent your own crypto.** Use well-tested, standard libraries, since improper implementation is a common cause of real-world breaks.
+
+> 🔑 **SSL 2.0 and 3.0 are broken. TLS 1.0 and 1.1 are deprecated. Use TLS 1.2 or 1.3.**
