@@ -13,3 +13,4 @@
 - 256 digest hash digest and 64 bit hexadecimal string 
 - It is used by modern appplications 
 
+- When a new ransomware variant is discovered, the sample of those malware are obtained and calculate the MD5 and SHA 256 Of thise files and publish them as IoCs, defenders search for those hashes in their env and then confirm if they have been attacked or breached 
