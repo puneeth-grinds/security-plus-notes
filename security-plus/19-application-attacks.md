@@ -150,16 +150,22 @@ An attacker gains **permissions or rights they are not supposed to have**.
 
 > **Exam tip:** "Standard user becomes admin" points to vertical escalation. "User reads another user's data at the same level" points to horizontal escalation. **Least privilege** is the best preventive control.
 
-## 7. Forgery 
-- Forgery means that a system is tricked to believe by an attacker that a legitimate user or server is making the rwquest 
+## 7. Forgery
 
-1. CSRF / XSRF 
-- Cross site request Forgery 
-- When an attacker tricks the authenticated user browseer into sending a request to a websiter where the user is loggerd in already 
-- Also called on-click attack 
-- The user cannot read the data back
-- Prevention: Anti-CSRG token samesite lax (browser does nt attach the cookied when the requyest comnes from another website)
+The attacker **tricks a system into believing** that a legitimate user or server is making the request.
 
-2. Server-Cide Request Forgery 
- - An attacker tricking thre server to make the request behalf of thre attacker to make it look leigitimate 
- 
+| Type | How it works |
+|---|---|
+| **CSRF / XSRF** (Cross-Site Request Forgery) | Attacker tricks an **authenticated user's browser** into sending a request to a site where the user is **already logged in**. Also called a **one-click attack**. The attacker **cannot read the response**; the goal is to make a state-changing request (transfer, password change) |
+| **SSRF** (Server-Side Request Forgery) | Attacker tricks the **server** into making a request **on the attacker's behalf**, so the request looks legitimate because it comes from the trusted server, often to reach internal systems |
+
+### CSRF preventions
+
+| Control | How it helps |
+|---|---|
+| **Anti-CSRF token** | A unique token must accompany each request, and a forged request from another site does not have it |
+| **SameSite=Lax cookies** | The browser does **not attach the cookie** when the request comes from another website |
+
+🔑 CSRF abuses the server's trust in the **user's browser**. SSRF abuses other systems' trust in the **server**.
+
+> **Exam tip:** "User clicked a link while logged in and an action happened" points to CSRF. "Server fetches a URL or internal resource the attacker supplied" points to SSRF.
