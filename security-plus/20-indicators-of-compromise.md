@@ -95,3 +95,6 @@ A **plain-text string** is human-readable text found inside binaries, memory or 
 🔑 Memory is where hidden malware is **forced to reveal itself**, because it has to be decrypted to run.
 
 > **Exam tip:** "Analyst extracts readable text from a suspicious file or memory dump" points to the `strings` tool. "Packed malware that only shows readable content once running" points to a memory dump analysis.
+
+## 7. Excessive Resource Consumption 
+- 
