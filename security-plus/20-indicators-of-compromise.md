@@ -79,3 +79,6 @@ When an attacker tries to **cover their tracks**, it is called **log tampering**
 🔑 The **absence** of logs is itself an IoC. A silent gap during busy hours is suspicious.
 
 > **Exam tip:** "No log entries for a period when the system was active" points to a log gap. "Log entries out of sequence or with inconsistent times" points to modified timestamps.
+
+## 6. Plain-Text string 
+- A himan readble text os a plain text string 
