@@ -40,3 +40,7 @@ Digital addresses that **connect your systems to the attacker's infrastructure**
 
 1. Unexpected process
 - A program that simply that has no usiness being on the systemn 
+
+2. Unusual Parent processes
+- Every process has a parent, a process that launched it.
+- Example: Microsoft word spawning a Powershell is not a good sign
