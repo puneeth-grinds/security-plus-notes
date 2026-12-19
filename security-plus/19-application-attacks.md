@@ -123,3 +123,4 @@ An attacker **captures legitimate authentication or session data** travelling ac
 
 1. Vertical Privilige Escalation 
 - It is when an attacker who has limited privilige and later tries to gain higher priviliges is called vertical escalation 
+- From low privliged account to a root account 
