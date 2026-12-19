@@ -24,4 +24,8 @@
 3. Human in the loop 
 
 ## 2. Ethical considerations 
-- 
+
+1. Responsible use
+- Deployig AI in. ways that bengits users without causing harm by putting guardrails etc.
+
+2. 
