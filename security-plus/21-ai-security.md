@@ -71,3 +71,4 @@ A **black box model** is one where you can see the **input going in and the outp
 - A scenario where a model generates plausible infromation with full confidence but the information is wrong 
 
 1. Misinformation - Wrong information provided to users
+2. bad code - 
