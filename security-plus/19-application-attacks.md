@@ -214,3 +214,7 @@ An attacker **manipulates a file path** supplied to a web application to access 
 
 6. Credential stuffing
 - Takes username/passwords from prev breaches and tries them against other websites hoping we have the same password set
+
+- Prevention Policy
+1. Strong password policy
+2. 
