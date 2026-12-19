@@ -17,3 +17,8 @@
 - Clearly explaion why an AI model produced an certain otput 
 
 - A black box model is a scenario where we can see an input going in and outrput coming outr bur we have very less visiblity on what is happening in the middle 
+
+- Techniques to address black box model
+1. Model documentatioon 
+2. Explainability tools
+3. Human in the loop 
