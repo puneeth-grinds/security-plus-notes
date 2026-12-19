@@ -236,3 +236,6 @@ A technique attackers use to **discover which usernames are valid** on a target 
 🔑 The fix for all three is **identical behavior** for valid and invalid usernames: the same generic message, the same response content, and a consistent response time.
 
 > **Exam tip:** "Login says the username does not exist" points to enumeration through error messages. "Different response times for valid vs invalid accounts" points to timing-based enumeration. The best message is a generic "invalid username **or** password".
+
+## 11. MFA Bypass
+- 
