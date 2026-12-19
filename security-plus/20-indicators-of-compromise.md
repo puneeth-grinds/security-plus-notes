@@ -111,15 +111,18 @@ A system, process or piece of software **uses more resources than it needs to**.
 
 > **Exam tip:** "Servers running hot with no matching workload" points to cryptojacking. "Large outbound transfer at 3 a.m." points to data exfiltration. "Large new archive file on a file server" points to data staging before exfiltration.
 
-## 8. Account based IoC
--  A signal in authentication logs that an attack is being targeted or has been compromsed and is taken control off
+## 8. Account-Based IoCs
 
-1. Accounbt lockout
-- Account is automatically locked out after few sucessful attempts
+A signal in **authentication logs** that an account is being **targeted** or has been **compromised and taken over**.
 
-2. Impossible travel
-- User  logging from singapore in 9:15 and brazil in 9:30 is this case 
+| Indicator | What it looks like |
+|---|---|
+| **Account lockout** | The account is automatically locked after a few **failed** login attempts, which can point to brute force or password spraying |
+| **Impossible travel** | A user logs in from **Singapore at 9:15** and from **Brazil at 9:30**. No one can travel that far in 15 minutes, so one of the logins is not the real user |
+| **Concurrent sessions** | The **same account** has multiple sessions open in **different geographic locations** at once |
 
-3. Concurrent session 
-- When same user account has multiple sessuons in different geographic location is a concern 
-- Account based can also be false positives and right principles for tuning needs to be done 
+**False positives:** account-based IoCs can fire on innocent activity (e.g. a user on a VPN appearing to log in from another country), so the alert rules need proper **tuning**.
+
+🔑 Account IoCs are caught by **comparing logins against what is physically possible**, not by looking at a single login on its own.
+
+> **Exam tip:** "Same user logs in from two distant countries within minutes" points to impossible travel. "Many accounts locked out in a short window" points to password spraying or brute force.
