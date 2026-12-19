@@ -74,3 +74,7 @@ A **black box model** is one where you can see the **input going in and the outp
 2. bad code - Slopsquatting etc.
 3. Bad security advice - Can give bad secureity advice 
 4. Downstream automation risk - If our AI is feeding into automates trasks, an AI with hallucinations can be brtual and bad  
+
+- Preventions
+1. RAG
+2. Human in the loop
