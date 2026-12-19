@@ -205,3 +205,6 @@ An attacker **manipulates a file path** supplied to a web application to access 
 
 3. Hybrid attack 
 - Attacker takes a dictionary with rules that mutate the words in a predictable way 
+
+4. Rainbow tables
+- Precomputed lookup tables that map password hashes back to plaintext passwords 
