@@ -261,3 +261,7 @@ Attackers do not break MFA itself; they go **around** it.
 
 2. ATM Skimmers
 - Criminal installs a skimmer iver the card slot, a camer near the keypad and sometimes a fake keypad on top of the original oe to record the card detail 
+
+3. Point odf sale 
+- It can be hardware or software based skimmer 
+- It reads card data out of the system memory while it is being processes and before getting. encrypted
