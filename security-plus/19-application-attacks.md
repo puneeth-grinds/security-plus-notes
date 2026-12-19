@@ -251,3 +251,5 @@ Attackers do not break MFA itself; they go **around** it.
 🔑 MFA is only as strong as its **weakest path**: the approval prompt, the delivery channel (SMS), the session token, or the recovery option.
 
 > **Exam tip:** "User approved a prompt after repeated notifications" points to MFA fatigue, and the fix is **number matching**. "Phone number transferred to a new SIM" points to SIM swapping.
+
+## 12. Skimming 
