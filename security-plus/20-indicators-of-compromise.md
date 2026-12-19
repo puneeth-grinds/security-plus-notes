@@ -110,3 +110,5 @@ A **plain-text string** is human-readable text found inside binaries, memory or 
 
 4. Disk consumption 
 - sudden diskl usage can say that the attacker is acrhivin g data for exfiltration 
+
+## 8. Account based IoCs
