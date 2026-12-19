@@ -143,3 +143,6 @@ An attacker **manipulates the prompts given to a model** to **override the guard
 - Session hijacking - attacker when takes an authenticated user session is stole 
 
 - Ai session heackin takes the same idea and appli es to an conversation with AI
+
+1. Token thedy againstr AI APIs
+- If an attacker can steak an AI API key they can hijack an orgs 
