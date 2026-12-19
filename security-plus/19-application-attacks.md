@@ -136,3 +136,7 @@ An attacker **captures legitimate authentication or session data** travelling ac
 
 3. Application flaws
 - Sometimes attackers can use app flaws like SQL Injection etc. to gain higher level access
+
+4. Credential exploitation 
+- Exploit credential they have harvested 
+
