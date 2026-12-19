@@ -34,3 +34,5 @@ Digital addresses that **connect your systems to the attacker's infrastructure**
 🔑 Network IoCs are **blockable**: once an IP or domain is published as malicious, defenders can **block and alert** on traffic to it. A **DGA** defeats a static domain blocklist, because the domains keep changing.
 
 > **Exam tip:** "Malware beaconing out to a server for instructions" points to a C2 server. "Hundreds of random-looking domains" points to a DGA. "Domain that closely resembles a real brand" points to a phishing domain.
+
+## 3. Malicious Processes
