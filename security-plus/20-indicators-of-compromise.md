@@ -51,3 +51,6 @@ A **running program on a host** that is performing harmful activity.
 
 ## 4. File System Artifacts
 - When an attacker operates on a system , they leave behind footprints that can be tracked 
+
+1. Unexpected files
+- 
