@@ -108,3 +108,7 @@ Pass the hash - Steals the NTLM hash of one machine and replays it to attack the
 
 4. Transaction Replay
 - Attacker can capture the transaction requests over the network and replay them back n number of times to exploit the financial transaction happening 
+
+- Preventions are 
+1. Time stamps
+- Each authentication and transaction message includes a certain time stamp and server accepts that messahge within that toime stamp 
