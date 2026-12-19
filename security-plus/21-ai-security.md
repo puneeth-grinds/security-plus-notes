@@ -73,4 +73,4 @@ A **black box model** is one where you can see the **input going in and the outp
 1. Misinformation - Wrong information provided to users
 2. bad code - Slopsquatting etc.
 3. Bad security advice - Can give bad secureity advice 
-4. Downstream automation risk - 
+4. Downstream automation risk - If our AI is feeding into automates trasks, an AI with hallucinations can be brtual and bad  
