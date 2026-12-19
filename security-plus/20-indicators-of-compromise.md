@@ -63,4 +63,4 @@ A **running program on a host** that is performing harmful activity.
 - Paths that are over looked which makes attackers be enthusastic about it 
 
 4. Timestamp anamoly
-- 
+- Manipulate the timestamp to trick the forensic team
