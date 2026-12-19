@@ -1,6 +1,6 @@
-# Security+ SY0-701 Notes
+# Security+ SY0-801 Notes
 
-![exam](https://img.shields.io/badge/CompTIA-SY0--701-1b8a9a?style=flat-square)
+![exam](https://img.shields.io/badge/CompTIA-SY0--801-1b8a9a?style=flat-square)
 ![format](https://img.shields.io/badge/format-markdown-2ea44f?style=flat-square)
 ![status](https://img.shields.io/badge/status-still%20writing-f4a261?style=flat-square)
 
@@ -11,7 +11,7 @@ So these notes are written to teach the difference, not just the definition. Whe
 ## Where the marks are
 
 ```mermaid
-pie showData title SY0-701 exam weight by domain
+pie showData title SY0-801 exam weight by domain
     "1 General Security Concepts" : 12
     "2 Threats, Vulnerabilities and Mitigations" : 22
     "3 Security Architecture" : 18
