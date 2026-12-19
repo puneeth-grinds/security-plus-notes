@@ -148,4 +148,6 @@ An attacker **manipulates the prompts given to a model** to **override the guard
 - If an attacker can steak an AI API key they can hijack an orgs data and use from their money and also access orev conversation s
 
 2. Converation con text tyakeovewr
-- 
+- When an AI agent maintains  a loing convesation an attacker can inject indi rect prompt injection and can cause hartm 
+
+3. 
