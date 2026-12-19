@@ -20,6 +20,7 @@ A **hash** is a cryptographic fingerprint of a file. Changing a **single bit** i
 
 > **Exam tip:** "Published file fingerprints used to search for known malware" points to hash IoCs. "Verify a file was not modified" points to hashing for integrity.
 
+
 ## 2. Network IoCs
 
 Digital addresses that **connect your systems to the attacker's infrastructure**.
@@ -55,4 +56,5 @@ A **running program on a host** that is performing harmful activity.
 1. Unexpected files
 - A file that has no reason to be where it is 
 
-2. 
+2. Modified system files
+- When attacker modifies these files, the files will no longer natch its original hash and that way we know something is off
