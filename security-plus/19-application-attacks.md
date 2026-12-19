@@ -241,5 +241,6 @@ A technique attackers use to **discover which usernames are valid** on a target 
 1. MFA Fatigue or push bombing
 - an MFA fatigue attack targets push based MFA
 - Like Approve; yes or no 
+- move to number matching system 
 
 2. 
