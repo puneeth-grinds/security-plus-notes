@@ -161,4 +161,5 @@ An attacker gains **permissions or rights they are not supposed to have**.
 - Prevention: Anti-CSRG token samesite lax (browser does nt attach the cookied when the requyest comnes from another website)
 
 2. Server-Cide Request Forgery 
+ - An attacker tricking thre server to make the request behalf of thre attacker to make it look leigitimate 
  
