@@ -94,3 +94,4 @@ Happens when a program writes **more data to a memory buffer than the buffer was
 > **Exam tip:** "Randomized memory locations" points to ASLR. "Memory marked non-executable" points to DEP. "Known value checked before a function returns" points to a stack canary.
 
 ## 5. Replay Attacks 
+- It is when an attacker can attack and capture legitimate authentication or session travelling across the network and later come back and iuse that tp gain access or exploit ssystem is called as an replay attack 
