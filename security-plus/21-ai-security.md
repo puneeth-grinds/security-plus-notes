@@ -50,4 +50,5 @@ A **black box model** is one where you can see the **input going in and the outp
 - Data loss occurs when sensitive information leaks out through AI
 - It can occur in two ways:
     1. Model training data - training model with sensitive infromation which the model laters shares with differenrt user 
-    2. Models outputs and prompt history - 
+    2. Models outputs and prompt history - learned from the prompts from different users
+
