@@ -37,3 +37,6 @@ Digital addresses that **connect your systems to the attacker's infrastructure**
 
 ## 3. Malicious Processes
 - A running program on a host that is performing harm ful activity on a host 
+
+1. Unexpected process
+- A program that simply that has no usiness being on the systemn 
