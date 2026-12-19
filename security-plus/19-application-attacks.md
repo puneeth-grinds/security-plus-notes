@@ -118,31 +118,34 @@ An attacker **captures legitimate authentication or session data** travelling ac
 
 > **Exam tip:** "Same transaction processed multiple times" or "captured token reused" points to a replay attack. "Number used once" points to a nonce. "NTLM hash used without cracking" points to pass-the-hash.
 
-## 6. Privilige escalation 
-- When an attacker gains permission or rights that he is not supposed to have 
+## 6. Privilege Escalation
 
-1. Vertical Privilige Escalation 
-- It is when an attacker who has limited privilige and later tries to gain higher priviliges is called vertical escalation 
-- From low privliged account to a root account 
+An attacker gains **permissions or rights they are not supposed to have**.
 
-2. Horizontal privilige accounts
-- The attacker gains access to other accounts resources ion the same privilige
+| Type | How it works |
+|---|---|
+| **Vertical** | Attacker with **limited privileges** gains **higher** ones, e.g. from a low-privileged account to **root/admin** |
+| **Horizontal** | Attacker gains access to **other accounts' resources at the same privilege level** |
 
-1. Unpatched OS Bulnereabiolities
-- Attacker can exploit the unpacthed OS vulns to gain privilged escalaion 
+### Common causes
 
-2. Misconigurations
-- Attackers can exploit misconfigs to gain priviliuged access
+| Cause | How it is used |
+|---|---|
+| **Unpatched OS vulnerabilities** | Exploiting known OS flaws to gain higher privileges |
+| **Misconfigurations** | Exploiting weak or wrong settings to gain privileged access |
+| **Application flaws** | Using flaws such as SQL injection to reach higher-level access |
+| **Credential exploitation** | Using credentials the attacker has harvested |
 
-3. Application flaws
-- Sometimes attackers can use app flaws like SQL Injection etc. to gain higher level access
+### Preventions
 
-4. Credential exploitation 
-- Exploit credential they have harvested 
+| Control | How it helps |
+|---|---|
+| **Least privilege** | Accounts hold only the rights they need, limiting the damage of a compromise |
+| **Rapid patching** | Closes known OS and application flaws |
+| **Configuration hardening** | Removes weak or default settings |
+| **Proper authentication checks** | MFA and strong verification before sensitive access |
+| **Monitoring** | Detects unusual privilege changes and access |
 
-- Preventions
-1. Least privilige
-2. Rapid patching 
-3. Hardening of configs
-4. Proper auth checks  - MFA etc.
-5. Monitoring 
+🔑 Vertical = **up** (low to high privilege). Horizontal = **sideways** (same level, different account).
+
+> **Exam tip:** "Standard user becomes admin" points to vertical escalation. "User reads another user's data at the same level" points to horizontal escalation. **Least privilege** is the best preventive control.
