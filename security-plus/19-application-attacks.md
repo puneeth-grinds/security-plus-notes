@@ -211,3 +211,6 @@ An attacker **manipulates a file path** supplied to a web application to access 
 
 5. Password spraying 
 - Instead of bruteforce on one account attacker uses 1 or 2 password across thousands of attck 
+
+6. Credential stuffing
+- Takes username/passwords from prev breaches and tries them against other websites hoping we have the same password set
