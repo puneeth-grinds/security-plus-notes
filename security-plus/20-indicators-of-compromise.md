@@ -97,4 +97,4 @@ A **plain-text string** is human-readable text found inside binaries, memory or 
 > **Exam tip:** "Analyst extracts readable text from a suspicious file or memory dump" points to the `strings` tool. "Packed malware that only shows readable content once running" points to a memory dump analysis.
 
 ## 7. Excessive Resource Consumption 
-- 
+- Occurs when a system, process or softwares consumes more resource than it is n eeded to consiume is 
