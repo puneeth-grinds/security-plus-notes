@@ -116,3 +116,8 @@ The act of **bypassing a model's built-in guardrails** to get it to produce cont
 
 2. Indirect prompt injection
 - Malicious prompt injections are not direcrtly shooted but hidden the instruction which will bre later read the model 
+
+3. system instruction overrider
+- The attacker turns off the AI safetuys persona, or scope rules and gets it to dom something it was not built to do 
+
+4. 
