@@ -53,4 +53,6 @@ A **running program on a host** that is performing harmful activity.
 - When an attacker operates on a system , they leave behind footprints that can be tracked 
 
 1. Unexpected files
-- 
+- A file that has no reason to be where it is 
+
+2. 
