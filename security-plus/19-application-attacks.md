@@ -268,3 +268,6 @@ Attackers do not break MFA itself; they go **around** it.
 
 4. E-commerce skimmers
 - Digital or Magecard attacks 
+
+- Defense against skimming 
+1. EMV chips
