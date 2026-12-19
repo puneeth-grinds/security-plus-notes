@@ -254,3 +254,7 @@ Attackers do not break MFA itself; they go **around** it.
 
 ## 12. Skimming 
 - An attack where an attacker places a piece of device that captures code of card data as typed or swipped 
+- It can be physical or digital too 
+
+1. Card reader skimmers
+- Hardware devices that attacker physicallyt attaches to a legitimate card reader
