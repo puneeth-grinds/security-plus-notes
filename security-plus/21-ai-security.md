@@ -67,16 +67,26 @@ A **black box model** is one where you can see the **input going in and the outp
 
 > **Exam tip:** "Employee pastes confidential data into a public AI tool" points to data loss through prompt history. "Attacker queries the model to learn about someone in its training set" points to an inference attack.
 
-## 4. Hallucinations 
-- A scenario where a model generates plausible infromation with full confidence but the information is wrong 
+## 4. Hallucinations
 
-1. Misinformation - Wrong information provided to users
-2. bad code - Slopsquatting etc.
-3. Bad security advice - Can give bad secureity advice 
-4. Downstream automation risk - If our AI is feeding into automates trasks, an AI with hallucinations can be brtual and bad  
+A model generates **plausible information with full confidence, but the information is wrong**.
 
-- Preventions
-1. RAG
-2. Human in the loop
-3. Outpout validation
-4. User training
+| Risk | What happens |
+|---|---|
+| **Misinformation** | Users are given **wrong information** |
+| **Bad code** | The model suggests flawed code or packages that do not exist (e.g. **slopsquatting**) |
+| **Bad security advice** | The model gives **incorrect security guidance** |
+| **Downstream automation risk** | If the AI **feeds automated tasks**, a hallucination can trigger serious, wrongful actions with no one checking |
+
+### Preventions
+
+| Control | How it helps |
+|---|---|
+| **RAG** (Retrieval-Augmented Generation) | Grounds answers in **trusted, retrieved source documents** instead of the model's memory alone |
+| **Human in the loop** | A person checks the output before it is used or acted on |
+| **Output validation** | Automatically checks the output (format, facts, safe values) before it is used |
+| **User training** | Teaches users **not to trust AI output blindly** |
+
+🔑 The danger is the **confidence**: a hallucination looks exactly as convincing as a correct answer.
+
+> **Exam tip:** "AI confidently cites a source or package that does not exist" points to a hallucination. "Answers grounded in the company's own documents" points to RAG. "AI output drives an automated action" points to the need for validation or a human in the loop.
