@@ -159,3 +159,6 @@ An attacker gains **permissions or rights they are not supposed to have**.
 - Also called on-click attack 
 - The user cannot read the data back
 - Prevention: Anti-CSRG token samesite lax (browser does nt attach the cookied when the requyest comnes from another website)
+
+2. Server-Cide Request Forgery 
+ 
