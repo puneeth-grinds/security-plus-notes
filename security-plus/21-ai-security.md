@@ -90,3 +90,6 @@ A model generates **plausible information with full confidence, but the informat
 🔑 The danger is the **confidence**: a hallucination looks exactly as convincing as a correct answer.
 
 > **Exam tip:** "AI confidently cites a source or package that does not exist" points to a hallucination. "Answers grounded in the company's own documents" points to RAG. "AI output drives an automated action" points to the need for validation or a human in the loop.
+
+## 5. Jail breaking 
+- The act of by passing the built in guard reais of a model in order to get it to preoduce coontet or behavior that the modl is desifgned to refuse 
