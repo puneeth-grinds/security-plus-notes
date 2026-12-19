@@ -225,3 +225,6 @@ An attacker **manipulates a file path** supplied to a web application to access 
 
 ## 10. User Enumeration 
 - Technique attackers is gonna use to discover which usernames are valiod in a target system 
+
+1. Enumeration through erroe mesage 
+- When applications say what is in the system and is not, exampleuser tries a user email and it says; user email nbot in system 
