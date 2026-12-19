@@ -47,22 +47,22 @@ A **black box model** is one where you can see the **input going in and the outp
 > **Exam tip:** "Who is responsible when the AI gets it wrong" points to accountability. "Disclosing training data and limitations" points to transparency. "Fake video of an executive giving instructions" points to a deepfake.
 
 ## 3. Data Loss and Privacy
-- Data loss occurs when sensitive information leaks out through AI
-- It can occur in two ways:
-    1. Model training data - training model with sensitive infromation which the model laters shares with differenrt user 
-    2. Models outputs and prompt history - learned from the prompts from different users
 
+**Data loss** happens when sensitive information **leaks out through AI**. It can happen in two ways:
 
-Privacy
-- How personal data is stored and shared in AI
+| Route | How it happens |
+|---|---|
+| **Model training data** | The model is trained on sensitive information and **later shares it with a different user** |
+| **Model outputs and prompt history** | The model **learns from the prompts of different users**, and that information can come back out |
 
-1. Personally identifianle information - PII
--  Sensitive data that is used for training the model itself 
-- With write prompts, model can shgare those infromation 
+### Privacy: how personal data is stored and shared in AI
 
-2. Prompt hostory retention 
-- Most AI vendirs like GPT, Claude etc store users conversation to improve models, detect abuse and sell aditional features 
+| Concern | What it means |
+|---|---|
+| **PII in training data** | **Personally identifiable information** used to train the model itself. With the right prompts, the model can **reveal that information** |
+| **Prompt history retention** | Most AI vendors (ChatGPT, Claude and others) **store user conversations** to improve the models, detect abuse and offer additional features |
+| **User data inference** | **Inference attacks**: the attacker uses the model to learn information about a **specific individual** or about the **training data** |
 
-3. User data inference
-- Inference attacks where the attackers use the model to gain information about anm specific indiviual opr about the treaionig data 
- 
+🔑 Anything typed into an AI tool may be **stored and reused**. Treat prompts as data leaving your control.
+
+> **Exam tip:** "Employee pastes confidential data into a public AI tool" points to data loss through prompt history. "Attacker queries the model to learn about someone in its training set" points to an inference attack.
