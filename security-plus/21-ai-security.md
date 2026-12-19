@@ -55,3 +55,6 @@ A **black box model** is one where you can see the **input going in and the outp
 
 Privacy
 - How personal data is stored and shared in AI
+
+1. Personally identifianle information - PII
+-  
