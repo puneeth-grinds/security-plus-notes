@@ -88,4 +88,7 @@ When an attacker tries to **cover their tracks**, it is called **log tampering**
 1. Strings in binaries
 - Running strings against a file will help us understand what that file is doing 
 
-2. 
+2. Strings in memory dump
+- When in disk, malware has to decryupt to execute itself and this helps us understand that 
+
+3. 
