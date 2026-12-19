@@ -25,3 +25,4 @@ A **hash** is a cryptographic fingerprint of a file. Changing a **single bit** i
 
 1. Malicious IP addresses
 - Numeric address used to locate a device on a network 
+- When an researcher notices that a malware piece of code is calling out to a certain IP, that IP can be published as malicious IP to spread awareness
