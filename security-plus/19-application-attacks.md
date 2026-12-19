@@ -222,3 +222,6 @@ An attacker **manipulates a file path** supplied to a web application to access 
 🔑 Spraying = **many accounts, few passwords**. Brute force = **one account, many passwords**. Stuffing = **leaked credentials, reused passwords**.
 
 > **Exam tip:** "Same password tried against many accounts" points to spraying. "Credentials from another breach" points to credential stuffing. **Salting** beats rainbow tables, and **key stretching** slows brute force.
+
+## 10. User Enumeration 
+- Technique attackers is gonna use to discover which usernames are valiod in a target system 
