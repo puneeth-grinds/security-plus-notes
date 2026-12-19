@@ -238,17 +238,16 @@ A technique attackers use to **discover which usernames are valid** on a target 
 > **Exam tip:** "Login says the username does not exist" points to enumeration through error messages. "Different response times for valid vs invalid accounts" points to timing-based enumeration. The best message is a generic "invalid username **or** password".
 
 ## 11. MFA Bypass
-1. MFA Fatigue or push bombing
-- an MFA fatigue attack targets push based MFA
-- Like Approve; yes or no 
-- move to number matching system 
 
-2. SIM Swapping 
-- MFA is sent through SMS, so attacker ports the users sim to attacker 
-- so SMS based MFA will go to the attacker 
+Attackers do not break MFA itself; they go **around** it.
 
-3. Session Hijacking 
-- Once use has completed MFA and server gives a sessiopn token, attacker hijacking that token can by pass MFA
+| Attack | How it works | Defense |
+|---|---|---|
+| **MFA fatigue / push bombing** | Targets **push-based MFA** (a simple Approve / Deny prompt). Attacker floods the user with prompts until they approve one | Move to **number matching** |
+| **SIM swapping** | MFA codes are sent by **SMS**, so the attacker **ports the victim's number to their own SIM** and the codes go to the attacker | Avoid SMS; use an **authenticator app or hardware token** |
+| **Session hijacking** | After the user completes MFA, the server issues a **session token**. An attacker who steals that token **bypasses MFA entirely** | Short-lived tokens, secure cookie flags, TLS |
+| **MFA fallback abuse** | Systems offer a **fallback** for users who cannot access MFA. If the fallback is **weak**, the attacker uses it as an alternate path in | Make the fallback as strong as the primary method |
 
-4. MFA fallback abuse
-- They have MFA fallback when they cant acess MFA and if fallback is weak then attacker can find an other path to attack
+🔑 MFA is only as strong as its **weakest path**: the approval prompt, the delivery channel (SMS), the session token, or the recovery option.
+
+> **Exam tip:** "User approved a prompt after repeated notifications" points to MFA fatigue, and the fix is **number matching**. "Phone number transferred to a new SIM" points to SIM swapping.
