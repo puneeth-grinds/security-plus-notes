@@ -228,3 +228,6 @@ An attacker **manipulates a file path** supplied to a web application to access 
 
 1. Enumeration through erroe mesage 
 - When applications say what is in the system and is not, exampleuser tries a user email and it says; user email nbot in system 
+
+2. Enumerate through response time 
+- Even though the app sends back an general error message we can still guess based on the time it takes to reply back, shoret time;l both incorrect, a bit longer; one of em is correct
