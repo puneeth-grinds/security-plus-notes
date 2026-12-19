@@ -223,15 +223,16 @@ An attacker **manipulates a file path** supplied to a web application to access 
 
 > **Exam tip:** "Same password tried against many accounts" points to spraying. "Credentials from another breach" points to credential stuffing. **Salting** beats rainbow tables, and **key stretching** slows brute force.
 
-## 10. User Enumeration 
-- Technique attackers is gonna use to discover which usernames are valiod in a target system 
+## 10. User Enumeration
 
-1. Enumeration through erroe mesage 
-- When applications say what is in the system and is not, exampleuser tries a user email and it says; user email nbot in system 
+A technique attackers use to **discover which usernames are valid** on a target system, so they can then focus password attacks on real accounts.
 
-2. Enumerate through response time 
-- Even though the app sends back an general error message we can still guess based on the time it takes to reply back, shoret time;l both incorrect, a bit longer; one of em is correct
+| Method | How it works |
+|---|---|
+| **Error messages** | The application reveals what exists. E.g. the user enters an email and gets "**user not found**", which confirms that email is not in the system (and any other message confirms it is) |
+| **Response time** | Even with one generic error message, the **time to respond** gives it away. A **short** reply means both username and password were wrong. A **slightly longer** reply means one of them was correct (the server did extra work checking the password) |
+| **Subtle response differences** | The page shows the same message, but the response **differs underneath**: page length, whether a **cookie** is set, the **HTTP status code**, etc. |
 
-3. enumeration through subtle response differences 
-- application may return the same general message on the display but it might not match with underlying systen chcks like lenght, cookie set, http status etc.
- 
+🔑 The fix for all three is **identical behavior** for valid and invalid usernames: the same generic message, the same response content, and a consistent response time.
+
+> **Exam tip:** "Login says the username does not exist" points to enumeration through error messages. "Different response times for valid vs invalid accounts" points to timing-based enumeration. The best message is a generic "invalid username **or** password".
