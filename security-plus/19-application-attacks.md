@@ -119,3 +119,6 @@ Pass the hash - Steals the NTLM hash of one machine and replays it to attack the
 3. short lived Session tokens 
 - Session token should expire in a short amount of time
 
+4. MFA - Multifactoer enabled 
+
+5. STP - Secure transfer protocols usin stroing encrypting etc. 
