@@ -33,3 +33,6 @@
 
 3. Accountabilituy
 - Occurs when an AI system makes a mistakre someone must be responsible about it 
+
+4. Deepfakes 
+- An AI generaed omage or video that impersonates an person 
