@@ -73,4 +73,7 @@ When an attacker operates on a system, they leave **footprints** that can be tra
 1. Gaps in log files
 - A strech of time fduring which events are not recorded but events had be recorded
 
-2. 
+2. Modified timestamps
+- Alter timestamp in the log entry
+
+3. 
