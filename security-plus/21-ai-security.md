@@ -91,22 +91,18 @@ A model generates **plausible information with full confidence, but the informat
 
 > **Exam tip:** "AI confidently cites a source or package that does not exist" points to a hallucination. "Answers grounded in the company's own documents" points to RAG. "AI output drives an automated action" points to the need for validation or a human in the loop.
 
-## 5. Jail breaking 
-- The act of by passing the built in guard reais of a model in order to get it to preoduce coontet or behavior that the modl is desifgned to refuse 
+## 5. Jailbreaking
 
-1. Role-play attacks
-- The attackers tells the model to be a role ogten a bad one 
+The act of **bypassing a model's built-in guardrails** to get it to produce content or behavior it is **designed to refuse**.
 
-2. Hypothertical framing 
-- an attacker reframing a bad intent in a fictional way 
+| Technique | How it works |
+|---|---|
+| **Role-play attacks** | The attacker tells the model to **play a role**, often a bad one, so it drops its restrictions |
+| **Hypothetical framing** | The attacker **reframes a harmful intent in a fictional or hypothetical way** |
+| **Prompt obfuscation** | The attacker **hides the harmful request inside a different language** or encoding |
+| **Token splitting and instruction smuggling** | The attacker **breaks a forbidden word across multiple tokens** or hides it inside **special characters** |
+| **Multi-turn manipulation** | Over **ten or fifteen turns** the attacker gradually builds rapport and **shifts the conversation** toward the forbidden request |
 
-3. Prompt obfuscation
-0 Attacker ghides the harmfui request inside a differnt lang
+🔑 Jailbreaking attacks the **model's own guardrails** through the conversation. Prompt injection, by contrast, hides instructions in **input or data** to hijack what an application does.
 
-4. token splitting and instruction smuggliunhg 
-- the attascker vreaks a forbiden word across multiople tokens ides it inside a speiocal character
-
-5. Multi-turen manipulation 
-- the attacker will spoend ten or fiffteen trurn gfradually building a rapport or redeidning to shifiting the conversation 
-
-6. 
+> **Exam tip:** "User asks the model to act as an unrestricted character" points to a role-play jailbreak. "Request hidden in another language or special characters" points to prompt obfuscation. "Slowly steering a long conversation" points to multi-turn manipulation.
