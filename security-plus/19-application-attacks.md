@@ -152,3 +152,6 @@ An attacker gains **permissions or rights they are not supposed to have**.
 
 ## 7. Forgery 
 - Forgery means that a system is tricked to believe by an attacker that a legitimate user or server is making the rwquest 
+
+1. CSRF / XSRF 
+- Cross site request Forgery 
