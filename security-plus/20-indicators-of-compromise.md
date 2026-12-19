@@ -114,3 +114,6 @@ A system, process or piece of software **uses more resources than it needs to**.
 ## 8. Account based IoC
 -  A signal in authentication logs that an attack is being targeted or has been compromsed and is taken control off
 
+1. Accounbt lockout
+- Account is automatically locked out after few sucessful attempts
+
