@@ -258,3 +258,6 @@ Attackers do not break MFA itself; they go **around** it.
 
 1. Card reader skimmers
 - Hardware devices that attacker physicallyt attaches to a legitimate card reader
+
+2. ATM Skimmers
+- Criminal installs a skimmer iver the card slot, a camer near the keypad and sometimes a fake keypad on top of the original oe to record the card detail 
