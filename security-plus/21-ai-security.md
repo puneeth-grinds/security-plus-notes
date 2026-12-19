@@ -120,4 +120,8 @@ The act of **bypassing a model's built-in guardrails** to get it to produce cont
 3. system instruction overrider
 - The attacker turns off the AI safetuys persona, or scope rules and gets it to dom something it was not built to do 
 
-4. 
+4. Data leakage 
+- Attacker is using AI to gain sensitive infromaton from the systems it is connected 
+
+5. Unauthorixzed actions 
+- A successful prompt ionjectiomns can be succesdful ad perform actons AI model is not allwoed to do 
