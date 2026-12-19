@@ -30,3 +30,6 @@ A **hash** is a cryptographic fingerprint of a file. Changing a **single bit** i
 2. Domain name
 - Human readbale name that resolves to an IP
 - Domain generation algorithm, generates 100s of domain names that the malware can use to reach the attacker even tho certtain are taken down for 
+
+1. Command and control servers. C2C
+- A C2 server is a group of small servers or a singel server that thr attacker uses to send commands to malware running on victims machine 
