@@ -110,3 +110,5 @@ A system, process or piece of software **uses more resources than it needs to**.
 🔑 Every one of these is judged against a **baseline**: you can only call it excessive if you know what normal looks like.
 
 > **Exam tip:** "Servers running hot with no matching workload" points to cryptojacking. "Large outbound transfer at 3 a.m." points to data exfiltration. "Large new archive file on a file server" points to data staging before exfiltration.
+
+## 8. Account based IoC
