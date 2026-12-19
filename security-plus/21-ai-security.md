@@ -100,4 +100,7 @@ A model generates **plausible information with full confidence, but the informat
 2. Hypothertical framing 
 - an attacker reframing a bad intent in a fictional way 
 
-3. 
+3. Prompt obfuscation
+0 Attacker ghides the harmfui request inside a differnt lang
+
+4. 
