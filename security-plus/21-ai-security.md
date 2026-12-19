@@ -134,4 +134,7 @@ An attacker **manipulates the prompts given to a model** to **override the guard
 1. Ai generated insecure code 
 - AI generating code with not perfectly secure code 
 
-2. 
+2. AI generated maliciouys code or jailbreaks 
+- An attackjer generating malciioys code bcause attacker maniouated it to jailbreak 
+
+3. 
