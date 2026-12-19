@@ -145,3 +145,4 @@ An attacker **captures legitimate authentication or session data** travelling ac
 2. Rapid patching 
 3. Hardening of configs
 4. Proper auth checks  - MFA etc.
+5. Monitoring 
