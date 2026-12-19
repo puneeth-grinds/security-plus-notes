@@ -58,3 +58,6 @@ A **running program on a host** that is performing harmful activity.
 
 2. Modified system files
 - When attacker modifies these files, the files will no longer natch its original hash and that way we know something is off
+
+3. Suspicious path 
+- 
