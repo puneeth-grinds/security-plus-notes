@@ -103,4 +103,5 @@ A model generates **plausible information with full confidence, but the informat
 3. Prompt obfuscation
 0 Attacker ghides the harmfui request inside a differnt lang
 
-4. 
+4. token splitting and instruction smuggliunhg 
+- the attascker vreaks a forbiden word across multiople tokens ides it inside a speiocal character
