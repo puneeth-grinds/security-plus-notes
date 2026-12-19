@@ -175,3 +175,4 @@ The attacker **tricks a system into believing** that a legitimate user or server
 '
 - they cna reach the files root and access critical sensitrive infomatio 
 - attackers can use encoding tricks to bypass weak filters
+- Directory traversal can also add files and not only breaching the data 
