@@ -221,3 +221,4 @@ An attacker **manipulates a file path** supplied to a web application to access 
 3. Rate limiting 
 4. MFA 
 5. Strong and salted password
+6. Monitoring 
