@@ -36,3 +36,6 @@
 
 4. Deepfakes 
 - An AI generaed omage or video that impersonates an person 
+
+5. Societal implementations
+- Where it is hard to believe what ius true and AI generated in social media 
