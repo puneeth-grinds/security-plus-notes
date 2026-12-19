@@ -20,7 +20,6 @@ A **hash** is a cryptographic fingerprint of a file. Changing a **single bit** i
 
 > **Exam tip:** "Published file fingerprints used to search for known malware" points to hash IoCs. "Verify a file was not modified" points to hashing for integrity.
 
-
 ## 2. Network IoCs
 
 Digital addresses that **connect your systems to the attacker's infrastructure**.
@@ -51,16 +50,18 @@ A **running program on a host** that is performing harmful activity.
 > **Exam tip:** "Office application launching a command shell or PowerShell" points to an unusual parent process, typically a **malicious macro**. "Known service with abnormal CPU or memory use" points to an abnormal resource indicator.
 
 ## 4. File System Artifacts
-- When an attacker operates on a system , they leave behind footprints that can be tracked 
 
-1. Unexpected files
-- A file that has no reason to be where it is 
+When an attacker operates on a system, they leave **footprints** that can be tracked.
 
-2. Modified system files
-- When attacker modifies these files, the files will no longer natch its original hash and that way we know something is off
+| Indicator | What it looks like |
+|---|---|
+| **Unexpected files** | A file that has **no reason to be where it is** |
+| **Modified system files** | A changed system file **no longer matches its original hash**, which shows something is off |
+| **Suspicious paths** | Attackers favor **overlooked locations** that defenders rarely check (e.g. temp folders, user profile directories) |
+| **Timestamp anomalies** | Attackers **manipulate timestamps** (timestomping) to trick the forensic team, e.g. making a new malicious file look old |
 
-3. Suspicious path 
-- Paths that are over looked which makes attackers be enthusastic about it 
+**Detection:** use **EDR** (Endpoint Detection and Response) and **logs**.
 
-4. Timestamp anamoly
-- Manipulate the timestamp to trick the forensic team
+🔑 Modified system files tie back to **hash IoCs**: compare the file's current hash to the known-good hash.
+
+> **Exam tip:** "System file's hash no longer matches the baseline" points to a modified system file. "File creation dates that do not fit the incident timeline" points to timestamp manipulation.
