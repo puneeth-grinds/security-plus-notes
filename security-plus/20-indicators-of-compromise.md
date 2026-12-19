@@ -44,3 +44,6 @@ Digital addresses that **connect your systems to the attacker's infrastructure**
 2. Unusual Parent processes
 - Every process has a parent, a process that launched it.
 - Example: Microsoft word spawning a Powershell is not a good sign
+
+3. Proceesses that are consuming abnormal resources
+- A legitimiate process typically has a resource usage profile, a print spooler consuming 90% CPU is not right 
