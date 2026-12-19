@@ -193,3 +193,4 @@ An attacker **manipulates a file path** supplied to a web application to access 
 > **Exam tip:** `../` in a URL or file parameter points to directory traversal. The best code-level fix is **canonicalization with input validation**.
 
 ## 9. Password attacks 
+- They come in 2 flavor : online and offline 
