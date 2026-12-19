@@ -79,4 +79,3 @@ When an attacker operates on a system, they leave **footprints** that can be tra
 3. Deleted  Events
 - Delete the logs completely
 
-4. 
