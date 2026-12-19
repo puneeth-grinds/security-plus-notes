@@ -131,3 +131,8 @@ An attacker **captures legitimate authentication or session data** travelling ac
 1. Unpatched OS Bulnereabiolities
 - Attacker can exploit the unpacthed OS vulns to gain privilged escalaion 
 
+2. Misconigurations
+- Attackers can exploit misconfigs to gain priviliuged access
+
+3. Application flaws
+- Sometimes attackers can use app flaws like SQL Injection etc. to gain higher level access
