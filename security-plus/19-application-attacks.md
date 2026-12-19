@@ -272,3 +272,5 @@ Attackers do not break MFA itself; they go **around** it.
 - Defense against skimming 
 1. EMV chips
 - Small computer chip that peforms a cryptographic action and tgenerates a cryptogram and generated cryptogram cannot be used for anothre transcation 
+2. Tokenization - Replace sensitrve card data with random otger value
+3. 
