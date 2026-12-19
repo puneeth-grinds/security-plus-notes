@@ -62,4 +62,5 @@ A **running program on a host** that is performing harmful activity.
 3. Suspicious path 
 - Paths that are over looked which makes attackers be enthusastic about it 
 
-4. 
+4. Timestamp anamoly
+- 
