@@ -97,4 +97,7 @@ A model generates **plausible information with full confidence, but the informat
 1. Role-play attacks
 - The attackers tells the model to be a role ogten a bad one 
 
-2. 
+2. Hypothertical framing 
+- an attacker reframing a bad intent in a fictional way 
+
+3. 
