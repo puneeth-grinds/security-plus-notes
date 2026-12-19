@@ -33,3 +33,6 @@ A **hash** is a cryptographic fingerprint of a file. Changing a **single bit** i
 
 1. Command and control servers. C2C
 - A C2 server is a group of small servers or a singel server that thr attacker uses to send commands to malware running on victims machine 
+
+2. Phisning domains
+- Attacker register look alie domains that mimic real organizations 
