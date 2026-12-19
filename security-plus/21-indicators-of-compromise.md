@@ -19,3 +19,6 @@ A **hash** is a cryptographic fingerprint of a file. Changing a **single bit** i
 🔑 A hash IoC matches only the **exact file**. Change one bit and the hash changes, which is why **polymorphic malware** evades hash-based detection.
 
 > **Exam tip:** "Published file fingerprints used to search for known malware" points to hash IoCs. "Verify a file was not modified" points to hashing for integrity.
+
+2. Network IoCs
+- 
