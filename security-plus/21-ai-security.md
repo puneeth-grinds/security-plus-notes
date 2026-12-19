@@ -139,3 +139,7 @@ An attacker **manipulates the prompts given to a model** to **override the guard
 
 3. AI executed malicioys code 
 - When an model has access to certain locations or systems, an attacker can jaibreal the AI to execute maliciouys code 
+
+- Session hijacking - attacker when takes an authenticated user session is stole 
+
+- Ai session heackin takes the same idea and appli es to an conversation with AI
