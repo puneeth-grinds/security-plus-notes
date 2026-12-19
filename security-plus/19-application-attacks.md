@@ -179,4 +179,6 @@ The attacker **tricks a system into believing** that a legitimate user or server
 
 - Preventiion
 1. Input validation - apps should rekect any user inpot that has traversal sequence 
-2. canconicalization - app should resolve to its canonical absolute path before moving to intended directory 
+2. canconicalization - app should resolve to its canonical absolute path before moving to intended directory and anything outside the foder should be discarded
+3. Least privilige
+4. 
