@@ -249,3 +249,6 @@ A technique attackers use to **discover which usernames are valid** on a target 
 
 3. Session Hijacking 
 - Once use has completed MFA and server gives a sessiopn token, attacker hijacking that token can by pass MFA
+
+4. MFA fallback abuse
+- They have MFA fallback when they cant acess MFA and if fallback is weak then attacker can find an other path to attack
