@@ -31,4 +31,5 @@
 2. Transparency 
 - Being oipien and honest about AIusage, what it was trained on and whgat are its limitatiuons 
 
-3. 
+3. Accountabilituy
+- Occurs when an AI system makes a mistakre someone must be responsible about it 
