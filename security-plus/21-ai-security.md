@@ -6,4 +6,6 @@
 
 1. Creates legal and descriminatory risk 
 - AI used by an org making biased and discriminatory decisiuons which is later implemented by an org can lead to regulatory risk 
- 
+
+2. Create Reputational risk
+- A major outbreak of news on the above can create reputational risk to the orf 
