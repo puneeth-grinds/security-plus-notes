@@ -194,3 +194,5 @@ An attacker **manipulates a file path** supplied to a web application to access 
 
 ## 9. Password attacks 
 - They come in 2 flavor : online and offline 
+1. Online attacks: when the attacker ius sending login attemopts to a live system 
+2. Offline attacks: when the attacker already has the pwd and tryint to cracke on thier own machine 
