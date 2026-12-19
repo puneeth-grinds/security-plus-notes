@@ -28,4 +28,7 @@
 1. Responsible use
 - Deployig AI in. ways that bengits users without causing harm by putting guardrails etc.
 
-2. 
+2. Transparency 
+- Being oipien and honest about AIusage, what it was trained on and whgat are its limitatiuons 
+
+3. 
