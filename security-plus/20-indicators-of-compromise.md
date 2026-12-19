@@ -67,4 +67,4 @@ When an attacker operates on a system, they leave **footprints** that can be tra
 > **Exam tip:** "System file's hash no longer matches the baseline" points to a modified system file. "File creation dates that do not fit the incident timeline" points to timestamp manipulation.
 
 ## 5. Log Manipulation 
-- 
+- When attacker tries to cover their paths, that is called as a log tampering 
