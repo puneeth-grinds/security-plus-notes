@@ -96,19 +96,17 @@ A **plain-text string** is human-readable text found inside binaries, memory or 
 
 > **Exam tip:** "Analyst extracts readable text from a suspicious file or memory dump" points to the `strings` tool. "Packed malware that only shows readable content once running" points to a memory dump analysis.
 
-## 7. Excessive Resource Consumption 
-- Occurs when a system, process or softwares consumes more resource than it is n eeded to consiume is 
+## 7. Excessive Resource Consumption
 
-1. CPU Consumption 
-- Spikes in CPU spikes,  and it can be because of cryptojacking 
+A system, process or piece of software **uses more resources than it needs to**.
 
-2. Memory consumption 
-- malwares live in memory and consume lots of memory and also perform data leak
+| Resource | What it can mean |
+|---|---|
+| **CPU** | **Sustained spikes**, often caused by **cryptojacking** (hidden crypto-mining) |
+| **Memory** | Malware **lives in memory** and can consume large amounts of it, and may also **leak data** from it |
+| **Network** | **Data exfiltration is loud**: large volumes of data are sent out |
+| **Disk** | A **sudden jump in disk usage** can mean the attacker is **archiving data** to prepare it for exfiltration |
 
-3. Network consumption 
-- Data exfiltration is loud here, because data in large volumes are sent out 
+🔑 Every one of these is judged against a **baseline**: you can only call it excessive if you know what normal looks like.
 
-4. Disk consumption 
-- sudden diskl usage can say that the attacker is acrhivin g data for exfiltration 
-
-## 8. Account based IoCs
+> **Exam tip:** "Servers running hot with no matching workload" points to cryptojacking. "Large outbound transfer at 3 a.m." points to data exfiltration. "Large new archive file on a file server" points to data staging before exfiltration.
