@@ -130,3 +130,6 @@ An attacker **manipulates the prompts given to a model** to **override the guard
 
 ## 7. Code execution and session hijacking 
 - Code executun comes from modern AI tools generating and executing codes 
+
+1. Ai generated insecure code 
+- 
