@@ -252,25 +252,24 @@ Attackers do not break MFA itself; they go **around** it.
 
 > **Exam tip:** "User approved a prompt after repeated notifications" points to MFA fatigue, and the fix is **number matching**. "Phone number transferred to a new SIM" points to SIM swapping.
 
-## 12. Skimming 
-- An attack where an attacker places a piece of device that captures code of card data as typed or swipped 
-- It can be physical or digital too 
+## 12. Skimming
 
-1. Card reader skimmers
-- Hardware devices that attacker physicallyt attaches to a legitimate card reader
+An attacker places a device or code that **captures card data** as it is typed or swiped. It can be **physical or digital**.
 
-2. ATM Skimmers
-- Criminal installs a skimmer iver the card slot, a camer near the keypad and sometimes a fake keypad on top of the original oe to record the card detail 
+| Type | How it works |
+|---|---|
+| **Card reader skimmer** | A **hardware device** the attacker physically attaches to a legitimate card reader |
+| **ATM skimmer** | Criminal installs a skimmer **over the card slot**, a **camera near the keypad**, and sometimes a **fake keypad** on top of the real one, to record card details and PIN |
+| **Point of sale (POS)** | **Hardware or software** skimmer. It reads card data from **system memory** while it is being processed, **before it is encrypted** |
+| **E-commerce skimmer** | **Digital** skimming, also called **Magecart** attacks: malicious code on the online checkout page captures card details as customers type them |
 
-3. Point odf sale 
-- It can be hardware or software based skimmer 
-- It reads card data out of the system memory while it is being processes and before getting. encrypted
+### Defenses
 
-4. E-commerce skimmers
-- Digital or Magecard attacks 
+| Control | How it helps |
+|---|---|
+| **EMV chip** | A small chip performs a **cryptographic action** and generates a **cryptogram** that **cannot be reused** for another transaction, so captured data is worthless |
+| **Tokenization** | Replaces sensitive card data with a **random substitute value** |
 
-- Defense against skimming 
-1. EMV chips
-- Small computer chip that peforms a cryptographic action and tgenerates a cryptogram and generated cryptogram cannot be used for anothre transcation 
-2. Tokenization - Replace sensitrve card data with random otger value
-3. 
+🔑 Skimming steals data **at the point of capture**. EMV makes captured data **unusable**, and tokenization means there is **no real card data** to steal.
+
+> **Exam tip:** "Device attached to a card reader or ATM" points to physical skimming. "Card data stolen from memory before encryption" points to POS malware. "Malicious script on a checkout page" points to Magecart.
