@@ -78,3 +78,5 @@ A **black box model** is one where you can see the **input going in and the outp
 - Preventions
 1. RAG
 2. Human in the loop
+3. Outpout validation
+4. User training
