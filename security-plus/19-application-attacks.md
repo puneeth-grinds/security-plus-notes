@@ -240,3 +240,6 @@ A technique attackers use to **discover which usernames are valid** on a target 
 ## 11. MFA Bypass
 1. MFA Fatigue or push bombing
 - an MFA fatigue attack targets push based MFA
+- Like Approve; yes or no 
+
+2. 
