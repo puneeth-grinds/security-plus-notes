@@ -170,16 +170,24 @@ The attacker **tricks a system into believing** that a legitimate user or server
 
 > **Exam tip:** "User clicked a link while logged in and an action happened" points to CSRF. "Server fetches a URL or internal resource the attacker supplied" points to SSRF.
 
-## 8. Directory Traversal 
-- An attacker manipulatyed a files path supplied to a web application to access files outside the directory the application was intrnded t acess
-'
-- they cna reach the files root and access critical sensitrive infomatio 
-- attackers can use encoding tricks to bypass weak filters
-- Directory traversal can also add files and not only breaching the data
+## 8. Directory Traversal
 
-- Preventiion
-1. Input validation - apps should rekect any user inpot that has traversal sequence 
-2. canconicalization - app should resolve to its canonical absolute path before moving to intended directory and anything outside the foder should be discarded
-3. Least privilige
-4. Chroot jails - means web application insdide a chroot container means there are simply no sensitive sysem files inside the filw system 
-5. WAF - can detect and remove traversal request
+An attacker **manipulates a file path** supplied to a web application to access files **outside the directory the application was meant to access**.
+
+- Using traversal sequences such as `../`, the attacker can climb up to the **file system root** and reach critical, sensitive files.
+- Attackers use **encoding tricks** to bypass weak filters.
+- It is not only data theft: traversal can also be used to **add or overwrite files**.
+
+### Preventions
+
+| Control | How it helps |
+|---|---|
+| **Input validation** | Reject any user input that contains traversal sequences |
+| **Canonicalization** | Resolve the input to its **canonical absolute path** first. Anything that lands outside the intended folder is discarded |
+| **Least privilege** | The application account can reach only the files it needs |
+| **Chroot jail** | Runs the web application inside a **chroot container**, so sensitive system files simply do not exist in the file system it can see |
+| **WAF** | Detects and blocks traversal requests |
+
+🔑 Canonicalization defeats **encoding tricks**, because the path is resolved to its real form **before** the check is made.
+
+> **Exam tip:** `../` in a URL or file parameter points to directory traversal. The best code-level fix is **canonicalization with input validation**.
