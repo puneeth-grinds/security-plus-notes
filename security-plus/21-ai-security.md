@@ -132,4 +132,6 @@ An attacker **manipulates the prompts given to a model** to **override the guard
 - Code executun comes from modern AI tools generating and executing codes 
 
 1. Ai generated insecure code 
-- 
+- AI generating code with not perfectly secure code 
+
+2. 
