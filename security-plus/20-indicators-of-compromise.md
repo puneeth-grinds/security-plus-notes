@@ -120,4 +120,5 @@ A system, process or piece of software **uses more resources than it needs to**.
 2. Impossible travel
 - User  logging from singapore in 9:15 and brazil in 9:30 is this case 
 
-3. 
+3. Concurrent session 
+- When same user account has multiple sessuons in different geographic location is a concern 
