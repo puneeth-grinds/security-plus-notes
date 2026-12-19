@@ -98,3 +98,6 @@ Happens when a program writes **more data to a memory buffer than the buffer was
 
 1. Session Replays
 - Attacker captures a valid session token and impersonate the autheticated user
+
+2. Credential replay
+- attacker captures the credentials login of a user to a systeem and replays it later to impersonate the valid user and explooits the system 
