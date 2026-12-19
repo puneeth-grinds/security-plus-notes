@@ -208,3 +208,6 @@ An attacker **manipulates a file path** supplied to a web application to access 
 
 4. Rainbow tables
 - Precomputed lookup tables that map password hashes back to plaintext passwords 
+
+5. Password spraying 
+- Instead of bruteforce on one account attacker uses 1 or 2 password across thousands of attck 
