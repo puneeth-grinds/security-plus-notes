@@ -1,41 +1,47 @@
-# Domain 2 - AI Security 
-- The discipline of identifyuing and defending against the unique vulnerabilities and attacks that comw from AI 
+# Domain 2 - AI Security
 
-## 1. Bias and Explainability 
-- Bias is when an model gives unfair, skewed or discrimantory outputs because the data it was trained on itself was unfair, skewed etc.
+The discipline of **identifying and defending against the unique vulnerabilities and attacks that come from AI**.
 
-1. Creates legal and descriminatory risk 
-- AI used by an org making biased and discriminatory decisiuons which is later implemented by an org can lead to regulatory risk 
+## 1. Bias and Explainability
 
-2. Create Reputational risk
-- A major outbreak of news on the above can create reputational risk to the orf 
+**Bias** is when a model gives **unfair, skewed or discriminatory outputs** because the **data it was trained on** was itself unfair or skewed.
 
-3. Create an attack surface
-- An attacker can exploit model bias and create various risk attacks 
+### Why bias is a security and business risk
 
-- Explainability
-- Clearly explaion why an AI model produced an certain otput 
+| Risk | What happens |
+|---|---|
+| **Legal and discrimination risk** | An organization that uses AI to make biased or discriminatory decisions faces **regulatory risk** |
+| **Reputational risk** | Major news coverage of biased AI decisions damages the organization's reputation |
+| **Attack surface** | An attacker can **exploit the model's bias** to create further attacks |
 
-- A black box model is a scenario where we can see an input going in and outrput coming outr bur we have very less visiblity on what is happening in the middle 
+### Explainability
 
-- Techniques to address black box model
-1. Model documentatioon 
-2. Explainability tools
-3. Human in the loop 
+**Explainability** is being able to clearly explain **why an AI model produced a certain output**.
 
-## 2. Ethical considerations 
+A **black box model** is one where you can see the **input going in and the output coming out**, but have **very little visibility into what happens in the middle**.
 
-1. Responsible use
-- Deployig AI in. ways that bengits users without causing harm by putting guardrails etc.
+### Addressing the black box problem
 
-2. Transparency 
-- Being oipien and honest about AIusage, what it was trained on and whgat are its limitatiuons 
+| Technique | How it helps |
+|---|---|
+| **Model documentation** | Records how the model was built, trained and intended to be used |
+| **Explainability tools** | Show which factors drove a particular output |
+| **Human in the loop** | A person reviews or approves the model's decisions |
 
-3. Accountabilituy
-- Occurs when an AI system makes a mistakre someone must be responsible about it 
+🔑 Biased **training data** produces biased **output**. Explainability is how you find out *why*.
 
-4. Deepfakes 
-- An AI generaed omage or video that impersonates an person 
+> **Exam tip:** "Model treats one group unfairly because of skewed training data" points to bias. "Cannot explain why the model made a decision" points to a black box, and the fix is documentation, explainability tools or human oversight.
 
-5. Societal implementations
-- Where it is hard to believe what ius true and AI generated in social media 
+## 2. Ethical Considerations
+
+| Principle | What it means |
+|---|---|
+| **Responsible use** | Deploying AI in ways that **benefit users without causing harm**, by putting **guardrails** in place |
+| **Transparency** | Being **open and honest** about how AI is used, **what it was trained on**, and **what its limitations are** |
+| **Accountability** | When an AI system makes a mistake, **someone must be responsible** for it |
+| **Deepfakes** | AI-generated images or video that **impersonate a real person** |
+| **Societal implications** | On social media it becomes **hard to tell what is true** and what is AI-generated |
+
+🔑 AI cannot be held responsible, so **a person or organization always owns the outcome**.
+
+> **Exam tip:** "Who is responsible when the AI gets it wrong" points to accountability. "Disclosing training data and limitations" points to transparency. "Fake video of an executive giving instructions" points to a deepfake.
