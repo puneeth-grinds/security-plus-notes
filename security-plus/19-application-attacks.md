@@ -95,3 +95,6 @@ Happens when a program writes **more data to a memory buffer than the buffer was
 
 ## 5. Replay Attacks 
 - It is when an attacker can attack and capture legitimate authentication or session travelling across the network and later come back and iuse that tp gain access or exploit ssystem is called as an replay attack 
+
+1. Session Replays
+- Attacker captures a valid session token and impersonate the autheticated user
