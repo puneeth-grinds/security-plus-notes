@@ -76,4 +76,5 @@ When an attacker operates on a system, they leave **footprints** that can be tra
 2. Modified timestamps
 - Alter timestamp in the log entry
 
-3. 
+3. Deleted  Events
+- Delete the logs completely
