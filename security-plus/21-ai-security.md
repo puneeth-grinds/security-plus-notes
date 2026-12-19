@@ -57,4 +57,4 @@ Privacy
 - How personal data is stored and shared in AI
 
 1. Personally identifianle information - PII
--  
+-  Sensitive data that is used for training the model itself 
