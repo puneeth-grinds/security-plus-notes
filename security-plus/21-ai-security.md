@@ -9,3 +9,6 @@
 
 2. Create Reputational risk
 - A major outbreak of news on the above can create reputational risk to the orf 
+
+3. Create an attack surface
+- An attacker can exploit model bias and create various risk attacks 
