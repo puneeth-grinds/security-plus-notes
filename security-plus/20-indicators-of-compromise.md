@@ -80,17 +80,18 @@ When an attacker tries to **cover their tracks**, it is called **log tampering**
 
 > **Exam tip:** "No log entries for a period when the system was active" points to a log gap. "Log entries out of sequence or with inconsistent times" points to modified timestamps.
 
-## 6. Plain-Text string 
-- A himan readble text os a plain text string 
-- These strings occur when an event occurs and have binaries included 
-- strings - It is on linux and windoes and can scan file or memory dump and can extract strings above a certai length 
+## 6. Plain-Text Strings
 
-1. Strings in binaries
-- Running strings against a file will help us understand what that file is doing 
+A **plain-text string** is human-readable text found inside binaries, memory or network data, which can reveal what malware is doing.
 
-2. Strings in memory dump
-- When in disk, malware has to decryupt to execute itself and this helps us understand that 
+- The **`strings`** tool exists on **Linux and Windows**. It scans a **file or memory dump** and extracts readable strings **above a set length**.
 
-3. Strings in network captures
-- Capture network data with tools like wireshark or tcpdump we can search for plaintext strings there in payload of the data packet
+| Where to look | What it reveals |
+|---|---|
+| **Strings in binaries** | Running `strings` against a file helps show **what the file is doing** (e.g. URLs, commands, file names) |
+| **Strings in memory dumps** | On disk, malware is often **encrypted or packed**. To execute, it must **decrypt in memory**, so a memory dump exposes the readable strings |
+| **Strings in network captures** | Capture traffic with **Wireshark or tcpdump**, then search the **packet payloads** for plaintext strings |
 
+🔑 Memory is where hidden malware is **forced to reveal itself**, because it has to be decrypted to run.
+
+> **Exam tip:** "Analyst extracts readable text from a suspicious file or memory dump" points to the `strings` tool. "Packed malware that only shows readable content once running" points to a memory dump analysis.
