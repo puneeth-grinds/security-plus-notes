@@ -66,16 +66,16 @@ When an attacker operates on a system, they leave **footprints** that can be tra
 
 > **Exam tip:** "System file's hash no longer matches the baseline" points to a modified system file. "File creation dates that do not fit the incident timeline" points to timestamp manipulation.
 
-## 5. Log Manipulation 
-- When attacker tries to cover their paths, that is called as a log tampering 
-- Log tampering itself leaves traces
+## 5. Log Manipulation
 
-1. Gaps in log files
-- A strech of time fduring which events are not recorded but events had be recorded
+When an attacker tries to **cover their tracks**, it is called **log tampering**. Log tampering itself **leaves traces**.
 
-2. Modified timestamps
-- Alter timestamp in the log entry
+| Indicator | What it looks like |
+|---|---|
+| **Gaps in log files** | A stretch of time with **no entries**, when events **should have been recorded** |
+| **Modified timestamps** | The attacker **alters the timestamp** on a log entry |
+| **Deleted events** | Log entries, or the logs **completely**, are deleted |
 
-3. Deleted  Events
-- Delete the logs completely
+🔑 The **absence** of logs is itself an IoC. A silent gap during busy hours is suspicious.
 
+> **Exam tip:** "No log entries for a period when the system was active" points to a log gap. "Log entries out of sequence or with inconsistent times" points to modified timestamps.
