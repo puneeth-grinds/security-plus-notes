@@ -106,3 +106,6 @@ The act of **bypassing a model's built-in guardrails** to get it to produce cont
 🔑 Jailbreaking attacks the **model's own guardrails** through the conversation. Prompt injection, by contrast, hides instructions in **input or data** to hijack what an application does.
 
 > **Exam tip:** "User asks the model to act as an unrestricted character" points to a role-play jailbreak. "Request hidden in another language or special characters" points to prompt obfuscation. "Slowly steering a long conversation" points to multi-turn manipulation.
+
+## 6. Prompt Injection 
+- 
