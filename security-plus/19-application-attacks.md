@@ -246,3 +246,6 @@ A technique attackers use to **discover which usernames are valid** on a target 
 2. SIM Swapping 
 - MFA is sent through SMS, so attacker ports the users sim to attacker 
 - so SMS based MFA will go to the attacker 
+
+3. Session Hijacking 
+- Once use has completed MFA and server gives a sessiopn token, attacker hijacking that token can by pass MFA
