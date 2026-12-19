@@ -60,4 +60,6 @@ A **running program on a host** that is performing harmful activity.
 - When attacker modifies these files, the files will no longer natch its original hash and that way we know something is off
 
 3. Suspicious path 
-- 
+- Paths that are over looked which makes attackers be enthusastic about it 
+
+4. 
