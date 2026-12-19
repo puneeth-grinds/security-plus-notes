@@ -101,3 +101,6 @@ A **plain-text string** is human-readable text found inside binaries, memory or 
 
 1. CPU Consumption 
 - Spikes in CPU spikes,  and it can be because of cryptojacking 
+
+2. Memory consumption 
+- malwares live in memory and consume lots of memory and also perform data leak
