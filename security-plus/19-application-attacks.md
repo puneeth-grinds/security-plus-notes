@@ -120,3 +120,6 @@ An attacker **captures legitimate authentication or session data** travelling ac
 
 ## 6. Privilige escalation 
 - When an attacker gains permission or rights that he is not supposed to have 
+
+1. Vertical Privilige Escalation 
+- It is when an attacker who has limited privilige and later tries to gain higher priviliges is called vertical escalation 
