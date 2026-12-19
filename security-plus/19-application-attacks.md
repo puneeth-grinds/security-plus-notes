@@ -231,3 +231,7 @@ An attacker **manipulates a file path** supplied to a web application to access 
 
 2. Enumerate through response time 
 - Even though the app sends back an general error message we can still guess based on the time it takes to reply back, shoret time;l both incorrect, a bit longer; one of em is correct
+
+3. enumeration through subtle response differences 
+- application may return the same general message on the display but it might not match with underlying systen chcks like lenght, cookie set, http status etc.
+ 
