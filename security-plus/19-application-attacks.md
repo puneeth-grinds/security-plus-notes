@@ -238,4 +238,5 @@ A technique attackers use to **discover which usernames are valid** on a target 
 > **Exam tip:** "Login says the username does not exist" points to enumeration through error messages. "Different response times for valid vs invalid accounts" points to timing-based enumeration. The best message is a generic "invalid username **or** password".
 
 ## 11. MFA Bypass
-- 
+1. MFA Fatigue or push bombing
+- an MFA fatigue attack targets push based MFA
