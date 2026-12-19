@@ -62,3 +62,7 @@ Privacy
 
 2. Prompt hostory retention 
 - Most AI vendirs like GPT, Claude etc store users conversation to improve models, detect abuse and sell aditional features 
+
+3. User data inference
+- Inference attacks where the attackers use the model to gain information about anm specific indiviual opr about the treaionig data 
+ 
