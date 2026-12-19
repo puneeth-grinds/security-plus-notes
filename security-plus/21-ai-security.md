@@ -22,3 +22,6 @@
 1. Model documentatioon 
 2. Explainability tools
 3. Human in the loop 
+
+## 2. Ethical considerations 
+- 
