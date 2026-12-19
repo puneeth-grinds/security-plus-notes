@@ -169,3 +169,7 @@ The attacker **tricks a system into believing** that a legitimate user or server
 🔑 CSRF abuses the server's trust in the **user's browser**. SSRF abuses other systems' trust in the **server**.
 
 > **Exam tip:** "User clicked a link while logged in and an action happened" points to CSRF. "Server fetches a URL or internal resource the attacker supplied" points to SSRF.
+
+## 8. Directory Traversal 
+- An attacker manipulatyed a files path supplied to a web application to access files outside the directory the application was intrnded t acess
+'
