@@ -107,3 +107,6 @@ A **plain-text string** is human-readable text found inside binaries, memory or 
 
 3. Network consumption 
 - Data exfiltration is loud here, because data in large volumes are sent out 
+
+4. Disk consumption 
+- sudden diskl usage can say that the attacker is acrhivin g data for exfiltration 
