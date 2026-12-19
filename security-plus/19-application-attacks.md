@@ -149,3 +149,6 @@ An attacker gains **permissions or rights they are not supposed to have**.
 🔑 Vertical = **up** (low to high privilege). Horizontal = **sideways** (same level, different account).
 
 > **Exam tip:** "Standard user becomes admin" points to vertical escalation. "User reads another user's data at the same level" points to horizontal escalation. **Least privilege** is the best preventive control.
+
+## 7. Forgery 
+- Forgery means that a system is tricked to believe by an attacker that a legitimate user or server is making the rwquest 
