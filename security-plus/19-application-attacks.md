@@ -202,3 +202,6 @@ An attacker **manipulates a file path** supplied to a web application to access 
 
 2. Dicitonary attack
 - Smarter versiom of bruteforece attack where the attacker i using a wordlist ofmlikely passwpord
+
+3. Hybrid attack 
+- Attacker takes a dictionary with rules that mutate the words in a predictable way 
