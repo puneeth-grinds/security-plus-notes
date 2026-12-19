@@ -21,4 +21,4 @@ A **hash** is a cryptographic fingerprint of a file. Changing a **single bit** i
 > **Exam tip:** "Published file fingerprints used to search for known malware" points to hash IoCs. "Verify a file was not modified" points to hashing for integrity.
 
 2. Network IoCs
-- 
+- Digital addresses that connect your systems to attackers infrastructure  
