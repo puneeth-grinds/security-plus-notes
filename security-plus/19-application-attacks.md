@@ -192,33 +192,33 @@ An attacker **manipulates a file path** supplied to a web application to access 
 
 > **Exam tip:** `../` in a URL or file parameter points to directory traversal. The best code-level fix is **canonicalization with input validation**.
 
-## 9. Password attacks 
-- They come in 2 flavor : online and offline 
-1. Online attacks: when the attacker ius sending login attemopts to a live system 
-2. Offline attacks: when the attacker already has the pwd and tryint to cracke on thier own machine 
+## 9. Password Attacks
 
-1. Bruteforece attack
-- Try every single possible password against a singel account until it works 
+| Mode | Description |
+|---|---|
+| **Online** | Attacker sends login attempts to a **live system** |
+| **Offline** | Attacker **already has the password hashes** and cracks them on their own machine |
 
-2. Dicitonary attack
-- Smarter versiom of bruteforece attack where the attacker i using a wordlist ofmlikely passwpord
+| Attack | How it works |
+|---|---|
+| **Brute force** | Tries **every possible password** against a single account until one works |
+| **Dictionary** | A smarter brute force that uses a **wordlist of likely passwords** |
+| **Hybrid** | Dictionary words plus **rules that mutate them predictably** (e.g. `Summer` → `Summer2024!`) |
+| **Rainbow table** | **Precomputed lookup tables** that map password hashes back to plaintext |
+| **Password spraying** | Instead of many passwords on one account, tries **1 or 2 common passwords across thousands of accounts**, which avoids lockout |
+| **Credential stuffing** | Takes username/password pairs **from previous breaches** and tries them on other sites, hoping the user **reused** the password |
 
-3. Hybrid attack 
-- Attacker takes a dictionary with rules that mutate the words in a predictable way 
+### Preventions
 
-4. Rainbow tables
-- Precomputed lookup tables that map password hashes back to plaintext passwords 
+| Control | How it helps |
+|---|---|
+| **Strong password policy** | Longer, harder-to-guess passwords |
+| **Account lockout** | Locks the account after a few failed attempts |
+| **Rate limiting** | Slows the number of attempts allowed |
+| **MFA** | A guessed or stolen password alone is not enough |
+| **Salted password hashing** | A unique salt per password defeats rainbow tables |
+| **Monitoring** | Detects unusual login patterns |
 
-5. Password spraying 
-- Instead of bruteforce on one account attacker uses 1 or 2 password across thousands of attck 
+🔑 Spraying = **many accounts, few passwords**. Brute force = **one account, many passwords**. Stuffing = **leaked credentials, reused passwords**.
 
-6. Credential stuffing
-- Takes username/passwords from prev breaches and tries them against other websites hoping we have the same password set
-
-- Prevention Policy
-1. Strong password policy
-2. Account lockout polic - After few attempts lockout 
-3. Rate limiting 
-4. MFA 
-5. Strong and salted password
-6. Monitoring 
+> **Exam tip:** "Same password tried against many accounts" points to spraying. "Credentials from another breach" points to credential stuffing. **Salting** beats rainbow tables, and **key stretching** slows brute force.
