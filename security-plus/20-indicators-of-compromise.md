@@ -50,4 +50,4 @@ A **running program on a host** that is performing harmful activity.
 > **Exam tip:** "Office application launching a command shell or PowerShell" points to an unusual parent process, typically a **malicious macro**. "Known service with abnormal CPU or memory use" points to an abnormal resource indicator.
 
 ## 4. File System Artifacts
-- 
+- When an attacker operates on a system , they leave behind footprints that can be tracked 
