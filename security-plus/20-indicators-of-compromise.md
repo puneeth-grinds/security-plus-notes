@@ -83,3 +83,4 @@ When an attacker tries to **cover their tracks**, it is called **log tampering**
 ## 6. Plain-Text string 
 - A himan readble text os a plain text string 
 - These strings occur when an event occurs and have binaries included 
+- strings - It is on linux and windoes and can scan file or memory dump and can extract strings above a certai length 
