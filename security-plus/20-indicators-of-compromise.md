@@ -104,3 +104,6 @@ A **plain-text string** is human-readable text found inside binaries, memory or 
 
 2. Memory consumption 
 - malwares live in memory and consume lots of memory and also perform data leak
+
+3. Network consumption 
+- Data exfiltration is loud here, because data in large volumes are sent out 
