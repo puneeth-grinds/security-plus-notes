@@ -182,3 +182,4 @@ The attacker **tricks a system into believing** that a legitimate user or server
 2. canconicalization - app should resolve to its canonical absolute path before moving to intended directory and anything outside the foder should be discarded
 3. Least privilige
 4. Chroot jails - means web application insdide a chroot container means there are simply no sensitive sysem files inside the filw system 
+5. WAF - can detect and remove traversal request
