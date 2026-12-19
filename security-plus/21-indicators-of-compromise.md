@@ -7,3 +7,4 @@
 1. MD%
 - Message digest 5 
 - 128 bit hash digest 
+- Cryptographically broken, but is used for malware identification 
