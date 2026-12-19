@@ -52,3 +52,6 @@ A **black box model** is one where you can see the **input going in and the outp
     1. Model training data - training model with sensitive infromation which the model laters shares with differenrt user 
     2. Models outputs and prompt history - learned from the prompts from different users
 
+
+Privacy
+- How personal data is stored and shared in AI
