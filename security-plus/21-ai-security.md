@@ -105,3 +105,8 @@ A model generates **plausible information with full confidence, but the informat
 
 4. token splitting and instruction smuggliunhg 
 - the attascker vreaks a forbiden word across multiople tokens ides it inside a speiocal character
+
+5. Multi-turen manipulation 
+- the attacker will spoend ten or fiffteen trurn gfradually building a rapport or redeidning to shifiting the conversation 
+
+6. 
