@@ -199,3 +199,6 @@ An attacker **manipulates a file path** supplied to a web application to access 
 
 1. Bruteforece attack
 - Try every single possible password against a singel account until it works 
+
+2. Dicitonary attack
+- Smarter versiom of bruteforece attack where the attacker i using a wordlist ofmlikely passwpord
