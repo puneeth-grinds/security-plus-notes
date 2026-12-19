@@ -22,3 +22,6 @@ A **hash** is a cryptographic fingerprint of a file. Changing a **single bit** i
 
 2. Network IoCs
 - Digital addresses that connect your systems to attackers infrastructure  
+
+1. Malicious IP addresses
+- Numeric address used to locate a device on a network 
