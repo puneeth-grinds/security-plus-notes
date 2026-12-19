@@ -153,4 +153,5 @@ An attacker **manipulates the prompts given to a model** to **override the guard
 3. Evil twin chatbot
 - An attacker can setup a bad AI agent impersonating a rewal one and can steal credentials from you 
 
-4. 
+4. Plugin or tool hijacking 
+- when an attacker can com prom ose an third party plugin connect to an AI platform which ther users who incoke it can be harmed 
