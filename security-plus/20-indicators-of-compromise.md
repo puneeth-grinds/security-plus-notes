@@ -117,3 +117,7 @@ A system, process or piece of software **uses more resources than it needs to**.
 1. Accounbt lockout
 - Account is automatically locked out after few sucessful attempts
 
+2. Impossible travel
+- User  logging from singapore in 9:15 and brazil in 9:30 is this case 
+
+3. 
