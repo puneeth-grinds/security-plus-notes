@@ -20,21 +20,17 @@ A **hash** is a cryptographic fingerprint of a file. Changing a **single bit** i
 
 > **Exam tip:** "Published file fingerprints used to search for known malware" points to hash IoCs. "Verify a file was not modified" points to hashing for integrity.
 
-2. Network IoCs
-- Digital addresses that connect your systems to attackers infrastructure  
+## 2. Network IoCs
 
-1. Malicious IP addresses
-- Numeric address used to locate a device on a network 
-- When an researcher notices that a malware piece of code is calling out to a certain IP, that IP can be published as malicious IP to spread awareness
+Digital addresses that **connect your systems to the attacker's infrastructure**.
 
-2. Domain name
-- Human readbale name that resolves to an IP
-- Domain generation algorithm, generates 100s of domain names that the malware can use to reach the attacker even tho certtain are taken down for 
+| Indicator | What it is |
+|---|---|
+| **Malicious / known-bad IP addresses** | A numeric address used to locate a device on a network. When a researcher sees malware **calling out to a certain IP**, that IP is **published as malicious** to spread awareness. Some IPs are simply **known to perform malicious activity** |
+| **Domain names** | Human-readable names that **resolve to an IP**. Malware may use a **DGA** (Domain Generation Algorithm) to generate **hundreds of domain names**, so it can still reach the attacker even when some domains are **taken down** |
+| **C2 servers** (Command and Control) | A single server or group of servers the attacker uses to **send commands to malware** running on victim machines |
+| **Phishing domains** | Attacker registers **look-alike domains** that mimic real organizations |
 
-1. Command and control servers. C2C
-- A C2 server is a group of small servers or a singel server that thr attacker uses to send commands to malware running on victims machine 
+🔑 Network IoCs are **blockable**: once an IP or domain is published as malicious, defenders can **block and alert** on traffic to it. A **DGA** defeats a static domain blocklist, because the domains keep changing.
 
-2. Phisning domains
-- Attacker register look alie domains that mimic real organizations 
-3. Known Bad IP addresses
-- We have certain IP addresses that are known to perform malicious activities
+> **Exam tip:** "Malware beaconing out to a server for instructions" points to a C2 server. "Hundreds of random-looking domains" points to a DGA. "Domain that closely resembles a real brand" points to a phishing domain.
