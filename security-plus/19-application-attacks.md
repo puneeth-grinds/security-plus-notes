@@ -191,3 +191,5 @@ An attacker **manipulates a file path** supplied to a web application to access 
 🔑 Canonicalization defeats **encoding tricks**, because the path is resolved to its real form **before** the check is made.
 
 > **Exam tip:** `../` in a URL or file parameter points to directory traversal. The best code-level fix is **canonicalization with input validation**.
+
+## 9. Password attacks 
