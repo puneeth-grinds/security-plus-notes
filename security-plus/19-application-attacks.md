@@ -265,3 +265,7 @@ Attackers do not break MFA itself; they go **around** it.
 3. Point odf sale 
 - It can be hardware or software based skimmer 
 - It reads card data out of the system memory while it is being processes and before getting. encrypted
+
+4. E-commerce skimmers
+- Digital or Magecard attacks 
+- 
