@@ -36,3 +36,4 @@ Digital addresses that **connect your systems to the attacker's infrastructure**
 > **Exam tip:** "Malware beaconing out to a server for instructions" points to a C2 server. "Hundreds of random-looking domains" points to a DGA. "Domain that closely resembles a real brand" points to a phishing domain.
 
 ## 3. Malicious Processes
+- A running program on a host that is performing harm ful activity on a host 
