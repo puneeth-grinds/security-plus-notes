@@ -3,3 +3,7 @@
 
 ## 1. Bias and Explainability 
 - Bias is when an model gives unfair, skewed or discrimantory outputs because the data it was trained on itself was unfair, skewed etc.
+
+1. Creates legal and descriminatory risk 
+- AI used by an org making biased and discriminatory decisiuons which is later implemented by an org can lead to regulatory risk 
+ 
