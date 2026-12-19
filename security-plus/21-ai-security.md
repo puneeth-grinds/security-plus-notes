@@ -108,4 +108,4 @@ The act of **bypassing a model's built-in guardrails** to get it to produce cont
 > **Exam tip:** "User asks the model to act as an unrestricted character" points to a role-play jailbreak. "Request hidden in another language or special characters" points to prompt obfuscation. "Slowly steering a long conversation" points to multi-turn manipulation.
 
 ## 6. Prompt Injection 
-- 
+- Occurs when an attacker manipulates the promppts given to an model to overrider te guardrails defined is called prompt injection 
