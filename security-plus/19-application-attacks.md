@@ -92,3 +92,5 @@ Happens when a program writes **more data to a memory buffer than the buffer was
 🔑 Stack = **return address** overwritten. Heap = **adjacent buffer** overwritten. Canary **detects**, DEP **blocks execution**, ASLR **hides locations**.
 
 > **Exam tip:** "Randomized memory locations" points to ASLR. "Memory marked non-executable" points to DEP. "Known value checked before a function returns" points to a stack canary.
+
+## 5. Replay Attacks 
