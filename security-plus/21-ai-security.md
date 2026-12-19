@@ -137,4 +137,5 @@ An attacker **manipulates the prompts given to a model** to **override the guard
 2. AI generated maliciouys code or jailbreaks 
 - An attackjer generating malciioys code bcause attacker maniouated it to jailbreak 
 
-3. 
+3. AI executed malicioys code 
+- When an model has access to certain locations or systems, an attacker can jaibreal the AI to execute maliciouys code 
