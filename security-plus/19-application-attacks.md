@@ -157,4 +157,5 @@ An attacker gains **permissions or rights they are not supposed to have**.
 - Cross site request Forgery 
 - When an attacker tricks the authenticated user browseer into sending a request to a websiter where the user is loggerd in already 
 - Also called on-click attack 
-- The user cannot read the data back 
+- The user cannot read the data back
+- Prevention: Anti-CSRG token
