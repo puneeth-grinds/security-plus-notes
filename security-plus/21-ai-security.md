@@ -58,3 +58,7 @@ Privacy
 
 1. Personally identifianle information - PII
 -  Sensitive data that is used for training the model itself 
+- With write prompts, model can shgare those infromation 
+
+2. Prompt hostory retention 
+- Most AI vendirs like GPT, Claude etc store users conversation to improve models, detect abuse and sell aditional features 
