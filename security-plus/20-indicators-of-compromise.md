@@ -98,3 +98,6 @@ A **plain-text string** is human-readable text found inside binaries, memory or 
 
 ## 7. Excessive Resource Consumption 
 - Occurs when a system, process or softwares consumes more resource than it is n eeded to consiume is 
+
+1. CPU Consumption 
+- 
