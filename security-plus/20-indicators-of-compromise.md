@@ -84,3 +84,8 @@ When an attacker tries to **cover their tracks**, it is called **log tampering**
 - A himan readble text os a plain text string 
 - These strings occur when an event occurs and have binaries included 
 - strings - It is on linux and windoes and can scan file or memory dump and can extract strings above a certai length 
+
+1. Strings in binaries
+- Running strings against a file will help us understand what that file is doing 
+
+2. 
