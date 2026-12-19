@@ -66,3 +66,6 @@ A **black box model** is one where you can see the **input going in and the outp
 🔑 Anything typed into an AI tool may be **stored and reused**. Treat prompts as data leaving your control.
 
 > **Exam tip:** "Employee pastes confidential data into a public AI tool" points to data loss through prompt history. "Attacker queries the model to learn about someone in its training set" points to an inference attack.
+
+## 4. Hallucinations 
+- A scenario where a model generates plausible infromation with full confidence but the information is wrong 
