@@ -29,3 +29,4 @@ A **hash** is a cryptographic fingerprint of a file. Changing a **single bit** i
 
 2. Domain name
 - Human readbale name that resolves to an IP
+- Domain generation algorithm, generates 100s of domain names that the malware can use to reach the attacker even tho certtain are taken down for 
