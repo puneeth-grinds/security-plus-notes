@@ -36,3 +36,5 @@ A **hash** is a cryptographic fingerprint of a file. Changing a **single bit** i
 
 2. Phisning domains
 - Attacker register look alie domains that mimic real organizations 
+3. Known Bad IP addresses
+- We have certain IP addresses that are known to perform malicious activities
