@@ -122,3 +122,4 @@ A system, process or piece of software **uses more resources than it needs to**.
 
 3. Concurrent session 
 - When same user account has multiple sessuons in different geographic location is a concern 
+- Account based can also be false positives and right principles for tuning needs to be done 
