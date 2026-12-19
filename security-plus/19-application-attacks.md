@@ -105,3 +105,6 @@ Pass the hash - Steals the NTLM hash of one machine and replays it to attack the
 
 3. Wireless Replay 
 - In older protocls like WEP, attacker can capture the authentication traffic and later replay back to gain access 
+
+4. Transaction Replay
+- Attacker can capture the transaction requests over the network and replay them back n number of times to exploit the financial transaction happening 
