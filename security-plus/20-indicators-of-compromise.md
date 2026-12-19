@@ -65,3 +65,6 @@ When an attacker operates on a system, they leave **footprints** that can be tra
 🔑 Modified system files tie back to **hash IoCs**: compare the file's current hash to the known-good hash.
 
 > **Exam tip:** "System file's hash no longer matches the baseline" points to a modified system file. "File creation dates that do not fit the incident timeline" points to timestamp manipulation.
+
+## 5. Log Manipulation 
+- 
