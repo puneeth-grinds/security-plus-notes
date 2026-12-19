@@ -127,3 +127,7 @@ An attacker **captures legitimate authentication or session data** travelling ac
 
 2. Horizontal privilige accounts
 - The attacker gains access to other accounts resources ion the same privilige
+
+1. Unpatched OS Bulnereabiolities
+- Attacker can exploit the unpacthed OS vulns to gain privilged escalaion 
+
