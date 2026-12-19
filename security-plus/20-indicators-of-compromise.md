@@ -91,4 +91,6 @@ When an attacker tries to **cover their tracks**, it is called **log tampering**
 2. Strings in memory dump
 - When in disk, malware has to decryupt to execute itself and this helps us understand that 
 
-3. 
+3. Strings in network captures
+- Capture network data with tools like wireshark or tcpdump we can search for plaintext strings there in payload of the data packet
+
