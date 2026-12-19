@@ -129,4 +129,4 @@ An attacker **manipulates the prompts given to a model** to **override the guard
 > **Exam tip:** "Hidden text on a web page makes an AI assistant do something the user never asked" points to indirect prompt injection. "User tells the chatbot to ignore its instructions" points to direct prompt injection.
 
 ## 7. Code execution and session hijacking 
-- 
+- Code executun comes from modern AI tools generating and executing codes 
