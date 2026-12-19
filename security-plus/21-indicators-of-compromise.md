@@ -11,3 +11,5 @@
 
 2. SHA-256
 - 256 digest hash digest and 64 bit hexadecimal string 
+- It is used by modern appplications 
+
