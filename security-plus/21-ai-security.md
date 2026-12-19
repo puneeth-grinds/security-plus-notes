@@ -95,4 +95,6 @@ A model generates **plausible information with full confidence, but the informat
 - The act of by passing the built in guard reais of a model in order to get it to preoduce coontet or behavior that the modl is desifgned to refuse 
 
 1. Role-play attacks
-- The attackers tells the model to be 
+- The attackers tells the model to be a role ogten a bad one 
+
+2. 
