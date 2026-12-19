@@ -146,3 +146,6 @@ An attacker **manipulates the prompts given to a model** to **override the guard
 
 1. Token thedy againstr AI APIs
 - If an attacker can steak an AI API key they can hijack an orgs data and use from their money and also access orev conversation s
+
+2. Converation con text tyakeovewr
+- 
