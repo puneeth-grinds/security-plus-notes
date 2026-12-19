@@ -140,3 +140,6 @@ An attacker **captures legitimate authentication or session data** travelling ac
 4. Credential exploitation 
 - Exploit credential they have harvested 
 
+- Preventions
+1. Least privilige
+2. 
