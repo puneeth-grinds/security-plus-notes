@@ -12,3 +12,6 @@
 
 3. Create an attack surface
 - An attacker can exploit model bias and create various risk attacks 
+
+- Explainability
+- Clearly explaion why an AI model produced an certain otput 
