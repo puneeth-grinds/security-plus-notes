@@ -174,3 +174,4 @@ The attacker **tricks a system into believing** that a legitimate user or server
 - An attacker manipulatyed a files path supplied to a web application to access files outside the directory the application was intrnded t acess
 '
 - they cna reach the files root and access critical sensitrive infomatio 
+- attackers can use encoding tricks to bypass weak filters
