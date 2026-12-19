@@ -143,4 +143,5 @@ An attacker **captures legitimate authentication or session data** travelling ac
 - Preventions
 1. Least privilige
 2. Rapid patching 
-3. 
+3. Hardening of configs
+4. 
