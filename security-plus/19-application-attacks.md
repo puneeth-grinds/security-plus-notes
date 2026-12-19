@@ -218,4 +218,5 @@ An attacker **manipulates a file path** supplied to a web application to access 
 - Prevention Policy
 1. Strong password policy
 2. Account lockout polic - After few attempts lockout 
-3. 
+3. Rate limiting 
+4. 
