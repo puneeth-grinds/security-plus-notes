@@ -117,3 +117,6 @@ An attacker **captures legitimate authentication or session data** travelling ac
 🔑 Replay works because the captured data is **valid**. The defenses make a captured message **expire** (timestamps, short-lived tokens) or become **single-use** (nonces).
 
 > **Exam tip:** "Same transaction processed multiple times" or "captured token reused" points to a replay attack. "Number used once" points to a nonce. "NTLM hash used without cracking" points to pass-the-hash.
+
+## 6. Privilige escalation 
+- When an attacker gains permission or rights that he is not supposed to have 
