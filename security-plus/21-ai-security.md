@@ -47,3 +47,7 @@ A **black box model** is one where you can see the **input going in and the outp
 > **Exam tip:** "Who is responsible when the AI gets it wrong" points to accountability. "Disclosing training data and limitations" points to transparency. "Fake video of an executive giving instructions" points to a deepfake.
 
 ## 3. Data Loss and Privacy
+- Data loss occurs when sensitive information leaks out through AI
+- It can occur in two ways:
+    1. Model training data 
+    2. 
