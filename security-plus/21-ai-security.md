@@ -128,30 +128,29 @@ An attacker **manipulates the prompts given to a model** to **override the guard
 
 > **Exam tip:** "Hidden text on a web page makes an AI assistant do something the user never asked" points to indirect prompt injection. "User tells the chatbot to ignore its instructions" points to direct prompt injection.
 
-## 7. Code execution and session hijacking 
-- Code executun comes from modern AI tools generating and executing codes 
+## 7. Code Execution and Session Hijacking
 
-1. Ai generated insecure code 
-- AI generating code with not perfectly secure code 
+### Code execution
 
-2. AI generated maliciouys code or jailbreaks 
-- An attackjer generating malciioys code bcause attacker maniouated it to jailbreak 
+Modern AI tools **generate and execute code**, which creates new risk.
 
-3. AI executed malicioys code 
-- When an model has access to certain locations or systems, an attacker can jaibreal the AI to execute maliciouys code 
+| Risk | What happens |
+|---|---|
+| **AI-generated insecure code** | The AI produces code that is **not perfectly secure** |
+| **AI-generated malicious code** | An attacker **jailbreaks** the model so it generates malicious code |
+| **AI-executed malicious code** | If the model has **access to certain locations or systems**, an attacker can jailbreak it into **running malicious code** there |
 
-- Session hijacking - attacker when takes an authenticated user session is stole 
+### Session hijacking
 
-- Ai session heackin takes the same idea and appli es to an conversation with AI
+**Session hijacking** is when an attacker **steals an authenticated user's session** and acts as that user. **AI session hijacking** applies the same idea to conversations with AI.
 
-1. Token thedy againstr AI APIs
-- If an attacker can steak an AI API key they can hijack an orgs data and use from their money and also access orev conversation s
+| Attack | How it works |
+|---|---|
+| **Token theft against AI APIs** | If an attacker steals an **AI API key**, they can **hijack the organization's data**, **spend its money**, and **access previous conversations** |
+| **Conversation context takeover** | When an AI agent holds a **long conversation**, an attacker can inject an **indirect prompt injection** into it and cause harm |
+| **Evil twin chatbot** | An attacker sets up a **fake AI agent impersonating a real one** and **steals credentials** |
+| **Plugin or tool hijacking** | An attacker **compromises a third-party plugin** connected to an AI platform, and every user who invokes it can be harmed |
 
-2. Converation con text tyakeovewr
-- When an AI agent maintains  a loing convesation an attacker can inject indi rect prompt injection and can cause hartm 
+🔑 The more **access and autonomy** an AI has, the worse a successful jailbreak or hijack becomes.
 
-3. Evil twin chatbot
-- An attacker can setup a bad AI agent impersonating a rewal one and can steal credentials from you 
-
-4. Plugin or tool hijacking 
-- when an attacker can com prom ose an third party plugin connect to an AI platform which ther users who incoke it can be harmed 
+> **Exam tip:** "Stolen API key used to run up charges and read old chats" points to token theft. "Fake chatbot that asks users to log in" points to an evil twin chatbot. "Compromised third-party add-on" points to plugin hijacking.
