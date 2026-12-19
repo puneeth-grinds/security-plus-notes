@@ -243,4 +243,6 @@ A technique attackers use to **discover which usernames are valid** on a target 
 - Like Approve; yes or no 
 - move to number matching system 
 
-2. 
+2. SIM Swapping 
+- MFA is sent through SMS, so attacker ports the users sim to attacker 
+- so SMS based MFA will go to the attacker 
