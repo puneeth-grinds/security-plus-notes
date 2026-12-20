@@ -184,4 +184,7 @@ An attacker crafts **adversarial input** designed to make a model **produce a wr
 1. Integrity posioning
 - The attacker tampers with the trainigf data so it gives wrong output for a certain input 
 
-2. 
+2. Availability Poisoning 
+- The attacker tries to degarade the overall accuracy of the model so it become unreliable across the board 
+
+3. Backdoor poisoning 
