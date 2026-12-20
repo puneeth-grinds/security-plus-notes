@@ -38,3 +38,6 @@ The foundational technology that **controls which network traffic is allowed to 
 🔑 Stateless asks "**does this packet match a rule?**" Stateful asks "**does this packet belong to a connection I already know?**" Layer 4 looks at the **envelope**; Layer 7 looks **inside**.
 
 > **Exam tip:** "Firewall that remembers active connections" points to stateful. "Inspects application content to block malicious payloads" points to a Layer 7 firewall, or NGFW.
+
+- UTM - Unified threat management - A single device that bundles multiple security fuinctiuuons into one box 
+## 3. Web application Firewall
