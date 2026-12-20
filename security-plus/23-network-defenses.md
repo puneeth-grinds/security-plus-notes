@@ -90,3 +90,8 @@ A **Layer 7 security device** that sits **in front of the web application** and 
 
 1. Rogue access points
 - Any unauthoriuzed wirless points connected to the org network 
+
+2. Evil twin 
+- Access point to impersonate a legitimate one 
+
+3. 
