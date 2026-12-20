@@ -42,3 +42,5 @@ The foundational technology that **controls which network traffic is allowed to 
 - UTM - Unified threat management - A single device that bundles multiple security fuinctions into one box 
 
 ## 3. Web application Firewall
+- A layer 7 security device and sits infront of your network and can inspect everu http and https traffic comning in
+ 
