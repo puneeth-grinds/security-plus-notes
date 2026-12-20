@@ -163,4 +163,5 @@ Many organizations use **a combination of both**, called **SSE** (Security Servi
 4. Honeytoken 
 - Fake data, and alerted when uysed
 
-5. 
+5. Canary account 
+- Fake human account that can gain attacker interest 
