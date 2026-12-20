@@ -94,4 +94,5 @@ A **Layer 7 security device** that sits **in front of the web application** and 
 2. Evil twin 
 - Access point to impersonate a legitimate one 
 
-3. 
+3. Unauthorized clients and adhoc networks 
+- 
