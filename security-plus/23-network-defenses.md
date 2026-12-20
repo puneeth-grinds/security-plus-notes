@@ -39,5 +39,5 @@ The foundational technology that **controls which network traffic is allowed to 
 
 > **Exam tip:** "Firewall that remembers active connections" points to stateful. "Inspects application content to block malicious payloads" points to a Layer 7 firewall, or NGFW.
 
-- UTM - Unified threat management - A single device that bundles multiple security fuinctiuuons into one box 
+- UTM - Unified threat management - A single device that bundles multiple security fuinctions into one box 
 ## 3. Web application Firewall
