@@ -196,4 +196,7 @@ An attacker crafts **adversarial input** designed to make a model **produce a wr
 1. Model theft 
 - Occurs when an attacker steals or recreates a proprietarty model itself 
 
-2. 
+2. Model inversion 
+- when an attacker uses a deployed model to reconstruct sensitive infromation about the data the model was trained on 
+
+3. 
