@@ -108,4 +108,4 @@ Wireless networks are **tricky to defend because the coverage area is very large
 - But dont offer much security 
 
 2. 802.1X
-- 
+- IEEE standrd for port based NAC and used in many enterprise
