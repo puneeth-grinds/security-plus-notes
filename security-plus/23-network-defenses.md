@@ -4,3 +4,7 @@
 
 ## 1. Network Segmentation 
 - The process of dividing a single flat network into smaller, isolated xones and then enforcing strct rules about which zones are allowed to talk to each other 
+
+1. VLANS
+- Virutal local area network
+- 
