@@ -95,4 +95,4 @@ A **Layer 7 security device** that sits **in front of the web application** and 
 - Access point to impersonate a legitimate one 
 
 3. Unauthorized clients and adhoc networks 
-- 
+- Can detect when an corportate laptop acts as a adhoc co nnection. points or starts sharing its conenction 
