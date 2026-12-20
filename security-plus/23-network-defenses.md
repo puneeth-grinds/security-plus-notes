@@ -105,3 +105,7 @@ Wireless networks are **tricky to defend because the coverage area is very large
 
 1. Captive portals
 - It is the webpage which makes user accept use policy
+- But dont offer much security 
+
+2. 802.1X
+- 
