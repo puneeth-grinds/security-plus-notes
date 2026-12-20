@@ -143,4 +143,4 @@ NAC **decides whether a device is allowed to join the corporate network at all**
 
 3. DMARC - Comibnations of both 
 
-4. 
+4. BIMI - Lets a domain owner publish, in their DNS, a pointer to a logo image and an optional verified mark certificate
