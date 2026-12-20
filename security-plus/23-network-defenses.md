@@ -68,4 +68,4 @@ A **Layer 7 security device** that sits **in front of the web application** and 
 
 2. Host based Intrusion detection system  and Host based Intrusion Pevention system
 - Also called as HIPS, HIDS
-- 
+- Run as an agent on a workstation and monitor the activitiy of the host and perform actions 
