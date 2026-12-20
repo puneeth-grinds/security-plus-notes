@@ -133,7 +133,7 @@ NAC **decides whether a device is allowed to join the corporate network at all**
 2. Centralized proxy solutions 
 - It is network based to perfrom the aboe operations
 
-- Multiple
+- Multiple orgs does a combinatio nof both called as SSE 
 
 
 
