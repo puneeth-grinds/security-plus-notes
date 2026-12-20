@@ -82,3 +82,5 @@ A **Layer 7 security device** that sits **in front of the web application** and 
 🔑 IDS **detects and alerts**. IPS **detects and blocks**. Signature-based catches **known** attacks; anomaly-based can catch **new** ones but produces more **false positives**.
 
 > **Exam tip:** "Alerts the SOC but does not stop the traffic" points to an IDS. "Automatically drops the malicious traffic" points to an IPS. "Agent installed on a server" points to a host-based system. "Baseline of normal behavior" points to anomaly-based detection.
+
+## 5. Wireless Intrusion prevention 
