@@ -191,3 +191,7 @@ An attacker crafts **adversarial input** designed to make a model **produce a wr
 - Inserts hidden trigger part to the training data so whenever it sees that trigger it provides an certain output and somtimes it can be a backdoor for an attacker 
 
 ## 10. Model manipulation 
+-  A broad category that attacks the LLM's 
+
+1. Model theft 
+- 
