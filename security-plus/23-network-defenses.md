@@ -16,3 +16,6 @@ Dividing a single flat network into **smaller, isolated zones** and then **enfor
 🔑 VLAN = **Layer 2**. Subnet = **Layer 3**. The DMZ is where **internet-facing servers** sit so a breach does not land on the internal network.
 
 > **Exam tip:** "Place public web servers where a compromise cannot reach the internal network" points to a screened subnet (DMZ). "Control traffic between cloud workloads" points to security groups.
+
+## 2. Firewalls
+- Foundational technology which controls which network traffic is allowed to go 
