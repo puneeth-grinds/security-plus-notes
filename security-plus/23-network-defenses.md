@@ -65,3 +65,7 @@ A **Layer 7 security device** that sits **in front of the web application** and 
 1. Network based Intrusion detection system  and Network based Intrusion Pevention system
 - Also called as NIDS,  NIPS
 - Sits between the networks and monitors all ther traffic going through the netwoek and alerts or drops the traffic 
+
+2. Host based Intrusion detection system  and Host based Intrusion Pevention system
+- Also called as HIPS, HIDS
+- 
