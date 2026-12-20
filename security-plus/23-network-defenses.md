@@ -125,4 +125,5 @@ NAC **decides whether a device is allowed to join the corporate network at all**
 - Data flowing withiun th network 
 
 3. data in use 
-- data bei nf processes
+- data bei nf processes/ data being actively manopulated on a endpoint 
+
