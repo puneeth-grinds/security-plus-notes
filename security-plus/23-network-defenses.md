@@ -45,5 +45,5 @@ The foundational technology that **controls which network traffic is allowed to 
 - A layer 7 security device and sits infront of your network and can inspect everu http and https traffic comning in
 - Traditional firewall cna onlu see traffic going to port 443, but WAF is inteliget and can undestand the traffiuc coming in a more intellifentr way 
 
-12. Signature based protection againstr werb attacks
-- 
+1. Signature based protection againstr werb attacks
+- It can detect the most common known attacks like SQL injection and bloick it before reaching the application itsrelf 
