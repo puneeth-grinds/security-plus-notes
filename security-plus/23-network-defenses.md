@@ -62,3 +62,6 @@ A **Layer 7 security device** that sits **in front of the web application** and 
 - It does not block the attackm but akters
 - IPS - Intrusion Pevention system, can detect the suspicious anamoly and block or drop it 
  
+1. Network based Intrusion detection system  and Network based Intrusion Pevention system
+ - Also called as NIDS,  NIPS
+ 
