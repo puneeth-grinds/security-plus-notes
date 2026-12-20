@@ -28,3 +28,6 @@ Dividing a single flat network into **smaller, isolated zones** and then **enfor
 - Keeps a state table fo every active connection passing through 
 
 - Rules are evaluated from top to bottom 
+
+- Layer 4 and Layer 7 fireall
+- Layer 4 firewall is called as a traditional firewall it makes decision based only on the transport layer iunformation 
