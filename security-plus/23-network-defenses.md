@@ -39,23 +39,20 @@ The foundational technology that **controls which network traffic is allowed to 
 
 > **Exam tip:** "Firewall that remembers active connections" points to stateful. "Inspects application content to block malicious payloads" points to a Layer 7 firewall, or NGFW.
 
-- UTM - Unified threat management - A single device that bundles multiple security fuinctions into one box 
+**UTM** (Unified Threat Management) is a **single device that bundles multiple security functions into one box**.
 
-## 3. Web application Firewall
-- A layer 7 security device and sits infront of your network and can inspect everu http and https traffic comning in
-- Traditional firewall cna onlu see traffic going to port 443, but WAF is inteliget and can undestand the traffiuc coming in a more intellifentr way 
+## 3. Web Application Firewall (WAF)
 
-1. Signature based protection againstr werb attacks
-- It can detect the most common known attacks like SQL injection and bloick it before reaching the application itsrelf 
+A **Layer 7 security device** that sits **in front of the web application** and **inspects every HTTP and HTTPS request** coming in. A traditional firewall only sees that traffic is going to **port 443**, while a WAF **understands what the traffic actually contains**.
 
-2. Anamolu and behavipr based protection 
-- ML based; firewall examne and learn from. app behavior and flag som ethign abnormal 
+| Capability | How it works |
+|---|---|
+| **Signature-based protection** | Detects **common known web attacks**, such as **SQL injection**, and **blocks them before they reach the application** |
+| **Anomaly and behavior-based protection** | **ML-based**: the WAF **learns the application's normal behavior** and flags anything abnormal |
+| **Rate limiting** | Lets only a **set number of requests** through in a given time frame |
+| **Bot management and DDoS protection** | Protects against **DDoS and bot attacks** |
+| **Virtual patching** | You write a rule that **blocks a certain type of request until the real patch is applied** |
 
-3. Rate limiting request
-- Lets only a certain amount of request passthrough in a given time frame 
+🔑 A **traditional firewall** asks "**which port?**" A **WAF** asks "**what is this web request trying to do?**" **Virtual patching** buys time while the application is fixed.
 
-4. Bot management and DDoS
-- Provides protection against DDoS and bot attacks 
-
-5. Virutal patching 
-- a WAF can let ytou writew a rulw wher it canb b lock a certain ty pe of request iuntil the patching is done 
+> **Exam tip:** "A known SQL injection flaw cannot be patched for two weeks" points to virtual patching on a WAF. "Traffic to port 443 is allowed, but the web requests are malicious" is the case a WAF catches and a traditional firewall misses.
