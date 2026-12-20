@@ -160,4 +160,7 @@ Many organizations use **a combination of both**, called **SSE** (Security Servi
 3. Honeyfule
 - A single decoy document panted in areal server to make attacker look it is important but it i a lure trap 
 
-4. 
+4. Honeytoken 
+- Fake data, and alerted when uysed
+
+5. 
