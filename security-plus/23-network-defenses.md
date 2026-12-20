@@ -157,4 +157,7 @@ Many organizations use **a combination of both**, called **SSE** (Security Servi
 2. Honeynet
 - a whole network of honeypots to makeit look like a realistic one and then study the attacker 
 
-3. 
+3. Honeyfule
+- A single decoy document panted in areal server to make attacker look it is important but it i a lure trap 
+
+4. 
