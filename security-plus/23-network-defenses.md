@@ -127,3 +127,5 @@ NAC **decides whether a device is allowed to join the corporate network at all**
 3. data in use 
 - data bei nf processes/ data being actively manopulated on a endpoint 
 
+1. Agent based archtiecture
+- Agents are installed on the deviuce and it does the monitorin g 
