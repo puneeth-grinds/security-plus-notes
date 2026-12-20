@@ -99,3 +99,6 @@ Wireless networks are **tricky to defend because the coverage area is very large
 🔑 A WIPS **watches the airwaves**, not just the wired network, and it can **actively disconnect** the attacker with deauthentication frames.
 
 > **Exam tip:** "Detect an unauthorized access point plugged into the network" points to rogue AP detection. "Fake access point copying the company's network name" points to an evil twin. "Monitors the radio spectrum around the building" points to WIPS.
+
+## 6. Network Access Controls - NAC
+- It decides if the network is even allowed to join the corportal network 
