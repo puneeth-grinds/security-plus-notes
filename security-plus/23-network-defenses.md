@@ -7,4 +7,4 @@
 
 1. VLANS
 - Virutal local area network
-- 
+- Logical broadcast domain on layer switch 2 
