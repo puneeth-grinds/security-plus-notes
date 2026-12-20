@@ -131,4 +131,6 @@ NAC **decides whether a device is allowed to join the corporate network at all**
 - Agents are installed on the deviuce and it does the monitorin g 
 
 2. Centralized proxy solutions 
-- 
+- Bring multiple secure operations ina single umbrella and helps manage things 
+
+3. 
