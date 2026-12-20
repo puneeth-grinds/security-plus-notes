@@ -53,3 +53,7 @@ The foundational technology that **controls which network traffic is allowed to 
 
 3. Rate limiting request
 - Lets only a certain amount of request passthrough in a given time frame 
+
+4. Bot management and DDoS
+- Provides protection against DDoS and bot attacks 
+
