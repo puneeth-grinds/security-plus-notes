@@ -118,3 +118,11 @@ NAC **decides whether a device is allowed to join the corporate network at all**
 - Inspect data across nertwork and decides what can enter and what can leave the network 
 - DLP is principle of stopping sensitive data leave network 
 
+1. data at rest
+- Data not used and is stored
+
+2. Data in motion 
+- Data flowing withiun th network 
+
+3. data in use 
+- data bei nf processes
