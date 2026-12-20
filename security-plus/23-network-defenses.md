@@ -148,20 +148,18 @@ Many organizations use **a combination of both**, called **SSE** (Security Servi
 
 > **Exam tip:** "List of servers allowed to send for the domain" points to SPF. "Digitally signed to prove it was not altered" points to DKIM. "Reject spoofed email that fails SPF and DKIM and report on it" points to DMARC. "Brand logo in the inbox" points to BIMI.
 
-## 9. Deception Technology 
-- Flips the attacks to attacker and lure them to traps
+## 9. Deception Technology
 
-1. HoneyPots
-- A single decoy system that ios intentionally exposed to attackers 
+Deception **turns the tables on the attacker**: it **lures them into traps** so defenders can **detect and study them**.
 
-2. Honeynet
-- a whole network of honeypots to makeit look like a realistic one and then study the attacker 
+| Type | What it is |
+|---|---|
+| **Honeypot** | A **single decoy system** that is **intentionally exposed to attackers** |
+| **Honeynet** | A **whole network of honeypots** built to look like a **realistic environment**, used to **study the attacker** |
+| **Honeyfile** | A **single decoy document planted on a real server** to look important. It is a **lure** |
+| **Honeytoken** | **Fake data** that **raises an alert when it is used** |
+| **Canary account** | A **fake user account** designed to **attract the attacker's interest** |
 
-3. Honeyfule
-- A single decoy document panted in areal server to make attacker look it is important but it i a lure trap 
+🔑 Honeypot = **one decoy system**. Honeynet = **a network of them**. Honeyfile = **a decoy document**. Honeytoken = **fake data that alerts on use**. **Any access to a decoy is suspicious**, because no legitimate user should touch it.
 
-4. Honeytoken 
-- Fake data, and alerted when uysed
-
-5. Canary account 
-- Fake human account that can gain attacker interest 
+> **Exam tip:** "Single decoy server to attract attackers" points to a honeypot. "Realistic fake network to study attacker behavior" points to a honeynet. "Fake credentials or record that alerts when used" points to a honeytoken. "Fake admin account nobody should log into" points to a canary account.
