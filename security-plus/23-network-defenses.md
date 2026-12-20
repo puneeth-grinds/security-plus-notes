@@ -47,3 +47,9 @@ The foundational technology that **controls which network traffic is allowed to 
 
 1. Signature based protection againstr werb attacks
 - It can detect the most common known attacks like SQL injection and bloick it before reaching the application itsrelf 
+
+2. Anamolu and behavipr based protection 
+- ML based; firewall examne and learn from. app behavior and flag som ethign abnormal 
+
+3. Rate limiting request
+- Lets only a certain amount of request passthrough in a given time frame 
