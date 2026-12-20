@@ -164,4 +164,5 @@ Modern AI tools **generate and execute code**, which creates new risk.
 2. Adversial Example in NLP
 - Subtle text changes, synonm swaods etc. are done to fool the system 
 
-3. 
+3. Evasion against modern malware
+- Moden EDR tools use models to detect malware so attackers use padding etc. techniques to fool the model 
