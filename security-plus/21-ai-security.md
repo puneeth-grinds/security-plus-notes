@@ -157,3 +157,6 @@ Modern AI tools **generate and execute code**, which creates new risk.
 
 ## 8. Evasion Attacks 
 - Occurs when an attacker crafts adversial input desgined to makle a model produce a wrong answer at inference time, without ever chaning the model itself 
+
+1. Adversial Examples in Images
+- adding tiny mathematical calculations to an image and fool the model
