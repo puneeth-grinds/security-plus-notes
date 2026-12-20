@@ -23,3 +23,6 @@ Dividing a single flat network into **smaller, isolated zones** and then **enfor
 1. Stateless firewall
 - Examines each packet in isolation, checks the ruleset and drops or allows
 - It does not remember the previous packets 
+
+2. Stateful firewall
+- Keeps a state table fo every active connection passing through 
