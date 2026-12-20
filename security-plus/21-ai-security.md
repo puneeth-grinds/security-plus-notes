@@ -176,3 +176,5 @@ Modern AI tools **generate and execute code**, which creates new risk.
 1. White box attack 
 - The attacker has full knowledghe pof te model, its architecture amd its weights, which lts them mathematically calculater the exact by pass needed 
 
+2. Black box attack
+- See only input and output of the model and doesntr know whats happening under the hood 
