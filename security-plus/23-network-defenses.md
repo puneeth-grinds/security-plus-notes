@@ -1,22 +1,18 @@
-# Domain 4 - Network defenses 
+# Domain 4 - Network Defenses
 
-- The set of controls that monitor network and keep attackers out of the org
+The set of controls that **monitor the network and keep attackers out of the organization**.
 
-## 1. Network Segmentation 
-- The process of dividing a single flat network into smaller, isolated xones and then enforcing strct rules about which zones are allowed to talk to each other 
+## 1. Network Segmentation
 
-1. VLANS
-- Virutal local area network
-- Logical broadcast domain on layer switch 2 
-- Single switch can be microsegmented to different zones or domains 
+Dividing a single flat network into **smaller, isolated zones** and then **enforcing strict rules about which zones may talk to each other**.
 
-2. subvnets
-- Layer 3 segmentation 
-- Breaking IP ranges into smaller subnets 
+| Method | How it works |
+|---|---|
+| **VLAN** (Virtual LAN) | A **logical broadcast domain on a Layer 2 switch**. A single switch can be divided into **multiple separate zones** |
+| **Subnets** | **Layer 3** segmentation: breaking an IP range into **smaller subnets** |
+| **Screened subnet / DMZ** | An **isolated network segment between the trusted internal network and the untrusted internet** |
+| **Security groups** | The **cloud-native way** to segment at a fine level (microsegmentation). A kind of **virtual firewall** |
 
-3. Screened Subnets/ DMZ
-- Isolated network segments that sits between trusted internal network and untrusted internet 
+🔑 VLAN = **Layer 2**. Subnet = **Layer 3**. The DMZ is where **internet-facing servers** sit so a breach does not land on the internal network.
 
-4. Security groups
-- Cloud native way of making microsegmentation in cloud
-- A kind of firewall
+> **Exam tip:** "Place public web servers where a compromise cannot reach the internal network" points to a screened subnet (DMZ). "Control traffic between cloud workloads" points to security groups.
