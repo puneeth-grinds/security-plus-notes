@@ -115,4 +115,4 @@ NAC **decides whether a device is allowed to join the corporate network at all**
 > **Exam tip:** "Hotel or guest Wi-Fi page that asks users to accept terms" points to a captive portal. "Authenticate a device before the switch port is enabled" points to 802.1X. "Quarantine a laptop with outdated patches" points to posture checking.
 
 ## 7. Content Filtering and DLP
-- 
+- Inspect data across nertwork and decides what can enter and what can leave the network 
