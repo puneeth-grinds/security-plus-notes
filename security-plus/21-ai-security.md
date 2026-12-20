@@ -156,3 +156,4 @@ Modern AI tools **generate and execute code**, which creates new risk.
 > **Exam tip:** "Stolen API key used to run up charges and read old chats" points to token theft. "Fake chatbot that asks users to log in" points to an evil twin chatbot. "Compromised third-party add-on" points to plugin hijacking.
 
 ## 8. Evasion Attacks 
+- Occurs when an attacker crafts adversial input desgined to makle a model produce a wrong answer at inference time, without ever chaning the model itself 
