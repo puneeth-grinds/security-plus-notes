@@ -168,4 +168,7 @@ Modern AI tools **generate and execute code**, which creates new risk.
 - Moden EDR tools use models to detect malware so attackers use padding etc. techniques to fool the model 
 
 4. Evasion against Biometric and facial recognition 
+- Adversial glases, makeup patterns and 4d printed masks tro fool the mdoel 
+
+5. Evasion againsr fraud and Recommendation model
 - 
