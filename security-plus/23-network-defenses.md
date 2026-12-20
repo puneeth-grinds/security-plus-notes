@@ -150,3 +150,6 @@ Many organizations use **a combination of both**, called **SSE** (Security Servi
 
 ## 9. Deception Technology 
 - Flips the attacks to attacker and lure them to traps
+
+1. HoneyPots
+- A single decoy system that ios intentionally exposed to attackers 
