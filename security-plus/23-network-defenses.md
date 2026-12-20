@@ -98,4 +98,4 @@ A **Layer 7 security device** that sits **in front of the web application** and 
 - Can detect when an corportate laptop acts as a adhoc co nnection. points or starts sharing its conenction 
 
 4. Brute force and known wireless exploit suigbnatures
-- 
+- Sigantures which are known for bruteforce
