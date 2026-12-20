@@ -74,4 +74,7 @@ A **Layer 7 security device** that sits **in front of the web application** and 
 - Based on common known patterns 
 
 2. Anaoloy based detection 
-- 
+- systen builds a baseline of norimal behavior and alerts 
+
+3. Behavior based 
+- Combines both signature and anamokly and then matyches to framework based on. the activit happening 
