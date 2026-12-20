@@ -113,3 +113,6 @@ NAC **decides whether a device is allowed to join the corporate network at all**
 🔑 A captive portal is about **agreement**, not **security**. 802.1X controls **who** gets a port, and posture checking controls **whether the device is healthy enough**.
 
 > **Exam tip:** "Hotel or guest Wi-Fi page that asks users to accept terms" points to a captive portal. "Authenticate a device before the switch port is enabled" points to 802.1X. "Quarantine a laptop with outdated patches" points to posture checking.
+
+## 7. Content Filtering and DLP
+- 
