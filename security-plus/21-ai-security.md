@@ -171,4 +171,8 @@ Modern AI tools **generate and execute code**, which creates new risk.
 - Adversial glases, makeup patterns and 4d printed masks tro fool the mdoel 
 
 5. Evasion againsr fraud and Recommendation model
-- 
+- A attacker who undestands how an fraud detectore model scores a transaction can y pass b making ecessary change s
+
+1. White box attack 
+- The attacker has full knowledghe pof te model, its architecture amd its weights, which lts them mathematically calculater the exact by pass needed 
+
