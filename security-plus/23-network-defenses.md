@@ -87,3 +87,6 @@ A **Layer 7 security device** that sits **in front of the web application** and 
 - Are tricky to defend as the area is very big 
 - WIPS is  a system that matches over radio frequency spectrum around the facility and protects against attacks 
 - It can alert or perform deauthenticated frames and block the attack 
+
+1. Rogue access points
+- Any unauthoriuzed wirless points connected to the org network 
