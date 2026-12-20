@@ -137,4 +137,10 @@ NAC **decides whether a device is allowed to join the corporate network at all**
 
 
 ## 8. Email security 
-- 
+1. SPF - List of IP addresses that can send emails from a vertain domain 
+
+2. DKIM - Cryptographic signature on. the email to verify
+
+3. DMARC - Comibnations of both 
+
+4. 
