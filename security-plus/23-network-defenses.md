@@ -115,32 +115,35 @@ NAC **decides whether a device is allowed to join the corporate network at all**
 > **Exam tip:** "Hotel or guest Wi-Fi page that asks users to accept terms" points to a captive portal. "Authenticate a device before the switch port is enabled" points to 802.1X. "Quarantine a laptop with outdated patches" points to posture checking.
 
 ## 7. Content Filtering and DLP
-- Inspect data across nertwork and decides what can enter and what can leave the network 
-- DLP is principle of stopping sensitive data leave network 
 
-1. data at rest
-- Data not used and is stored
+**Content filtering** inspects data across the network and **decides what can enter and what can leave**. **DLP** (Data Loss Prevention) is the practice of **stopping sensitive data from leaving the network**.
 
-2. Data in motion 
-- Data flowing withiun th network 
+| Data state | Meaning |
+|---|---|
+| **Data at rest** | Data that is **stored and not being used** |
+| **Data in motion** | Data **flowing across the network** |
+| **Data in use** | Data **being processed or actively manipulated on an endpoint** |
 
-3. data in use 
-- data bei nf processes/ data being actively manopulated on a endpoint 
+| DLP architecture | How it works |
+|---|---|
+| **Agent-based** | **Agents are installed on the device** and do the monitoring there |
+| **Centralized proxy** | **Network-based**: traffic passes through a proxy that performs the inspection |
 
-1. Agent based archtiecture
-- Agents are installed on the deviuce and it does the monitorin g 
+Many organizations use **a combination of both**, called **SSE** (Security Service Edge).
 
-2. Centralized proxy solutions 
-- It is network based to perfrom the aboe operations
+🔑 Agents see **data in use** on the endpoint; a proxy sees **data in motion** on the network. SSE combines both.
 
-- Multiple orgs does a combinatio nof both called as SSE 
+> **Exam tip:** "Stop employees from copying files to a USB drive or pasting them into a personal app" points to agent-based DLP. "Inspect all outbound web traffic for sensitive data" points to a centralized proxy. "Combine both approaches" points to SSE.
 
+## 8. Email Security
 
-## 8. Email security 
-1. SPF - List of IP addresses that can send emails from a vertain domain 
+| Control | How it works |
+|---|---|
+| **SPF** (Sender Policy Framework) | A DNS record listing the **IP addresses allowed to send email for a domain** |
+| **DKIM** (DomainKeys Identified Mail) | A **cryptographic signature on the email** that lets the receiver **verify it is authentic and unaltered** |
+| **DMARC** (Domain-based Message Authentication, Reporting and Conformance) | **Builds on SPF and DKIM**: tells receivers **what to do when a check fails** (none, quarantine or reject) and **sends reports back to the domain owner** |
+| **BIMI** (Brand Indicators for Message Identification) | Lets a domain owner **publish a pointer in DNS to a logo image** (and an optional **verified mark certificate**) so the **logo shows in the recipient's inbox** |
 
-2. DKIM - Cryptographic signature on. the email to verify
+🔑 SPF = **which servers**. DKIM = **which signature**. DMARC = **what to do on failure, plus reporting**. BIMI = **the logo**, and it only works once DMARC is enforced.
 
-3. DMARC - Comibnations of both 
-
-4. BIMI - Lets a domain owner publish, in their DNS, a pointer to a logo image and an optional verified mark certificate
+> **Exam tip:** "List of servers allowed to send for the domain" points to SPF. "Digitally signed to prove it was not altered" points to DKIM. "Reject spoofed email that fails SPF and DKIM and report on it" points to DMARC. "Brand logo in the inbox" points to BIMI.
