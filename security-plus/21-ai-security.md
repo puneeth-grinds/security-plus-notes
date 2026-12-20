@@ -194,4 +194,6 @@ An attacker crafts **adversarial input** designed to make a model **produce a wr
 -  A broad category that attacks the LLM's 
 
 1. Model theft 
-- 
+- Occurs when an attacker steals or recreates a proprietarty model itself 
+
+2. 
