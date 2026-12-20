@@ -58,3 +58,4 @@ A **Layer 7 security device** that sits **in front of the web application** and 
 > **Exam tip:** "A known SQL injection flaw cannot be patched for two weeks" points to virtual patching on a WAF. "Traffic to port 443 is allowed, but the web requests are malicious" is the case a WAF catches and a traditional firewall misses.
 
 ## 4. Intrusion detection and prevention 
+- IDS - Intrusion detection system is a monitoring tool that analyzes traffic or systemn activity, compares it with what it sees with a detection logic and alerts when something is suspicious 
