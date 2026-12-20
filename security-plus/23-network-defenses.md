@@ -56,3 +56,5 @@ A **Layer 7 security device** that sits **in front of the web application** and 
 🔑 A **traditional firewall** asks "**which port?**" A **WAF** asks "**what is this web request trying to do?**" **Virtual patching** buys time while the application is fixed.
 
 > **Exam tip:** "A known SQL injection flaw cannot be patched for two weeks" points to virtual patching on a WAF. "Traffic to port 443 is allowed, but the web requests are malicious" is the case a WAF catches and a traditional firewall misses.
+
+## 4. Intrusion detection and prevention 
