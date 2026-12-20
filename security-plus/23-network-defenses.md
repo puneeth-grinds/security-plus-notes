@@ -116,3 +116,5 @@ NAC **decides whether a device is allowed to join the corporate network at all**
 
 ## 7. Content Filtering and DLP
 - Inspect data across nertwork and decides what can enter and what can leave the network 
+- DLP is principle of stopping sensitive data leave network 
+
