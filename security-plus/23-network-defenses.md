@@ -57,24 +57,28 @@ A **Layer 7 security device** that sits **in front of the web application** and 
 
 > **Exam tip:** "A known SQL injection flaw cannot be patched for two weeks" points to virtual patching on a WAF. "Traffic to port 443 is allowed, but the web requests are malicious" is the case a WAF catches and a traditional firewall misses.
 
-## 4. Intrusion detection and prevention 
-- IDS - Intrusion detection system is a monitoring tool that analyzes traffic or systemn activity, compares it with what it sees with a detection logic and alerts when something is suspicious 
-- It does not block the attackm but akters
-- IPS - Intrusion Pevention system, can detect the suspicious anamoly and block or drop it 
- 
-1. Network based Intrusion detection system  and Network based Intrusion Pevention system
-- Also called as NIDS,  NIPS
-- Sits between the networks and monitors all ther traffic going through the netwoek and alerts or drops the traffic 
+## 4. Intrusion Detection and Prevention
 
-2. Host based Intrusion detection system  and Host based Intrusion Pevention system
-- Also called as HIPS, HIDS
-- Run as an agent on a workstation and monitor the activitiy of the host and perform actions 
+| System | What it does |
+|---|---|
+| **IDS** (Intrusion Detection System) | A **monitoring tool** that analyzes traffic or system activity, **compares it against detection logic**, and **alerts** when something is suspicious. It **does not block** the attack |
+| **IPS** (Intrusion Prevention System) | Detects the suspicious activity and **blocks or drops it** |
 
-1. signature based detection 
-- Based on common known patterns 
+### Where it runs
 
-2. Anaoloy based detection 
-- systen builds a baseline of norimal behavior and alerts 
+| Placement | How it works |
+|---|---|
+| **NIDS / NIPS** (network-based) | Sits **between networks**, **monitors all traffic** passing through, and **alerts or drops** it |
+| **HIDS / HIPS** (host-based) | Runs as an **agent on a workstation**, **monitors the host's activity** and **takes action** |
 
-3. Behavior based 
-- Combines both signature and anamokly and then matyches to framework based on. the activit happening 
+### Detection methods
+
+| Method | How it works |
+|---|---|
+| **Signature-based** | Matches **common known patterns** |
+| **Anomaly-based** | Builds a **baseline of normal behavior** and **alerts on deviations** |
+| **Behavior-based** | **Combines signature and anomaly detection**, then **matches the activity to a framework** based on what is happening |
+
+🔑 IDS **detects and alerts**. IPS **detects and blocks**. Signature-based catches **known** attacks; anomaly-based can catch **new** ones but produces more **false positives**.
+
+> **Exam tip:** "Alerts the SOC but does not stop the traffic" points to an IDS. "Automatically drops the malicious traffic" points to an IPS. "Agent installed on a server" points to a host-based system. "Baseline of normal behavior" points to anomaly-based detection.
