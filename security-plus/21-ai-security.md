@@ -155,26 +155,25 @@ Modern AI tools **generate and execute code**, which creates new risk.
 
 > **Exam tip:** "Stolen API key used to run up charges and read old chats" points to token theft. "Fake chatbot that asks users to log in" points to an evil twin chatbot. "Compromised third-party add-on" points to plugin hijacking.
 
-## 8. Evasion Attacks 
-- Occurs when an attacker crafts adversial input desgined to makle a model produce a wrong answer at inference time, without ever chaning the model itself 
+## 8. Evasion Attacks
 
-1. Adversial Examples in Images
-- adding tiny mathematical calculations to an image and fool the model
+An attacker crafts **adversarial input** designed to make a model **produce a wrong answer at inference time**, **without ever changing the model itself**.
 
-2. Adversial Example in NLP
-- Subtle text changes, synonm swaods etc. are done to fool the system 
+| Target | How it works |
+|---|---|
+| **Adversarial examples in images** | Adding **tiny mathematical changes** to an image, invisible to humans, that **fool the model** |
+| **Adversarial examples in NLP** | **Subtle text changes**, such as synonym swaps, that fool the system |
+| **Modern malware detection** | EDR tools use models to detect malware, so attackers use techniques like **padding** to fool the model |
+| **Biometric and facial recognition** | **Adversarial glasses, makeup patterns and 3D-printed masks** fool the model |
+| **Fraud and recommendation models** | An attacker who **understands how a fraud model scores a transaction** can make the changes needed to **slip past it** |
 
-3. Evasion against modern malware
-- Moden EDR tools use models to detect malware so attackers use padding etc. techniques to fool the model 
+### How much the attacker knows
 
-4. Evasion against Biometric and facial recognition 
-- Adversial glases, makeup patterns and 4d printed masks tro fool the mdoel 
+| Type | What the attacker has |
+|---|---|
+| **White box attack** | **Full knowledge of the model**: its architecture and weights. This lets them **calculate mathematically the exact bypass** needed |
+| **Black box attack** | Sees **only the input and output** of the model and does not know what happens inside |
 
-5. Evasion againsr fraud and Recommendation model
-- A attacker who undestands how an fraud detectore model scores a transaction can y pass b making ecessary change s
+🔑 In an evasion attack the **model is untouched**. Only the **input** is manipulated.
 
-1. White box attack 
-- The attacker has full knowledghe pof te model, its architecture amd its weights, which lts them mathematically calculater the exact by pass needed 
-
-2. Black box attack
-- See only input and output of the model and doesntr know whats happening under the hood 
+> **Exam tip:** "Sticker or tiny pixel changes make a classifier misread a sign" points to an adversarial example. "Attacker has the model's weights and architecture" points to a white box attack. "Attacker only observes inputs and outputs" points to a black box attack.
