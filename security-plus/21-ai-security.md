@@ -202,4 +202,5 @@ An attacker crafts **adversarial input** designed to make a model **produce a wr
 3. Membershiup infernece attack 
 - The attacker doesnt try to reconstruct the data but can determine whether a specificperson records was a part of the training set
 
-4. 
+4. Adversial reprogramming 
+- The attacker crafts a specific class of inputs that effectively repurpose a deployed miodel to perform a completeky different task than the one it weas designed to do 
