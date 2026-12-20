@@ -102,3 +102,6 @@ Wireless networks are **tricky to defend because the coverage area is very large
 
 ## 6. Network Access Controls - NAC
 - It decides if the network is even allowed to join the corportal network 
+
+1. Captive portals
+- It is the webpage which makes user accept use policy
