@@ -18,18 +18,23 @@ Dividing a single flat network into **smaller, isolated zones** and then **enfor
 > **Exam tip:** "Place public web servers where a compromise cannot reach the internal network" points to a screened subnet (DMZ). "Control traffic between cloud workloads" points to security groups.
 
 ## 2. Firewalls
-- Foundational technology which controls which network traffic is allowed to go 
 
-1. Stateless firewall
-- Examines each packet in isolation, checks the ruleset and drops or allows
-- It does not remember the previous packets 
+The foundational technology that **controls which network traffic is allowed to pass**.
 
-2. Stateful firewall
-- Keeps a state table fo every active connection passing through 
+| Type | How it works |
+|---|---|
+| **Stateless firewall** | Examines **each packet in isolation**, checks it against the ruleset and **allows or drops** it. It **does not remember previous packets** |
+| **Stateful firewall** | Keeps a **state table of every active connection** passing through it |
 
-- Rules are evaluated from top to bottom 
+**Rule order:** rules are evaluated **from top to bottom**.
 
-- Layer 4 and Layer 7 firewall
-- Layer 4 firewall is called as a traditional firewall it makes decision based only on the transport layer iunformation 
-- Layer 7 firewall is a NGFW; it inspects the applkicaion firewall payuload and checks for malicious activitues as well 
+### Layer 4 vs Layer 7 firewalls
 
+| Type | What it inspects |
+|---|---|
+| **Layer 4 firewall** | The **traditional firewall**. Decides using **transport layer information only** |
+| **Layer 7 firewall** (**NGFW**, next-generation firewall) | **Inspects the application payload** and checks for **malicious activity** as well |
+
+🔑 Stateless asks "**does this packet match a rule?**" Stateful asks "**does this packet belong to a connection I already know?**" Layer 4 looks at the **envelope**; Layer 7 looks **inside**.
+
+> **Exam tip:** "Firewall that remembers active connections" points to stateful. "Inspects application content to block malicious payloads" points to a Layer 7 firewall, or NGFW.
