@@ -129,3 +129,6 @@ NAC **decides whether a device is allowed to join the corporate network at all**
 
 1. Agent based archtiecture
 - Agents are installed on the deviuce and it does the monitorin g 
+
+2. Centralized proxy solutions 
+- 
