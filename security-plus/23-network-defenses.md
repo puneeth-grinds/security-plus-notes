@@ -109,3 +109,6 @@ Wireless networks are **tricky to defend because the coverage area is very large
 
 2. 802.1X
 - IEEE standrd for port based NAC and used in many enterprise
+
+3. Endpoint posture and compliance checkin g 
+- Posture checks for the actual state security of the device beefore gicin g access
