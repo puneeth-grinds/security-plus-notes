@@ -180,3 +180,8 @@ An attacker crafts **adversarial input** designed to make a model **produce a wr
 
 ## 9. Data Poisoning
 - Occurs when an attacker injects malicious or carefully manipuilates the training data of the models to make its behavior adversaryb is data posioning 
+
+1. Integrity posioning
+- The attacker tampers with the trainigf data so it gives wrong output for a certain input 
+
+2. 
