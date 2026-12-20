@@ -100,15 +100,16 @@ Wireless networks are **tricky to defend because the coverage area is very large
 
 > **Exam tip:** "Detect an unauthorized access point plugged into the network" points to rogue AP detection. "Fake access point copying the company's network name" points to an evil twin. "Monitors the radio spectrum around the building" points to WIPS.
 
-## 6. Network Access Controls - NAC
-- It decides if the network is even allowed to join the corportal network 
+## 6. Network Access Control (NAC)
 
-1. Captive portals
-- It is the webpage which makes user accept use policy
-- But dont offer much security 
+NAC **decides whether a device is allowed to join the corporate network at all**.
 
-2. 802.1X
-- IEEE standrd for port based NAC and used in many enterprise
+| Method | How it works |
+|---|---|
+| **Captive portal** | A **web page that makes the user accept the acceptable use policy**. It **does not offer much security** |
+| **802.1X** | The **IEEE standard for port-based NAC**, used widely in enterprises |
+| **Endpoint posture and compliance checking** | **Checks the actual security state of the device** (for example patches and antivirus) **before granting access** |
 
-3. Endpoint posture and compliance checkin g 
-- Posture checks for the actual state security of the device beefore gicin g access
+🔑 A captive portal is about **agreement**, not **security**. 802.1X controls **who** gets a port, and posture checking controls **whether the device is healthy enough**.
+
+> **Exam tip:** "Hotel or guest Wi-Fi page that asks users to accept terms" points to a captive portal. "Authenticate a device before the switch port is enabled" points to 802.1X. "Quarantine a laptop with outdated patches" points to posture checking.
