@@ -44,3 +44,6 @@ The foundational technology that **controls which network traffic is allowed to 
 ## 3. Web application Firewall
 - A layer 7 security device and sits infront of your network and can inspect everu http and https traffic comning in
 - Traditional firewall cna onlu see traffic going to port 443, but WAF is inteliget and can undestand the traffiuc coming in a more intellifentr way 
+
+1. Injection attacks
+- 
