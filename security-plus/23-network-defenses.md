@@ -83,19 +83,19 @@ A **Layer 7 security device** that sits **in front of the web application** and 
 
 > **Exam tip:** "Alerts the SOC but does not stop the traffic" points to an IDS. "Automatically drops the malicious traffic" points to an IPS. "Agent installed on a server" points to a host-based system. "Baseline of normal behavior" points to anomaly-based detection.
 
-## 5. Wireless Intrusion prevention 
-- Are tricky to defend as the area is very big 
-- WIPS is  a system that matches over radio frequency spectrum around the facility and protects against attacks 
-- It can alert or perform deauthenticated frames and block the attack 
+## 5. Wireless Intrusion Prevention (WIPS)
 
-1. Rogue access points
-- Any unauthoriuzed wirless points connected to the org network 
+Wireless networks are **tricky to defend because the coverage area is very large**. A **WIPS** is a system that **monitors the radio frequency spectrum around the facility** and **protects against wireless attacks**.
 
-2. Evil twin 
-- Access point to impersonate a legitimate one 
+**Response:** it can **alert**, or **send deauthentication frames** to **block the attack**.
 
-3. Unauthorized clients and adhoc networks 
-- Can detect when an corportate laptop acts as a adhoc co nnection. points or starts sharing its conenction 
+| It detects | What it means |
+|---|---|
+| **Rogue access points** | **Any unauthorized wireless access point connected to the organization's network** |
+| **Evil twin** | An access point that **impersonates a legitimate one** |
+| **Unauthorized clients and ad hoc networks** | Detects when a **corporate laptop acts as an ad hoc connection point** or **starts sharing its connection** |
+| **Brute force and known wireless exploit signatures** | **Signatures of known brute force attacks** and other known wireless exploits |
 
-4. Brute force and known wireless exploit suigbnatures
-- Sigantures which are known for bruteforce
+🔑 A WIPS **watches the airwaves**, not just the wired network, and it can **actively disconnect** the attacker with deauthentication frames.
+
+> **Exam tip:** "Detect an unauthorized access point plugged into the network" points to rogue AP detection. "Fake access point copying the company's network name" points to an evil twin. "Monitors the radio spectrum around the building" points to WIPS.
