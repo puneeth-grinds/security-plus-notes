@@ -17,4 +17,6 @@
 3. Screened Subnets/ DMZ
 - Isolated network segments that sits between trusted internal network and untrusted internet 
 
-4. 
+4. Security groups
+- Cloud native way of making microsegmentation in cloud
+- A kind of firewall
