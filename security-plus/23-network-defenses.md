@@ -57,3 +57,5 @@ The foundational technology that **controls which network traffic is allowed to 
 4. Bot management and DDoS
 - Provides protection against DDoS and bot attacks 
 
+5. Virutal patching 
+- a WAF can let ytou writew a rulw wher it canb b lock a certain ty pe of request iuntil the patching is done 
