@@ -147,3 +147,6 @@ Many organizations use **a combination of both**, called **SSE** (Security Servi
 🔑 SPF = **which servers**. DKIM = **which signature**. DMARC = **what to do on failure, plus reporting**. BIMI = **the logo**, and it only works once DMARC is enforced.
 
 > **Exam tip:** "List of servers allowed to send for the domain" points to SPF. "Digitally signed to prove it was not altered" points to DKIM. "Reject spoofed email that fails SPF and DKIM and report on it" points to DMARC. "Brand logo in the inbox" points to BIMI.
+
+## 9. Deception Technology 
+- 
