@@ -3,3 +3,4 @@
 - The set of controls that monitor network and keep attackers out of the org
 
 ## 1. Network Segmentation 
+- The process of dividing a single flat network into smaller, isolated xones and then enforcing strct rules about which zones are allowed to talk to each other 
