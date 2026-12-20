@@ -156,7 +156,7 @@ Modern AI tools **generate and execute code**, which creates new risk.
 > **Exam tip:** "Stolen API key used to run up charges and read old chats" points to token theft. "Fake chatbot that asks users to log in" points to an evil twin chatbot. "Compromised third-party add-on" points to plugin hijacking.
 
 ## 8. Evasion Attacks
-- Fools the model at inference time 
+
 An attacker crafts **adversarial input** designed to make a model **produce a wrong answer at inference time**, **without ever changing the model itself**.
 
 | Target | How it works |
@@ -174,33 +174,20 @@ An attacker crafts **adversarial input** designed to make a model **produce a wr
 | **White box attack** | **Full knowledge of the model**: its architecture and weights. This lets them **calculate mathematically the exact bypass** needed |
 | **Black box attack** | Sees **only the input and output** of the model and does not know what happens inside |
 
-🔑 In an evasion attack the **model is untouched**. Only the **input** is manipulated.
+🔑 Evasion **fools the model at inference time**. The **model is untouched**; only the **input** is manipulated.
 
 > **Exam tip:** "Sticker or tiny pixel changes make a classifier misread a sign" points to an adversarial example. "Attacker has the model's weights and architecture" points to a white box attack. "Attacker only observes inputs and outputs" points to a black box attack.
 
 ## 9. Data Poisoning
-- Occurs when an attacker injects malicious or carefully manipuilates the training data of the models to make its behavior adversaryb is data posioning 
 
-1. Integrity posioning
-- The attacker tampers with the trainigf data so it gives wrong output for a certain input 
+An attacker **injects malicious or carefully manipulated data into a model's training data** to make the model's behavior work in the attacker's favor.
 
-2. Availability Poisoning 
-- The attacker tries to degarade the overall accuracy of the model so it become unreliable across the board 
+| Type | How it works |
+|---|---|
+| **Integrity poisoning** | The attacker **tampers with the training data** so the model gives the **wrong output for a certain input** |
+| **Availability poisoning** | The attacker **degrades the model's overall accuracy**, so it becomes **unreliable across the board** |
+| **Backdoor poisoning** | The attacker inserts a **hidden trigger pattern** into the training data. Whenever the model sees that trigger, it gives a **specific output**, which can act as a **backdoor** for the attacker |
 
-3. Backdoor poisoning 
-- Inserts hidden trigger part to the training data so whenever it sees that trigger it provides an certain output and somtimes it can be a backdoor for an attacker 
+🔑 Poisoning attacks the model at **training time**. Evasion attacks it at **inference time**.
 
-## 10. Model manipulation 
--  A broad category that attacks the LLM's 
-
-1. Model theft 
-- Occurs when an attacker steals or recreates a proprietarty model itself 
-
-2. Model inversion 
-- when an attacker uses a deployed model to reconstruct sensitive infromation about the data the model was trained on 
-
-3. Membershiup infernece attack 
-- The attacker doesnt try to reconstruct the data but can determine whether a specificperson records was a part of the training set
-
-4. Adversial reprogramming 
-- The attacker crafts a specific class of inputs that effectively repurpose a deployed miodel to perform a completeky different task than the one it weas designed to do 
+> **Exam tip:** "Model misbehaves only when a specific hidden pattern appears" points to backdoor poisoning. "Model accuracy drops everywhere after a bad training batch" points to availability poisoning. "Tampered training data makes one input classify wrongly" points to integrity poisoning.
