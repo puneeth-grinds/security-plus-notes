@@ -153,3 +153,8 @@ Many organizations use **a combination of both**, called **SSE** (Security Servi
 
 1. HoneyPots
 - A single decoy system that ios intentionally exposed to attackers 
+
+2. Honeynet
+- a whole network of honeypots to makeit look like a realistic one and then study the attacker 
+
+3. 
