@@ -13,3 +13,8 @@
 2. subvnets
 - Layer 3 segmentation 
 - Breaking IP ranges into smaller subnets 
+
+3. Screened Subnets/ DMZ
+- Isolated network segments that sits between trusted internal network and untrusted internet 
+
+4. 
