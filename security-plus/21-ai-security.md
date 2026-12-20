@@ -189,3 +189,5 @@ An attacker crafts **adversarial input** designed to make a model **produce a wr
 
 3. Backdoor poisoning 
 - Inserts hidden trigger part to the training data so whenever it sees that trigger it provides an certain output and somtimes it can be a backdoor for an attacker 
+
+## 10. Model manipulation 
