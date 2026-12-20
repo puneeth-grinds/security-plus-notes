@@ -21,4 +21,5 @@ Dividing a single flat network into **smaller, isolated zones** and then **enfor
 - Foundational technology which controls which network traffic is allowed to go 
 
 1. Stateless firewall
-- Examines each packet in isolation
+- Examines each packet in isolation, checks the ruleset and drops or allows
+- It does not remember the previous packets 
