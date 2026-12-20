@@ -199,4 +199,7 @@ An attacker crafts **adversarial input** designed to make a model **produce a wr
 2. Model inversion 
 - when an attacker uses a deployed model to reconstruct sensitive infromation about the data the model was trained on 
 
-3. 
+3. Membershiup infernece attack 
+- The attacker doesnt try to reconstruct the data but can determine whether a specificperson records was a part of the training set
+
+4. 
