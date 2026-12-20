@@ -59,3 +59,6 @@ A **Layer 7 security device** that sits **in front of the web application** and 
 
 ## 4. Intrusion detection and prevention 
 - IDS - Intrusion detection system is a monitoring tool that analyzes traffic or systemn activity, compares it with what it sees with a detection logic and alerts when something is suspicious 
+- It does not block the attackm but akters
+- IPS - Intrusion Pevention system, can detect the suspicious anamoly and block or drop it 
+ 
