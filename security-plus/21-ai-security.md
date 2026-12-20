@@ -177,3 +177,6 @@ An attacker crafts **adversarial input** designed to make a model **produce a wr
 🔑 In an evasion attack the **model is untouched**. Only the **input** is manipulated.
 
 > **Exam tip:** "Sticker or tiny pixel changes make a classifier misread a sign" points to an adversarial example. "Attacker has the model's weights and architecture" points to a white box attack. "Attacker only observes inputs and outputs" points to a black box attack.
+
+## 9. Data Poisoning
+- Occurs when an attacker injects malicious or carefully manipuilates the training data of the models to make its behavior adversaryb is data posioning 
