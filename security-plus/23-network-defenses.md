@@ -26,3 +26,5 @@ Dividing a single flat network into **smaller, isolated zones** and then **enfor
 
 2. Stateful firewall
 - Keeps a state table fo every active connection passing through 
+
+- Rules are evaluated from top to bottom 
