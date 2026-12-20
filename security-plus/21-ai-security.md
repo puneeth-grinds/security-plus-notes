@@ -162,4 +162,6 @@ Modern AI tools **generate and execute code**, which creates new risk.
 - adding tiny mathematical calculations to an image and fool the model
 
 2. Adversial Example in NLP
-- 
+- Subtle text changes, synonm swaods etc. are done to fool the system 
+
+3. 
