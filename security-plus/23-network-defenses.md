@@ -8,3 +8,8 @@
 1. VLANS
 - Virutal local area network
 - Logical broadcast domain on layer switch 2 
+- Single switch can be microsegmented to different zones or domains 
+
+2. subvnets
+- Layer 3 segmentation 
+- Breaking IP ranges into smaller subnets 
