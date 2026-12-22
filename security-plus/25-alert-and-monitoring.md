@@ -56,4 +56,5 @@ There are **3 main categories** to monitor.
 9. Identity provider logs 
 - Authentication and authorization logs
 
-10.
+10.Cloud Platform logs
+- 
