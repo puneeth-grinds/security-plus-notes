@@ -35,4 +35,7 @@ There are **3 main categories** to monitor.
 2. Data Loss prevention logs
 - Logs that monitor data in rest, or motion and alert when these data are behaving the way noit expected like someone trying to send data oiujt etc.
 
-3. 
+3. Vulnerability scanner logs
+- Produce reports and logs on which sysem has which vulkns, theyre severity and which has the highest prioroity based on he CVSS score 
+
+4. 
