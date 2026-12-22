@@ -102,10 +102,16 @@ Records that describe **what is happening on the network**, **between systems an
 
 ## 7. Other Data Sources
 
-1. Vulnerability scans - Scan for vulns anr provides report 
-2. Automated reports - Scheduled outputs giving schedules treneds etc. 
-3. Netflow and internet flow  - netflow was developed by ciscp and ipifx is the succesot to ir and it contains the emta data of the network packet moving 
-4. Survillance footage - Physical security cameras  for physiocal securityy 
-5. Security tools - Security tools like EDR, etc 
-6. Dashboard - visual representation of the current state in the security posture 
-7. Packet capture - Bit bit recording of packet flow in the network 
+| Source | What it provides |
+|---|---|
+| **Vulnerability scans** | Scan for vulnerabilities and **provide a report** |
+| **Automated reports** | **Scheduled outputs** that give **summaries, trends** and so on |
+| **NetFlow and IPFIX** | **NetFlow** was developed by **Cisco**. **IPFIX** (IP Flow Information Export) is its **successor**. Both contain **metadata about the network traffic moving through** |
+| **Surveillance footage** | **Physical security cameras**, used for **physical security** |
+| **Security tools** | Tools such as **EDR** |
+| **Dashboards** | A **visual representation of the current state of the security posture** |
+| **Packet capture** | A **bit-by-bit recording of packet flow** on the network |
+
+🔑 Flow data (NetFlow, IPFIX) = **metadata only**. Packet capture = **the full content**, bit by bit. Surveillance footage = **the physical-world evidence**.
+
+> **Exam tip:** "See who talked to whom without storing full packets" points to NetFlow or IPFIX. "Reconstruct exactly what was sent over the wire" points to packet capture. "Confirm who physically entered the data center" points to surveillance footage.
