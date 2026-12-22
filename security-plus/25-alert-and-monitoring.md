@@ -87,4 +87,5 @@ Modern SIEMs can also **work alongside other tools to take immediate action** un
 1. NetFlow
 - A cisco developed protocl used to collect metadata anout network traffic flow 
 
-2. 
+2. SNMP - Simple network management protocol
+- sipmple protcol to manage and monitor network devices like routers, switches, firewalls etc 
