@@ -61,3 +61,5 @@ There are **3 main categories** to monitor.
 
 11. Line of Business application logs 
 - Logs related to customer relatonship management system, enterprise resource planning etc.
+
+Archiving is the long term storage of lgs for investiogfating, regulatory and also for forensics
