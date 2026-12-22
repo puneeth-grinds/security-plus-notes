@@ -26,14 +26,16 @@ The phase that **makes the security team ready for a cyber attack or threat**.
 
 > **Exam tip:** "Walk through a ransomware scenario in a conference room" points to a tabletop exercise. "Run a hands-on mock attack with no real threat" points to a simulation. "Step-by-step procedure for a phishing incident" points to a playbook.
 
-## 2. Identification 
-- The moment when an event becomes an incident and starting the formla incident response format 
+## 2. Identification
 
-1. Detecttion 
-- The technical discovery of suspicioys activity by the monitoring tools 
+The **moment an event becomes an incident** and the **formal incident response process begins**.
 
-2. Internal advisory
--  When one part of an organization alerts the security team saying that something is wrong 
+| Source | What it is |
+|---|---|
+| **Detection** | The **technical discovery of suspicious activity** by **monitoring tools** |
+| **Internal advisory** | **One part of the organization alerts the security team** that something is wrong |
+| **External advisory** | **A source outside the organization reports** that a problem is **coming your way** |
 
-3. External advisory
-- When a source outside an org reports that problem is coming your way 
+🔑 Detection = **tools found it**. Internal advisory = **a colleague reported it**. External advisory = **an outside party warned you**.
+
+> **Exam tip:** "The SIEM raises an alert on unusual logins" points to detection. "An employee reports a suspicious email to the SOC" points to an internal advisory. "A vendor or government agency warns of an attack targeting your industry" points to an external advisory.
