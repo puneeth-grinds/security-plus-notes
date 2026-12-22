@@ -20,4 +20,5 @@
 - Not a real threat, but hands. on excercise more than a table top 
 
 6. Incident Responmse Team Roles
-1. Incident commanders - 
+1. Incident commanders - The person who is in charge of the response and communicates with the stakeh olders and leads analysts
+2. analysts - Analyse the situation and work for the betterment of it taking the commands from the incindent commanders 
