@@ -22,4 +22,4 @@
 6. Incident Responmse Team Roles
 1. Incident commanders - The person who is in charge of the response and communicates with the stakeh olders and leads analysts
 2. analysts - Analyse the situation and work for the betterment of it taking the commands from the incindent commanders
-3. Stakeholders - Indiviuals/persons who are dependent on  
+3. Stakeholders - Everyone who are ouitside the core technical cyber team 
