@@ -53,17 +53,17 @@ The **proactive search for malicious activity that slipped past automated tools*
 
 > **Exam tip:** "Analysts search for hidden attackers without any alert firing" points to threat hunting. "Assume attackers are using PowerShell for lateral movement and test that theory" points to a hypothesis-driven investigation. "Use known TTPs and IoCs of a threat group to guide the search" points to threat intelligence.
 
-## 4. Investogation
-- Phase where we figure out what has happened 
+## 4. Investigation
 
-1. Digital forensics
-- Collection, analysis and reportiong of digital evidence in a way that is technicall sound and legally defensible 
+The phase where we **figure out what happened**.
 
-2. chain of custody 
-- Talks anout who hadled the evidnce, how they handled it and what was done with the evidence 
+| Item | What it is |
+|---|---|
+| **Digital forensics** | **Collection, analysis and reporting of digital evidence** in a way that is **technically sound and legally defensible** |
+| **Chain of custody** | The record of **who handled the evidence, how they handled it and what was done with it** |
+| **E-discovery** | **Electronic discovery**: the process of **collecting, storing and producing electronic data that serves as evidence** |
+| **Preservation** | Ensuring the **evidence is not tampered with** |
 
-3. E-discovery
-- Electronic disocvery, and t is the process o collecting storing and priduycing eleteronic devices that are evidence 
+🔑 Forensics = **find and analyze**. Chain of custody = **prove who touched it**. Preservation = **keep it unchanged**. A broken chain of custody can make evidence **inadmissible**.
 
-4. Preservation 
-- Ensiure the evidence is not being tampered 
+> **Exam tip:** "Document every person who handled the hard drive" points to chain of custody. "Produce emails requested in a legal case" points to e-discovery. "Make a forensic copy so the original is not altered" points to preservation.
