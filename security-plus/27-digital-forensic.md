@@ -104,4 +104,5 @@ Records that describe **what is happening on the network**, **between systems an
 
 1. Vulnerability scans - Scan for vulns anr provides report 
 2. Automated reports - Scheduled outputs giving schedules treneds etc. 
-3. 
+3. Netflow and internet flow  - netflow was developed by ciscp and ipifx is the succesot to ir and it contains the emta data of the network packet moving 
+4. 
