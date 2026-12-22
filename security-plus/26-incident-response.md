@@ -55,3 +55,6 @@ The **proactive search for malicious activity that slipped past automated tools*
 
 ## 4. Investogation
 - Phase where we figure out what has happened 
+
+1. Digital forensics
+- Collection, analysis and reportiong of digital evidence in a way that is technicall sound and legally defensible 
