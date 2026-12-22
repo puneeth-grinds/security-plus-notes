@@ -32,4 +32,7 @@ There are **3 main categories** to monitor.
 1. Antivirus and endpoint protection logs 
 - Report detected and blocked malware, quarantiuned logs etc.
 
-2. 
+2. Data Loss prevention logs
+- Logs that monitor data in rest, or motion and alert when these data are behaving the way noit expected like someone trying to send data oiujt etc.
+
+3. 
