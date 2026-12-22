@@ -94,3 +94,6 @@ Modern SIEMs can also **work alongside other tools to take immediate action** un
 3. SYSLOG
 - Standadized way to send logs to an centralised log collector 
 - Has a score from 0-7;  o being super critical 
+
+4. Security Content Automation Protocol
+- a NIST developed protocl that automates vulnerability management, config assess,et amd securotu policy compliance 
