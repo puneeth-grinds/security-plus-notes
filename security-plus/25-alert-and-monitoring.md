@@ -74,3 +74,6 @@ There are **3 main categories** to monitor.
 
 2. IBM QRadar
 - IBM's SIEM Platform, knows for corelation engine and compliane reporting capabilities for frameworks like HIPPPA etc.
+
+3. ArcSight
+- Owned by Opentext and a SIEM platform 
