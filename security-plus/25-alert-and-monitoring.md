@@ -145,4 +145,5 @@ These **turn massive amounts of log data into simple visuals** that humans can *
 2. Intrusion detection 
 - Detect if anuthing is happening that is not expected to happen or anamlies
 
-3. 
+3. Flow analysis
+- Provide flow telemetry
