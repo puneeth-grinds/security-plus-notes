@@ -91,3 +91,6 @@ Records that describe **what is happening on the network**, **between systems an
 1. Command line tools
 - Like grep, awk etc to get logs 
 - awk - Programming language for processing structuing 
+
+2. Regulart exprssions 
+- Pattern matching syntax or describes complex texts
