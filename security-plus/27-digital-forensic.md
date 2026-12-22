@@ -26,3 +26,4 @@ The process of **gathering, analyzing and reporting evidence** in a way that is 
 3. Logical activity logs - Digital activity with the system from a user 
 4. Phgysical activity logs - When a person or user is being trraxcked with his activitt in real world 
 5. Authentication logs - Logs the record to autheticate/idenitfy a person and it logs both the allow or deny 
+6. Audit logs - Record the privilige action that affect the security posture 
