@@ -45,4 +45,4 @@ The **moment an event becomes an incident** and the **formal incident response p
 - attackers use living of the land and try staying quite 
 
 1. Hypotesis driven invbestigatiob 
-- 
+- A speciufic, testable statement about how an attacker might be operating inside your system 
