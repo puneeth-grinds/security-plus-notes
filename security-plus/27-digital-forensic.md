@@ -129,3 +129,5 @@ A **forensically captured state of a system at a specific moment in time**.
 🔑 Memory dump = **RAM** (volatile, lost on power off). Bit-level copy = **the whole disk, exactly**. Snapshot = **a VM or volume at one moment**.
 
 > **Exam tip:** "Capture running processes and encryption keys before shutting the machine down" points to a memory dump. "Create an exact forensic copy of a suspect drive" points to a bit-level copy. "Freeze the state of a compromised virtual machine" points to a snapshot.
+
+## 9. Forensic Stakeholders
