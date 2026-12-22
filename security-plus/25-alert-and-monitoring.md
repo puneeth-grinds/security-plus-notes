@@ -150,3 +150,5 @@ These **turn massive amounts of log data into simple visuals** that humans can *
 
 4. Compliance and forensics
  -To investigate and also provce they are monitoring data like the regulatory asks 
+
+1. Bandwidth - SPAN should be able to h andle all the traffc from different ports 
