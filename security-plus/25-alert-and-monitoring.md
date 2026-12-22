@@ -38,4 +38,8 @@ There are **3 main categories** to monitor.
 3. Vulnerability scanner logs
 - Produce reports and logs on which sysem has which vulkns, theyre severity and which has the highest prioroity based on he CVSS score 
 
-4. 
+4. Orchestration logs
+- Come from automation and orchestratin logs, can say what automated tasks have been do ne 
+
+5. OS logs
+- 
