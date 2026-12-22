@@ -133,25 +133,26 @@ These **turn massive amounts of log data into simple visuals** that humans can *
 
 > **Exam tip:** "Give the SOC a live view of current alerts" points to a dashboard. "Monthly summary for the CISO with trends" points to reporting. "Single platform showing the health of routers and switches" points to an NMS.
 
-## 8. Port mirroring 
-- Capture network trafficing 
-- The process of configuriuung a network seitch to copy the traffic from one or more source ports to a destination port where a monitoring device can analyses it 
-- SPAN port - Switched Port analyzer
-- Non-disruptive 
+## 8. Port Mirroring
 
-1. Packet analysis
-- Can analyse the packet going across the network 
+**Port mirroring** configures a **network switch to copy traffic from one or more source ports to a destination port**, where a **monitoring device** analyzes it. On Cisco switches this is the **SPAN port** (**Switched Port Analyzer**). It is **non-disruptive**.
 
-2. Intrusion detection 
-- Detect if anuthing is happening that is not expected to happen or anamlies
+| Use | What it provides |
+|---|---|
+| **Packet analysis** | Lets you **analyze packets crossing the network** |
+| **Intrusion detection** | Detects **unexpected activity or anomalies** |
+| **Flow analysis** | Provides **flow telemetry** |
+| **Compliance and forensics** | Supports **investigations** and **proves the organization is monitoring data** as regulators require |
 
-3. Flow analysis
-- Provide flow telemetry
+### Things to consider
 
-4. Compliance and forensics
- -To investigate and also provce they are monitoring data like the regulatory asks 
+| Factor | What to know |
+|---|---|
+| **Bandwidth** | The SPAN port must be able to **handle all the traffic from the mirrored ports** |
+| **Encryption** | Most modern traffic is **encrypted**. SPAN hands that traffic to the monitoring tool, which must be **able to decrypt it** to see what is needed |
+| **Network tap vs SPAN** | A **network tap sits inline** on the link, gives **higher fidelity** and **no risk of dropping packets**. **SPAN** is **more common and flexible** |
+| **Segmentation** | The SPAN destination should be an **isolated network** where the monitoring tool sits |
 
-1. Bandwidth - SPAN should be able to h andle all the traffc from different ports 
-2. Encryption - Most modern traffic will be encrypted and SPAN will give that traffic to monitor tool and that too should be capable enough to decrypt and look for needed info 
-3. Network tap vs SPAN port - Network tap sits inline of the flow and provides greater fiedelity and n ot risk of droppiung the packet, SPAN remain common and most flexible one 
-4. Segmentation - span port destination should be a isolated network where te mon iotor tool sits 
+🔑 SPAN = **copy of the traffic**, no impact on the live flow. **Tap = accurate, inline**. **SPAN = flexible, can drop packets** when overloaded.
+
+> **Exam tip:** "Copy switch traffic to an IDS or packet analyzer without disrupting users" points to port mirroring (SPAN). "Guarantee no dropped packets when capturing" points to a network tap. "IDS cannot read the mirrored traffic" points to encryption.
