@@ -8,4 +8,6 @@
 - the formal instructuion provided to preapre responders for duties during an incident 
 - this include technical and procedural training, it also extends to non technical team 
 
-2. 
+2. The broad category of practisr of validating that incident response capability actually works 
+
+3. 
