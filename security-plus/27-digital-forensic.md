@@ -100,4 +100,5 @@ Records that describe **what is happening on the network**, **between systems an
 - Query SIEM forgetting the needed logs 
 - We need to know SPL - Splunk prcoessing lanugaage and KQL - Kusto query language 
 
-4. 
+4. Dedidicated log analysis platforms
+- We have tools for parsing and indexing logs at scale to get trhe meaningful logs 
