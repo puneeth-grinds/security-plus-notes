@@ -134,3 +134,5 @@ These **turn massive amounts of log data into simple visuals** that humans can *
 > **Exam tip:** "Give the SOC a live view of current alerts" points to a dashboard. "Monthly summary for the CISO with trends" points to reporting. "Single platform showing the health of routers and switches" points to an NMS.
 
 ## 8. Port mirroring 
+- Capture network trafficing 
+- The process of configuriuung a network seitch to copy the traffic from one or more source ports to a destination port where a monitoring device can analyses it 
