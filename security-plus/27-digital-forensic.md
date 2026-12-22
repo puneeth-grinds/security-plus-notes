@@ -86,4 +86,4 @@ Records that describe **what is happening on the network**, **between systems an
 > **Exam tip:** "Prove a forensic image was not modified since collection" points to hashing. "Prove who created or approved the file and that they cannot deny it" points to a digital signature. "Alert when a critical system file changes" points to integrity monitoring.
 
 ## 6. Log-Parsing Techniques
-- 
+- Extract most meaningful evntsd from noise of logs 
