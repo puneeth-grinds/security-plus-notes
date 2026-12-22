@@ -12,3 +12,8 @@
 
 3. Table top excercise
 - Discussion absed walkthrough and talk about how they will approach during an incident and it is theortical and not manual/practical real life work 
+
+4. Playbook
+- Writtwn step by step procedure to handle a certain incident 
+
+5. 
