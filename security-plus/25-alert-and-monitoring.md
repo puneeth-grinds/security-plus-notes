@@ -140,4 +140,9 @@ These **turn massive amounts of log data into simple visuals** that humans can *
 - Non-disruptive 
 
 1. Packet analysis
-- 
+- Can analyse the packet going across the network 
+
+2. Intrusion detection 
+- Detect if anuthing is happening that is not expected to happen or anamlies
+
+3. 
