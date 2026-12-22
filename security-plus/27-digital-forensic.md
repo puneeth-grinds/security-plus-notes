@@ -108,3 +108,4 @@ Records that describe **what is happening on the network**, **between systems an
 4. Survillance footage - Physical security cameras  for physiocal securityy 
 5. Security tools - Security tools like EDR, etc 
 6. Dashboard - visual representation of the current state in the security posture 
+7. Packet capture - Bit bit recording of packet flow in the network 
