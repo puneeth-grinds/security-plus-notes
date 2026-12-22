@@ -116,14 +116,16 @@ Records that describe **what is happening on the network**, **between systems an
 
 > **Exam tip:** "See who talked to whom without storing full packets" points to NetFlow or IPFIX. "Reconstruct exactly what was sent over the wire" points to packet capture. "Confirm who physically entered the data center" points to surveillance footage.
 
-## 8. System Image 
-- a foresncially captured state of an image at a specific moment in time 
+## 8. System Image
 
-1. Memory dump
-- a compleyte snapshot of the contents of a system volatile memory at given point in time 
+A **forensically captured state of a system at a specific moment in time**.
 
-2. Bit level copy
-- a forsensic imagge, which bit by bit
+| Type | What it is |
+|---|---|
+| **Memory dump** | A **complete snapshot of the contents of a system's volatile memory** at a given point in time |
+| **Bit-level copy** | A **forensic image taken bit by bit** |
+| **Snapshot** | An **image capture of a VM or volume** at a point in time |
 
-3. snapshot
-- It is a image capture of a VM or volume in point in time 
+🔑 Memory dump = **RAM** (volatile, lost on power off). Bit-level copy = **the whole disk, exactly**. Snapshot = **a VM or volume at one moment**.
+
+> **Exam tip:** "Capture running processes and encryption keys before shutting the machine down" points to a memory dump. "Create an exact forensic copy of a suspect drive" points to a bit-level copy. "Freeze the state of a compromised virtual machine" points to a snapshot.
