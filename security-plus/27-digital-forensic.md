@@ -49,3 +49,6 @@ Records that answer the most important forensic question: **who did what, when a
 🔑 User logs = **the person's actions**. System logs = **the machine's side of the story**. Together they let you **reconstruct an incident**.
 
 > **Exam tip:** "Router or switch events during the attack" points to device logs. "OS events on the server" points to server logs. "Errors and requests inside the web app" points to application logs. "Activity on an employee's laptop" points to endpoint logs.
+
+## 4. Network and metadata logs
+- REcords that descibr that are happening on thr networboth betwerrn ssystema nd people 
