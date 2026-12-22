@@ -35,19 +35,17 @@ Records that answer the most important forensic question: **who did what, when a
 
 > **Exam tip:** "Show how long a user stayed connected and what they did" points to accounting logs. "Show who changed a firewall rule" points to audit logs. "Show failed login attempts" points to authentication logs. "Show who entered the server room" points to physical activity logs.
 
-## 3. System logs
-- Records provided by th sysetsm tehmseklves  
-- USer logs says who ddi what whiule the systenm logs talk abouyt what was happening in th system when a user was performing a certain activity 
+## 3. System Logs
 
-1. Device Logs
-- Produced by network and infrastrcuture devices like switches, routers etc.
+**Records produced by the systems themselves.** User logs say **who did what**; system logs say **what was happening in the system while the user performed that activity**.
 
-2. Server logs 
-- Produced by the operating system running on a server 
+| Log | Where it comes from |
+|---|---|
+| **Device logs** | **Network and infrastructure devices** such as **switches and routers** |
+| **Server logs** | The **operating system running on a server** |
+| **Application logs** | **Applications running on top of the OS** |
+| **Endpoint logs** | **Endpoint devices** such as **laptops** |
 
-3. Application logs 
-- Produced by application which are running above the OS
+🔑 User logs = **the person's actions**. System logs = **the machine's side of the story**. Together they let you **reconstruct an incident**.
 
-4. Ednpoint logs
-- Endpopint debices like laptops etc.
-
+> **Exam tip:** "Router or switch events during the attack" points to device logs. "OS events on the server" points to server logs. "Errors and requests inside the web app" points to application logs. "Activity on an employee's laptop" points to endpoint logs.
