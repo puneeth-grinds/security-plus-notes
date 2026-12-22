@@ -22,4 +22,5 @@ The process of **gathering, analyzing and reporting evidence** in a way that is 
 - Record that answers the most important question; that is who did what when and where 
 
 1. Access logs - who attwempted to access the logs and whether it was allow or deny
-2. 
+2. Accountinf logs - What the users actuallu did and how long the session lasted etc.
+ 
