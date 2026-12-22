@@ -58,3 +58,4 @@ There are **3 main categories** to monitor.
 
 ## 2. Alert fatigue
 - Happens when low quality alerts are bombarded to an analysts due to which the real alerts are also ignored is called alert fatigure 
+- Alter tutning is the process of tuning the alertting rules to avoid false positivers and ensure the actual alerts have the place to be taken of
