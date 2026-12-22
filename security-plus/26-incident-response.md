@@ -111,3 +111,6 @@ The phase where **external parties are informed about what happened**.
 🔑 Regulatory reporting is **time-bound**. Missing the deadline can be a **compliance violation** on its own.
 
 > **Exam tip:** "Customer personal data was exposed, so notify the affected users" points to customer notification. "Notify the regulator within the legally required window" points to mandatory regulatory reporting. "Ransomware attack on critical infrastructure" points to involving law enforcement.
+
+## 8. Post incident 
+- The threat has been eradicated, recovery ahs been done and we ahve t notifcation are sent out 
