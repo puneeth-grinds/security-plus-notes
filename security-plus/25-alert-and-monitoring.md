@@ -89,3 +89,6 @@ Modern SIEMs can also **work alongside other tools to take immediate action** un
 
 2. SNMP - Simple network management protocol
 - sipmple protcol to manage and monitor network devices like routers, switches, firewalls etc 
+- SNMPv1 and SNMPSv2 sends in plai text and no striong authe ticatio instead we should suse SNMPv3 which has strong aythetcatio and has encrypted 
+
+3. 
