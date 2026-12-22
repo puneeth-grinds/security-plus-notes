@@ -103,4 +103,5 @@ Records that describe **what is happening on the network**, **between systems an
 ## 7. Other Data Sources
 
 1. Vulnerability scans - Scan for vulns anr provides report 
-2. 
+2. Automated reports - Scheduled outputs giving schedules treneds etc. 
+3. 
