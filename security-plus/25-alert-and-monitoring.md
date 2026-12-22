@@ -147,3 +147,6 @@ These **turn massive amounts of log data into simple visuals** that humans can *
 
 3. Flow analysis
 - Provide flow telemetry
+
+4. Compliance and forensics
+ -To investigate and also provce they are monitoring data like the regulatory asks 
