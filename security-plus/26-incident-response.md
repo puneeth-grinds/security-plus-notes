@@ -110,4 +110,4 @@ The phase where we **figure out what happened**.
 - Seriouys cyber incidents needs to engage the law enforcement
 
 4. Mandatory and regulaotry report
-- Org should report their mandatory regulatory and compliance reports showiung thar the orgs are gillwoing that 
+- Org should report their mandatory regulatory and compliance reports showiung thar the orgs are gillwoing that and alos notification to these supervisory within the given time 
