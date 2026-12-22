@@ -102,3 +102,4 @@ A **standardized way for devices, systems and applications to report information
 
 1. agent based monitoring 
 - A software called an agent is installed directrly on system to monitor
+- agent will coellect the infromation and send it to centralized platform 
