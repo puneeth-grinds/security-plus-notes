@@ -7,3 +7,6 @@
 1. Systems
 - Observing the health and performance of systems 
 - Like CPU utilisation, memory usage, disk utilization and processes
+
+2. Applications
+- Performance, availability and security of the software running in the env 
