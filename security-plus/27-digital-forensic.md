@@ -36,4 +36,9 @@ Records that answer the most important forensic question: **who did what, when a
 > **Exam tip:** "Show how long a user stayed connected and what they did" points to accounting logs. "Show who changed a firewall rule" points to audit logs. "Show failed login attempts" points to authentication logs. "Show who entered the server room" points to physical activity logs.
 
 ## 3. System logs
-- Records provided by th sysetsm tehmseklves 
+- Records provided by th sysetsm tehmseklves  
+- USer logs says who ddi what whiule the systenm logs talk abouyt what was happening in th system when a user was performing a certain activity 
+
+1. Device Logs
+- Produced by network and infrastrcuture devices like switches, routers etc.
+ 
