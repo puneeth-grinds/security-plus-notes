@@ -131,3 +131,6 @@ A **forensically captured state of a system at a specific moment in time**.
 > **Exam tip:** "Capture running processes and encryption keys before shutting the machine down" points to a memory dump. "Create an exact forensic copy of a suspect drive" points to a bit-level copy. "Freeze the state of a compromised virtual machine" points to a snapshot.
 
 ## 9. Forensic Stakeholders
+
+1. Human Resources - HR
+- when a point of investigation is a employee
