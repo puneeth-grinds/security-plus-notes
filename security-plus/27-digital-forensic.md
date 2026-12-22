@@ -70,3 +70,5 @@ Records that describe **what is happening on the network**, **between systems an
 🔑 Logs show **what happened on the network**. **Metadata** shows **details about the data** (such as who, when and how big) **without the content itself**.
 
 > **Exam tip:** "Show which packets the firewall denied" points to firewall logs. "Show that a route was changed" points to router logs. "Show who messaged whom and when, without reading the messages" points to metadata. "Review chat activity on Slack or Teams" points to instant messaging logs.
+
+## 5. File and Log Integrity 
