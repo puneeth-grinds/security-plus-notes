@@ -73,3 +73,7 @@ Records that describe **what is happening on the network**, **between systems an
 
 ## 5. File and Log Integrity 
 - Proving that a file as a pieice of evidence has not been tamopered or altered with. 
+
+1. Cryptographic hashing
+- hashing is one way and cannot be reversed, a file is taken and produced a fuixced lenght of hash. and the same hash should be comin g out again when egenrtated oroivifnt aht there was n o tamper withg fuilke an a slightest change would make the hash different significantly 
+ 
