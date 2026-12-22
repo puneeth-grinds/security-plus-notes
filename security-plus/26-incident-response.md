@@ -92,3 +92,5 @@ The phase where we **figure out what happened**.
 
 3. Credentials
 - Rotation of credential to eradicate th is threat 
+
+Recovery is the process of getting the appications/ busiones  up and running whehnn an secuyrty incident happens 
