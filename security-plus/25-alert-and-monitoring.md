@@ -121,3 +121,7 @@ A **benchmark** is a set of **recommended configuration settings**.
 
 ## 7. Dashboard and reporting 
 - turn massive amount of logs/data into simple visuals and himans can understand at. glance 
+
+1. Dashboard
+- Viusual display which cna be combination of qualitative and quaitityave 
+- combination of grahs and numbers as well 
