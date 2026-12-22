@@ -86,3 +86,5 @@ Modern SIEMs can also **work alongside other tools to take immediate action** un
 
 1. NetFlow
 - A cisco developed protocl used to collect metadata anout network traffic flow 
+
+2. 
