@@ -95,5 +95,5 @@ Modern SIEMs can also **work alongside other tools to take immediate action** un
 - Standadized way to send logs to an centralised log collector 
 - Has a score from 0-7;  o being super critical 
 
-4. Security Content Automation Protocol
+4. Security Content Automation Protocol - SCAP
 - a NIST developed protocl that automates vulnerability management, config assess,et amd securotu policy compliance 
