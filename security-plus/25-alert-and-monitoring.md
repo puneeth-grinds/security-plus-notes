@@ -82,4 +82,4 @@ Modern SIEMs can also **work alongside other tools to take immediate action** un
 > **Exam tip:** "Collect logs from firewalls, servers and endpoints, then correlate them and alert" points to a SIEM. "Open source SIEM built on Elasticsearch, Logstash and Kibana" points to Elastic (ELK). "Automatically respond to an alert until an analyst takes over" points to SIEM working with automation.
 
 ## 5. Monitoring protocol
-- 
+- a stanadardized way for devices, systems and applications to report information about themselves so that a centreal platform can collext, analyze ad act on the information 
