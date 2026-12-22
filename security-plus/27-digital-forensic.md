@@ -1,18 +1,19 @@
-# Domain 4 - Digtial forensic
-- It is the process of gathering, analysing adn reporting evidence which sounds technically right and legally defendable 
+# Domain 4 - Digital Forensics
 
-## 1. Digital Evidence 
-- Any information of value that is stored or transmitted in digital form 
+The process of **gathering, analyzing and reporting evidence** in a way that is **technically sound and legally defensible**.
 
-1. chain of custody
-- It is a documented record of seizure of evidence, custody, transfer and analysis and disposition of the evidence from the moment it is collected or presented in court or returned to the woner 
+## 1. Digital Evidence
 
-2. Evidence preseration 
-- Protecting the original state of the evidence so that nothing about it changes between and analysis 
-- Using write blocker - That ensure that there is n o write operation happening in the evidence 
+**Digital evidence** is **any information of value that is stored or transmitted in digital form**.
 
-3. e-discovery
-- Electronic discovery, and it is process of collectving physical electronic devices which are not then tampered wuth 
+| Item | What it is |
+|---|---|
+| **Chain of custody** | A **documented record** of the evidence's **seizure, custody, transfer, analysis and disposition**, from the **moment it is collected** until it is **presented in court or returned to the owner** |
+| **Evidence preservation** | **Protecting the original state of the evidence** so that **nothing changes between collection and analysis** |
+| **Write blocker** | Used for preservation. It **ensures no write operations happen to the evidence** |
+| **E-discovery** | **Electronic discovery**: **collecting electronic data as evidence** for legal matters, without it being tampered with |
+| **Legal hold** | **Instructs IT and employees to stop deleting, modifying or tampering with** data that may be relevant to the case |
 
-4. Legal hold
-- A legal hold instructrs the IT and employee to stop with deleting, modifying or tampering with 
+🔑 Chain of custody = **who touched it**. Preservation and write blockers = **keep it unchanged**. Legal hold = **do not delete anything**.
+
+> **Exam tip:** "Connect a seized drive to the analysis machine without altering it" points to a write blocker. "Employees must stop deleting emails because of a lawsuit" points to a legal hold. "Track every person who handled the evidence" points to chain of custody.
