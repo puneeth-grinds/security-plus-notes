@@ -108,3 +108,4 @@ A **standardized way for devices, systems and applications to report information
 
 2. agent less monitoring 
 - The central platform collects the data wothout installing any agents/softwares
+- Easier to deploy but he tradeoff its they may not be real tiem adn provides lesss deeper information 
