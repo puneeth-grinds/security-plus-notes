@@ -1,21 +1,27 @@
-# Domain 4 - Alter and Monitoring 
-- Alert and monitoring is the process of continously observing ther environemtn and getting data from theorgs system to see if anything has been suspicious etc. is called as alert anad monitoring 
+# Domain 4 - Alerting and Monitoring
 
-## 1. Monitoring computing resources 
-- There are 23 main catergories to moinitor 
+**Alerting and monitoring** is the process of **continuously observing the environment** and **collecting data from the organization's systems** to spot anything suspicious.
 
-1. Systems
-- Observing the health and performance of systems 
-- Like CPU utilisation, memory usage, disk utilization and processes
+## 1. Monitoring Computing Resources
 
-2. Applications
-- Performance, availability and security of the software running in the env 
+There are **3 main categories** to monitor.
 
-1. REspomnse time - How long an applkication takes time to respond to a request 
-2. Errors - Used to track failure
-3. Transactins - Measure the unit of work the application is performing 
+| Category | What it covers |
+|---|---|
+| **Systems** | The **health and performance of systems**: **CPU utilization, memory usage, disk utilization and processes** |
+| **Applications** | The **performance, availability and security** of the software running in the environment |
+| **Infrastructure** | The **network, devices, servers and services** that hold the environment together, including **routers, switches, firewalls and load balancers** |
 
-3. Infrastructure monitoring 
-- Covers ther network, devices, servers, and services that hold the rest of the env together including routers, switches, firewalls, load balancers etc.
+### What to track for applications
 
-- Baseline - A normla performance of behavior odf systems, applications and infratsructure that the normla performance should loook like under regular business con ditions 
+| Metric | What it measures |
+|---|---|
+| **Response time** | How long an application takes to **respond to a request** |
+| **Errors** | **Failures** |
+| **Transactions** | The **units of work** the application is performing |
+
+**Baseline:** the **normal performance and behavior** of systems, applications and infrastructure **under regular business conditions**. Anything that **deviates from the baseline** is what you investigate.
+
+🔑 Systems = **the machine's health**. Applications = **the software's behavior**. Infrastructure = **the network and devices underneath**. You can only spot abnormal if you know the **baseline**.
+
+> **Exam tip:** "CPU and memory spike on a server" points to system monitoring. "Slow page loads and rising error rates" points to application monitoring. "Router or load balancer status" points to infrastructure monitoring. "Define what normal looks like so deviations stand out" points to a baseline.
