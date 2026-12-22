@@ -87,4 +87,5 @@ The phase where we **figure out what happened**.
 1. Malware eradication 
 - Removing every malware code for every system it touched 
 
-2. 
+2. Vulnerabilities
+- attackers enter through weakness and vuln eradication is the pocess of cinfirming if the known vulns is closed 
