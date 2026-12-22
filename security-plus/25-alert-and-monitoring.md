@@ -6,3 +6,4 @@
 
 1. Systems
 - Observing the health and performance of systems 
+- Like CPU utilisation, memory usage, disk utilization and processes
