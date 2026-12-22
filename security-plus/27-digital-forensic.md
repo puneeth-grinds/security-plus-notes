@@ -44,3 +44,6 @@ Records that answer the most important forensic question: **who did what, when a
 
 2. Server logs 
 - Produced by the operating system running on a server 
+
+3. Application logs 
+- Produced by application which are running above the OS
