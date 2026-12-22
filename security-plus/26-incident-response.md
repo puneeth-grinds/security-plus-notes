@@ -46,3 +46,6 @@ The **moment an event becomes an incident** and the **formal incident response p
 
 1. Hypotesis driven invbestigatiob 
 - A speciufic, testable statement about how an attacker might be operating inside your system 
+
+2. Threat intilligence 
+- The body of knowledge aboutr who is attacking, what tactices, techniques and procedures are being used and what indicator of compro mise they moght leave behind 
