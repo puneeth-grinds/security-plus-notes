@@ -53,4 +53,7 @@ There are **3 main categories** to monitor.
 8. Web proxy logs
 - Logs that are gicing data on websites visited, downlaoded file and what the user is doing 
 
-9. I
+9. Identity provider logs 
+- Authentication and authorization logs
+
+10.
