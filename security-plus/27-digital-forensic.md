@@ -10,3 +10,6 @@
 2. Evidence preseration 
 - Protecting the original state of the evidence so that nothing about it changes between and analysis 
 - Using write blocker - That ensure that there is n o write operation happening in the evidence 
+
+3. e-discovery
+- Electronic discovery, and it is process of collectving physical electronic devices which are not then tampered wuth 
