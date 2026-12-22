@@ -114,3 +114,6 @@ A **standardized way for devices, systems and applications to report information
 - 
 Captuyres the packet in the traffiuc network, decrypts so that an analyst ca examine all the needed detail 
 - eXample: Wireshark: GUI; tcpdump  - CLI packet capture tool 
+
+- Benchmark - Recommended config settings 
+- CIS - 
