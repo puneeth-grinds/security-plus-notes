@@ -125,3 +125,6 @@ A **benchmark** is a set of **recommended configuration settings**.
 1. Dashboard
 - Viusual display which cna be combination of qualitative and quaitityave 
 - combination of grahs and numbers as well 
+
+2. NMS - Network management system 
+- A platform that aggregates operational and performance data from across the network infrastructure 
