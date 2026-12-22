@@ -119,3 +119,6 @@ Captuyres the packet in the traffiuc network, decrypts so that an analyst ca exa
 
 1. CIS - centre for internet secyrity
 - Guidelines for Os, Cloud platformns, network devices or mroe 
+
+2. DISA STIG
+- 
