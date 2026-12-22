@@ -42,3 +42,4 @@ The **moment an event becomes an incident** and the **formal incident response p
 
 ## 3. Threat Hunting
 - the proactive search for malicious actriviuty that slipped through automated tools 
+- attackers use living of the land and try staying quite 
