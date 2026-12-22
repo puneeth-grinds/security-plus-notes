@@ -41,11 +41,14 @@ The **moment an event becomes an incident** and the **formal incident response p
 > **Exam tip:** "The SIEM raises an alert on unusual logins" points to detection. "An employee reports a suspicious email to the SOC" points to an internal advisory. "A vendor or government agency warns of an attack targeting your industry" points to an external advisory.
 
 ## 3. Threat Hunting
-- the proactive search for malicious actriviuty that slipped through automated tools 
-- attackers use living of the land and try staying quite 
 
-1. Hypotesis driven invbestigatiob 
-- A speciufic, testable statement about how an attacker might be operating inside your system 
+The **proactive search for malicious activity that slipped past automated tools**. Attackers use **living off the land** techniques and **try to stay quiet**.
 
-2. Threat intilligence 
-- The body of knowledge aboutr who is attacking, what tactices, techniques and procedures are being used and what indicator of compro mise they moght leave behind 
+| Approach | What it is |
+|---|---|
+| **Hypothesis-driven investigation** | A **specific, testable statement** about **how an attacker might be operating inside your systems** |
+| **Threat intelligence** | The **body of knowledge about who is attacking**, **which tactics, techniques and procedures (TTPs)** they use and **which indicators of compromise (IoCs)** they might leave behind |
+
+🔑 Threat hunting is **proactive**: you **go looking** without waiting for an alert. The **hypothesis** gives the hunt a direction, and **threat intelligence** is where the hypothesis comes from.
+
+> **Exam tip:** "Analysts search for hidden attackers without any alert firing" points to threat hunting. "Assume attackers are using PowerShell for lateral movement and test that theory" points to a hypothesis-driven investigation. "Use known TTPs and IoCs of a threat group to guide the search" points to threat intelligence.
