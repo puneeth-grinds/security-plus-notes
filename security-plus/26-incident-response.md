@@ -5,3 +5,4 @@
 - This is a phase that makes the security team ready for a cyber attack/threat 
 
 1. Training phase 
+- the formal instructuion provided to preapre responders for duties during an incident 
