@@ -96,3 +96,6 @@ The phase where we **figure out what happened**.
 🔑 Eradication = **remove the threat** (malware, the hole they came through, stolen credentials). Recovery = **restore normal operations**. Eradication comes **before** recovery.
 
 > **Exam tip:** "Reset passwords that the attacker may have stolen" points to credential rotation under eradication. "Confirm the exploited vulnerability is patched before bringing the server back" points to vulnerability eradication. "Restore services from clean backups" points to recovery.
+
+## 7. Notification and Reporting 
+- The phase of response phase iformaint the external parties on what happened 
