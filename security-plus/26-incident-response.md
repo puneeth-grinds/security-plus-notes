@@ -69,10 +69,14 @@ The phase where we **figure out what happened**.
 > **Exam tip:** "Document every person who handled the hard drive" points to chain of custody. "Produce emails requested in a legal case" points to e-discovery. "Make a forensic copy so the original is not altered" points to preservation.
 
 ## 5. Containment
-- Stops the bleeding after the attack is being confirmed 
 
-1. Quarantine 
-- Moves something into a controlled holding state to prevent environmental harm without destruction 
+**Stops the bleeding** once the attack is confirmed.
 
-2. Isolation 
-- cuts the system from the rest of tghe network so it cannot commuinicate witht he other network 
+| Method | What it does |
+|---|---|
+| **Quarantine** | Moves something into a **controlled holding state** to **prevent harm to the environment**, **without destroying it** |
+| **Isolation** | **Cuts the system off from the rest of the network** so it **cannot communicate with other systems** |
+
+🔑 Quarantine = **hold it safely** (such as a malicious file). Isolation = **disconnect the system** from the network. Neither destroys the evidence.
+
+> **Exam tip:** "Move a suspicious file to a holding area for analysis" points to quarantine. "Disconnect an infected server from the network to stop lateral movement" points to isolation.
