@@ -49,3 +49,6 @@ There are **3 main categories** to monitor.
 🔑 Aggregation = **one place to search**. Archiving = **keep it long term**. Firewall logs show **ports**; web proxy logs show **what the user did**; identity provider logs show **who logged in**.
 
 > **Exam tip:** "Correlate events from many devices in one place" points to log aggregation. "Retain logs for years for compliance and forensics" points to archiving. "See which websites a user visited and what they downloaded" points to web proxy logs. "Every API call in the cloud" points to cloud platform logs.
+
+## 3. Alerting and Alert Tuning
+- Altering is the process of getting a notification when an monitoring condition is met 
