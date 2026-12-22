@@ -52,3 +52,6 @@ Records that answer the most important forensic question: **who did what, when a
 
 ## 4. Network and metadata logs
 - REcords that descibr that are happening on thr networboth betwerrn ssystema nd people 
+
+1. Network logs
+- these are logs that are produced by the network decuroity and routing devices that sit on yout enterpriose network 
