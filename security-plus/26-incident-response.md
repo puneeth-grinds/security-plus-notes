@@ -67,3 +67,6 @@ The phase where we **figure out what happened**.
 🔑 Forensics = **find and analyze**. Chain of custody = **prove who touched it**. Preservation = **keep it unchanged**. A broken chain of custody can make evidence **inadmissible**.
 
 > **Exam tip:** "Document every person who handled the hard drive" points to chain of custody. "Produce emails requested in a legal case" points to e-discovery. "Make a forensic copy so the original is not altered" points to preservation.
+
+## 5. Containment
+- Stops the bleeding after the attack is being confirmed 
