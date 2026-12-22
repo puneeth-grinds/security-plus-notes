@@ -64,3 +64,6 @@ The **proactive search for malicious activity that slipped past automated tools*
 
 3. E-discovery
 - Electronic disocvery, and t is the process o collecting storing and priduycing eleteronic devices that are evidence 
+
+4. Preservation 
+- Ensiure the evidence is not being tampered 
