@@ -80,3 +80,6 @@ Records that describe **what is happening on the network**, **between systems an
 
 2. digital signatue
 - Itr also proves authentiucity and n on repudoiation 
+
+3. Integrity monitoring
+- Continous automated watching for integruty of system logs, files etc 
