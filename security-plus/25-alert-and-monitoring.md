@@ -80,3 +80,6 @@ Modern SIEMs can also **work alongside other tools to take immediate action** un
 🔑 SIEM = **aggregate + correlate + alert**. Correlation is what turns many separate log lines into **one meaningful alert**.
 
 > **Exam tip:** "Collect logs from firewalls, servers and endpoints, then correlate them and alert" points to a SIEM. "Open source SIEM built on Elasticsearch, Logstash and Kibana" points to Elastic (ELK). "Automatically respond to an alert until an analyst takes over" points to SIEM working with automation.
+
+## 5. Monitoring protocol
+- 
