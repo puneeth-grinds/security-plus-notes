@@ -68,3 +68,6 @@ There are **3 main categories** to monitor.
 - An centralized log aggregation platform across env, that later co-releated evebts, alerts when an certain threshod is met and provides real tie analysis 
 
 - Modern SIEM can also work alon gisder tools to take immediate action until an human gets in the lop and looks into it deeper 
+
+1. Splunk 
+- One of the most established SIEM and big data analytics platforms in the industry with powerful search language[]
