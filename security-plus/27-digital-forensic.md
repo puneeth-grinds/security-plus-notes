@@ -138,4 +138,5 @@ A **forensically captured state of a system at a specific moment in time**.
 2. Accounts
 - Account stake holder groups when it is related to finannce/money 
 
-3. 
+3. Legal
+- In house general counsel and any outside law firms that have bveen retained for a matter 
