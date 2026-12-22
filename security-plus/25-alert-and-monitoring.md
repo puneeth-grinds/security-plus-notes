@@ -50,3 +50,7 @@ There are **3 main categories** to monitor.
 7. IDS and IPS logs
 - Logs that are coming when something suspicious are happening at the network level, where IDS records the log and does nothing while IPS can record the log and can block the happening activity 
 
+8. Web proxy logs
+- Logs that are gicing data on websites visited, downlaoded file and what the user is doing 
+
+9. I
