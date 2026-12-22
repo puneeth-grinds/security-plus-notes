@@ -42,4 +42,6 @@ There are **3 main categories** to monitor.
 - Come from automation and orchestratin logs, can say what automated tasks have been do ne 
 
 5. OS logs
-- 
+- User logins, privilige escalations, service starts and stops etc. All of these will be recorded to track the working of a system at the OS levvel
+
+6.  
