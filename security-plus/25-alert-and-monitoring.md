@@ -71,3 +71,6 @@ There are **3 main categories** to monitor.
 
 1. Splunk 
 - One of the most established SIEM and big data analytics platforms in the industry with powerful search language[]
+
+2. IBM QRadar
+- IBM's SIEM Platform, knows for corelation engine and compliane reporting capabilities for frameworks like HIPPPA etc.
