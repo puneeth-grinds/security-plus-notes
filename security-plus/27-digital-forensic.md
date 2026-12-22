@@ -132,11 +132,12 @@ A **forensically captured state of a system at a specific moment in time**.
 
 ## 9. Forensic Stakeholders
 
-1. Human Resources - HR
-- when a point of investigation is a employee
+| Stakeholder | When they are involved |
+|---|---|
+| **Human Resources (HR)** | When the **investigation involves an employee** |
+| **Accounts (Finance)** | When the matter is **related to finance or money** |
+| **Legal** | **In-house general counsel** and any **outside law firms retained** for the matter |
 
-2. Accounts
-- Account stake holder groups when it is related to finannce/money 
+🔑 Employee involved = **HR**. Money involved = **Finance**. Evidence handling, lawsuits or regulators = **Legal**.
 
-3. Legal
-- In house general counsel and any outside law firms that have bveen retained for a matter 
+> **Exam tip:** "Suspected insider stealing data" points to involving HR. "Suspected payment fraud" points to involving Finance. "Evidence may be used in court" points to involving Legal.
