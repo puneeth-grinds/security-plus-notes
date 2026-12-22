@@ -101,3 +101,4 @@ Records that describe **what is happening on the network**, **between systems an
 > **Exam tip:** "Quickly search a large log file for failed logins from the command line" points to grep. "Match any IP address pattern across logs" points to regular expressions. "Splunk query language" points to SPL. "Kusto query language" points to KQL.
 
 ## 7. Other Data Sources
+- 
