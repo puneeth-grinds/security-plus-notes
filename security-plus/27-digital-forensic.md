@@ -87,3 +87,8 @@ Records that describe **what is happening on the network**, **between systems an
 
 ## 6. Log-Parsing Techniques
 - Extract most meaningful evntsd from noise of logs 
+
+1. Command line tools
+- Like grep, awk etc to get logs 
+
+2. 
