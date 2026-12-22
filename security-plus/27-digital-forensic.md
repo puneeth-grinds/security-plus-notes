@@ -134,3 +134,8 @@ A **forensically captured state of a system at a specific moment in time**.
 
 1. Human Resources - HR
 - when a point of investigation is a employee
+
+2. Accounts
+- Account stake holder groups when it is related to finannce/money 
+
+3. 
