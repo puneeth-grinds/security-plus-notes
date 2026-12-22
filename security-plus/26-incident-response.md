@@ -52,3 +52,6 @@ The **proactive search for malicious activity that slipped past automated tools*
 🔑 Threat hunting is **proactive**: you **go looking** without waiting for an alert. The **hypothesis** gives the hunt a direction, and **threat intelligence** is where the hypothesis comes from.
 
 > **Exam tip:** "Analysts search for hidden attackers without any alert firing" points to threat hunting. "Assume attackers are using PowerShell for lateral movement and test that theory" points to a hypothesis-driven investigation. "Use known TTPs and IoCs of a threat group to guide the search" points to threat intelligence.
+
+## 4. Investogation
+- Phase where we figure out what has happened 
