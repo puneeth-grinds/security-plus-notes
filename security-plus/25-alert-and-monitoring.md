@@ -83,3 +83,6 @@ Modern SIEMs can also **work alongside other tools to take immediate action** un
 
 ## 5. Monitoring protocol
 - a stanadardized way for devices, systems and applications to report information about themselves so that a centreal platform can collext, analyze ad act on the information 
+
+1. NetFlow
+- A cisco developed protocl used to collect metadata anout network traffic flow 
