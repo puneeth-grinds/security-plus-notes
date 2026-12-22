@@ -58,3 +58,6 @@ The **proactive search for malicious activity that slipped past automated tools*
 
 1. Digital forensics
 - Collection, analysis and reportiong of digital evidence in a way that is technicall sound and legally defensible 
+
+2. chain of custody 
+- Talks anout who hadled the evidnce, how they handled it and what was done with the evidence 
