@@ -39,3 +39,5 @@ The **moment an event becomes an incident** and the **formal incident response p
 🔑 Detection = **tools found it**. Internal advisory = **a colleague reported it**. External advisory = **an outside party warned you**.
 
 > **Exam tip:** "The SIEM raises an alert on unusual logins" points to detection. "An employee reports a suspicious email to the SOC" points to an internal advisory. "A vendor or government agency warns of an attack targeting your industry" points to an external advisory.
+
+## 3. Threat Hunting
