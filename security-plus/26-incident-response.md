@@ -83,3 +83,8 @@ The phase where we **figure out what happened**.
 
 ## 6. Eradication and Recovery
 - Eradication askls if the threat is gone, recovery asks if the system uis back functioning 
+
+1. Malware eradication 
+- Removing every malware code for every system it touched 
+
+2. 
