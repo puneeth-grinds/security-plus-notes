@@ -107,4 +107,4 @@ Records that describe **what is happening on the network**, **between systems an
 3. Netflow and internet flow  - netflow was developed by ciscp and ipifx is the succesot to ir and it contains the emta data of the network packet moving 
 4. Survillance footage - Physical security cameras  for physiocal securityy 
 5. Security tools - Security tools like EDR, etc 
-6. 
+6. Dashboard - visual representation of the current state in the security posture 
