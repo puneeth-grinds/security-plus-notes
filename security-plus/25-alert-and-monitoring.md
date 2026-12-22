@@ -28,3 +28,6 @@ There are **3 main categories** to monitor.
 
 ## 2. Log aggregattion and archiving 
 - Log aggregation is thwe processes of conolidating logsd from various sources to a centralized place to later investogate and observe them is called log aggregation 
+
+1. Antivirus and endpoint protection logs 
+- 
