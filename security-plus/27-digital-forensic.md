@@ -23,4 +23,5 @@ The process of **gathering, analyzing and reporting evidence** in a way that is 
 
 1. Access logs - who attwempted to access the logs and whether it was allow or deny
 2. Accountinf logs - What the users actuallu did and how long the session lasted etc.
- 
+3. Logical activity logs - Digital activity with the system from a user 
+4. Phgysical activity logs - When a person or user is being trraxcked with his activitt in real world 
