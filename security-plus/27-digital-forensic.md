@@ -20,3 +20,6 @@ The process of **gathering, analyzing and reporting evidence** in a way that is 
 
 ## 2. User Activity Logs
 - Record that answers the most important question; that is who did what when and where 
+
+1. Access logs - who attwempted to access the logs and whether it was allow or deny
+2. 
