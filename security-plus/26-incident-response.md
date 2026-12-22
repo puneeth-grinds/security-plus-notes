@@ -27,4 +27,4 @@ The phase that **makes the security team ready for a cyber attack or threat**.
 > **Exam tip:** "Walk through a ransomware scenario in a conference room" points to a tabletop exercise. "Run a hands-on mock attack with no real threat" points to a simulation. "Step-by-step procedure for a phishing incident" points to a playbook.
 
 ## 2. Identification 
-- The moment when an event becomes an incident 
+- The moment when an event becomes an incident and starting the formla incident response format 
