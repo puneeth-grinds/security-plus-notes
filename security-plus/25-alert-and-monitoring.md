@@ -63,3 +63,5 @@ There are **3 main categories** to monitor.
 🔑 Too many false positives cause **alert fatigue**, and **alert tuning** is the fix.
 
 > **Exam tip:** "Analysts ignore alerts because most are false alarms" points to alert fatigue. "Adjust thresholds and rules to reduce false positives" points to alert tuning.
+
+## 4. SIEM - Security information and event management
