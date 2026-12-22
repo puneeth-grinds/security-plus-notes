@@ -31,3 +31,8 @@ The phase that **makes the security team ready for a cyber attack or threat**.
 
 1. Detecttion 
 - The technical discovery of suspicioys activity by the monitoring tools 
+
+2. Internal advisory
+-  When one part of an organization alerts the security team saying that something is wrong 
+
+3. 
