@@ -71,15 +71,16 @@ Records that describe **what is happening on the network**, **between systems an
 
 > **Exam tip:** "Show which packets the firewall denied" points to firewall logs. "Show that a route was changed" points to router logs. "Show who messaged whom and when, without reading the messages" points to metadata. "Review chat activity on Slack or Teams" points to instant messaging logs.
 
-## 5. File and Log Integrity 
-- Proving that a file as a pieice of evidence has not been tamopered or altered with. 
+## 5. File and Log Integrity
 
-1. Cryptographic hashing
-- hashing is one way and cannot be reversed, a file is taken and produced a fuixced lenght of hash. and the same hash should be comin g out again when egenrtated oroivifnt aht there was n o tamper withg fuilke an a slightest change would make the hash different significantly 
-- MD5 - 120 bit 
+**Proving that a file used as evidence has not been tampered with or altered.**
 
-2. digital signatue
-- Itr also proves authentiucity and n on repudoiation 
+| Method | How it works |
+|---|---|
+| **Cryptographic hashing** | A **one-way** function that **cannot be reversed**. A file goes in and a **fixed-length hash** comes out. **Regenerating the same hash later proves nothing changed**, because even the **slightest change produces a significantly different hash**. Example: **MD5** (**128-bit**) |
+| **Digital signature** | Proves **integrity** and also **authenticity and non-repudiation** |
+| **Integrity monitoring** | **Continuous, automated watching** of the **integrity of system logs, files** and so on |
 
-3. Integrity monitoring
-- Continous automated watching for integruty of system logs, files etc 
+🔑 Hash = **same hash, same file**. Digital signature = hash **plus who signed it**. Integrity monitoring = **hashing done automatically and continuously**.
+
+> **Exam tip:** "Prove a forensic image was not modified since collection" points to hashing. "Prove who created or approved the file and that they cannot deny it" points to a digital signature. "Alert when a critical system file changes" points to integrity monitoring.
