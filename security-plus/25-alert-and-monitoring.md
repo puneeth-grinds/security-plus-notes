@@ -105,3 +105,6 @@ A **standardized way for devices, systems and applications to report information
 - agent will coellect the infromation and send it to centralized platform 
 - Works when offline from system network 
 - Cons: downloading and amanaging and can cause high performance or CPU
+
+2. agent less monitoring 
+- The central platform collects the data wothout installing any agents/softwares
