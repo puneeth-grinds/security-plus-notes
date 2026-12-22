@@ -28,5 +28,6 @@ The phase that **makes the security team ready for a cyber attack or threat**.
 
 ## 2. Identification 
 - The moment when an event becomes an incident and starting the formla incident response format 
+
 1. Detecttion 
 - The technical discovery of suspicioys activity by the monitoring tools 
