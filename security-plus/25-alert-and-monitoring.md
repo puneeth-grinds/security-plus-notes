@@ -99,4 +99,6 @@ A **standardized way for devices, systems and applications to report information
 > **Exam tip:** "Collect traffic flow metadata from Cisco routers" points to NetFlow. "Secure the monitoring of network devices with authentication and encryption" points to SNMPv3. "Forward device logs to a central collector" points to Syslog. "Automate configuration compliance checks against NIST standards" points to SCAP.
 
 ## 6. Monitoring tools
-- 
+
+1. agent based monitoring 
+- A software called an agent is installed directrly on system to monitor
