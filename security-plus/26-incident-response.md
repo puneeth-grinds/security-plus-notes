@@ -104,3 +104,6 @@ The phase where we **figure out what happened**.
 - People inside and immediately around the org who have interest in the incident 
 
 2. Customers
+- Makes incident becomes puyblic and customers needs to know if theiur data has been compromised abd what thget should do 
+
+3. 
