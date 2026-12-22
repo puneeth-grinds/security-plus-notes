@@ -66,3 +66,5 @@ There are **3 main categories** to monitor.
 
 ## 4. SIEM - Security information and event management
 - An centralized log aggregation platform across env, that later co-releated evebts, alerts when an certain threshod is met and provides real tie analysis 
+
+- Modern SIEM can also work alon gisder tools to take immediate action until an human gets in the lop and looks into it deeper 
