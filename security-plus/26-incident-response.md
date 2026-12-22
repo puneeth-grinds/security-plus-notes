@@ -97,17 +97,17 @@ The phase where we **figure out what happened**.
 
 > **Exam tip:** "Reset passwords that the attacker may have stolen" points to credential rotation under eradication. "Confirm the exploited vulnerability is patched before bringing the server back" points to vulnerability eradication. "Restore services from clean backups" points to recovery.
 
-## 7. Notification and Reporting 
-- The phase of response phase iformaint the external parties on what happened 
+## 7. Notification and Reporting
 
-1. Stakeholders
-- People inside and immediately around the org who have interest in the incident 
+The phase where **external parties are informed about what happened**.
 
-2. Customers
-- Makes incident becomes puyblic and customers needs to know if theiur data has been compromised abd what thget should do 
+| Party | What they need |
+|---|---|
+| **Stakeholders** | People **inside and immediately around the organization** who have an **interest in the incident** |
+| **Customers** | When the incident becomes **public**, customers need to know **whether their data was compromised** and **what they should do** |
+| **Law enforcement** | **Serious cyber incidents** need to **involve law enforcement** |
+| **Mandatory and regulatory reporting** | The organization must **file the required regulatory and compliance reports** showing it is following the rules, and **notify supervisory authorities within the required time frame** |
 
-3. Law enforcement
-- Seriouys cyber incidents needs to engage the law enforcement
+🔑 Regulatory reporting is **time-bound**. Missing the deadline can be a **compliance violation** on its own.
 
-4. Mandatory and regulaotry report
-- Org should report their mandatory regulatory and compliance reports showiung thar the orgs are gillwoing that and alos notification to these supervisory within the given time 
+> **Exam tip:** "Customer personal data was exposed, so notify the affected users" points to customer notification. "Notify the regulator within the legally required window" points to mandatory regulatory reporting. "Ransomware attack on critical infrastructure" points to involving law enforcement.
