@@ -64,20 +64,19 @@ There are **3 main categories** to monitor.
 
 > **Exam tip:** "Analysts ignore alerts because most are false alarms" points to alert fatigue. "Adjust thresholds and rules to reduce false positives" points to alert tuning.
 
-## 4. SIEM - Security information and event management
-- An centralized log aggregation platform across env, that later co-releated evebts, alerts when an certain threshod is met and provides real tie analysis 
+## 4. SIEM (Security Information and Event Management)
 
-- Modern SIEM can also work alon gisder tools to take immediate action until an human gets in the lop and looks into it deeper 
+A **centralized log aggregation platform** across the environment that **correlates events**, **alerts when a threshold is met** and provides **real-time analysis**.
 
-1. Splunk 
-- One of the most established SIEM and big data analytics platforms in the industry with powerful search language[]
+Modern SIEMs can also **work alongside other tools to take immediate action** until a **human steps in** and investigates deeper.
 
-2. IBM QRadar
-- IBM's SIEM Platform, knows for corelation engine and compliane reporting capabilities for frameworks like HIPPPA etc.
+| Platform | What it is |
+|---|---|
+| **Splunk** | One of the **most established SIEM and big data analytics platforms**, with a **powerful search language** |
+| **IBM QRadar** | IBM's SIEM, known for its **correlation engine** and **compliance reporting** for frameworks such as **HIPAA** |
+| **ArcSight** | A SIEM platform **owned by OpenText** |
+| **Elastic Security** | Built on the **ELK stack**: **Elasticsearch, Logstash and Kibana**. A **free, open source** option with **dashboards** and **tool integrations** |
 
-3. ArcSight
-- Owned by Opentext and a SIEM platform 
+🔑 SIEM = **aggregate + correlate + alert**. Correlation is what turns many separate log lines into **one meaningful alert**.
 
-4. Elastic security
-- Referred to by the name ELK stack, elasticsearch, logstash and kibana 
-- It is a free open soruce for SIEM, dashboards integration for tools 
+> **Exam tip:** "Collect logs from firewalls, servers and endpoints, then correlate them and alert" points to a SIEM. "Open source SIEM built on Elasticsearch, Logstash and Kibana" points to Elastic (ELK). "Automatically respond to an alert until an analyst takes over" points to SIEM working with automation.
