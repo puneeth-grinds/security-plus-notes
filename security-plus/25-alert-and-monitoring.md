@@ -27,4 +27,4 @@ There are **3 main categories** to monitor.
 > **Exam tip:** "CPU and memory spike on a server" points to system monitoring. "Slow page loads and rising error rates" points to application monitoring. "Router or load balancer status" points to infrastructure monitoring. "Define what normal looks like so deviations stand out" points to a baseline.
 
 ## 2. Log aggregattion and archiving 
-- 
+- Log aggregation is thwe processes of conolidating logsd from various sources to a centralized place to later investogate and observe them is called log aggregation 
