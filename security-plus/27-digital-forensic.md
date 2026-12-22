@@ -34,3 +34,6 @@ Records that answer the most important forensic question: **who did what, when a
 🔑 Authentication = **who proved who they are**. Access = **who tried to reach a resource**. Accounting = **what they did and for how long**. Audit = **privileged changes to security**.
 
 > **Exam tip:** "Show how long a user stayed connected and what they did" points to accounting logs. "Show who changed a firewall rule" points to audit logs. "Show failed login attempts" points to authentication logs. "Show who entered the server room" points to physical activity logs.
+
+## 3. System logs
+- Records provided by th sysetsm tehmseklves 
