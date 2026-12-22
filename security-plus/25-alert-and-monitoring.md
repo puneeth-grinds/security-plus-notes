@@ -120,4 +120,4 @@ A **benchmark** is a set of **recommended configuration settings**.
 > **Exam tip:** "Monitor laptops that travel and are often off the corporate network" points to agent-based. "Cannot install software on the device" points to agentless. "Inspect individual packets to troubleshoot or investigate" points to a packet analyzer. "Harden a system against a recommended baseline" points to CIS or STIG benchmarks.
 
 ## 7. Dashboard and reporting 
-- 
+- turn massive amount of logs/data into simple visuals and himans can understand at. glance 
