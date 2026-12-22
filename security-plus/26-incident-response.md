@@ -123,4 +123,4 @@ The phase where **external parties are informed about what happened**.
 - Atructued investoigation what as the reason why it occured in first phase 
 
 3. Post incident report
-- Formal written record of the incident 
+- Formal written record of the incident and it will be detailed 
