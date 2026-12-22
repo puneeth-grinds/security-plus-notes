@@ -60,3 +60,6 @@ Records that answer the most important forensic question: **who did what, when a
 4. Communication logs - Records human to hguman ot system to huamn communication logs that are happening 
 5. Instant messaging logs - MEssage related logs done via tools like teams slack etc.
 6. VOIP logs - Voice over IP logs record the logs happenijg in tools like teams etc. 
+
+2. Meta data 
+- Pieice of information that describes a piece of data woithout containing its actual contents is called as a meta data 
