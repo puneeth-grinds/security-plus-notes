@@ -77,3 +77,7 @@ There are **3 main categories** to monitor.
 
 3. ArcSight
 - Owned by Opentext and a SIEM platform 
+
+4. Elastic security
+- Referred to by the name ELK stack, elasticsearch, logstash and kibana 
+- It is a free open soruce for SIEM, dashboards integration for tools 
