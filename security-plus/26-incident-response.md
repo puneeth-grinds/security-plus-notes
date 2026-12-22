@@ -82,15 +82,17 @@ The phase where we **figure out what happened**.
 > **Exam tip:** "Move a suspicious file to a holding area for analysis" points to quarantine. "Disconnect an infected server from the network to stop lateral movement" points to isolation.
 
 ## 6. Eradication and Recovery
-- Eradication askls if the threat is gone, recovery asks if the system uis back functioning 
 
-1. Malware eradication 
-- Removing every malware code for every system it touched 
+**Eradication** asks "**is the threat gone?**" **Recovery** asks "**is the system back and functioning?**"
 
-2. Vulnerabilities
-- attackers enter through weakness and vuln eradication is the pocess of cinfirming if the known vulns is closed 
+| Eradication task | What it means |
+|---|---|
+| **Malware eradication** | **Removing all malware code from every system it touched** |
+| **Vulnerabilities** | Attackers get in through weaknesses, so confirm that **the known vulnerabilities are closed** |
+| **Credentials** | **Rotate credentials** to eradicate the threat |
 
-3. Credentials
-- Rotation of credential to eradicate th is threat 
+**Recovery** is **getting applications and the business back up and running** after a security incident.
 
-Recovery is the process of getting the appications/ busiones  up and running whehnn an secuyrty incident happens 
+🔑 Eradication = **remove the threat** (malware, the hole they came through, stolen credentials). Recovery = **restore normal operations**. Eradication comes **before** recovery.
+
+> **Exam tip:** "Reset passwords that the attacker may have stolen" points to credential rotation under eradication. "Confirm the exploited vulnerability is patched before bringing the server back" points to vulnerability eradication. "Restore services from clean backups" points to recovery.
