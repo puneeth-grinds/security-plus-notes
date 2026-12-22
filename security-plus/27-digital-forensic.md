@@ -98,5 +98,6 @@ Records that describe **what is happening on the network**, **between systems an
 
 3. SIEM queries
 - Query SIEM forgetting the needed logs 
+- We need to know SPL - Splunk prcoessing lanugaage and KQL - Kusto query language 
 
 4. 
