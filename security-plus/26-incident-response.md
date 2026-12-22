@@ -108,3 +108,6 @@ The phase where we **figure out what happened**.
 
 3. Law enforcement
 - Seriouys cyber incidents needs to engage the law enforcement
+
+4. Mandatory and regulaotry report
+- Org should report their mandatory regulatory and compliance reports showiung thar the orgs are gillwoing that 
