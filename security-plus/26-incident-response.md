@@ -35,4 +35,5 @@ The phase that **makes the security team ready for a cyber attack or threat**.
 2. Internal advisory
 -  When one part of an organization alerts the security team saying that something is wrong 
 
-3. 
+3. External advisory
+- When a source outside an org reports that problem is coming your way 
