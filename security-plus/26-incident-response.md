@@ -119,4 +119,5 @@ The phase where **external parties are informed about what happened**.
 1. Lesson learned phase
 - A structured meeting where response participants review the even from first to last to tralk what went well and where we need tobe better 
 
-2. 
+2. Root cause analysis - RCA
+- Atructued investoigation what as the reason why it occured in first phase 
