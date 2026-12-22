@@ -114,3 +114,9 @@ The phase where **external parties are informed about what happened**.
 
 ## 8. Post incident 
 - The threat has been eradicated, recovery ahs been done and we ahve t notifcation are sent out 
+- Pick the lessons learnt and then implement them in the elarning ophase 
+
+1. Lesson learned phase
+- A structured meeting where response participants review the even from first to last to tralk what went well and where we need tobe better 
+
+2. 
