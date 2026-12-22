@@ -112,15 +112,16 @@ The phase where **external parties are informed about what happened**.
 
 > **Exam tip:** "Customer personal data was exposed, so notify the affected users" points to customer notification. "Notify the regulator within the legally required window" points to mandatory regulatory reporting. "Ransomware attack on critical infrastructure" points to involving law enforcement.
 
-## 8. Post incident 
-- The threat has been eradicated, recovery ahs been done and we ahve t notifcation are sent out 
-- Pick the lessons learnt and then implement them in the elarning ophase 
+## 8. Post-Incident Activity
 
-1. Lesson learned phase
-- A structured meeting where response participants review the even from first to last to tralk what went well and where we need tobe better 
+The threat has been **eradicated**, **recovery is done** and **notifications have gone out**. Now we **pick up the lessons learned and apply them** to improve.
 
-2. Root cause analysis - RCA
-- Atructued investoigation what as the reason why it occured in first phase 
+| Item | What it is |
+|---|---|
+| **Lessons learned** | A **structured meeting** where responders **review the event from first to last** to see **what went well and what needs to improve** |
+| **Root cause analysis (RCA)** | A **structured investigation into why the incident occurred in the first place** |
+| **Post-incident report** | A **formal, detailed written record** of the incident |
 
-3. Post incident report
-- Formal written record of the incident and it will be detailed 
+🔑 Lessons learned = **what we should do better**. RCA = **why it happened**. The report = **the permanent record**.
+
+> **Exam tip:** "Meeting after the incident to review what worked and what did not" points to lessons learned. "Determine how the attacker got in originally" points to root cause analysis. "Formal document kept for the record" points to the post-incident report.
