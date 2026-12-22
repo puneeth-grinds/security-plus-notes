@@ -94,4 +94,9 @@ Records that describe **what is happening on the network**, **between systems an
 
 2. Regulart exprssions 
 - Pattern matching syntax or describes complex texts
+- find critical patterns in second
 
+3. SIEM queries
+- Query SIEM forgetting the needed logs 
+
+4. 
