@@ -57,4 +57,5 @@ Records that answer the most important forensic question: **who did what, when a
 - these are logs that are produced by the network decuroity and routing devices that sit on yout enterpriose network 
 2. Firewall logs - Record everyu allow or deny of packets/request coming in 
 3. Router logs - Record routing changes
-4. 
+4. Communication logs - Records human to hguman ot system to huamn communication logs that are happening 
+5. 
