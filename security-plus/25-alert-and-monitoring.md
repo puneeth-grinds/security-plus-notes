@@ -13,4 +13,4 @@
 
 1. REspomnse time - How long an applkication takes time to respond to a request 
 2. Errors - Used to track failure
-3. Transactins - 
+3. Transactins - Measure the unit of work the application is performing 
