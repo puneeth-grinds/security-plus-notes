@@ -119,14 +119,16 @@ A **benchmark** is a set of **recommended configuration settings**.
 
 > **Exam tip:** "Monitor laptops that travel and are often off the corporate network" points to agent-based. "Cannot install software on the device" points to agentless. "Inspect individual packets to troubleshoot or investigate" points to a packet analyzer. "Harden a system against a recommended baseline" points to CIS or STIG benchmarks.
 
-## 7. Dashboard and reporting 
-- turn massive amount of logs/data into simple visuals and himans can understand at. glance 
+## 7. Dashboards and Reporting
 
-1. Dashboard
-- Viusual display which cna be combination of qualitative and quaitityave 
-- combination of grahs and numbers as well 
+These **turn massive amounts of log data into simple visuals** that humans can **understand at a glance**.
 
-2. NMS - Network management system 
-- A platform that aggregates operational and performance data from across the network infrastructure 
-3. reporting
-- Summaries and detaled documents ad also trend analysis and desgined for specific indiviuals
+| Item | What it is |
+|---|---|
+| **Dashboard** | A **visual display** that combines **qualitative and quantitative** data, usually **graphs and numbers** together |
+| **NMS** (Network Management System) | A platform that **aggregates operational and performance data from across the network infrastructure** |
+| **Reporting** | **Summaries and detailed documents**, including **trend analysis**, **designed for specific individuals** |
+
+🔑 A dashboard is **live and at a glance**. A report is **written for a specific audience**. An NMS is the **network-focused** view.
+
+> **Exam tip:** "Give the SOC a live view of current alerts" points to a dashboard. "Monthly summary for the CISO with trends" points to reporting. "Single platform showing the health of routers and switches" points to an NMS.
