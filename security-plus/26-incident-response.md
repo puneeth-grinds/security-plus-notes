@@ -10,4 +10,5 @@
 
 2. The broad category of practisr of validating that incident response capability actually works 
 
-3. 
+3. Table top excercise
+- Discussion absed walkthrough and talk about how they will approach during an incident and it is theortical and not manual/practical real life work 
