@@ -60,3 +60,4 @@ There are **3 main categories** to monitor.
 - Capture every API call, resource change and what is happening in Cloyd enmvironement 
 
 11. Line of Business application logs 
+- Logs related to customer relatonship management system, enterprise resource planning etc.
