@@ -132,3 +132,5 @@ These **turn massive amounts of log data into simple visuals** that humans can *
 🔑 A dashboard is **live and at a glance**. A report is **written for a specific audience**. An NMS is the **network-focused** view.
 
 > **Exam tip:** "Give the SOC a live view of current alerts" points to a dashboard. "Monthly summary for the CISO with trends" points to reporting. "Single platform showing the health of routers and switches" points to an NMS.
+
+## 8. Port mirroring 
