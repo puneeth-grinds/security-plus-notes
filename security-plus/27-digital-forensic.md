@@ -41,4 +41,5 @@ Records that answer the most important forensic question: **who did what, when a
 
 1. Device Logs
 - Produced by network and infrastrcuture devices like switches, routers etc.
- 
+
+2. 
