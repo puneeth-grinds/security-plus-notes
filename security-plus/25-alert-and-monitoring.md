@@ -121,4 +121,4 @@ Captuyres the packet in the traffiuc network, decrypts so that an analyst ca exa
 - Guidelines for Os, Cloud platformns, network devices or mroe 
 
 2. DISA STIG
-- 
+- Us militarys standardized confiug guids for system used in their env 
