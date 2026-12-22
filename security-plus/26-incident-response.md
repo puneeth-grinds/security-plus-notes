@@ -2,3 +2,6 @@
 - The structured process that an orgnaization follow when something goes wrong with respect to the security 
 
 ## 1 Preparation 
+- This is a phase that makes the security team ready for a cyber attack/threat 
+
+1. Training phase 
