@@ -118,3 +118,6 @@ Records that describe **what is happening on the network**, **between systems an
 
 ## 8. System Image 
 - a foresncially captured state of an image at a specific moment in time 
+
+1. Memory dump
+- a compleyte snapshot of the contents of a system volatile memory at given point in time 
