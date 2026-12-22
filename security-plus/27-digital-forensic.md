@@ -72,3 +72,4 @@ Records that describe **what is happening on the network**, **between systems an
 > **Exam tip:** "Show which packets the firewall denied" points to firewall logs. "Show that a route was changed" points to router logs. "Show who messaged whom and when, without reading the messages" points to metadata. "Review chat activity on Slack or Teams" points to instant messaging logs.
 
 ## 5. File and Log Integrity 
+- Proving that a file as a pieice of evidence has not been tamopered or altered with. 
