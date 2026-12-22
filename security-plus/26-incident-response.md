@@ -89,3 +89,6 @@ The phase where we **figure out what happened**.
 
 2. Vulnerabilities
 - attackers enter through weakness and vuln eradication is the pocess of cinfirming if the known vulns is closed 
+
+3. Credentials
+- Rotation of credential to eradicate th is threat 
