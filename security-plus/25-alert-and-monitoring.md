@@ -152,3 +152,5 @@ These **turn massive amounts of log data into simple visuals** that humans can *
  -To investigate and also provce they are monitoring data like the regulatory asks 
 
 1. Bandwidth - SPAN should be able to h andle all the traffc from different ports 
+2. Encryption - Most modern traffic will be encrypted and SPAN will give that traffic to monitor tool and that too should be capable enough to decrypt and look for needed info 
+3. Network tap vs SPAN port
