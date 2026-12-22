@@ -9,3 +9,4 @@
 
 2. Evidence preseration 
 - Protecting the original state of the evidence so that nothing about it changes between and analysis 
+- Using write blocker - That ensure that there is n o write operation happening in the evidence 
