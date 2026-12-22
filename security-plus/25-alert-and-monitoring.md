@@ -128,3 +128,5 @@ A **benchmark** is a set of **recommended configuration settings**.
 
 2. NMS - Network management system 
 - A platform that aggregates operational and performance data from across the network infrastructure 
+3. reporting
+- Summaries and detaled documents ad also trend analysis 
