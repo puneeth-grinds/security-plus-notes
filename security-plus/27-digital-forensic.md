@@ -117,3 +117,4 @@ Records that describe **what is happening on the network**, **between systems an
 > **Exam tip:** "See who talked to whom without storing full packets" points to NetFlow or IPFIX. "Reconstruct exactly what was sent over the wire" points to packet capture. "Confirm who physically entered the data center" points to surveillance footage.
 
 ## 8. System Image 
+- a foresncially captured state of an image at a specific moment in time 
