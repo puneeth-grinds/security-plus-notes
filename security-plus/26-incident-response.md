@@ -80,3 +80,6 @@ The phase where we **figure out what happened**.
 🔑 Quarantine = **hold it safely** (such as a malicious file). Isolation = **disconnect the system** from the network. Neither destroys the evidence.
 
 > **Exam tip:** "Move a suspicious file to a holding area for analysis" points to quarantine. "Disconnect an infected server from the network to stop lateral movement" points to isolation.
+
+## 6. Eradication and Recovery
+- Eradication askls if the threat is gone, recovery asks if the system uis back functioning 
