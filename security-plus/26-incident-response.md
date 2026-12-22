@@ -99,3 +99,8 @@ The phase where we **figure out what happened**.
 
 ## 7. Notification and Reporting 
 - The phase of response phase iformaint the external parties on what happened 
+
+1. Stakeholders
+- People inside and immediately around the org who have interest in the incident 
+
+2. Customers
