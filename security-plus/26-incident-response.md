@@ -73,3 +73,6 @@ The phase where we **figure out what happened**.
 
 1. Quarantine 
 - Moves something into a controlled holding state to prevent environmental harm without destruction 
+
+2. Isolation 
+- cuts the system from the rest of tghe network so it cannot commuinicate witht he other network 
