@@ -6,3 +6,6 @@
 
 1. chain of custody
 - It is a documented record of seizure of evidence, custody, transfer and analysis and disposition of the evidence from the moment it is collected or presented in court or returned to the woner 
+
+2. Evidence preseration 
+- Protecting the original state of the evidence so that nothing about it changes between and analysis 
