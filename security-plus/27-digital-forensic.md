@@ -15,4 +15,4 @@
 - Electronic discovery, and it is process of collectving physical electronic devices which are not then tampered wuth 
 
 4. Legal hold
-- A legal hold instructrs the IT and employee to stop 
+- A legal hold instructrs the IT and employee to stop with deleting, modifying or tampering with 
