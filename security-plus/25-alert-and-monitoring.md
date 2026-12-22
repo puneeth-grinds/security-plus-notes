@@ -26,40 +26,26 @@ There are **3 main categories** to monitor.
 
 > **Exam tip:** "CPU and memory spike on a server" points to system monitoring. "Slow page loads and rising error rates" points to application monitoring. "Router or load balancer status" points to infrastructure monitoring. "Define what normal looks like so deviations stand out" points to a baseline.
 
-## 2. Log aggregattion and archiving 
-- Log aggregation is thwe processes of conolidating logsd from various sources to a centralized place to later investogate and observe them is called log aggregation 
+## 2. Log Aggregation and Archiving
 
-1. Antivirus and endpoint protection logs 
-- Report detected and blocked malware, quarantiuned logs etc.
+**Log aggregation** is **consolidating logs from many sources into one central place** so they can be **investigated and observed together**.
 
-2. Data Loss prevention logs
-- Logs that monitor data in rest, or motion and alert when these data are behaving the way noit expected like someone trying to send data oiujt etc.
+| Log source | What it records |
+|---|---|
+| **Antivirus and endpoint protection** | **Detected and blocked malware**, quarantined files |
+| **DLP** | Data **at rest or in motion** behaving unexpectedly, such as **someone trying to send data out** |
+| **Vulnerability scanner** | **Which systems have which vulnerabilities**, their **severity**, and which have the **highest priority based on CVSS score** |
+| **Orchestration** | From **automation and orchestration** tools: **which automated tasks have run** |
+| **OS** | **User logins, privilege escalations, service starts and stops**, to track how a system works at the OS level |
+| **Firewall** | **Allowed and denied** traffic at the **port level** |
+| **IDS / IPS** | **Suspicious network activity**. An **IDS only logs**; an **IPS logs and can block** |
+| **Web proxy** | **Websites visited**, **files downloaded** and **what the user is doing** |
+| **Identity provider** | **Authentication and authorization** events |
+| **Cloud platform** | **Every API call**, **resource change** and what is happening in the cloud environment |
+| **Line of business applications** | Logs from systems such as **CRM** and **ERP** |
 
-3. Vulnerability scanner logs
-- Produce reports and logs on which sysem has which vulkns, theyre severity and which has the highest prioroity based on he CVSS score 
+**Archiving** is the **long-term storage of logs** for **investigations, regulatory requirements and forensics**.
 
-4. Orchestration logs
-- Come from automation and orchestratin logs, can say what automated tasks have been do ne 
+🔑 Aggregation = **one place to search**. Archiving = **keep it long term**. Firewall logs show **ports**; web proxy logs show **what the user did**; identity provider logs show **who logged in**.
 
-5. OS logs
-- User logins, privilige escalations, service starts and stops etc. All of these will be recorded to track the working of a system at the OS levvel
-
-6.  Firewall logs=
-- Records allowed and denies logs at the port level 
-
-7. IDS and IPS logs
-- Logs that are coming when something suspicious are happening at the network level, where IDS records the log and does nothing while IPS can record the log and can block the happening activity 
-
-8. Web proxy logs
-- Logs that are gicing data on websites visited, downlaoded file and what the user is doing 
-
-9. Identity provider logs 
-- Authentication and authorization logs
-
-10.Cloud Platform logs
-- Capture every API call, resource change and what is happening in Cloyd enmvironement 
-
-11. Line of Business application logs 
-- Logs related to customer relatonship management system, enterprise resource planning etc.
-
-Archiving is the long term storage of lgs for investiogfating, regulatory and also for forensics
+> **Exam tip:** "Correlate events from many devices in one place" points to log aggregation. "Retain logs for years for compliance and forensics" points to archiving. "See which websites a user visited and what they downloaded" points to web proxy logs. "Every API call in the cloud" points to cloud platform logs.
