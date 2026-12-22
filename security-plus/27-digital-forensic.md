@@ -58,4 +58,4 @@ Records that answer the most important forensic question: **who did what, when a
 2. Firewall logs - Record everyu allow or deny of packets/request coming in 
 3. Router logs - Record routing changes
 4. Communication logs - Records human to hguman ot system to huamn communication logs that are happening 
-5. 
+5. Instant messaging logs - MEssage related logs done via tools like teams slack etc.
