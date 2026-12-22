@@ -10,3 +10,7 @@
 
 2. Applications
 - Performance, availability and security of the software running in the env 
+
+1. REspomnse time - How long an applkication takes time to respond to a request 
+2. Errors - Used to track failure
+3. Transactins - 
