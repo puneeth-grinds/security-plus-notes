@@ -17,3 +17,6 @@ The process of **gathering, analyzing and reporting evidence** in a way that is 
 🔑 Chain of custody = **who touched it**. Preservation and write blockers = **keep it unchanged**. Legal hold = **do not delete anything**.
 
 > **Exam tip:** "Connect a seized drive to the analysis machine without altering it" points to a write blocker. "Employees must stop deleting emails because of a lawsuit" points to a legal hold. "Track every person who handled the evidence" points to chain of custody.
+
+## 2. User Activity Logs
+- Record that answers the most important question; that is who did what when and where 
