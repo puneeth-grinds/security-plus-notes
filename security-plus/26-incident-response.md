@@ -70,3 +70,6 @@ The phase where we **figure out what happened**.
 
 ## 5. Containment
 - Stops the bleeding after the attack is being confirmed 
+
+1. Quarantine 
+- Moves something into a controlled holding state to prevent environmental harm without destruction 
