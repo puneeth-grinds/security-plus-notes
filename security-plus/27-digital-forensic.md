@@ -50,16 +50,23 @@ Records that answer the most important forensic question: **who did what, when a
 
 > **Exam tip:** "Router or switch events during the attack" points to device logs. "OS events on the server" points to server logs. "Errors and requests inside the web app" points to application logs. "Activity on an employee's laptop" points to endpoint logs.
 
-## 4. Network and metadata logs
-- REcords that descibr that are happening on thr networboth betwerrn ssystema nd people 
+## 4. Network and Metadata Logs
 
-1. Network logs
-- these are logs that are produced by the network decuroity and routing devices that sit on yout enterpriose network 
-2. Firewall logs - Record everyu allow or deny of packets/request coming in 
-3. Router logs - Record routing changes
-4. Communication logs - Records human to hguman ot system to huamn communication logs that are happening 
-5. Instant messaging logs - MEssage related logs done via tools like teams slack etc.
-6. VOIP logs - Voice over IP logs record the logs happenijg in tools like teams etc. 
+Records that describe **what is happening on the network**, **between systems and people**.
 
-2. Meta data 
-- Pieice of information that describes a piece of data woithout containing its actual contents is called as a meta data 
+| Log | What it records |
+|---|---|
+| **Network logs** | Produced by the **network security and routing devices** on the enterprise network |
+| **Firewall logs** | **Every allow or deny** of packets or requests coming in |
+| **Router logs** | **Routing changes** |
+| **Communication logs** | **Human-to-human and system-to-human communication** |
+| **Instant messaging logs** | **Messages sent through tools** such as **Teams and Slack** |
+| **VoIP logs** | **Voice over IP** activity in tools such as **Teams** |
+
+### Metadata
+
+**Metadata** is **information that describes a piece of data without containing its actual contents**.
+
+🔑 Logs show **what happened on the network**. **Metadata** shows **details about the data** (such as who, when and how big) **without the content itself**.
+
+> **Exam tip:** "Show which packets the firewall denied" points to firewall logs. "Show that a route was changed" points to router logs. "Show who messaged whom and when, without reading the messages" points to metadata. "Review chat activity on Slack or Teams" points to instant messaging logs.
