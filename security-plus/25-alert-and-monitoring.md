@@ -81,19 +81,19 @@ Modern SIEMs can also **work alongside other tools to take immediate action** un
 
 > **Exam tip:** "Collect logs from firewalls, servers and endpoints, then correlate them and alert" points to a SIEM. "Open source SIEM built on Elasticsearch, Logstash and Kibana" points to Elastic (ELK). "Automatically respond to an alert until an analyst takes over" points to SIEM working with automation.
 
-## 5. Monitoring protocol
-- a stanadardized way for devices, systems and applications to report information about themselves so that a centreal platform can collext, analyze ad act on the information 
+## 5. Monitoring Protocols
 
-1. NetFlow
-- A cisco developed protocl used to collect metadata anout network traffic flow 
+A **standardized way for devices, systems and applications to report information about themselves** so a **central platform can collect, analyze and act** on it.
 
-2. SNMP - Simple network management protocol
-- sipmple protcol to manage and monitor network devices like routers, switches, firewalls etc 
-- SNMPv1 and SNMPSv2 sends in plai text and no striong authe ticatio instead we should suse SNMPv3 which has strong aythetcatio and has encrypted 
+| Protocol | What it does |
+|---|---|
+| **NetFlow** | **Cisco-developed** protocol that collects **metadata about network traffic flows** |
+| **SNMP** (Simple Network Management Protocol) | A simple protocol to **manage and monitor network devices** such as **routers, switches and firewalls** |
+| **Syslog** | A **standardized way to send logs to a centralized log collector**. Uses **severity levels 0 to 7**, where **0 is the most critical** |
+| **SCAP** (Security Content Automation Protocol) | **NIST-developed**. **Automates vulnerability management, configuration assessment and security policy compliance** |
 
-3. SYSLOG
-- Standadized way to send logs to an centralised log collector 
-- Has a score from 0-7;  o being super critical 
+**SNMP versions:** **SNMPv1 and v2** send data in **plain text** with **no strong authentication**. Use **SNMPv3**, which has **strong authentication and encryption**.
 
-4. Security Content Automation Protocol - SCAP
-- a NIST developed protocl that automates vulnerability management, config assess,et amd securotu policy compliance 
+🔑 NetFlow = **who talked to whom** (flow metadata). SNMP = **device health**, use **v3**. Syslog = **log transport**, **0 is the worst**. SCAP = **automated compliance and vulnerability checks**.
+
+> **Exam tip:** "Collect traffic flow metadata from Cisco routers" points to NetFlow. "Secure the monitoring of network devices with authentication and encryption" points to SNMPv3. "Forward device logs to a central collector" points to Syslog. "Automate configuration compliance checks against NIST standards" points to SCAP.
