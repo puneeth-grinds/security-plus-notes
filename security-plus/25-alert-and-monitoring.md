@@ -97,3 +97,6 @@ A **standardized way for devices, systems and applications to report information
 🔑 NetFlow = **who talked to whom** (flow metadata). SNMP = **device health**, use **v3**. Syslog = **log transport**, **0 is the worst**. SCAP = **automated compliance and vulnerability checks**.
 
 > **Exam tip:** "Collect traffic flow metadata from Cisco routers" points to NetFlow. "Secure the monitoring of network devices with authentication and encryption" points to SNMPv3. "Forward device logs to a central collector" points to Syslog. "Automate configuration compliance checks against NIST standards" points to SCAP.
+
+## 6. Monitoring tools
+- 
