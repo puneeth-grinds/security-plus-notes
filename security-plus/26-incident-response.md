@@ -1,25 +1,27 @@
-# Domaion 4 - Incident Response 
-- The structured process that an orgnaization follow when something goes wrong with respect to the security 
+# Domain 4 - Incident Response
 
-## 1 Preparation 
-- This is a phase that makes the security team ready for a cyber attack/threat 
+The **structured process an organization follows when something goes wrong with security**.
 
-1. Training phase 
-- the formal instructuion provided to preapre responders for duties during an incident 
-- this include technical and procedural training, it also extends to non technical team 
+## 1. Preparation
 
-2. The broad category of practisr of validating that incident response capability actually works 
+The phase that **makes the security team ready for a cyber attack or threat**.
 
-3. Table top excercise
-- Discussion absed walkthrough and talk about how they will approach during an incident and it is theortical and not manual/practical real life work 
+| Item | What it is |
+|---|---|
+| **Training** | **Formal instruction** that prepares responders for their **duties during an incident**. Covers **technical and procedural** training and **extends to non-technical teams** |
+| **Testing** | The **broad practice of validating that the incident response capability actually works** |
+| **Tabletop exercise** | A **discussion-based walkthrough** of how the team would approach an incident. **Theoretical**, not hands-on |
+| **Simulation** | **Not a real threat**, but a **hands-on exercise**, more realistic than a tabletop |
+| **Playbook** | A **written, step-by-step procedure** for handling a **specific type of incident** |
 
-4. Playbook
-- Writtwn step by step procedure to handle a certain incident 
+### Incident response team roles
 
-5. Simulation
-- Not a real threat, but hands. on excercise more than a table top 
+| Role | What they do |
+|---|---|
+| **Incident commander** | **In charge of the response**. **Communicates with stakeholders** and **leads the analysts** |
+| **Analysts** | **Investigate the situation** and work on resolving it, **taking direction from the incident commander** |
+| **Stakeholders** | **Everyone outside the core technical cyber team** |
 
-6. Incident Responmse Team Roles
-1. Incident commanders - The person who is in charge of the response and communicates with the stakeh olders and leads analysts
-2. analysts - Analyse the situation and work for the betterment of it taking the commands from the incindent commanders
-3. Stakeholders - Everyone who are ouitside the core technical cyber team 
+🔑 Tabletop = **talk it through**. Simulation = **do it hands-on**. A playbook is the **written steps for one incident type**.
+
+> **Exam tip:** "Walk through a ransomware scenario in a conference room" points to a tabletop exercise. "Run a hands-on mock attack with no real threat" points to a simulation. "Step-by-step procedure for a phishing incident" points to a playbook.
