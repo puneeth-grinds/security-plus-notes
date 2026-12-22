@@ -19,11 +19,18 @@ The process of **gathering, analyzing and reporting evidence** in a way that is 
 > **Exam tip:** "Connect a seized drive to the analysis machine without altering it" points to a write blocker. "Employees must stop deleting emails because of a lawsuit" points to a legal hold. "Track every person who handled the evidence" points to chain of custody.
 
 ## 2. User Activity Logs
-- Record that answers the most important question; that is who did what when and where 
 
-1. Access logs - who attwempted to access the logs and whether it was allow or deny
-2. Accountinf logs - What the users actuallu did and how long the session lasted etc.
-3. Logical activity logs - Digital activity with the system from a user 
-4. Phgysical activity logs - When a person or user is being trraxcked with his activitt in real world 
-5. Authentication logs - Logs the record to autheticate/idenitfy a person and it logs both the allow or deny 
-6. Audit logs - Record the privilige action that affect the security posture 
+Records that answer the most important forensic question: **who did what, when and where**.
+
+| Log | What it records |
+|---|---|
+| **Access logs** | **Who attempted to access a resource** and whether it was **allowed or denied** |
+| **Accounting logs** | **What users actually did** and **how long the session lasted** |
+| **Logical activity logs** | A user's **digital activity** within the system |
+| **Physical activity logs** | A person's **activity in the real world**, such as **badge and door access** |
+| **Authentication logs** | Records of **authenticating or identifying a person**, logging **both allowed and denied** attempts |
+| **Audit logs** | **Privileged actions that affect the security posture** |
+
+🔑 Authentication = **who proved who they are**. Access = **who tried to reach a resource**. Accounting = **what they did and for how long**. Audit = **privileged changes to security**.
+
+> **Exam tip:** "Show how long a user stayed connected and what they did" points to accounting logs. "Show who changed a firewall rule" points to audit logs. "Show failed login attempts" points to authentication logs. "Show who entered the server room" points to physical activity logs.
