@@ -98,27 +98,23 @@ A **standardized way for devices, systems and applications to report information
 
 > **Exam tip:** "Collect traffic flow metadata from Cisco routers" points to NetFlow. "Secure the monitoring of network devices with authentication and encryption" points to SNMPv3. "Forward device logs to a central collector" points to Syslog. "Automate configuration compliance checks against NIST standards" points to SCAP.
 
-## 6. Monitoring tools
+## 6. Monitoring Tools
 
-1. agent based monitoring 
-- A software called an agent is installed directrly on system to monitor
-- agent will coellect the infromation and send it to centralized platform 
-- Works when offline from system network 
-- Cons: downloading and amanaging and can cause high performance or CPU
+| Tool | How it works | Pros and cons |
+|---|---|---|
+| **Agent-based monitoring** | **Software (an agent) is installed directly on the system**. It **collects information and sends it to a centralized platform** | **Keeps working when the system is offline from the network**. **Cons:** agents must be **downloaded and managed**, and can cause **high CPU and performance load** |
+| **Agentless monitoring** | The **central platform collects data without installing any software** on the system | **Easier to deploy**. **Trade-off:** may **not be real time** and gives **less detailed information** |
+| **Packet analyzer** | **Captures packets from network traffic** so an analyst can **examine all the detail** | **Wireshark** = **GUI**. **tcpdump** = **CLI** packet capture tool |
 
-2. agent less monitoring 
-- The central platform collects the data wothout installing any agents/softwares
-- Easier to deploy but he tradeoff its they may not be real tiem adn provides lesss deeper information 
+### Benchmarks
 
-3. Packet analyzer
-- 
-Captuyres the packet in the traffiuc network, decrypts so that an analyst ca examine all the needed detail 
-- eXample: Wireshark: GUI; tcpdump  - CLI packet capture tool 
+A **benchmark** is a set of **recommended configuration settings**.
 
-- Benchmark - Recommended config settings 
+| Benchmark | What it is |
+|---|---|
+| **CIS** (Center for Internet Security) | Configuration guidelines for **operating systems, cloud platforms, network devices and more** |
+| **DISA STIG** (Defense Information Systems Agency, Security Technical Implementation Guide) | The **US military's standardized configuration guides** for systems used in their environment |
 
-1. CIS - centre for internet secyrity
-- Guidelines for Os, Cloud platformns, network devices or mroe 
+🔑 Agent = **deep data, works offline, costs resources**. Agentless = **easy, shallow**. Wireshark = **GUI**, tcpdump = **CLI**. CIS = **public benchmark**, STIG = **US military benchmark**.
 
-2. DISA STIG
-- Us militarys standardized confiug guids for system used in their env 
+> **Exam tip:** "Monitor laptops that travel and are often off the corporate network" points to agent-based. "Cannot install software on the device" points to agentless. "Inspect individual packets to troubleshoot or investigate" points to a packet analyzer. "Harden a system against a recommended baseline" points to CIS or STIG benchmarks.
