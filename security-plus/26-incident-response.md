@@ -16,4 +16,6 @@
 4. Playbook
 - Writtwn step by step procedure to handle a certain incident 
 
-5. 
+5. Simulation
+- Not a real threat, but hands. on excercise more than a table top 
+
