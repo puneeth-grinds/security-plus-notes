@@ -115,3 +115,5 @@ Records that describe **what is happening on the network**, **between systems an
 🔑 Flow data (NetFlow, IPFIX) = **metadata only**. Packet capture = **the full content**, bit by bit. Surveillance footage = **the physical-world evidence**.
 
 > **Exam tip:** "See who talked to whom without storing full packets" points to NetFlow or IPFIX. "Reconstruct exactly what was sent over the wire" points to packet capture. "Confirm who physically entered the data center" points to surveillance footage.
+
+## 8. System Image 
