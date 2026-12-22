@@ -59,3 +59,4 @@ Records that answer the most important forensic question: **who did what, when a
 3. Router logs - Record routing changes
 4. Communication logs - Records human to hguman ot system to huamn communication logs that are happening 
 5. Instant messaging logs - MEssage related logs done via tools like teams slack etc.
+6. VOIP logs - Voice over IP logs record the logs happenijg in tools like teams etc. 
