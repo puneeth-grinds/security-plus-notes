@@ -25,3 +25,6 @@ There are **3 main categories** to monitor.
 🔑 Systems = **the machine's health**. Applications = **the software's behavior**. Infrastructure = **the network and devices underneath**. You can only spot abnormal if you know the **baseline**.
 
 > **Exam tip:** "CPU and memory spike on a server" points to system monitoring. "Slow page loads and rising error rates" points to application monitoring. "Router or load balancer status" points to infrastructure monitoring. "Define what normal looks like so deviations stand out" points to a baseline.
+
+## 2. Log aggregattion and archiving 
+- 
