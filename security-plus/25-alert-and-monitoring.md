@@ -17,3 +17,5 @@
 
 3. Infrastructure monitoring 
 - Covers ther network, devices, servers, and services that hold the rest of the env together including routers, switches, firewalls, load balancers etc.
+
+- Baseline - A normla performance of behavior odf systems, applications and infratsructure that the normla performance should loook like under regular business con ditions 
