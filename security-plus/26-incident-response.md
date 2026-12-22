@@ -61,3 +61,6 @@ The **proactive search for malicious activity that slipped past automated tools*
 
 2. chain of custody 
 - Talks anout who hadled the evidnce, how they handled it and what was done with the evidence 
+
+3. E-discovery
+- Electronic disocvery, and t is the process o collecting storing and priduycing eleteronic devices that are evidence 
