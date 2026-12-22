@@ -124,3 +124,6 @@ Records that describe **what is happening on the network**, **between systems an
 
 2. Bit level copy
 - a forsensic imagge, which bit by bit
+
+3. snapshot
+- It is a image capture of a VM or volume in point in time 
