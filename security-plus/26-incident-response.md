@@ -19,3 +19,5 @@
 5. Simulation
 - Not a real threat, but hands. on excercise more than a table top 
 
+6. Incident Responmse Team Roles
+1. Incident commanders - 
