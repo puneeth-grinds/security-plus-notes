@@ -121,3 +121,6 @@ The phase where **external parties are informed about what happened**.
 
 2. Root cause analysis - RCA
 - Atructued investoigation what as the reason why it occured in first phase 
+
+3. Post incident report
+- Formal written record of the incident 
