@@ -44,4 +44,9 @@ There are **3 main categories** to monitor.
 5. OS logs
 - User logins, privilige escalations, service starts and stops etc. All of these will be recorded to track the working of a system at the OS levvel
 
-6.  
+6.  Firewall logs=
+- Records allowed and denies logs at the port level 
+
+7. IDS and IPS logs
+- Logs that are coming when something suspicious are happening at the network level, where IDS records the log and does nothing while IPS can record the log and can block the happening activity 
+
