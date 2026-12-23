@@ -5,3 +5,6 @@
 
 1. Initial or Onboarding Training 
 - It is a security awareness every new employee or contractor will get oncenthey join the org 
+
+2. Ongoing Training 
+- Regular recurring security awareness content that keeps your workforce updated 
