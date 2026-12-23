@@ -70,4 +70,7 @@ A **targeted attack** where the attacker **impersonates a high-value person** to
 2. Ongoing simulation cadence
 - Send on a regular cadence to measure how imporved or bad the awaress is going 
 
-3. 
+3. Click rate tracking 
+- Number of indiviual whjo clocked the link and entered credentials 
+
+4. 
