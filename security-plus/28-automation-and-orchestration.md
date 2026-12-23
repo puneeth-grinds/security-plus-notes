@@ -52,4 +52,5 @@ A **workflow** is a **simple sequence of steps** that runs **after a certain tri
 6. Process risks
 - Every automation introduces process risk when trhere us a bad logic etc. and can also be exploited by attackers 
 
-7. 
+7. Deployment stratergy 
+- Idea for rolling out the automation process 
