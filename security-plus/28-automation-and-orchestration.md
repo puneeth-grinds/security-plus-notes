@@ -145,4 +145,4 @@ The process of **creating, modifying and deactivating user accounts across all t
 - A chatnot is a conversational AI interface ghat lets yusers and anlysts interact with security system i NLP instead iof complexz queey  
 
 3. Predective analysis
-- Users historical data and machine learnin. to forecase threates before they can occue 
+- Users historical data and machine learnin. to forecase threates before they can occur
