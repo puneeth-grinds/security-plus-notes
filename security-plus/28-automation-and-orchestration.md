@@ -60,3 +60,5 @@ A **workflow** is a **simple sequence of steps** that runs **after a certain tri
 🔑 Create, then **prioritize**, then **assign**, then **resolve**. Each step can be automated, and **auto-resolve** only works when **no human action is needed**.
 
 > **Exam tip:** "A SIEM alert opens a ticket without anyone typing it" points to auto-creation. "Critical severity tickets jump to the top of the queue" points to auto-prioritization. "Phishing tickets go straight to the email security team" points to auto-assignment. "Ticket closes itself after the script blocks the IP" points to auto-resolve.
+
+## User Provisioning 
