@@ -42,3 +42,6 @@ A **workflow** is a **simple sequence of steps** that runs **after a certain tri
 
 3. Process engineering 
 - Principle of mapping, documentuing and refining a process so that it is suitable for automation 
+
+4. complexity 
+- 
