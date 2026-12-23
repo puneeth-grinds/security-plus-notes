@@ -102,3 +102,6 @@ The process of **creating, modifying and deactivating user accounts across all t
 
 3. Chef
 - Letting admin write config files in ruby language and then bundle them into called as cookbooks 
+
+4. Terrafrom 
+- IaC and also shares desired state
