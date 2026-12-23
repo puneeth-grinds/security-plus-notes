@@ -126,3 +126,4 @@ The process of **creating, modifying and deactivating user accounts across all t
 - DevSecOps - Adding security integrations into moist of the development work through automation doing the eavy lifting 
 
 1. Secret scanning - Checks for secrets in the PR or code 
+2. Vulnerability scanning - SAST checks for vunerabile patterns and DAST can chck by executigt he code and then SCA can check for vulns in the packages used 
