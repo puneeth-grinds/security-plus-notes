@@ -84,3 +84,5 @@ A **targeted attack** where the attacker **impersonates a high-value person** to
 3. Knowledge assessments - Quiz at the end of leanring to know where the user is at
 4. Report rate -  % of userrs completing repoprting the phishing email 
 5. Time to report - How wquixckl the average user will report 
+6. Repewat offender - any user falling to more than one phising in 90- days 
+7. Realworlkd icident metrics - Tack the real incidents coming in and the loss of it and trend over time 
