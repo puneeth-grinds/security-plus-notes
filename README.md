@@ -19,7 +19,7 @@ pie showData title SY0-801 exam weight by domain
     "5 Program Management and Oversight" : 20
 ```
 
-Domain 4 is the biggest slice and the one I've written least about. See the gaps at the bottom.
+Domain 4 is the biggest slice, and all five domains are now covered. See the gaps at the bottom.
 
 ## The look-alike list
 
@@ -68,10 +68,10 @@ Named by exam domain.
 | Domain | Files |
 |---|---|
 | 1. General Security Concepts | `domain-1-general-concepts`, `domain-1-cryptography`, `domain-1-4-asset-change-management` |
-| 2. Threats, Vulnerabilities and Mitigations | `domain-2-threat-actors`, `domain-2-attack-vectors`, `domain-2-social-engineering`, `domain-2-malware`, `domain-2-vulnerabilities`, `domain-2-network-attacks`, `domain-2-application-attacks`, `domain-2-indicators-of-compromise`, `domain-2-data-protection` |
+| 2. Threats, Vulnerabilities and Mitigations | `domain-2-threat-actors`, `domain-2-attack-vectors`, `domain-2-social-engineering`, `domain-2-malware`, `domain-2-vulnerabilities`, `domain-2-network-attacks`, `domain-2-application-attacks`, `domain-2-indicators-of-compromise`, `domain-2-ai-security`, `domain-2-4-hardening`, `domain-2-data-protection` |
 | 3. Security Architecture | `domain-3-security-architecture`, `domain-3-security-infrastructure`, `domain-3-recovery-resilience` |
-| 4. Security Operations | `domain-4-identity-access-management` |
-| 5. Program Management and Oversight | `domain-5-risk-management`, `domain-5-third-party-vendor`, `domain-5-governance-compliance`, `domain-5-audits-assessments` |
+| 4. Security Operations | `domain-4-identity-access-management`, `domain-4-network-defenses`, `domain-4-vulnerability-management`, `domain-4-alerting-monitoring`, `domain-4-incident-response`, `domain-4-digital-forensics`, `domain-4-automation-orchestration` |
+| 5. Program Management and Oversight | `domain-5-risk-management`, `domain-5-third-party-vendor`, `domain-5-governance-compliance`, `domain-5-audits-assessments`, `domain-5-security-awareness` |
 
 All are `.md` files.
 
@@ -84,7 +84,6 @@ All are `.md` files.
 
 ## Gaps
 
-- Domain 4 only covers identity and access management so far. The rest of security operations is still to do.
 - Domain 2 has no section on mitigations yet.
 
 ## About the facts
