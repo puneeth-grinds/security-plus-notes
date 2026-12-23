@@ -63,3 +63,6 @@ A **workflow** is a **simple sequence of steps** that runs **after a certain tri
 
 ## User Provisioning 
 - the process of creatingh, modifying and deactivating user accounts acropss all the system an empployee needs to do theru job is 
+
+1. Onboarding - Creating new accounts 
+2. 
