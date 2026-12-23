@@ -63,3 +63,6 @@ A **targeted attack** where the attacker **impersonates a high-value person** to
 
 ## 5. Anti Phishing campaigns 
 - Simulated phishing excercise made bby org to build resilience for real attacks 
+
+1. Baseline measurement
+- Send to entire org to know where we stand 
