@@ -3,3 +3,4 @@
 - Orechestration is coordsinating multiple automated tasks, tools and systems to perform a larger work flow
 
 ## 1. Building Workflows
+- A workflow is a simle sequence of steps that perfroms after a certain trigger
