@@ -136,16 +136,15 @@ The process of **creating, modifying and deactivating user accounts across all t
 
 > **Exam tip:** "Block a pull request that contains an API key" points to secret scanning. "Check open source dependencies for known CVEs in the CI pipeline" points to SCA. "Shift security checks earlier into the development workflow" points to DevSecOps.
 
-## 10. AI Automation 
+## 10. AI Automation
 
-1. Agentic AI
-- An agentic ai is a n autonomous ahent thaty analyzes the sitationa dn also takes action with less or no direction 
+| Type | What it is |
+|---|---|
+| **Agentic AI** | An **autonomous agent** that **analyzes the situation and takes action** with **little or no direction** |
+| **Chatbot interface** | A **conversational AI interface** that lets users and analysts **interact with security systems using natural language (NLP)** instead of **complex queries** |
+| **Predictive analysis** | Uses **historical data and machine learning** to **forecast threats before they occur** |
+| **AI-augmented baseline** | A **baseline enhanced by AI** that **defines what normal looks like** |
 
-2. Chatbot interface
-- A chatnot is a conversational AI interface ghat lets yusers and anlysts interact with security system i NLP instead iof complexz queey  
+🔑 Agentic AI **acts on its own**. A chatbot **answers questions in plain language**. Predictive analysis **looks ahead**. An AI baseline **defines normal**, and the same **poisoned-baseline risk** applies.
 
-3. Predective analysis
-- Users historical data and machine learnin. to forecase threates before they can occur
-
-4.  AI-Augmnented baseline 
-- A baseline augmented by AI which says what normal looks like 
+> **Exam tip:** "AI autonomously investigates an alert and isolates the host" points to agentic AI. "Analyst asks the SIEM a question in plain English" points to a chatbot interface. "Forecast likely attacks from past incident data" points to predictive analysis.
