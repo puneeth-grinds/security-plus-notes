@@ -123,3 +123,4 @@ The process of **creating, modifying and deactivating user accounts across all t
 
 ## 9. SecOps
 - Integrating security into It opreations and development workflows 
+- DevSecOps - Adding security integrations into moist of the development work through automation doing the eavy lifting 
