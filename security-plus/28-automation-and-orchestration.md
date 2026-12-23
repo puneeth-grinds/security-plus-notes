@@ -76,3 +76,5 @@ The process of **creating, modifying and deactivating user accounts across all t
 🔑 Automated provisioning means **accounts appear on day one and disappear on the last day**. RBAC means **role in, access in; role out, access out**.
 
 > **Exam tip:** "New hire gets all the accounts for their job automatically" points to automated onboarding. "Employee transfers departments and keeps old permissions" is privilege creep, solved by RBAC. "Terminated user's accounts are removed across all systems at once" points to automated offboarding.
+
+## 6. Resource Provisoning 
