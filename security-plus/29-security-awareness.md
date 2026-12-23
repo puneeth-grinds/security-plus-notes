@@ -33,4 +33,5 @@
 1. Social engineering - Teaches how attackers manipulate human pyschology
 2. Emerging security topics - Awareness about topics that werent there few years ago but nbot is critical 
 3. Password and credential management - Awareess about how password needs to be done/stored etc.
-4. 
+4. Remote work - Addresses security outside traditional office and how to secure wifi and privacy glasses outside the office 
+5. 
