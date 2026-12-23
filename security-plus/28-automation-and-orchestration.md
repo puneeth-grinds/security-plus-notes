@@ -56,4 +56,7 @@ A **workflow** is a **simple sequence of steps** that runs **after a certain tri
 2. Auto priortization tickets
 - Uses rules and seveirty to porovide the priotity for he tckets created 
 
-3. 
+3. Auto assigning tickets 
+- Uses rules based op catergouy, severity and othger inforation and redirets tp the right tea, 
+
+4. 
