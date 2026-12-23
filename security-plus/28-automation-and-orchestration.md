@@ -32,25 +32,18 @@ A **workflow** is a **simple sequence of steps** that runs **after a certain tri
 
 > **Exam tip:** "Automatically reset a drifted server back to its approved configuration" points to enforcing a baseline. "Analysts stop doing repetitive triage and focus on investigations" points to productivity improvement. "Rebuild a failed system from code" points to reduced downtime with IaC.
 
-## 3. Considerations for automation 
+## 3. Considerations for Automation
 
-1. Gaurdrails 
-- Boundaries that prevents automation from doing damage to infrastructure 
+| Consideration | What it means |
+|---|---|
+| **Guardrails** | **Boundaries that stop automation from damaging the infrastructure** |
+| **Automation logic** | The **set of rules** for **what the automation will do and when** |
+| **Process engineering** | **Mapping, documenting and refining a process** so it is **suitable for automation** |
+| **Complexity** | Automation can **add complexity**, and when complex automation **fails**, it can **take a long time to fix** |
+| **Financial cost** | Automation has **costs**, so perform a **cost-benefit analysis** |
+| **Process risks** | Every automation adds **process risk**, such as **bad logic**, and it **can be exploited by attackers** |
+| **Deployment strategy** | The **plan for rolling out** the automation |
 
-2. Automation logic
-- set of rules what automation will do and at what time 
+🔑 **Guardrails** limit the damage, **process engineering** comes **before** automating, and **bad automation fails fast and at scale**.
 
-3. Process engineering 
-- Principle of mapping, documentuing and refining a process so that it is suitable for automation 
-
-4. complexity 
-- Automation can create complexity and complexity when faiuled can take a lot of time to fix 
-
-5. Financial cost
-- Costs are included in the atomation and we need to perfrom a cost-based analysis 
-
-6. Process risks
-- Every automation introduces process risk when trhere us a bad logic etc. and can also be exploited by attackers 
-
-7. Deployment stratergy 
-- Idea for rolling out the automation process 
+> **Exam tip:** "Prevent an automated script from deleting production servers" points to guardrails. "Document and clean up the process before automating it" points to process engineering. "A buggy automation rule blocks all customer traffic" points to process risk.
