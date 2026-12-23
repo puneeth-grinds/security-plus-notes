@@ -66,3 +66,8 @@ A **targeted attack** where the attacker **impersonates a high-value person** to
 
 1. Baseline measurement
 - Send to entire org to know where we stand 
+
+2. Ongoing simulation cadence
+- Send on a regular cadence to measure how imporved or bad the awaress is going 
+
+3. 
