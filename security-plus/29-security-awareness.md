@@ -61,23 +61,19 @@ A **targeted attack** where the attacker **impersonates a high-value person** to
 
 > **Exam tip:** "Email appearing to come from the CFO urgently requests a wire transfer" points to CEO fraud. "Supplier suddenly sends new bank account details" points to vendor email compromise. "HR receives a request to change an employee's direct deposit" points to payroll diversion. "Payment requests are verified by a call-back" is the best control.
 
-## 5. Anti Phishing campaigns 
-- Simulated phishing excercise made bby org to build resilience for real attacks 
+## 5. Anti-Phishing Campaigns
 
-1. Baseline measurement
-- Send to entire org to know where we stand 
+**Simulated phishing exercises** run by the organization to **build resilience against real attacks**.
 
-2. Ongoing simulation cadence
-- Send on a regular cadence to measure how imporved or bad the awaress is going 
+| Element | What it is |
+|---|---|
+| **Baseline measurement** | Send a simulation to the **entire organization** to **see where it stands** |
+| **Ongoing simulation cadence** | Send simulations **on a regular schedule** to **measure whether awareness is improving or getting worse** |
+| **Click rate tracking** | The **number of individuals who clicked the link** and **entered credentials** |
+| **Immediate reinforcement training** | **Redirect the employee to a training page** the moment they **click the phishing link** |
+| **Report rate** | The **number of employees who reported the phishing email** |
+| **Escalation policies for repeat clickers** | Policies for people who **keep clicking despite awareness and training** |
 
-3. Click rate tracking 
-- Number of indiviual whjo clocked the link and entered credentials 
+🔑 **Click rate** should go **down**. **Report rate** should go **up**. A baseline comes first, so you can **prove improvement**.
 
-4. Immediate reinforncement trainig 
-- Employee should be redirected to a training page when they clock on. the phising link 
-
-5. Report rate
-- Numbeer of emplopyee who reported the phising email 
-
-6. Escalation Policies for repeat clicers
-- Escalation policies for people who click repeatedly despite the awareness and training 
+> **Exam tip:** "First simulation to see how susceptible the company is" points to baseline measurement. "Employee lands on a training page right after clicking" points to immediate reinforcement. "Percentage of employees who flagged the test email" points to report rate. "Manager is involved after repeated failures" points to escalation policies.
