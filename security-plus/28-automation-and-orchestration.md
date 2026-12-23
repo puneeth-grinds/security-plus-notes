@@ -47,3 +47,6 @@ A **workflow** is a **simple sequence of steps** that runs **after a certain tri
 🔑 **Guardrails** limit the damage, **process engineering** comes **before** automating, and **bad automation fails fast and at scale**.
 
 > **Exam tip:** "Prevent an automated script from deleting production servers" points to guardrails. "Document and clean up the process before automating it" points to process engineering. "A buggy automation rule blocks all customer traffic" points to process risk.
+
+## 4. Ticket Management 
+- 
