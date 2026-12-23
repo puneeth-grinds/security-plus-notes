@@ -61,12 +61,18 @@ A **workflow** is a **simple sequence of steps** that runs **after a certain tri
 
 > **Exam tip:** "A SIEM alert opens a ticket without anyone typing it" points to auto-creation. "Critical severity tickets jump to the top of the queue" points to auto-prioritization. "Phishing tickets go straight to the email security team" points to auto-assignment. "Ticket closes itself after the script blocks the IP" points to auto-resolve.
 
-## User Provisioning 
-- the process of creatingh, modifying and deactivating user accounts acropss all the system an empployee needs to do theru job is 
+## 5. User Provisioning
 
-1. Onboarding - Creating new accounts 
-2. Moddifying - Changes made to the exisiting/created account 
-3. offboarding - Deletion of the account once the user moves out 
+The process of **creating, modifying and deactivating user accounts across all the systems an employee needs to do their job**.
 
-1. role based access control
-- Removes privilige creep and uer gets their access based on role and once moved out it take the permissions down with it too 
+| Stage | What happens |
+|---|---|
+| **Onboarding** | **Creating new accounts** |
+| **Modifying** | **Changes made to an existing account** |
+| **Offboarding** | **Deactivating or deleting the account** once the user **leaves** |
+
+**Role-based access control (RBAC)** supports provisioning: users get access **based on their role**, and the **permissions go away when they move out of the role**. This **prevents privilege creep**.
+
+🔑 Automated provisioning means **accounts appear on day one and disappear on the last day**. RBAC means **role in, access in; role out, access out**.
+
+> **Exam tip:** "New hire gets all the accounts for their job automatically" points to automated onboarding. "Employee transfers departments and keeps old permissions" is privilege creep, solved by RBAC. "Terminated user's accounts are removed across all systems at once" points to automated offboarding.
