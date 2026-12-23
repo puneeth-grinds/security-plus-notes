@@ -51,4 +51,6 @@ A **workflow** is a **simple sequence of steps** that runs **after a certain tri
 ## 4. Ticket Management 
 
 1. auto creating tickets
-- 
+- an integrattion can create the ticket automatically 
+
+2. 
