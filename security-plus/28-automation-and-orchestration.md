@@ -33,3 +33,8 @@ A **workflow** is a **simple sequence of steps** that runs **after a certain tri
 > **Exam tip:** "Automatically reset a drifted server back to its approved configuration" points to enforcing a baseline. "Analysts stop doing repetitive triage and focus on investigations" points to productivity improvement. "Rebuild a failed system from code" points to reduced downtime with IaC.
 
 ## 3. Considerations for automation 
+
+1. Gaurdrails 
+- Boundaries that prevents automation from doing damage to infrastructure 
+
+2. 
