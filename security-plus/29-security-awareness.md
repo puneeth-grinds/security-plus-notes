@@ -28,13 +28,19 @@
 
 > **Exam tip:** "Track which employees completed mandatory training" points to an LMS. "Employees browse short security videos on their own" points to a self-service portal. "Coach an executive personally on a targeted threat" points to one-to-one delivery. "Security presentation to a department" points to one-to-many delivery.
 
-## 3. Common training topics
+## 3. Common Training Topics
 
-1. Social engineering - Teaches how attackers manipulate human pyschology
-2. Emerging security topics - Awareness about topics that werent there few years ago but nbot is critical 
-3. Password and credential management - Awareess about how password needs to be done/stored etc.
-4. Remote work - Addresses security outside traditional office and how to secure wifi and privacy glasses outside the office 
-5. BYOD - Rules when employee use phone
-6. Removeable media and cable - Idea about malicious medias and how attackers use. it 
-7. Situational awareness - Mindful about physical surroundings 
-8. OPSEC - Operational security - Teaches to secure small piece of information which can later be used by the attacker to form an attack 
+| Topic | What it covers |
+|---|---|
+| **Social engineering** | How attackers **manipulate human psychology** |
+| **Emerging security topics** | Topics that **did not exist a few years ago** but are **now critical** |
+| **Password and credential management** | How **passwords should be created and stored** |
+| **Remote work** | Security **outside the traditional office**, such as **securing Wi-Fi** and using **privacy screens** |
+| **BYOD** (Bring Your Own Device) | **Rules for employees using their own phones** and devices |
+| **Removable media and cables** | **Malicious media and cables** and **how attackers use them** |
+| **Situational awareness** | Being **mindful of physical surroundings** |
+| **OPSEC** (Operational Security) | Teaches how to **protect small pieces of information** that an attacker could later **combine to build an attack** |
+
+🔑 OPSEC = **small leaks add up**. Situational awareness = **watch your surroundings** (shoulder surfing, tailgating). Removable media = **unknown USB or cable is a threat**.
+
+> **Exam tip:** "Employee posts a photo of their badge on social media" points to OPSEC. "Use a privacy screen on a train" points to remote work and situational awareness. "Do not plug in a found USB drive or charging cable" points to removable media and cables. "Rules for accessing email on a personal phone" points to BYOD.
