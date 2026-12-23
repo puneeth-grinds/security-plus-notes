@@ -114,3 +114,6 @@ The process of **creating, modifying and deactivating user accounts across all t
 
 2, Machine learning based
 - We feed the ssytem with historical data which it learns what is the normal and then finds deviation 
+
+3. User and entituy behavir analyticd
+- Monitor the user profile and rates them based on their activity 
