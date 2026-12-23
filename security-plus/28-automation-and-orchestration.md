@@ -37,4 +37,7 @@ A **workflow** is a **simple sequence of steps** that runs **after a certain tri
 1. Gaurdrails 
 - Boundaries that prevents automation from doing damage to infrastructure 
 
-2. 
+2. Automation logic
+- set of rules what automation will do and at what time 
+
+3. 
