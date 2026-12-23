@@ -52,4 +52,4 @@
  - spood CEO address and impersonates him and perform actions 
 
 2. Vendor email compromise
-- 
+- Comprmise vendor email or look alike and then perform unwanted secureoitu breahes
