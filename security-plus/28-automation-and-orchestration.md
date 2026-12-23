@@ -53,4 +53,7 @@ A **workflow** is a **simple sequence of steps** that runs **after a certain tri
 1. auto creating tickets
 - an integrattion can create the ticket automatically 
 
-2. 
+2. Auto priortization tickets
+- Uses rules and seveirty to porovide the priotity for he tckets created 
+
+3. 
