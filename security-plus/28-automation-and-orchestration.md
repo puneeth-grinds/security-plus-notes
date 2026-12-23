@@ -59,4 +59,5 @@ A **workflow** is a **simple sequence of steps** that runs **after a certain tri
 3. Auto assigning tickets 
 - Uses rules based op catergouy, severity and othger inforation and redirets tp the right tea, 
 
-4. 
+4. Auto resolve tickets
+- Tickets that wioll auto resole when automation takes care of the ticket end to end 
