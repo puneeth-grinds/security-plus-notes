@@ -26,3 +26,8 @@ A **workflow** is a **simple sequence of steps** that runs **after a certain tri
 
 2. Enforcing baseline
 - Baseline is a known good configuration for security and automation can do it 
+
+3. Continou improvements
+- With the generated data in the process, the automation can be fine tuned 
+
+4. 
