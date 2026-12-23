@@ -120,3 +120,6 @@ The process of **creating, modifying and deactivating user accounts across all t
 🔑 Rule-based = **known patterns only**. ML = **learns normal, finds new deviations**. UEBA = **scores users against their own behavior**. A **poisoned baseline** hides real attacks.
 
 > **Exam tip:** "Alert when a user logs in from two countries within an hour" is a rule-based detection. "System learns normal traffic patterns and flags the unusual" points to machine learning. "Risk score that rises as a user behaves unlike their peers" points to UEBA. "Attacker slowly trains the model to accept their activity" points to a poisoned baseline.
+
+## 9. SecOps
+- 
