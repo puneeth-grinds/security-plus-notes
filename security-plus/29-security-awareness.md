@@ -87,3 +87,4 @@ A **targeted attack** where the attacker **impersonates a high-value person** to
 6. Repewat offender - any user falling to more than one phising in 90- days 
 7. Realworlkd icident metrics - Tack the real incidents coming in and the loss of it and trend over time 
 8. Managerial report - reporting the above data to manager 
+9. Behavior risk scoring - Assign each indivual a score based on thier behavior 
