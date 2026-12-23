@@ -44,4 +44,7 @@ A **workflow** is a **simple sequence of steps** that runs **after a certain tri
 - Principle of mapping, documentuing and refining a process so that it is suitable for automation 
 
 4. complexity 
+- Automation can create complexity and complexity when faiuled can take a lot of time to fix 
+
+5. Financial cost
 - 
