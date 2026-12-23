@@ -40,4 +40,5 @@ A **workflow** is a **simple sequence of steps** that runs **after a certain tri
 2. Automation logic
 - set of rules what automation will do and at what time 
 
-3. 
+3. Process engineering 
+- Principle of mapping, documentuing and refining a process so that it is suitable for automation 
