@@ -16,3 +16,5 @@
 > **Exam tip:** "New hire completes security training in the first week" points to onboarding training. "Finance team gets training on invoice fraud" points to role-based training. "Employee who clicked a simulated phish must retake training" points to corrective training. "Quarterly refresher for all staff" points to ongoing training.
 
 ## 2. Delivery Mechanism
+1. Learnbing management servuces
+- Software platform that delivers, tracksd and reports on training conternt fort an entiore org 
