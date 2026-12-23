@@ -113,4 +113,4 @@ The process of **creating, modifying and deactivating user accounts across all t
 - Easy to understand and audit, and downside is it only causes rules wer have though about 
 
 2, Machine learning based
-- 
+- We feed the ssytem with historical data which it learns what is the normal and then finds deviation 
