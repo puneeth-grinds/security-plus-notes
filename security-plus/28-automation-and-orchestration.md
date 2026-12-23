@@ -135,3 +135,5 @@ The process of **creating, modifying and deactivating user accounts across all t
 🔑 DevSecOps = **security built into the pipeline**, not added at the end. **SAST** = code, **DAST** = running app, **SCA** = libraries.
 
 > **Exam tip:** "Block a pull request that contains an API key" points to secret scanning. "Check open source dependencies for known CVEs in the CI pipeline" points to SCA. "Shift security checks earlier into the development workflow" points to DevSecOps.
+
+## 10. AI Automation 
