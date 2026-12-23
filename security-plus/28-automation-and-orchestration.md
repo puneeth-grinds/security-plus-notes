@@ -31,3 +31,5 @@ A **workflow** is a **simple sequence of steps** that runs **after a certain tri
 🔑 Automation = **faster, consistent, and frees people for harder work**. Enforcing a **baseline** is what stops **configuration drift**.
 
 > **Exam tip:** "Automatically reset a drifted server back to its approved configuration" points to enforcing a baseline. "Analysts stop doing repetitive triage and focus on investigations" points to productivity improvement. "Rebuild a failed system from code" points to reduced downtime with IaC.
+
+## 3. Considerations for automation 
