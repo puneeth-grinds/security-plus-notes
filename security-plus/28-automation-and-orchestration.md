@@ -47,4 +47,4 @@ A **workflow** is a **simple sequence of steps** that runs **after a certain tri
 - Automation can create complexity and complexity when faiuled can take a lot of time to fix 
 
 5. Financial cost
-- 
+- Costs are included in the atomation and we need to perfrom a cost-based analysis 
