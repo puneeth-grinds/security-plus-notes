@@ -48,16 +48,15 @@ A **workflow** is a **simple sequence of steps** that runs **after a certain tri
 
 > **Exam tip:** "Prevent an automated script from deleting production servers" points to guardrails. "Document and clean up the process before automating it" points to process engineering. "A buggy automation rule blocks all customer traffic" points to process risk.
 
-## 4. Ticket Management 
+## 4. Ticket Management
 
-1. auto creating tickets
-- an integrattion can create the ticket automatically 
+| Automation | What it does |
+|---|---|
+| **Auto-creating tickets** | An **integration creates the ticket automatically** |
+| **Auto-prioritizing tickets** | Uses **rules and severity** to **set the priority** of created tickets |
+| **Auto-assigning tickets** | Uses **rules based on category, severity and other information** to **route the ticket to the right team** |
+| **Auto-resolving tickets** | Tickets **resolve automatically** when **automation handles the ticket end to end** |
 
-2. Auto priortization tickets
-- Uses rules and seveirty to porovide the priotity for he tckets created 
+🔑 Create, then **prioritize**, then **assign**, then **resolve**. Each step can be automated, and **auto-resolve** only works when **no human action is needed**.
 
-3. Auto assigning tickets 
-- Uses rules based op catergouy, severity and othger inforation and redirets tp the right tea, 
-
-4. Auto resolve tickets
-- Tickets that wioll auto resole when automation takes care of the ticket end to end 
+> **Exam tip:** "A SIEM alert opens a ticket without anyone typing it" points to auto-creation. "Critical severity tickets jump to the top of the queue" points to auto-prioritization. "Phishing tickets go straight to the email security team" points to auto-assignment. "Ticket closes itself after the script blocks the IP" points to auto-resolve.
