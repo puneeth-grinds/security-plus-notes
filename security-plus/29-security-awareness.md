@@ -37,3 +37,4 @@
 5. BYOD - Rules when employee use phone
 6. Removeable media and cable - Idea about malicious medias and how attackers use. it 
 7. Situational awareness - Mindful about physical surroundings 
+8. OPSEC - Operational security - Teaches to secure small piece of information which can later be used by the attacker to form an attack 
