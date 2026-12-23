@@ -48,3 +48,8 @@ A **workflow** is a **simple sequence of steps** that runs **after a certain tri
 
 5. Financial cost
 - Costs are included in the atomation and we need to perfrom a cost-based analysis 
+
+6. Process risks
+- Every automation introduces process risk when trhere us a bad logic etc. and can also be exploited by attackers 
+
+7. 
