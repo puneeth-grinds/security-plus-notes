@@ -1,16 +1,16 @@
 # Domain 5 - Security Awareness
-- Spread and train awareness among employee regarding security awareness 
+
+**Spreading security awareness and training employees** across the organization.
 
 ## 1. Types of Awareness
 
-1. Initial or Onboarding Training 
-- It is a security awareness every new employee or contractor will get oncenthey join the org 
+| Type | What it is |
+|---|---|
+| **Initial / onboarding training** | Security awareness **every new employee or contractor receives once they join** the organization |
+| **Ongoing training** | **Regular, recurring** security awareness content that **keeps the workforce updated** |
+| **Targeted / role-based training** | Training on the **specific risks that come with specific job roles** |
+| **Corrective training** | **Remediation training assigned to a specific individual** after they **fall for a simulated phishing email or click a malicious link** |
 
-2. Ongoing Training 
-- Regular recurring security awareness content that keeps your workforce updated 
+🔑 Onboarding = **everyone, once**. Ongoing = **everyone, repeatedly**. Role-based = **by job**. Corrective = **one person, after a failure**.
 
-3. Targeted Trainig/role based training 
-- Training and awarenes on specific risks that comes with specific job roles 
-
-4. Corrective training 
-- Remediation training that is assigned to a specific indiviual after they fall for simulated phising email or click a malicous link etc.
+> **Exam tip:** "New hire completes security training in the first week" points to onboarding training. "Finance team gets training on invoice fraud" points to role-based training. "Employee who clicked a simulated phish must retake training" points to corrective training. "Quarterly refresher for all staff" points to ongoing training.
