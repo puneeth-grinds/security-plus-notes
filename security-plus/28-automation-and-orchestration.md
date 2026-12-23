@@ -99,3 +99,6 @@ The process of **creating, modifying and deactivating user accounts across all t
 
 2. Puppet
 - config management tool and uses puppet domaih specific language  
+
+3, Chef
+- Letting admin write config files in ruby language and then bundle them into called as cookbooks 
