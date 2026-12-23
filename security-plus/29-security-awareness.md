@@ -44,3 +44,6 @@
 🔑 OPSEC = **small leaks add up**. Situational awareness = **watch your surroundings** (shoulder surfing, tailgating). Removable media = **unknown USB or cable is a threat**.
 
 > **Exam tip:** "Employee posts a photo of their badge on social media" points to OPSEC. "Use a privacy screen on a train" points to remote work and situational awareness. "Do not plug in a found USB drive or charging cable" points to removable media and cables. "Rules for accessing email on a personal phone" points to BYOD.
+
+## 4. BEC - Business Email Compromise
+- 
