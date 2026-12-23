@@ -53,3 +53,6 @@
 
 2. Vendor email compromise
 - Comprmise vendor email or look alike and then perform unwanted secureoitu breahes
+
+3. Attorney 
+- Attacker impersonates an outsidr who is generally a legal person and does his act 
