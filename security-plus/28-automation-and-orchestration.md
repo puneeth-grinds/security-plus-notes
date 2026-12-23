@@ -90,18 +90,17 @@ The process of **creating, modifying and deactivating user accounts across all t
 
 > **Exam tip:** "Deploy identical cloud environments from a template" points to IaC. "Git repository holds the approved infrastructure state and drift is flagged" points to GitOps.
 
-## 7. Desired State management 
-- Declaring how a system should be configured and automatically remediate when a drioft occurs
+## 7. Desired State Management
 
-1. Ansible 
-- Open source config management tool maintained by Red-Hat
-- It uses yaml file to describe the desired state 
+**Declaring how a system should be configured** and **automatically remediating when drift occurs**.
 
-2. Puppet
-- config management tool and uses puppet domaih specific language  
+| Tool | What it is |
+|---|---|
+| **Ansible** | **Open source** configuration management tool **maintained by Red Hat**. Uses **YAML** files to describe the desired state |
+| **Puppet** | Configuration management tool that uses the **Puppet domain-specific language** |
+| **Chef** | Admins **write configuration in Ruby** and **bundle it into cookbooks** |
+| **Terraform** | **IaC** tool that also **defines desired state** |
 
-3. Chef
-- Letting admin write config files in ruby language and then bundle them into called as cookbooks 
+🔑 **Ansible = YAML**. **Puppet = its own DSL**. **Chef = Ruby, cookbooks**. **Terraform = IaC for provisioning infrastructure**.
 
-4. Terrafrom 
-- IaC and also shares desired state
+> **Exam tip:** "Configuration tool that uses YAML playbooks" points to Ansible. "Ruby-based recipes bundled into cookbooks" points to Chef. "Puppet's own declarative language" points to Puppet. "Define cloud infrastructure as code" points to Terraform.
