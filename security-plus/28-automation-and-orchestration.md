@@ -107,3 +107,6 @@ The process of **creating, modifying and deactivating user accounts across all t
 
 ## 8. Anamoly detecttion 
 - Idenitdfying devations from normal behvaior in your environment 
+
+1. Rule based detection 
+- A human writes rule where he describes the anamoly 
