@@ -27,3 +27,5 @@
 🔑 LMS = **deliver, track and report**. Self-service = **employee-driven**. One-to-one = **most effective, most expensive**. One-to-many = **scales**.
 
 > **Exam tip:** "Track which employees completed mandatory training" points to an LMS. "Employees browse short security videos on their own" points to a self-service portal. "Coach an executive personally on a targeted threat" points to one-to-one delivery. "Security presentation to a department" points to one-to-many delivery.
+
+## 3. Common training topics
