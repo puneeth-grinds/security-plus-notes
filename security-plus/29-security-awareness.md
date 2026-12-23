@@ -18,3 +18,8 @@
 ## 2. Delivery Mechanism
 1. Learnbing management servuces
 - Software platform that delivers, tracksd and reports on training conternt fort an entiore org 
+
+2. Self service portal
+- A webiste or a portal where employees can voluntarily go to find security guidance, articles short vides etc.
+
+3. 
