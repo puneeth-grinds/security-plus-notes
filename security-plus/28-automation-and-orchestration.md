@@ -137,3 +137,6 @@ The process of **creating, modifying and deactivating user accounts across all t
 > **Exam tip:** "Block a pull request that contains an API key" points to secret scanning. "Check open source dependencies for known CVEs in the CI pipeline" points to SCA. "Shift security checks earlier into the development workflow" points to DevSecOps.
 
 ## 10. AI Automation 
+
+1. Agentic AI
+- An agentic ai is a n autonomous ahent thaty analyzes the sitationa dn also takes action with less or no direction 
