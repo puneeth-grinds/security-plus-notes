@@ -89,3 +89,5 @@ The process of **creating, modifying and deactivating user accounts across all t
 🔑 IaC = **infrastructure described as code**, so builds are **repeatable**. GitOps = **Git is the source of truth**, and **drift from it gets detected**.
 
 > **Exam tip:** "Deploy identical cloud environments from a template" points to IaC. "Git repository holds the approved infrastructure state and drift is flagged" points to GitOps.
+
+## 7. Desired State management 
