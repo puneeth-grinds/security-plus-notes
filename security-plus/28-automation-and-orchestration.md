@@ -80,3 +80,5 @@ The process of **creating, modifying and deactivating user accounts across all t
 ## 6. Resource Provisoning 
 - Creating servers, networks and other infrastructures on demand 
 - IaC lets user describe the infratsurcture they want to define and that filwe help spin the same rsouces in cloud
+
+- GitOPs - a modern approach to resources provisioning where the state of the infrastructure is stored in a git repo
