@@ -86,3 +86,4 @@ A **targeted attack** where the attacker **impersonates a high-value person** to
 5. Time to report - How wquixckl the average user will report 
 6. Repewat offender - any user falling to more than one phising in 90- days 
 7. Realworlkd icident metrics - Tack the real incidents coming in and the loss of it and trend over time 
+8. Managerial report - reporting the above data to manager 
