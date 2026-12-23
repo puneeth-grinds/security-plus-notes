@@ -80,4 +80,4 @@ A **targeted attack** where the attacker **impersonates a high-value person** to
 
 ## 6. Reporting adn monitoring awareness
 1. Click rates - % of users who clocked the phising 
-2. 
+2. Completion rates - % of userrs completing their trrainig awareness 
