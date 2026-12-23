@@ -104,3 +104,6 @@ The process of **creating, modifying and deactivating user accounts across all t
 🔑 **Ansible = YAML**. **Puppet = its own DSL**. **Chef = Ruby, cookbooks**. **Terraform = IaC for provisioning infrastructure**.
 
 > **Exam tip:** "Configuration tool that uses YAML playbooks" points to Ansible. "Ruby-based recipes bundled into cookbooks" points to Chef. "Puppet's own declarative language" points to Puppet. "Define cloud infrastructure as code" points to Terraform.
+
+## 8. Anamoly detecttion 
+- Idenitdfying devations from normal behvaior in your environment 
