@@ -26,4 +26,8 @@
 - a ecurity professiona is gonna sit with a indifviual emp oyee sitdand give security awareness and it is expensive
 and also effective
 
-4. 
+4. One-to-Many delivery 
+- One presenter to many people providing security awareness
+
+5. 
+
