@@ -91,3 +91,4 @@ The process of **creating, modifying and deactivating user accounts across all t
 > **Exam tip:** "Deploy identical cloud environments from a template" points to IaC. "Git repository holds the approved infrastructure state and drift is flagged" points to GitOps.
 
 ## 7. Desired State management 
+- Declaring how a system should be configured and automatically remediate when a drioft occurs
