@@ -15,19 +15,15 @@
 
 > **Exam tip:** "New hire completes security training in the first week" points to onboarding training. "Finance team gets training on invoice fraud" points to role-based training. "Employee who clicked a simulated phish must retake training" points to corrective training. "Quarterly refresher for all staff" points to ongoing training.
 
-## 2. Delivery Mechanism
-1. Learnbing management servuces
-- Software platform that delivers, tracksd and reports on training conternt fort an entiore org 
+## 2. Delivery Mechanisms
 
-2. Self service portal
-- A webiste or a portal where employees can voluntarily go to find security guidance, articles short vides etc.
+| Mechanism | What it is |
+|---|---|
+| **Learning management system (LMS)** | A **software platform that delivers, tracks and reports on training content** for the **whole organization** |
+| **Self-service portal** | A **website or portal** where employees **voluntarily go to find security guidance**, articles, short videos and so on |
+| **One-to-one delivery** | A **security professional sits with an individual employee** and delivers awareness. **Expensive, but also effective** |
+| **One-to-many delivery** | **One presenter** delivers awareness to **many people** |
 
-3. One to one delivery 
-- a ecurity professiona is gonna sit with a indifviual emp oyee sitdand give security awareness and it is expensive
-and also effective
+🔑 LMS = **deliver, track and report**. Self-service = **employee-driven**. One-to-one = **most effective, most expensive**. One-to-many = **scales**.
 
-4. One-to-Many delivery 
-- One presenter to many people providing security awareness
-
-5. 
-
+> **Exam tip:** "Track which employees completed mandatory training" points to an LMS. "Employees browse short security videos on their own" points to a self-service portal. "Coach an executive personally on a targeted threat" points to one-to-one delivery. "Security presentation to a department" points to one-to-many delivery.
