@@ -75,3 +75,6 @@ A **targeted attack** where the attacker **impersonates a high-value person** to
 
 4. Immediate reinforncement trainig 
 - Employee should be redirected to a training page when they clock on. the phising link 
+
+5. Report rate
+- Numbeer of emplopyee who reported the phising email 
