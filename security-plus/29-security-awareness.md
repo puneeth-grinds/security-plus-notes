@@ -48,3 +48,8 @@
 ## 4. BEC - Business Email Compromise
 - a targeted form of an attack where an attacker impersonates a high value target to breach the system/fraudlent payment etc.
  
+ 1. CEO Fraud
+ - spood CEO address and impersonates him and perform actions 
+
+2. Vendor email compromise
+- 
