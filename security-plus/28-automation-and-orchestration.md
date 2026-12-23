@@ -17,3 +17,6 @@ A **workflow** is a **simple sequence of steps** that runs **after a certain tri
 🔑 Automation = **one task, same every time**. Orchestration = **many automated tasks coordinated**. Integration (**API or webhook**) is what lets tools **trigger each other**.
 
 > **Exam tip:** "Automatically disable an account when a rule fires" points to automation. "Chain a SIEM alert, a ticket and a firewall block into one process" points to orchestration. "Connect two tools through an API or webhook" points to integration.
+
+
+## 2. Out comes of automation
