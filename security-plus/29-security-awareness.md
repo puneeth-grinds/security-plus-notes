@@ -14,3 +14,5 @@
 🔑 Onboarding = **everyone, once**. Ongoing = **everyone, repeatedly**. Role-based = **by job**. Corrective = **one person, after a failure**.
 
 > **Exam tip:** "New hire completes security training in the first week" points to onboarding training. "Finance team gets training on invoice fraud" points to role-based training. "Employee who clicked a simulated phish must retake training" points to corrective training. "Quarterly refresher for all staff" points to ongoing training.
+
+## 2. DElivery Mechanism
