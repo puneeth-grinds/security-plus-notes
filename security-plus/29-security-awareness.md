@@ -31,4 +31,5 @@
 ## 3. Common training topics
 
 1. Social engineering - Teaches how attackers manipulate human pyschology
-2. 
+2. Emerging security topics - Awareness about topics that werent there few years ago but nbot is critical 
+3. 
