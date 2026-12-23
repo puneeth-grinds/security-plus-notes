@@ -96,3 +96,6 @@ The process of **creating, modifying and deactivating user accounts across all t
 1. Ansible 
 - Open source config management tool maintained by Red-Hat
 - It uses yaml file to describe the desired state 
+
+2. Puppet
+- config management tool and uses puppet domaih specific language  
