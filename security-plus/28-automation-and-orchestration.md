@@ -30,4 +30,5 @@ A **workflow** is a **simple sequence of steps** that runs **after a certain tri
 3. Continou improvements
 - With the generated data in the process, the automation can be fine tuned 
 
-4. 
+4. Productivity improvement
+- While automation will do repetative tasks, osecurity team can focus on more important tasks that need their attention 
