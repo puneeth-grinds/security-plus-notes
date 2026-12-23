@@ -45,20 +45,18 @@
 
 > **Exam tip:** "Employee posts a photo of their badge on social media" points to OPSEC. "Use a privacy screen on a train" points to remote work and situational awareness. "Do not plug in a found USB drive or charging cable" points to removable media and cables. "Rules for accessing email on a personal phone" points to BYOD.
 
-## 4. BEC - Business Email Compromise
-- a targeted form of an attack where an attacker impersonates a high value target to breach the system/fraudlent payment etc.
- 
- 1. CEO Fraud
- - spood CEO address and impersonates him and perform actions 
+## 4. BEC (Business Email Compromise)
 
-2. Vendor email compromise
-- Comprmise vendor email or look alike and then perform unwanted secureoitu breahes
+A **targeted attack** where the attacker **impersonates a high-value person** to **breach systems or commit fraudulent payments**.
 
-3. Attorney 
-- Attacker impersonates an outsidr who is generally a legal person and does his act 
+| Type | How it works |
+|---|---|
+| **CEO fraud** | **Spoofs the CEO's email address**, **impersonates them** and **requests actions** |
+| **Vendor email compromise** | **Compromises a vendor's email** or uses a **look-alike address**, then **carries out the fraud** (such as changing payment details) |
+| **Attorney impersonation** | The attacker **impersonates an outside party, usually a legal professional**, and **makes the request** |
+| **Payroll diversion** | The attacker **asks HR to update an employee's payroll details**, **sending their pay to the attacker** |
+| **Data theft BEC** | **Impersonates a high-value person to ask for employees' personal information** |
 
-4. Payroll diversion 
-- Attacker asks the HR to update the payroll of an person 
+🔑 BEC = **trusted identity plus urgency**. CEO = **internal authority**, vendor = **supplier relationship**, attorney = **legal pressure**, payroll = **HR channel**, data theft = **information, not money**.
 
-5. Data theft BEC
-- Asks the Personal information of employee impersonating a high value target 
+> **Exam tip:** "Email appearing to come from the CFO urgently requests a wire transfer" points to CEO fraud. "Supplier suddenly sends new bank account details" points to vendor email compromise. "HR receives a request to change an employee's direct deposit" points to payroll diversion. "Payment requests are verified by a call-back" is the best control.
