@@ -147,4 +147,5 @@ The process of **creating, modifying and deactivating user accounts across all t
 3. Predective analysis
 - Users historical data and machine learnin. to forecase threates before they can occur
 
-4. 
+4.  AI-Augmnented baseline 
+- A baseline augmented by AI which says what normal looks like 
