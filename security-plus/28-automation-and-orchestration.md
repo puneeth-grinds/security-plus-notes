@@ -1,3 +1,5 @@
+
+
 # Domain 4 - Automation and Orchestration
 
 | Term | What it is |
@@ -32,3 +34,9 @@ A **workflow** is a **simple sequence of steps** that runs **after a certain tri
 
 4. Productivity improvement
 - While automation will do repetative tasks, osecurity team can focus on more important tasks that need their attention 
+
+5. Reduced downtime 
+- Automation can reduce the downtime in detection and response, automatically restore systems using IaC etc.
+
+6. Increased productivity
+- 
