@@ -59,3 +59,6 @@
 
 4. Payroll diversion 
 - Attacker asks the HR to update the payroll of an person 
+
+5. Data theft BEC
+- Asks the Personal information of employee impersonating a high value target 
