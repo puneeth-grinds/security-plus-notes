@@ -7,3 +7,6 @@
 
 ## 1. Automation 
 - Rule based response for an event and thge pattern is going to be the same 
+
+# 2. Integration 
+- The connection of two tools or systems that talk to each other using API or webhools etc.
