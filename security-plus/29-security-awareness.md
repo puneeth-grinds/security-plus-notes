@@ -82,4 +82,5 @@ A **targeted attack** where the attacker **impersonates a high-value person** to
 1. Click rates - % of users who clocked the phising 
 2. Completion rates - % of userrs completing their trrainig awareness 
 3. Knowledge assessments - Quiz at the end of leanring to know where the user is at
-4. 
+4. Report rate -  % of userrs completing repoprting the phishing email 
+5. Time to report - How wquixckl the average user will report 
