@@ -34,4 +34,5 @@
 2. Emerging security topics - Awareness about topics that werent there few years ago but nbot is critical 
 3. Password and credential management - Awareess about how password needs to be done/stored etc.
 4. Remote work - Addresses security outside traditional office and how to secure wifi and privacy glasses outside the office 
-5. 
+5. BYOD - Rules when employee use phone
+6. 
