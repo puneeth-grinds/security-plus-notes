@@ -77,8 +77,15 @@ The process of **creating, modifying and deactivating user accounts across all t
 
 > **Exam tip:** "New hire gets all the accounts for their job automatically" points to automated onboarding. "Employee transfers departments and keeps old permissions" is privilege creep, solved by RBAC. "Terminated user's accounts are removed across all systems at once" points to automated offboarding.
 
-## 6. Resource Provisoning 
-- Creating servers, networks and other infrastructures on demand 
-- IaC lets user describe the infratsurcture they want to define and that filwe help spin the same rsouces in cloud
+## 6. Resource Provisioning
 
-- GitOPs - a modern approach to resources provisioning where the state of the infrastructure is stored in a git repo and can detect drift configuration 
+**Creating servers, networks and other infrastructure on demand.**
+
+| Approach | What it is |
+|---|---|
+| **IaC** (Infrastructure as Code) | Users **describe the infrastructure they want in code**, and that file is used to **spin up the same resources in the cloud** every time |
+| **GitOps** | A modern approach where the **desired state of the infrastructure is stored in a Git repository**. It can **detect configuration drift** |
+
+🔑 IaC = **infrastructure described as code**, so builds are **repeatable**. GitOps = **Git is the source of truth**, and **drift from it gets detected**.
+
+> **Exam tip:** "Deploy identical cloud environments from a template" points to IaC. "Git repository holds the approved infrastructure state and drift is flagged" points to GitOps.
