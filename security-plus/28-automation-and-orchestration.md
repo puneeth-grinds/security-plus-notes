@@ -23,3 +23,6 @@ A **workflow** is a **simple sequence of steps** that runs **after a certain tri
 
 1. Efficiency and time savings
 - Manual delays can be eliminated and can be completed within few seconds to minutes 
+
+2. Enforcing baseline
+- Baseline is a known good configuration for security and automation can do it 
