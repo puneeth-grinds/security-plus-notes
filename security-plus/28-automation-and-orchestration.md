@@ -110,3 +110,7 @@ The process of **creating, modifying and deactivating user accounts across all t
 
 1. Rule based detection 
 - A human writes rule where he describes the anamoly 
+- Easy to understand and audit, and downside is it only causes rules wer have though about 
+
+2, Machine learning based
+- 
