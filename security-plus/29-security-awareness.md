@@ -36,3 +36,4 @@
 4. Remote work - Addresses security outside traditional office and how to secure wifi and privacy glasses outside the office 
 5. BYOD - Rules when employee use phone
 6. Removeable media and cable - Idea about malicious medias and how attackers use. it 
+7. Situational awareness - Mindful about physical surroundings 
