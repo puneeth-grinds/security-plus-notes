@@ -1,12 +1,19 @@
-# Domain 4 - Automation and Orchestratiion 
-- Automation is the process of perfor n g certain tasks with less human erfforst or no human eforts at all
-- Orechestration is coordsinating multiple automated tasks, tools and systems to perform a larger work flow
+# Domain 4 - Automation and Orchestration
+
+| Term | What it is |
+|---|---|
+| **Automation** | Performing certain tasks with **less human effort or none at all** |
+| **Orchestration** | **Coordinating multiple automated tasks, tools and systems** to perform a **larger workflow** |
 
 ## 1. Building Workflows
-- A workflow is a simle sequence of steps that perfroms after a certain trigger
 
-## 1. Automation 
-- Rule based response for an event and thge pattern is going to be the same 
+A **workflow** is a **simple sequence of steps** that runs **after a certain trigger**.
 
-# 2. Integration 
-- The connection of two tools or systems that talk to each other using API or webhools etc.
+| Building block | What it is |
+|---|---|
+| **Automation** | A **rule-based response to an event**. The **pattern is always the same** |
+| **Integration** | The **connection of two tools or systems** so they **talk to each other** using **APIs, webhooks** and so on |
+
+🔑 Automation = **one task, same every time**. Orchestration = **many automated tasks coordinated**. Integration (**API or webhook**) is what lets tools **trigger each other**.
+
+> **Exam tip:** "Automatically disable an account when a rule fires" points to automation. "Chain a SIEM alert, a ticket and a firewall block into one process" points to orchestration. "Connect two tools through an API or webhook" points to integration.
