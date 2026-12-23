@@ -11,3 +11,6 @@
 
 3. Targeted Trainig/role based training 
 - Training and awarenes on specific risks that comes with specific job roles 
+
+4. Corrective training 
+- Remediation training that is assigned to a specific indiviual after they fall for simulated phising email or click a malicous link etc.
