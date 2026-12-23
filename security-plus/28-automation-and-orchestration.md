@@ -67,3 +67,6 @@ A **workflow** is a **simple sequence of steps** that runs **after a certain tri
 1. Onboarding - Creating new accounts 
 2. Moddifying - Changes made to the exisiting/created account 
 3. offboarding - Deletion of the account once the user moves out 
+
+1. role based access control
+- Removes privilige creep and uer gets their access based on role and once moved out it take the permissions down with it too 
