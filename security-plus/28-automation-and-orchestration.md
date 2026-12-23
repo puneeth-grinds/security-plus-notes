@@ -78,3 +78,4 @@ The process of **creating, modifying and deactivating user accounts across all t
 > **Exam tip:** "New hire gets all the accounts for their job automatically" points to automated onboarding. "Employee transfers departments and keeps old permissions" is privilege creep, solved by RBAC. "Terminated user's accounts are removed across all systems at once" points to automated offboarding.
 
 ## 6. Resource Provisoning 
+- Creating servers, networks and other infrastructures on demand 
