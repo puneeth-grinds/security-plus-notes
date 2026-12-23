@@ -73,4 +73,5 @@ A **targeted attack** where the attacker **impersonates a high-value person** to
 3. Click rate tracking 
 - Number of indiviual whjo clocked the link and entered credentials 
 
-4. 
+4. Immediate reinforncement trainig 
+- Employee should be redirected to a training page when they clock on. the phising link 
