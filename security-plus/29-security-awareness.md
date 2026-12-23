@@ -8,3 +8,6 @@
 
 2. Ongoing Training 
 - Regular recurring security awareness content that keeps your workforce updated 
+
+3. Targeted Trainig/role based training 
+- Training and awarenes on specific risks that comes with specific job roles 
