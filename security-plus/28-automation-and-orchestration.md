@@ -105,15 +105,18 @@ The process of **creating, modifying and deactivating user accounts across all t
 
 > **Exam tip:** "Configuration tool that uses YAML playbooks" points to Ansible. "Ruby-based recipes bundled into cookbooks" points to Chef. "Puppet's own declarative language" points to Puppet. "Define cloud infrastructure as code" points to Terraform.
 
-## 8. Anamoly detecttion 
-- Idenitdfying devations from normal behvaior in your environment 
+## 8. Anomaly Detection
 
-1. Rule based detection 
-- A human writes rule where he describes the anamoly 
-- Easy to understand and audit, and downside is it only causes rules wer have though about 
+**Identifying deviations from normal behavior** in your environment.
 
-2, Machine learning based
-- We feed the ssytem with historical data which it learns what is the normal and then finds deviation 
+| Method | How it works | Notes |
+|---|---|---|
+| **Rule-based detection** | A **human writes a rule** that describes the anomaly | **Easy to understand and audit**. **Downside:** it only catches the cases **someone thought of** |
+| **Machine learning-based** | The system is fed **historical data**, **learns what is normal** and **flags deviations** | Can catch **patterns nobody wrote a rule for** |
+| **UEBA** (User and Entity Behavior Analytics) | **Monitors user profiles** and **scores them based on their activity** | Works on **user and entity behavior** |
 
-3. User and entituy behavir analyticd
-- Monitor the user profile and rates them based on their activity 
+**Baseline quality matters:** if the model is **trained on malicious data**, it **learns to treat that behavior as normal**.
+
+🔑 Rule-based = **known patterns only**. ML = **learns normal, finds new deviations**. UEBA = **scores users against their own behavior**. A **poisoned baseline** hides real attacks.
+
+> **Exam tip:** "Alert when a user logs in from two countries within an hour" is a rule-based detection. "System learns normal traffic patterns and flags the unusual" points to machine learning. "Risk score that rises as a user behaves unlike their peers" points to UEBA. "Attacker slowly trains the model to accept their activity" points to a poisoned baseline.
