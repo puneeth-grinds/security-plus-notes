@@ -78,3 +78,6 @@ A **targeted attack** where the attacker **impersonates a high-value person** to
 
 5. Report rate
 - Numbeer of emplopyee who reported the phising email 
+
+6. Escalation Policies for repeat clicers
+- Escalation policies for people who click repeatedly despite the awareness and training 
