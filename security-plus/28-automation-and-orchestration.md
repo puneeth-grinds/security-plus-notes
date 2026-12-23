@@ -81,4 +81,4 @@ The process of **creating, modifying and deactivating user accounts across all t
 - Creating servers, networks and other infrastructures on demand 
 - IaC lets user describe the infratsurcture they want to define and that filwe help spin the same rsouces in cloud
 
-- GitOPs - a modern approach to resources provisioning where the state of the infrastructure is stored in a git repo
+- GitOPs - a modern approach to resources provisioning where the state of the infrastructure is stored in a git repo and can detect drift configuration 
