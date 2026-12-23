@@ -62,3 +62,4 @@ A **targeted attack** where the attacker **impersonates a high-value person** to
 > **Exam tip:** "Email appearing to come from the CFO urgently requests a wire transfer" points to CEO fraud. "Supplier suddenly sends new bank account details" points to vendor email compromise. "HR receives a request to change an employee's direct deposit" points to payroll diversion. "Payment requests are verified by a call-back" is the best control.
 
 ## 5. Anti Phishing campaigns 
+- Simulated phishing excercise made bby org to build resilience for real attacks 
