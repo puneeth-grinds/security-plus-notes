@@ -146,3 +146,5 @@ The process of **creating, modifying and deactivating user accounts across all t
 
 3. Predective analysis
 - Users historical data and machine learnin. to forecase threates before they can occur
+
+4. 
