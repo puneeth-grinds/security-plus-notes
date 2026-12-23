@@ -56,3 +56,6 @@
 
 3. Attorney 
 - Attacker impersonates an outsidr who is generally a legal person and does his act 
+
+4. Payroll diversion 
+- Attacker asks the HR to update the payroll of an person 
