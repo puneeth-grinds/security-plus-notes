@@ -140,3 +140,6 @@ The process of **creating, modifying and deactivating user accounts across all t
 
 1. Agentic AI
 - An agentic ai is a n autonomous ahent thaty analyzes the sitationa dn also takes action with less or no direction 
+
+2. Chatbot interface
+- A chatnot is a conversational AI interface ghat lets yusers and anlysts interact with security system i NLP instead iof complexz queey  
