@@ -65,4 +65,5 @@ A **workflow** is a **simple sequence of steps** that runs **after a certain tri
 - the process of creatingh, modifying and deactivating user accounts acropss all the system an empployee needs to do theru job is 
 
 1. Onboarding - Creating new accounts 
-2. 
+2. Moddifying - Changes made to the exisiting/created account 
+3. offboarding - Deletion of the account once the user moves out 
