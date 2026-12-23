@@ -4,3 +4,6 @@
 
 ## 1. Building Workflows
 - A workflow is a simle sequence of steps that perfroms after a certain trigger
+
+## 1. Automation 
+- Rule based response for an event and thge pattern is going to be the same 
