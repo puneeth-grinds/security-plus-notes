@@ -78,13 +78,20 @@ A **targeted attack** where the attacker **impersonates a high-value person** to
 
 > **Exam tip:** "First simulation to see how susceptible the company is" points to baseline measurement. "Employee lands on a training page right after clicking" points to immediate reinforcement. "Percentage of employees who flagged the test email" points to report rate. "Manager is involved after repeated failures" points to escalation policies.
 
-## 6. Reporting adn monitoring awareness
-1. Click rates - % of users who clocked the phising 
-2. Completion rates - % of userrs completing their trrainig awareness 
-3. Knowledge assessments - Quiz at the end of leanring to know where the user is at
-4. Report rate -  % of userrs completing repoprting the phishing email 
-5. Time to report - How wquixckl the average user will report 
-6. Repewat offender - any user falling to more than one phising in 90- days 
-7. Realworlkd icident metrics - Tack the real incidents coming in and the loss of it and trend over time 
-8. Managerial report - reporting the above data to manager 
-9. Behavior risk scoring - Assign each indivual a score based on thier behavior 
+## 6. Reporting and Monitoring Awareness
+
+| Metric | What it measures |
+|---|---|
+| **Click rate** | **% of users who clicked** the phishing email |
+| **Completion rate** | **% of users who completed** their security awareness training |
+| **Knowledge assessments** | A **quiz at the end of learning** to see **where the user stands** |
+| **Report rate** | **% of users who reported** the phishing email |
+| **Time to report** | **How quickly the average user reports** a phishing email |
+| **Repeat offender** | Any user who **falls for more than one phishing simulation within 90 days** |
+| **Real-world incident metrics** | **Tracks real incidents, their losses** and **how they trend over time** |
+| **Managerial report** | **Reporting the above data to managers** |
+| **Behavior risk scoring** | **Assigns each individual a score** based on their **behavior** |
+
+🔑 Click rate = **how many failed**. Report rate and time to report = **how many and how fast people did the right thing**. **Real-world incident metrics** show whether the program **actually reduces losses**.
+
+> **Exam tip:** "Percentage of staff who finished mandatory training" points to completion rate. "Employee fails two simulations in 90 days" points to repeat offender. "Average minutes between a phishing email arriving and being reported" points to time to report. "Rank users by risky behavior" points to behavior risk scoring.
