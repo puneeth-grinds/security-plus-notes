@@ -92,3 +92,7 @@ The process of **creating, modifying and deactivating user accounts across all t
 
 ## 7. Desired State management 
 - Declaring how a system should be configured and automatically remediate when a drioft occurs
+
+1. Ansible 
+- Open source config management tool maintained by Red-Hat
+- It uses yaml file to describe the desired state 
