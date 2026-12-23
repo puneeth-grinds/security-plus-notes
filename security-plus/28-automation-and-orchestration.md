@@ -122,8 +122,16 @@ The process of **creating, modifying and deactivating user accounts across all t
 > **Exam tip:** "Alert when a user logs in from two countries within an hour" is a rule-based detection. "System learns normal traffic patterns and flags the unusual" points to machine learning. "Risk score that rises as a user behaves unlike their peers" points to UEBA. "Attacker slowly trains the model to accept their activity" points to a poisoned baseline.
 
 ## 9. SecOps
-- Integrating security into It opreations and development workflows 
-- DevSecOps - Adding security integrations into moist of the development work through automation doing the eavy lifting 
 
-1. Secret scanning - Checks for secrets in the PR or code 
-2. Vulnerability scanning - SAST checks for vunerabile patterns and DAST can chck by executigt he code and then SCA can check for vulns in the packages used 
+**Integrating security into IT operations and development workflows.**
+
+**DevSecOps** adds **security checks into most of the development work**, with **automation doing the heavy lifting**.
+
+| Automated check | What it does |
+|---|---|
+| **Secret scanning** | **Checks for secrets** (keys, passwords, tokens) **in the pull request or code** |
+| **Vulnerability scanning** | **SAST** checks the code for **vulnerable patterns** without running it. **DAST** tests the **running application**. **SCA** checks the **third-party packages** for vulnerabilities |
+
+🔑 DevSecOps = **security built into the pipeline**, not added at the end. **SAST** = code, **DAST** = running app, **SCA** = libraries.
+
+> **Exam tip:** "Block a pull request that contains an API key" points to secret scanning. "Check open source dependencies for known CVEs in the CI pipeline" points to SCA. "Shift security checks earlier into the development workflow" points to DevSecOps.
