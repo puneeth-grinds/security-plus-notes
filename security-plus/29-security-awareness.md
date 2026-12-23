@@ -46,4 +46,5 @@
 > **Exam tip:** "Employee posts a photo of their badge on social media" points to OPSEC. "Use a privacy screen on a train" points to remote work and situational awareness. "Do not plug in a found USB drive or charging cable" points to removable media and cables. "Rules for accessing email on a personal phone" points to BYOD.
 
 ## 4. BEC - Business Email Compromise
-- 
+- a targeted form of an attack where an attacker impersonates a high value target to breach the system/fraudlent payment etc.
+ 
