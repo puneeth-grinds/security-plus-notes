@@ -20,3 +20,6 @@ A **workflow** is a **simple sequence of steps** that runs **after a certain tri
 
 
 ## 2. Out comes of automation
+
+1. Efficiency and time savings
+- 
