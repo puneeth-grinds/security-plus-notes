@@ -22,4 +22,7 @@
 2. Self service portal
 - A webiste or a portal where employees can voluntarily go to find security guidance, articles short vides etc.
 
-3. 
+3. One to one delivery 
+- a ecurity professiona is gonna sit with a indifviual emp oyee sitdand give security awareness and it is expensive
+
+4. 
