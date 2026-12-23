@@ -35,4 +35,4 @@
 3. Password and credential management - Awareess about how password needs to be done/stored etc.
 4. Remote work - Addresses security outside traditional office and how to secure wifi and privacy glasses outside the office 
 5. BYOD - Rules when employee use phone
-6. 
+6. Removeable media and cable - Idea about malicious medias and how attackers use. it 
