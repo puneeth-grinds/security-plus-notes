@@ -79,3 +79,5 @@ A **targeted attack** where the attacker **impersonates a high-value person** to
 > **Exam tip:** "First simulation to see how susceptible the company is" points to baseline measurement. "Employee lands on a training page right after clicking" points to immediate reinforcement. "Percentage of employees who flagged the test email" points to report rate. "Manager is involved after repeated failures" points to escalation policies.
 
 ## 6. Reporting adn monitoring awareness
+1. Click rates - % of users who clocked the phising 
+2. 
