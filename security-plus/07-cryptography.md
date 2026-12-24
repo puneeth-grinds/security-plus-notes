@@ -439,3 +439,18 @@ Transforming source code or compiled code to make it **harder for humans or auto
 > 🔑 **Steganography hides that a message exists.** Encryption hides the message's meaning. They can be combined.
 
 > 🔑 **Code obfuscation ≠ encryption.** It makes code harder to read but doesn't make it unbreakable — it **slows down** reverse engineering.
+
+# Salting vs Key Stretching
+
+| | Salting | Key stretching |
+|---|---|---|
+| **What it does** | Adds a **unique random value** to each password before hashing | Makes the hash **deliberately slow** by repeating it thousands of times |
+| **Stops** | **Rainbow tables** and **identical hashes for identical passwords** | **Brute force and dictionary attacks** (billions of guesses per second) |
+| **Tools** | Any hash plus a salt | **bcrypt, PBKDF2, scrypt, Argon2** |
+
+## How to spot each one in a question
+
+- **"Two users have the same password but different hashes"** or **"precomputed tables are useless"**: salting.
+- **"Attacker guesses very fast on a stolen hash file"** or **"slow down each guess"**: key stretching.
+
+🔑 Use both together. Salting makes every hash unique, and stretching makes every guess expensive.
